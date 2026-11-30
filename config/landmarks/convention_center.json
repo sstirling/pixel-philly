@@ -1,0 +1,4249 @@
+{
+ "slug": "convention_center",
+ "name": "Pennsylvania Convention Center",
+ "wikidata": "Q3374781",
+ "kit": "shed",
+ "about": "The Convention Center north of Arch Street: the 1993 exhibit halls (Thompson, Ventulett, Stainback & Associates) one story up between 11th and 13th, under seven shallow barrel vaults on the 120 ft column grid, behind an Arch Street front of limestone-colored walls, red brick panels and a run of steep metal-clad gables with glazed ends; and the 2011 expansion west to Broad Street, 'a virtual clone of the original 1993 building' (Saffron), with two more vaults, the Terrace Ballroom's curved roof and the Broad Street glass front. The roofs are the LiDAR's; no written source describes them.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1576186,
+    39.9555118
+   ],
+   [
+    -75.1578896,
+    39.9540928
+   ],
+   [
+    -75.1579087,
+    39.9540972
+   ],
+   [
+    -75.1579215,
+    39.954036
+   ],
+   [
+    -75.1579664,
+    39.9540406
+   ],
+   [
+    -75.1579724,
+    39.9539913
+   ],
+   [
+    -75.1579429,
+    39.9539902
+   ],
+   [
+    -75.1579158,
+    39.9539545
+   ],
+   [
+    -75.1579641,
+    39.9539216
+   ],
+   [
+    -75.1583449,
+    39.9539607
+   ],
+   [
+    -75.1583449,
+    39.9539257
+   ],
+   [
+    -75.1586467,
+    39.9539624
+   ],
+   [
+    -75.159073,
+    39.9540149
+   ],
+   [
+    -75.1593422,
+    39.954058
+   ],
+   [
+    -75.1594158,
+    39.9540679
+   ],
+   [
+    -75.1594901,
+    39.954078
+   ],
+   [
+    -75.1595853,
+    39.9540877
+   ],
+   [
+    -75.1599316,
+    39.9541189
+   ],
+   [
+    -75.1599185,
+    39.9541751
+   ],
+   [
+    -75.1608204,
+    39.9542898
+   ],
+   [
+    -75.1608826,
+    39.954333
+   ],
+   [
+    -75.1608935,
+    39.9543343
+   ],
+   [
+    -75.1609755,
+    39.9543456
+   ],
+   [
+    -75.1610499,
+    39.9543527
+   ],
+   [
+    -75.1610665,
+    39.9543547
+   ],
+   [
+    -75.161126,
+    39.9543215
+   ],
+   [
+    -75.1626506,
+    39.9545296
+   ],
+   [
+    -75.1626316,
+    39.9546143
+   ],
+   [
+    -75.1626732,
+    39.9546197
+   ],
+   [
+    -75.1626267,
+    39.9548279
+   ],
+   [
+    -75.1626886,
+    39.954836
+   ],
+   [
+    -75.1628091,
+    39.9548518
+   ],
+   [
+    -75.1627888,
+    39.9549464
+   ],
+   [
+    -75.1628108,
+    39.9549489
+   ],
+   [
+    -75.1627275,
+    39.9553242
+   ],
+   [
+    -75.1626476,
+    39.9556839
+   ],
+   [
+    -75.1626798,
+    39.9556881
+   ],
+   [
+    -75.1626354,
+    39.9559259
+   ],
+   [
+    -75.1625366,
+    39.9559175
+   ],
+   [
+    -75.16244,
+    39.9560369
+   ],
+   [
+    -75.1622184,
+    39.9560162
+   ],
+   [
+    -75.1621964,
+    39.9561056
+   ],
+   [
+    -75.1613437,
+    39.9559914
+   ],
+   [
+    -75.1613781,
+    39.9558654
+   ],
+   [
+    -75.1607327,
+    39.9557852
+   ],
+   [
+    -75.1606683,
+    39.9557776
+   ],
+   [
+    -75.1605398,
+    39.955761
+   ],
+   [
+    -75.1605228,
+    39.955796
+   ],
+   [
+    -75.160421,
+    39.9557823
+   ],
+   [
+    -75.1604271,
+    39.9557208
+   ],
+   [
+    -75.1601585,
+    39.9556829
+   ],
+   [
+    -75.1601815,
+    39.9555298
+   ],
+   [
+    -75.1593433,
+    39.9554449
+   ],
+   [
+    -75.1593071,
+    39.9555827
+   ],
+   [
+    -75.1588806,
+    39.9555241
+   ],
+   [
+    -75.1589047,
+    39.9553853
+   ],
+   [
+    -75.1580773,
+    39.955265
+   ],
+   [
+    -75.1580438,
+    39.9554151
+   ],
+   [
+    -75.1579036,
+    39.9554001
+   ],
+   [
+    -75.1578756,
+    39.9554361
+   ],
+   [
+    -75.157801,
+    39.9555323
+   ],
+   [
+    -75.1577983,
+    39.9555562
+   ],
+   [
+    -75.1576857,
+    39.9555426
+   ],
+   [
+    -75.1576857,
+    39.955521
+   ],
+   [
+    -75.1576186,
+    39.9555118
+   ]
+  ],
+  "source": "https://www.openstreetmap.org/way/42784639",
+  "note": "OSM way 42784639, 'Pennsylvania Convention Center' (the halls between Broad and 11th, Arch and Race), ODbL. L&I 5122 (1201 ARCH ST) lies under it.",
+  "replaces": {
+   "li_footprint_ids": [
+    5122
+   ],
+   "osm_ways": [
+    42784639
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 12.27,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around OSM way 42784639 (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+  },
+  "column_grid_m": {
+   "value": 36.576,
+   "unit": "m",
+   "source": "https://www.paconvention.com/assets/doc/200-Level-Capacity-Chart-2020-9652444ef0.pdf",
+   "note": "Published as 120 ft. Pennsylvania Convention Center Authority, 200-Level Capacity Chart (2020): Hall A 'Columns ... 120''; the vaults' crest-to-crest period on the LiDAR, about 36.5 m, matches it."
+  },
+  "hall_depth_m": {
+   "value": 112.776,
+   "unit": "m",
+   "source": "https://www.paconvention.com/assets/doc/200-Level-Capacity-Chart-2020-9652444ef0.pdf",
+   "note": "Published as 370 ft. Pennsylvania Convention Center Authority, 200-Level Capacity Chart (2020): Halls A, B and C, 370 ft (north to south); the vaults' crests run about 112 m on the LiDAR."
+  },
+  "vault_crest_m": {
+   "value": 24.65,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the vaults' crest, the maximum of the median east-west profile over t -60..40 m (scripts/dossiers/dossier_lib.py lidar_axes_grid over OSM way 42784639; ground ring 12.27 m NAVD88)."
+  },
+  "vault_valley_m": {
+   "value": 21.71,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the valleys between the vaults, the median profile at the traced valley lines (scripts/dossiers/dossier_lib.py lidar_axes_grid over OSM way 42784639; ground ring 12.27 m NAVD88)."
+  },
+  "joint_m": {
+   "value": 21.22,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the flat strip over 13th Street where the 1993 and 2011 halls meet, its median (scripts/dossiers/dossier_lib.py lidar_axes_grid over OSM way 42784639; ground ring 12.27 m NAVD88)."
+  },
+  "strip_m": {
+   "value": 20.37,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the flat strip behind the Arch Street gables, its median (scripts/dossiers/dossier_lib.py lidar_axes_grid over OSM way 42784639; ground ring 12.27 m NAVD88)."
+  },
+  "strip13_m": {
+   "value": 16.8,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the same strip over 13th Street, its median (scripts/dossiers/dossier_lib.py lidar_axes_grid over OSM way 42784639; ground ring 12.27 m NAVD88)."
+  },
+  "band_eave_m": {
+   "value": 21.66,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the Arch Street front's eave line, the median along its front edge (scripts/dossiers/dossier_lib.py lidar_axes_grid over OSM way 42784639; ground ring 12.27 m NAVD88)."
+  },
+  "band_ridge_m": {
+   "value": 24.98,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the Arch Street front's east-west ridge, the median of each column's maximum (scripts/dossiers/dossier_lib.py lidar_axes_grid over OSM way 42784639; ground ring 12.27 m NAVD88)."
+  },
+  "gable_peak_m": {
+   "value": 23.59,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the front gables' peaks, the 90th percentile of each column's maximum along the front edge (the 0.5 m grid flattens a steep gable, so the photo looks steeper) (scripts/dossiers/dossier_lib.py lidar_axes_grid over OSM way 42784639; ground ring 12.27 m NAVD88)."
+  },
+  "broad_front_m": {
+   "value": 35.97,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the Broad Street front block, its median (scripts/dossiers/dossier_lib.py lidar_axes_grid over OSM way 42784639; ground ring 12.27 m NAVD88)."
+  },
+  "atrium_m": {
+   "value": 35.052,
+   "unit": "m",
+   "source": "https://www.inquirer.com/philly/business/20101024_An_Unconventional_View.html",
+   "note": "Published as 115 ft. Inquirer (Parmley, Oct. 24, 2010): 'soars 115 feet high'; the authority says 110 ft (https://www.paconvention.com/media-center/photo-video-gallery). The LiDAR's 36.0 m favors 115 ft."
+  },
+  "link_m": {
+   "value": 30.62,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the strip between the Broad Street front and the ballroom, its median (scripts/dossiers/dossier_lib.py lidar_axes_grid over OSM way 42784639; ground ring 12.27 m NAVD88)."
+  },
+  "ballroom_eave_m": {
+   "value": 41.37,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the Terrace Ballroom roof's east and west edges, the mean of their medians (scripts/dossiers/dossier_lib.py lidar_axes_grid over OSM way 42784639; ground ring 12.27 m NAVD88)."
+  },
+  "ballroom_crest_m": {
+   "value": 44.93,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the Terrace Ballroom roof's crest, the maximum of its median east-west profile (scripts/dossiers/dossier_lib.py lidar_axes_grid over OSM way 42784639; ground ring 12.27 m NAVD88)."
+  },
+  "ballroom_side_m": {
+   "value": 30.58,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the block south of the ballroom, its median (scripts/dossiers/dossier_lib.py lidar_axes_grid over OSM way 42784639; ground ring 12.27 m NAVD88)."
+  },
+  "height_total_m": {
+   "value": 44.93,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the Terrace Ballroom roof's crest, the model's top (scripts/dossiers/dossier_lib.py lidar_axes_grid over OSM way 42784639; ground ring 12.27 m NAVD88)."
+  }
+ },
+ "colors": {
+  "limestone": {
+   "rgb": [
+    193,
+    183,
+    196
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:PA_Convention_Center_1993_Highsmith.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/convention_center/2_wikimedia_commons.jpg",
+    "box": [
+     160,
+     140,
+     330,
+     190
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The limestone-colored cladding over the corner's windows, in sun: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "brick": {
+   "rgb": [
+    122,
+    78,
+    81
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:PA_Convention_Center_1993_Highsmith.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/convention_center/2_wikimedia_commons.jpg",
+    "box": [
+     20,
+     250,
+     140,
+     400
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The red brick panels of the 13th Street block: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "glass": {
+   "rgb": [
+    40,
+    62,
+    124
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:PA_Convention_Center_1993_Highsmith.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/convention_center/2_wikimedia_commons.jpg",
+    "box": [
+     215,
+     220,
+     280,
+     380
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The corner's tall glazing: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "metal": {
+   "rgb": [
+    150,
+    152,
+    158
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The gables' metal cladding (research notes: 'metal-clad gables'; Highsmith photo, light gray); our pick."
+  },
+  "mullion": {
+   "rgb": [
+    120,
+    124,
+    130
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Aluminum-sheathed columns and sunshade fins on Broad Street (Saffron 2011); our pick."
+  },
+  "roof": {
+   "rgb": [
+    237,
+    237,
+    223
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "osm:42784639"
+   },
+   "note": "The halls' roofs seen from above: median of the lit pixels (darkest 25% dropped) inside osm 42784639 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1608322,
+       39.9544602
+      ],
+      [
+       -75.1604141,
+       39.954408
+      ],
+      [
+       -75.1602046,
+       39.9554082
+      ],
+      [
+       -75.1606227,
+       39.9554604
+      ],
+      [
+       -75.1608322,
+       39.9544602
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -40.0..-3.86 m by t -68.0..44.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. One of the 1993 halls' seven vaults, about 36.1 m (the 120 ft column grid)."
+    },
+    "eave_m": "vault_valley_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "barrel",
+     "ridge_m": "vault_crest_m",
+     "color": "roof",
+     "segments": {
+      "value": 8,
+      "unit": "count",
+      "estimate": true,
+      "reason": "Eight strips for a shallow 3 m rise."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1604141,
+       39.954408
+      ],
+      [
+       -75.1599959,
+       39.9543558
+      ],
+      [
+       -75.1597864,
+       39.955356
+      ],
+      [
+       -75.1602046,
+       39.9554082
+      ],
+      [
+       -75.1604141,
+       39.954408
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -3.86..32.29 m by t -68.0..44.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. One of the 1993 halls' seven vaults, about 36.1 m (the 120 ft column grid)."
+    },
+    "eave_m": "vault_valley_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "barrel",
+     "ridge_m": "vault_crest_m",
+     "color": "roof",
+     "segments": {
+      "value": 8,
+      "unit": "count",
+      "estimate": true,
+      "reason": "Eight strips for a shallow 3 m rise."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1599959,
+       39.9543558
+      ],
+      [
+       -75.1595778,
+       39.9543036
+      ],
+      [
+       -75.1593683,
+       39.9553038
+      ],
+      [
+       -75.1597864,
+       39.955356
+      ],
+      [
+       -75.1599959,
+       39.9543558
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 32.29..68.43 m by t -68.0..44.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. One of the 1993 halls' seven vaults, about 36.1 m (the 120 ft column grid)."
+    },
+    "eave_m": "vault_valley_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "barrel",
+     "ridge_m": "vault_crest_m",
+     "color": "roof",
+     "segments": {
+      "value": 8,
+      "unit": "count",
+      "estimate": true,
+      "reason": "Eight strips for a shallow 3 m rise."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1595778,
+       39.9543036
+      ],
+      [
+       -75.1591597,
+       39.9542514
+      ],
+      [
+       -75.1589502,
+       39.9552516
+      ],
+      [
+       -75.1593683,
+       39.9553038
+      ],
+      [
+       -75.1595778,
+       39.9543036
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 68.43..104.57 m by t -68.0..44.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. One of the 1993 halls' seven vaults, about 36.1 m (the 120 ft column grid)."
+    },
+    "eave_m": "vault_valley_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "barrel",
+     "ridge_m": "vault_crest_m",
+     "color": "roof",
+     "segments": {
+      "value": 8,
+      "unit": "count",
+      "estimate": true,
+      "reason": "Eight strips for a shallow 3 m rise."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1591597,
+       39.9542514
+      ],
+      [
+       -75.1587416,
+       39.9541992
+      ],
+      [
+       -75.1585321,
+       39.9551994
+      ],
+      [
+       -75.1589502,
+       39.9552516
+      ],
+      [
+       -75.1591597,
+       39.9542514
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 104.57..140.71 m by t -68.0..44.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. One of the 1993 halls' seven vaults, about 36.1 m (the 120 ft column grid)."
+    },
+    "eave_m": "vault_valley_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "barrel",
+     "ridge_m": "vault_crest_m",
+     "color": "roof",
+     "segments": {
+      "value": 8,
+      "unit": "count",
+      "estimate": true,
+      "reason": "Eight strips for a shallow 3 m rise."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1587416,
+       39.9541992
+      ],
+      [
+       -75.1583234,
+       39.954147
+      ],
+      [
+       -75.1581139,
+       39.9551473
+      ],
+      [
+       -75.1585321,
+       39.9551994
+      ],
+      [
+       -75.1587416,
+       39.9541992
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 140.71..176.86 m by t -68.0..44.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. One of the 1993 halls' seven vaults, about 36.1 m (the 120 ft column grid)."
+    },
+    "eave_m": "vault_valley_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "barrel",
+     "ridge_m": "vault_crest_m",
+     "color": "roof",
+     "segments": {
+      "value": 8,
+      "unit": "count",
+      "estimate": true,
+      "reason": "Eight strips for a shallow 3 m rise."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1583234,
+       39.954147
+      ],
+      [
+       -75.1579053,
+       39.9540948
+      ],
+      [
+       -75.1576958,
+       39.9550951
+      ],
+      [
+       -75.1581139,
+       39.9551473
+      ],
+      [
+       -75.1583234,
+       39.954147
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 176.86..213.0 m by t -68.0..44.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. One of the 1993 halls' seven vaults, about 36.1 m (the 120 ft column grid)."
+    },
+    "eave_m": "vault_valley_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "barrel",
+     "ridge_m": "vault_crest_m",
+     "color": "roof",
+     "segments": {
+      "value": 8,
+      "unit": "count",
+      "estimate": true,
+      "reason": "Eight strips for a shallow 3 m rise."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1618676,
+       39.9545894
+      ],
+      [
+       -75.1614453,
+       39.9545367
+      ],
+      [
+       -75.1612358,
+       39.9555369
+      ],
+      [
+       -75.1616581,
+       39.9555896
+      ],
+      [
+       -75.1618676,
+       39.9545894
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -129.5..-93.0 m by t -68.0..44.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. One of the 2011 expansion's two vaults between Juniper and 13th, the same section."
+    },
+    "eave_m": "vault_valley_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "barrel",
+     "ridge_m": "vault_crest_m",
+     "color": "roof",
+     "segments": {
+      "value": 8,
+      "unit": "count",
+      "estimate": true,
+      "reason": "As the 1993 vaults."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1614453,
+       39.9545367
+      ],
+      [
+       -75.1610231,
+       39.954484
+      ],
+      [
+       -75.1608136,
+       39.9554842
+      ],
+      [
+       -75.1612358,
+       39.9555369
+      ],
+      [
+       -75.1614453,
+       39.9545367
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -93.0..-56.5 m by t -68.0..44.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. One of the 2011 expansion's two vaults between Juniper and 13th, the same section."
+    },
+    "eave_m": "vault_valley_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "barrel",
+     "ridge_m": "vault_crest_m",
+     "color": "roof",
+     "segments": {
+      "value": 8,
+      "unit": "count",
+      "estimate": true,
+      "reason": "As the 1993 vaults."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1610231,
+       39.954484
+      ],
+      [
+       -75.1608322,
+       39.9544602
+      ],
+      [
+       -75.1606227,
+       39.9554604
+      ],
+      [
+       -75.1608136,
+       39.9554842
+      ],
+      [
+       -75.1610231,
+       39.954484
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -56.5..-40.0 m by t -68.0..44.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The flat joint over 13th Street."
+    },
+    "eave_m": "joint_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1624464,
+       39.9545746
+      ],
+      [
+       -75.1610929,
+       39.9544056
+      ],
+      [
+       -75.1610751,
+       39.9544905
+      ],
+      [
+       -75.1624287,
+       39.9546594
+      ],
+      [
+       -75.1624464,
+       39.9545746
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -178.0..-61.0 m by t -77.5..-68.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The flat strip behind the Arch Street gables."
+    },
+    "eave_m": "strip_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1608037,
+       39.9543695
+      ],
+      [
+       -75.1579231,
+       39.95401
+      ],
+      [
+       -75.1579053,
+       39.9540948
+      ],
+      [
+       -75.1607859,
+       39.9544544
+      ],
+      [
+       -75.1608037,
+       39.9543695
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -36.0..213.0 m by t -77.5..-68.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The flat strip behind the Arch Street gables."
+    },
+    "eave_m": "strip_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1610929,
+       39.9544056
+      ],
+      [
+       -75.1608037,
+       39.9543695
+      ],
+      [
+       -75.1607859,
+       39.9544544
+      ],
+      [
+       -75.1610751,
+       39.9544905
+      ],
+      [
+       -75.1610929,
+       39.9544056
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -61.0..-36.0 m by t -77.5..-68.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The strip over 13th Street, which passes under the building."
+    },
+    "z0_m": {
+     "value": 6.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "13th Street runs beneath (LiDAR: open at the Arch Street front); the deck's underside is our estimate."
+    },
+    "eave_m": "strip13_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.162467,
+       39.9544764
+      ],
+      [
+       -75.1611135,
+       39.9543074
+      ],
+      [
+       -75.1610929,
+       39.9544056
+      ],
+      [
+       -75.1624464,
+       39.9545746
+      ],
+      [
+       -75.162467,
+       39.9544764
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -178.0..-61.0 m by t -88.5..-77.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The Arch Street front: an east-west gable band 11 m deep."
+    },
+    "eave_m": "band_eave_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "band_ridge_m",
+     "axis": "long",
+     "color": "metal",
+     "gable_color": "limestone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 9.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One tall glazed bay under each gable, about 9 m apart (the LiDAR's gable peaks; Highsmith photo, https://commons.wikimedia.org/wiki/File:PA_Convention_Center_1993_Highsmith.jpg)."
+     },
+     "window_color": "glass",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Tall glazed bays over the limestone base (Highsmith photo); sizes our estimate."
+       },
+       "t1_m": {
+        "value": 19.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the cornice under the gables (photo)."
+       },
+       "width_m": {
+        "value": 3.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Photo, our estimate."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The limestone-colored base (photo)."
+       },
+       "t1_m": {
+        "value": 3.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Photo, our estimate."
+       },
+       "color": "limestone"
+      }
+     ],
+     "pilaster": {
+      "width_m": {
+       "value": 2.4,
+       "unit": "m",
+       "estimate": true,
+       "reason": "Red brick panels between the glazed bays (Highsmith photo); our estimate."
+      },
+      "color": "brick"
+     },
+     "min_len_m": {
+      "value": 30.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The Arch Street front."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1608243,
+       39.9542713
+      ],
+      [
+       -75.1579437,
+       39.9539118
+      ],
+      [
+       -75.1579231,
+       39.95401
+      ],
+      [
+       -75.1608037,
+       39.9543695
+      ],
+      [
+       -75.1608243,
+       39.9542713
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -36.0..213.0 m by t -88.5..-77.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The Arch Street front: an east-west gable band 11 m deep."
+    },
+    "eave_m": "band_eave_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "band_ridge_m",
+     "axis": "long",
+     "color": "metal",
+     "gable_color": "limestone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 9.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One tall glazed bay under each gable, about 9 m apart (the LiDAR's gable peaks; Highsmith photo, https://commons.wikimedia.org/wiki/File:PA_Convention_Center_1993_Highsmith.jpg)."
+     },
+     "window_color": "glass",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Tall glazed bays over the limestone base (Highsmith photo); sizes our estimate."
+       },
+       "t1_m": {
+        "value": 19.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the cornice under the gables (photo)."
+       },
+       "width_m": {
+        "value": 3.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Photo, our estimate."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The limestone-colored base (photo)."
+       },
+       "t1_m": {
+        "value": 3.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Photo, our estimate."
+       },
+       "color": "limestone"
+      }
+     ],
+     "pilaster": {
+      "width_m": {
+       "value": 2.4,
+       "unit": "m",
+       "estimate": true,
+       "reason": "Red brick panels between the glazed bays (Highsmith photo); our estimate."
+      },
+      "color": "brick"
+     },
+     "min_len_m": {
+      "value": 30.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The Arch Street front."
+     }
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1624496,
+       39.9544742
+      ],
+      [
+       -75.1623802,
+       39.9544655
+      ],
+      [
+       -75.1623728,
+       39.9545012
+      ],
+      [
+       -75.1624422,
+       39.9545099
+      ],
+      [
+       -75.1624496,
+       39.9544742
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -176.5..-170.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1623455,
+       39.9544612
+      ],
+      [
+       -75.1622761,
+       39.9544525
+      ],
+      [
+       -75.1622686,
+       39.9544882
+      ],
+      [
+       -75.162338,
+       39.9544969
+      ],
+      [
+       -75.1623455,
+       39.9544612
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -167.5..-161.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1622414,
+       39.9544482
+      ],
+      [
+       -75.162172,
+       39.9544395
+      ],
+      [
+       -75.1621645,
+       39.9544753
+      ],
+      [
+       -75.1622339,
+       39.9544839
+      ],
+      [
+       -75.1622414,
+       39.9544482
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -158.5..-152.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1621373,
+       39.9544352
+      ],
+      [
+       -75.1620679,
+       39.9544265
+      ],
+      [
+       -75.1620604,
+       39.9544623
+      ],
+      [
+       -75.1621298,
+       39.9544709
+      ],
+      [
+       -75.1621373,
+       39.9544352
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -149.5..-143.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1620332,
+       39.9544222
+      ],
+      [
+       -75.1619638,
+       39.9544135
+      ],
+      [
+       -75.1619563,
+       39.9544493
+      ],
+      [
+       -75.1620257,
+       39.9544579
+      ],
+      [
+       -75.1620332,
+       39.9544222
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -140.5..-134.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1619291,
+       39.9544092
+      ],
+      [
+       -75.1618596,
+       39.9544005
+      ],
+      [
+       -75.1618522,
+       39.9544363
+      ],
+      [
+       -75.1619216,
+       39.9544449
+      ],
+      [
+       -75.1619291,
+       39.9544092
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -131.5..-125.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1618249,
+       39.9543962
+      ],
+      [
+       -75.1617555,
+       39.9543876
+      ],
+      [
+       -75.161748,
+       39.9544233
+      ],
+      [
+       -75.1618175,
+       39.9544319
+      ],
+      [
+       -75.1618249,
+       39.9543962
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -122.5..-116.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1617208,
+       39.9543832
+      ],
+      [
+       -75.1616514,
+       39.9543746
+      ],
+      [
+       -75.1616439,
+       39.9544103
+      ],
+      [
+       -75.1617133,
+       39.9544189
+      ],
+      [
+       -75.1617208,
+       39.9543832
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -113.5..-107.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1616167,
+       39.9543702
+      ],
+      [
+       -75.1615473,
+       39.9543616
+      ],
+      [
+       -75.1615398,
+       39.9543973
+      ],
+      [
+       -75.1616092,
+       39.9544059
+      ],
+      [
+       -75.1616167,
+       39.9543702
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -104.5..-98.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1615126,
+       39.9543572
+      ],
+      [
+       -75.1614432,
+       39.9543486
+      ],
+      [
+       -75.1614357,
+       39.9543843
+      ],
+      [
+       -75.1615051,
+       39.9543929
+      ],
+      [
+       -75.1615126,
+       39.9543572
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -95.5..-89.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1614085,
+       39.9543442
+      ],
+      [
+       -75.1613391,
+       39.9543356
+      ],
+      [
+       -75.1613316,
+       39.9543713
+      ],
+      [
+       -75.161401,
+       39.95438
+      ],
+      [
+       -75.1614085,
+       39.9543442
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -86.5..-80.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1613044,
+       39.9543312
+      ],
+      [
+       -75.1612349,
+       39.9543226
+      ],
+      [
+       -75.1612275,
+       39.9543583
+      ],
+      [
+       -75.1612969,
+       39.954367
+      ],
+      [
+       -75.1613044,
+       39.9543312
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -77.5..-71.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1612002,
+       39.9543182
+      ],
+      [
+       -75.1611308,
+       39.9543096
+      ],
+      [
+       -75.1611233,
+       39.9543453
+      ],
+      [
+       -75.1611928,
+       39.954354
+      ],
+      [
+       -75.1612002,
+       39.9543182
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -68.5..-62.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1608069,
+       39.9542691
+      ],
+      [
+       -75.1607375,
+       39.9542605
+      ],
+      [
+       -75.16073,
+       39.9542962
+      ],
+      [
+       -75.1607994,
+       39.9543049
+      ],
+      [
+       -75.1608069,
+       39.9542691
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -34.5..-28.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1607028,
+       39.9542562
+      ],
+      [
+       -75.1606334,
+       39.9542475
+      ],
+      [
+       -75.1606259,
+       39.9542832
+      ],
+      [
+       -75.1606953,
+       39.9542919
+      ],
+      [
+       -75.1607028,
+       39.9542562
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -25.5..-19.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1605987,
+       39.9542432
+      ],
+      [
+       -75.1605293,
+       39.9542345
+      ],
+      [
+       -75.1605218,
+       39.9542702
+      ],
+      [
+       -75.1605912,
+       39.9542789
+      ],
+      [
+       -75.1605987,
+       39.9542432
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -16.5..-10.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1604945,
+       39.9542302
+      ],
+      [
+       -75.1604251,
+       39.9542215
+      ],
+      [
+       -75.1604177,
+       39.9542572
+      ],
+      [
+       -75.1604871,
+       39.9542659
+      ],
+      [
+       -75.1604945,
+       39.9542302
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -7.5..-1.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1603904,
+       39.9542172
+      ],
+      [
+       -75.160321,
+       39.9542085
+      ],
+      [
+       -75.1603135,
+       39.9542442
+      ],
+      [
+       -75.1603829,
+       39.9542529
+      ],
+      [
+       -75.1603904,
+       39.9542172
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 1.5..7.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1602863,
+       39.9542042
+      ],
+      [
+       -75.1602169,
+       39.9541955
+      ],
+      [
+       -75.1602094,
+       39.9542312
+      ],
+      [
+       -75.1602788,
+       39.9542399
+      ],
+      [
+       -75.1602863,
+       39.9542042
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 10.5..16.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1601822,
+       39.9541912
+      ],
+      [
+       -75.1601128,
+       39.9541825
+      ],
+      [
+       -75.1601053,
+       39.9542182
+      ],
+      [
+       -75.1601747,
+       39.9542269
+      ],
+      [
+       -75.1601822,
+       39.9541912
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 19.5..25.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1600781,
+       39.9541782
+      ],
+      [
+       -75.1600087,
+       39.9541695
+      ],
+      [
+       -75.1600012,
+       39.9542052
+      ],
+      [
+       -75.1600706,
+       39.9542139
+      ],
+      [
+       -75.1600781,
+       39.9541782
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 28.5..34.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.159974,
+       39.9541652
+      ],
+      [
+       -75.1599045,
+       39.9541565
+      ],
+      [
+       -75.1598971,
+       39.9541922
+      ],
+      [
+       -75.1599665,
+       39.9542009
+      ],
+      [
+       -75.159974,
+       39.9541652
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 37.5..43.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1598698,
+       39.9541522
+      ],
+      [
+       -75.1598004,
+       39.9541435
+      ],
+      [
+       -75.1597929,
+       39.9541792
+      ],
+      [
+       -75.1598624,
+       39.9541879
+      ],
+      [
+       -75.1598698,
+       39.9541522
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 46.5..52.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1597657,
+       39.9541392
+      ],
+      [
+       -75.1596963,
+       39.9541305
+      ],
+      [
+       -75.1596888,
+       39.9541663
+      ],
+      [
+       -75.1597582,
+       39.9541749
+      ],
+      [
+       -75.1597657,
+       39.9541392
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 55.5..61.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1596616,
+       39.9541262
+      ],
+      [
+       -75.1595922,
+       39.9541175
+      ],
+      [
+       -75.1595847,
+       39.9541533
+      ],
+      [
+       -75.1596541,
+       39.9541619
+      ],
+      [
+       -75.1596616,
+       39.9541262
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 64.5..70.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1595575,
+       39.9541132
+      ],
+      [
+       -75.1594881,
+       39.9541045
+      ],
+      [
+       -75.1594806,
+       39.9541403
+      ],
+      [
+       -75.15955,
+       39.9541489
+      ],
+      [
+       -75.1595575,
+       39.9541132
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 73.5..79.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1594534,
+       39.9541002
+      ],
+      [
+       -75.159384,
+       39.9540915
+      ],
+      [
+       -75.1593765,
+       39.9541273
+      ],
+      [
+       -75.1594459,
+       39.9541359
+      ],
+      [
+       -75.1594534,
+       39.9541002
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 82.5..88.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1593492,
+       39.9540872
+      ],
+      [
+       -75.1592798,
+       39.9540785
+      ],
+      [
+       -75.1592724,
+       39.9541143
+      ],
+      [
+       -75.1593418,
+       39.9541229
+      ],
+      [
+       -75.1593492,
+       39.9540872
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 91.5..97.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1592451,
+       39.9540742
+      ],
+      [
+       -75.1591757,
+       39.9540656
+      ],
+      [
+       -75.1591682,
+       39.9541013
+      ],
+      [
+       -75.1592376,
+       39.9541099
+      ],
+      [
+       -75.1592451,
+       39.9540742
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 100.5..106.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.159141,
+       39.9540612
+      ],
+      [
+       -75.1590716,
+       39.9540526
+      ],
+      [
+       -75.1590641,
+       39.9540883
+      ],
+      [
+       -75.1591335,
+       39.9540969
+      ],
+      [
+       -75.159141,
+       39.9540612
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 109.5..115.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1590369,
+       39.9540482
+      ],
+      [
+       -75.1589675,
+       39.9540396
+      ],
+      [
+       -75.15896,
+       39.9540753
+      ],
+      [
+       -75.1590294,
+       39.9540839
+      ],
+      [
+       -75.1590369,
+       39.9540482
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 118.5..124.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1589328,
+       39.9540352
+      ],
+      [
+       -75.1588634,
+       39.9540266
+      ],
+      [
+       -75.1588559,
+       39.9540623
+      ],
+      [
+       -75.1589253,
+       39.954071
+      ],
+      [
+       -75.1589328,
+       39.9540352
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 127.5..133.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1588287,
+       39.9540222
+      ],
+      [
+       -75.1587592,
+       39.9540136
+      ],
+      [
+       -75.1587518,
+       39.9540493
+      ],
+      [
+       -75.1588212,
+       39.954058
+      ],
+      [
+       -75.1588287,
+       39.9540222
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 136.5..142.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1587245,
+       39.9540092
+      ],
+      [
+       -75.1586551,
+       39.9540006
+      ],
+      [
+       -75.1586476,
+       39.9540363
+      ],
+      [
+       -75.1587171,
+       39.954045
+      ],
+      [
+       -75.1587245,
+       39.9540092
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 145.5..151.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1586204,
+       39.9539962
+      ],
+      [
+       -75.158551,
+       39.9539876
+      ],
+      [
+       -75.1585435,
+       39.9540233
+      ],
+      [
+       -75.1586129,
+       39.954032
+      ],
+      [
+       -75.1586204,
+       39.9539962
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 154.5..160.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1585163,
+       39.9539832
+      ],
+      [
+       -75.1584469,
+       39.9539746
+      ],
+      [
+       -75.1584394,
+       39.9540103
+      ],
+      [
+       -75.1585088,
+       39.954019
+      ],
+      [
+       -75.1585163,
+       39.9539832
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 163.5..169.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1584122,
+       39.9539703
+      ],
+      [
+       -75.1583428,
+       39.9539616
+      ],
+      [
+       -75.1583353,
+       39.9539973
+      ],
+      [
+       -75.1584047,
+       39.954006
+      ],
+      [
+       -75.1584122,
+       39.9539703
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 172.5..178.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1583081,
+       39.9539573
+      ],
+      [
+       -75.1582387,
+       39.9539486
+      ],
+      [
+       -75.1582312,
+       39.9539843
+      ],
+      [
+       -75.1583006,
+       39.953993
+      ],
+      [
+       -75.1583081,
+       39.9539573
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 181.5..187.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.158204,
+       39.9539443
+      ],
+      [
+       -75.1581345,
+       39.9539356
+      ],
+      [
+       -75.1581271,
+       39.9539713
+      ],
+      [
+       -75.1581965,
+       39.95398
+      ],
+      [
+       -75.158204,
+       39.9539443
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 190.5..196.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1580998,
+       39.9539313
+      ],
+      [
+       -75.1580304,
+       39.9539226
+      ],
+      [
+       -75.1580229,
+       39.9539583
+      ],
+      [
+       -75.1580924,
+       39.953967
+      ],
+      [
+       -75.1580998,
+       39.9539313
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s 199.5..205.5 m by t -88.5..-84.5 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. A front gable of the Arch Street run, 6 m wide every 9 m (the LiDAR's peaks; Highsmith photo; Saffron: 'the additional run of gables between 13th and Broad')."
+    },
+    "eave_m": "band_eave_m",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gable_peak_m",
+     "axis": "short",
+     "color": "metal",
+     "gable_color": "glass"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1628615,
+       39.9548601
+      ],
+      [
+       -75.1626185,
+       39.9548298
+      ],
+      [
+       -75.1624464,
+       39.9556514
+      ],
+      [
+       -75.1626894,
+       39.9556817
+      ],
+      [
+       -75.1628615,
+       39.9548601
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -218.0..-197.0 m by t -52.0..40.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The Broad Street front block (ENR: '100- by 400-ft glass curtain-wall')."
+    },
+    "eave_m": "broad_front_m",
+    "wall_color": "glass",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "curtain": {
+     "glass_color": "glass",
+     "mullion_color": "mullion",
+     "floor_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The horizontal sunshade fins' spacing, about a story (Saffron 2011: 'horizontal sunshades'); our estimate."
+     },
+     "module_m": {
+      "value": 1.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Curtain-wall mullion spacing; our estimate."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1626466,
+       39.9546958
+      ],
+      [
+       -75.1625309,
+       39.9546814
+      ],
+      [
+       -75.1622559,
+       39.9559941
+      ],
+      [
+       -75.1623716,
+       39.9560086
+      ],
+      [
+       -75.1626466,
+       39.9546958
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -197.0..-187.0 m by t -67.0..80.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The strip between the Broad Street front and the ballroom."
+    },
+    "eave_m": "link_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1625028,
+       39.9548153
+      ],
+      [
+       -75.1617856,
+       39.9547258
+      ],
+      [
+       -75.1615611,
+       39.9557975
+      ],
+      [
+       -75.1622784,
+       39.955887
+      ],
+      [
+       -75.1625028,
+       39.9548153
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -187.0..-125.0 m by t -52.0..68.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The Terrace Ballroom's block (Parmley 2010: 'its curved, accoustic ceiling'; YKK AP: the 5th level), about 62 x 120 m."
+    },
+    "eave_m": "ballroom_eave_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "barrel",
+     "ridge_m": "ballroom_crest_m",
+     "color": "roof",
+     "segments": {
+      "value": 10,
+      "unit": "count",
+      "estimate": true,
+      "reason": "Ten strips for a 3.6 m rise over 62 m."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1625309,
+       39.9546814
+      ],
+      [
+       -75.1618136,
+       39.9545918
+      ],
+      [
+       -75.1617856,
+       39.9547258
+      ],
+      [
+       -75.1625028,
+       39.9548153
+      ],
+      [
+       -75.1625309,
+       39.9546814
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as s -187.0..-125.0 m by t -67.0..-52.0 m in OSM way 42784639's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The block south of the ballroom."
+    },
+    "eave_m": "ballroom_side_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1579693,
+       39.9551389
+      ],
+      [
+       -75.1579166,
+       39.9553956
+      ],
+      [
+       -75.1578064,
+       39.9555249
+      ],
+      [
+       -75.1577995,
+       39.9555532
+      ],
+      [
+       -75.1577059,
+       39.9555441
+      ],
+      [
+       -75.1576719,
+       39.9555177
+      ],
+      [
+       -75.1576182,
+       39.9555126
+      ],
+      [
+       -75.1576943,
+       39.9551029
+      ],
+      [
+       -75.157823,
+       39.9551164
+      ],
+      [
+       -75.1577996,
+       39.9551446
+      ],
+      [
+       -75.1578119,
+       39.9552288
+      ],
+      [
+       -75.1579075,
+       39.9552367
+      ],
+      [
+       -75.1579457,
+       39.955165
+      ],
+      [
+       -75.15794,
+       39.9551344
+      ],
+      [
+       -75.1579693,
+       39.9551389
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 12 and 18 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 908.4 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 15.07,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 12 and 18 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 908.4 m2; height is their median."
+    },
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1604444,
+       39.9555668
+      ],
+      [
+       -75.1604151,
+       39.9557154
+      ],
+      [
+       -75.160263,
+       39.9556974
+      ],
+      [
+       -75.1603215,
+       39.9554407
+      ],
+      [
+       -75.1603508,
+       39.9554452
+      ],
+      [
+       -75.1603311,
+       39.9554758
+      ],
+      [
+       -75.1603352,
+       39.9555508
+      ],
+      [
+       -75.1604444,
+       39.9555668
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 12 and 18 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 245.7 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 15.08,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 12 and 18 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 245.7 m2; height is their median."
+    },
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1588996,
+       39.9553686
+      ],
+      [
+       -75.1588938,
+       39.9553821
+      ],
+      [
+       -75.1588353,
+       39.9553776
+      ],
+      [
+       -75.1581858,
+       39.955283
+      ],
+      [
+       -75.1582033,
+       39.9551749
+      ],
+      [
+       -75.1582384,
+       39.9551749
+      ],
+      [
+       -75.1582209,
+       39.9551987
+      ],
+      [
+       -75.1582224,
+       39.955276
+      ],
+      [
+       -75.158316,
+       39.955292
+      ],
+      [
+       -75.1583369,
+       39.9552884
+      ],
+      [
+       -75.1583668,
+       39.9552245
+      ],
+      [
+       -75.1583665,
+       39.9551971
+      ],
+      [
+       -75.1583496,
+       39.9551885
+      ],
+      [
+       -75.1584491,
+       39.9551975
+      ],
+      [
+       -75.1584539,
+       39.955246
+      ],
+      [
+       -75.1584916,
+       39.955256
+      ],
+      [
+       -75.1585681,
+       39.9552594
+      ],
+      [
+       -75.1585778,
+       39.9552155
+      ],
+      [
+       -75.1586597,
+       39.9552245
+      ],
+      [
+       -75.1586429,
+       39.9553289
+      ],
+      [
+       -75.1587306,
+       39.9553459
+      ],
+      [
+       -75.1587566,
+       39.9553441
+      ],
+      [
+       -75.1587764,
+       39.9553101
+      ],
+      [
+       -75.1587884,
+       39.9552531
+      ],
+      [
+       -75.1587709,
+       39.9552425
+      ],
+      [
+       -75.1588821,
+       39.955256
+      ],
+      [
+       -75.1588587,
+       39.955358
+      ],
+      [
+       -75.1588996,
+       39.9553686
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 12 and 18 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 475.5 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 15.09,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 12 and 18 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 475.5 m2; height is their median."
+    },
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1599938,
+       39.9555038
+      ],
+      [
+       -75.159947,
+       39.9555082
+      ],
+      [
+       -75.1593443,
+       39.9554452
+      ],
+      [
+       -75.1593443,
+       39.9554272
+      ],
+      [
+       -75.1593842,
+       39.9554281
+      ],
+      [
+       -75.1594087,
+       39.9553236
+      ],
+      [
+       -75.1594614,
+       39.9553281
+      ],
+      [
+       -75.1594848,
+       39.9553326
+      ],
+      [
+       -75.1594954,
+       39.9554446
+      ],
+      [
+       -75.1595986,
+       39.9554572
+      ],
+      [
+       -75.1596317,
+       39.9553798
+      ],
+      [
+       -75.159596,
+       39.9553551
+      ],
+      [
+       -75.1596369,
+       39.9553506
+      ],
+      [
+       -75.159713,
+       39.9553641
+      ],
+      [
+       -75.1597023,
+       39.9554056
+      ],
+      [
+       -75.1597546,
+       39.955418
+      ],
+      [
+       -75.1598143,
+       39.9554218
+      ],
+      [
+       -75.1598417,
+       39.9553822
+      ],
+      [
+       -75.1599236,
+       39.9553912
+      ],
+      [
+       -75.1599061,
+       39.9554194
+      ],
+      [
+       -75.1599129,
+       39.9554957
+      ],
+      [
+       -75.1599938,
+       39.9555038
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 12 and 18 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 427.7 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 15.1,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 12 and 18 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 427.7 m2; height is their median."
+    },
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1626679,
+       39.9546257
+      ],
+      [
+       -75.1626504,
+       39.9546888
+      ],
+      [
+       -75.1625217,
+       39.9546752
+      ],
+      [
+       -75.162521,
+       39.9545976
+      ],
+      [
+       -75.1624983,
+       39.9545942
+      ],
+      [
+       -75.162481,
+       39.9545675
+      ],
+      [
+       -75.1624515,
+       39.9545807
+      ],
+      [
+       -75.1624632,
+       39.9545086
+      ],
+      [
+       -75.1626445,
+       39.9545267
+      ],
+      [
+       -75.162633,
+       39.9546113
+      ],
+      [
+       -75.1626679,
+       39.9546257
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 12 and 18 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 236.9 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 16.77,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 12 and 18 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 236.9 m2; height is their median."
+    },
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.159087,
+       39.9540447
+      ],
+      [
+       -75.1590636,
+       39.9540492
+      ],
+      [
+       -75.1583439,
+       39.9539591
+      ],
+      [
+       -75.1583439,
+       39.9539456
+      ],
+      [
+       -75.1586087,
+       39.9539861
+      ],
+      [
+       -75.1586432,
+       39.9539856
+      ],
+      [
+       -75.1586774,
+       39.9539636
+      ],
+      [
+       -75.1590402,
+       39.9540087
+      ],
+      [
+       -75.159037,
+       39.9540342
+      ],
+      [
+       -75.159087,
+       39.9540447
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 18 and 26 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 167.0 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 21.3,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 18 and 26 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 167.0 m2; height is their median."
+    },
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1605965,
+       39.9554767
+      ],
+      [
+       -75.1604827,
+       39.9554648
+      ],
+      [
+       -75.1604444,
+       39.9555668
+      ],
+      [
+       -75.1603332,
+       39.9555533
+      ],
+      [
+       -75.1603321,
+       39.9555159
+      ],
+      [
+       -75.1603072,
+       39.9555188
+      ],
+      [
+       -75.1602688,
+       39.9556929
+      ],
+      [
+       -75.1602454,
+       39.9556974
+      ],
+      [
+       -75.1601577,
+       39.9556839
+      ],
+      [
+       -75.1601785,
+       39.9555328
+      ],
+      [
+       -75.1600582,
+       39.9555173
+      ],
+      [
+       -75.160057,
+       39.9554814
+      ],
+      [
+       -75.1600369,
+       39.9554832
+      ],
+      [
+       -75.1600231,
+       39.9555127
+      ],
+      [
+       -75.1599119,
+       39.9554992
+      ],
+      [
+       -75.1599181,
+       39.955396
+      ],
+      [
+       -75.1598703,
+       39.9553823
+      ],
+      [
+       -75.1598265,
+       39.9553929
+      ],
+      [
+       -75.1598183,
+       39.9554227
+      ],
+      [
+       -75.1597832,
+       39.9554227
+      ],
+      [
+       -75.1597013,
+       39.9554092
+      ],
+      [
+       -75.1597047,
+       39.9553659
+      ],
+      [
+       -75.1596402,
+       39.9553554
+      ],
+      [
+       -75.1596544,
+       39.9553956
+      ],
+      [
+       -75.1596217,
+       39.9553974
+      ],
+      [
+       -75.1596076,
+       39.9554497
+      ],
+      [
+       -75.1595842,
+       39.9554587
+      ],
+      [
+       -75.1594906,
+       39.9554452
+      ],
+      [
+       -75.1594779,
+       39.9553362
+      ],
+      [
+       -75.1594134,
+       39.9553283
+      ],
+      [
+       -75.1593853,
+       39.9554317
+      ],
+      [
+       -75.1593453,
+       39.9554395
+      ],
+      [
+       -75.1592977,
+       39.9555803
+      ],
+      [
+       -75.1592507,
+       39.9555577
+      ],
+      [
+       -75.1592701,
+       39.9554757
+      ],
+      [
+       -75.1592097,
+       39.9554677
+      ],
+      [
+       -75.1592097,
+       39.9554543
+      ],
+      [
+       -75.1592508,
+       39.9554629
+      ],
+      [
+       -75.1592683,
+       39.9554272
+      ],
+      [
+       -75.1593136,
+       39.9554287
+      ],
+      [
+       -75.1593267,
+       39.9553522
+      ],
+      [
+       -75.1593022,
+       39.9553372
+      ],
+      [
+       -75.1592416,
+       39.9553391
+      ],
+      [
+       -75.1592273,
+       39.9553911
+      ],
+      [
+       -75.1591874,
+       39.9553891
+      ],
+      [
+       -75.1591863,
+       39.9554271
+      ],
+      [
+       -75.1591571,
+       39.9554587
+      ],
+      [
+       -75.1590238,
+       39.95543
+      ],
+      [
+       -75.1589441,
+       39.9554327
+      ],
+      [
+       -75.1589347,
+       39.9555127
+      ],
+      [
+       -75.1588821,
+       39.9555262
+      ],
+      [
+       -75.1589019,
+       39.9553908
+      ],
+      [
+       -75.1588906,
+       39.9553701
+      ],
+      [
+       -75.1588587,
+       39.9553641
+      ],
+      [
+       -75.1588821,
+       39.9552628
+      ],
+      [
+       -75.158858,
+       39.9552517
+      ],
+      [
+       -75.1587912,
+       39.9552485
+      ],
+      [
+       -75.1587592,
+       39.9553461
+      ],
+      [
+       -75.1587241,
+       39.9553461
+      ],
+      [
+       -75.1586422,
+       39.9553326
+      ],
+      [
+       -75.1586485,
+       39.955225
+      ],
+      [
+       -75.1585827,
+       39.9552203
+      ],
+      [
+       -75.1585719,
+       39.9552605
+      ],
+      [
+       -75.1585544,
+       39.955265
+      ],
+      [
+       -75.1584549,
+       39.9552515
+      ],
+      [
+       -75.1584465,
+       39.9551994
+      ],
+      [
+       -75.1583734,
+       39.9551932
+      ],
+      [
+       -75.1583379,
+       39.955292
+      ],
+      [
+       -75.1583086,
+       39.955292
+      ],
+      [
+       -75.1582209,
+       39.9552785
+      ],
+      [
+       -75.1582267,
+       39.9552167
+      ],
+      [
+       -75.158211,
+       39.9552042
+      ],
+      [
+       -75.1581857,
+       39.9552785
+      ],
+      [
+       -75.1580761,
+       39.955268
+      ],
+      [
+       -75.1580395,
+       39.9554136
+      ],
+      [
+       -75.1579166,
+       39.9553956
+      ],
+      [
+       -75.1579166,
+       39.955364
+      ],
+      [
+       -75.1579692,
+       39.9551512
+      ],
+      [
+       -75.1579576,
+       39.9551344
+      ],
+      [
+       -75.1579927,
+       39.9551344
+      ],
+      [
+       -75.1605907,
+       39.9554587
+      ],
+      [
+       -75.1605965,
+       39.9554767
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 18 and 26 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 2626.8 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 21.35,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 18 and 26 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 2626.8 m2; height is their median."
+    },
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.162229,
+       39.9560127
+      ],
+      [
+       -75.1621998,
+       39.9560982
+      ],
+      [
+       -75.1621647,
+       39.9560982
+      ],
+      [
+       -75.1614274,
+       39.9560036
+      ],
+      [
+       -75.1613455,
+       39.9559901
+      ],
+      [
+       -75.1613455,
+       39.9559721
+      ],
+      [
+       -75.161363,
+       39.9559091
+      ],
+      [
+       -75.1613923,
+       39.9559046
+      ],
+      [
+       -75.1614173,
+       39.9559229
+      ],
+      [
+       -75.1615035,
+       39.9559181
+      ],
+      [
+       -75.162229,
+       39.9560127
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 18 and 26 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 734.1 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 24.07,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 18 and 26 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 734.1 m2; height is their median."
+    },
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1626796,
+       39.9556885
+      ],
+      [
+       -75.1626328,
+       39.9559226
+      ],
+      [
+       -75.1625333,
+       39.9559181
+      ],
+      [
+       -75.1626445,
+       39.9556795
+      ],
+      [
+       -75.1626796,
+       39.9556885
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 26 and 33 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 155.9 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 26.89,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 26 and 33 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 155.9 m2; height is their median."
+    },
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.159303,
+       39.9554858
+      ],
+      [
+       -75.1592656,
+       39.9554872
+      ],
+      [
+       -75.1592567,
+       39.9555178
+      ],
+      [
+       -75.1592568,
+       39.9555538
+      ],
+      [
+       -75.1592858,
+       39.9555578
+      ],
+      [
+       -75.1592858,
+       39.9555713
+      ],
+      [
+       -75.1588938,
+       39.9555217
+      ],
+      [
+       -75.1589332,
+       39.9555097
+      ],
+      [
+       -75.1589463,
+       39.9554626
+      ],
+      [
+       -75.1589113,
+       39.9554272
+      ],
+      [
+       -75.1590182,
+       39.9554455
+      ],
+      [
+       -75.159122,
+       39.9554452
+      ],
+      [
+       -75.1591987,
+       39.955472
+      ],
+      [
+       -75.1592858,
+       39.9554722
+      ],
+      [
+       -75.159303,
+       39.9554858
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 26 and 33 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 305.5 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 27.32,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 26 and 33 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 305.5 m2; height is their median."
+    },
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.162627,
+       39.9556795
+      ],
+      [
+       -75.1625918,
+       39.955783
+      ],
+      [
+       -75.1624631,
+       39.9560127
+      ],
+      [
+       -75.1624455,
+       39.9560352
+      ],
+      [
+       -75.1623636,
+       39.9560307
+      ],
+      [
+       -75.1624514,
+       39.9556569
+      ],
+      [
+       -75.162627,
+       39.9556795
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 26 and 33 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 497.9 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 30.63,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 26 and 33 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 497.9 m2; height is their median."
+    },
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1623402,
+       39.9560082
+      ],
+      [
+       -75.1623344,
+       39.9560262
+      ],
+      [
+       -75.1622993,
+       39.9560262
+      ],
+      [
+       -75.1614961,
+       39.9559181
+      ],
+      [
+       -75.1614412,
+       39.9559136
+      ],
+      [
+       -75.1614157,
+       39.9559271
+      ],
+      [
+       -75.1613689,
+       39.9559046
+      ],
+      [
+       -75.1613744,
+       39.9558688
+      ],
+      [
+       -75.1613507,
+       39.9558597
+      ],
+      [
+       -75.1605491,
+       39.9557561
+      ],
+      [
+       -75.1605263,
+       39.9557875
+      ],
+      [
+       -75.160421,
+       39.9557784
+      ],
+      [
+       -75.1604268,
+       39.955726
+      ],
+      [
+       -75.1604093,
+       39.9557156
+      ],
+      [
+       -75.160421,
+       39.9556614
+      ],
+      [
+       -75.1605541,
+       39.9556719
+      ],
+      [
+       -75.1605965,
+       39.9554633
+      ],
+      [
+       -75.16117,
+       39.9555353
+      ],
+      [
+       -75.1611764,
+       39.9556162
+      ],
+      [
+       -75.1613179,
+       39.9556291
+      ],
+      [
+       -75.1613338,
+       39.9555578
+      ],
+      [
+       -75.1615971,
+       39.9555894
+      ],
+      [
+       -75.16156,
+       39.9557999
+      ],
+      [
+       -75.1622583,
+       39.9558866
+      ],
+      [
+       -75.16227,
+       39.9559134
+      ],
+      [
+       -75.1622535,
+       39.9559956
+      ],
+      [
+       -75.1623402,
+       39.9560082
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 26 and 33 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 3595.0 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 30.66,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 26 and 33 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 3595.0 m2; height is their median."
+    },
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1611407,
+       39.9555533
+      ],
+      [
+       -75.1611173,
+       39.9556209
+      ],
+      [
+       -75.1610412,
+       39.9556119
+      ],
+      [
+       -75.1610229,
+       39.9555895
+      ],
+      [
+       -75.160971,
+       39.9556028
+      ],
+      [
+       -75.1609184,
+       39.9555938
+      ],
+      [
+       -75.1609059,
+       39.955576
+      ],
+      [
+       -75.1608949,
+       39.9555893
+      ],
+      [
+       -75.1608072,
+       39.9555803
+      ],
+      [
+       -75.1607955,
+       39.9555398
+      ],
+      [
+       -75.160813,
+       39.9555128
+      ],
+      [
+       -75.1608364,
+       39.9555128
+      ],
+      [
+       -75.1609008,
+       39.9555218
+      ],
+      [
+       -75.1609137,
+       39.9555487
+      ],
+      [
+       -75.1609301,
+       39.9555263
+      ],
+      [
+       -75.161012,
+       39.9555353
+      ],
+      [
+       -75.1610252,
+       39.9555716
+      ],
+      [
+       -75.1610471,
+       39.9555443
+      ],
+      [
+       -75.1611407,
+       39.9555533
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 33 and 40 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 199.2 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 39.02,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: OSM way 42784639's 0.5 m cells between 33 and 40 m above the ground ring, outside the traced parts (scripts/dossiers/dossier_lib.py lidar_tiers), 199.2 m2; height is their median."
+    },
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): tall glazed bays between brick panels on the Arch Street front; the Broad Street front's curtain wall"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Plan dimensions: Pennsylvania Convention Center Authority, 200-Level Capacity Chart (2020), https://www.paconvention.com/assets/doc/200-Level-Capacity-Chart-2020-9652444ef0.pdf; ENR, 'Building, Brotherly' (2010), https://www.enr.com/articles/18471-building-brotherly; tvsdesign, https://www.tvsdesign.com/projects/project-detail/pennsylvania-convention-center-phase-ii-expansion/",
+  "Reference photos: Carol M. Highsmith, 1993, public domain, https://commons.wikimedia.org/wiki/File:PA_Convention_Center_1993_Highsmith.jpg; Smallbones, 2010, public domain, https://commons.wikimedia.org/wiki/File:Cherry_and_Broad_Philly.JPG"
+ ],
+ "review": {
+  "open_questions": [
+   "No written source describes the roofs; the vaults, the Arch Street gables, the ballroom and the Broad Street front are LiDAR tracings.",
+   "The Arch Street gables look steeper in the photos than the LiDAR's 0.5 m grid shows; they're drawn at the LiDAR's peaks.",
+   "The Broad Street front's curving glass and sunshade fins are drawn as a flat curtain wall; no license-OK photo of the finished front is on file (the best one is CC BY-SA).",
+   "The Race Street service side and the expansion's lower blocks are flat LiDAR tiers.",
+   "Atrium height: 110 ft (the authority) against 115 ft (Inquirer); the LiDAR's 36.0 m favors 115 ft."
+  ]
+ }
+}

@@ -1,0 +1,594 @@
+{
+ "slug": "wanamakers",
+ "name": "Wanamaker Building",
+ "wikidata": "Q3503499",
+ "kit": "block_detail",
+ "about": "The former John Wanamaker store (D.H. Burnham & Co., 1902-10), filling the block of Market, Chestnut, 13th and Juniper: 12 stories above ground, flat-roofed. Every front shares one design: a base of limestone ashlar with giant fluted pilasters (stories 1-2) under an entablature and dentiled cornice; a body of rusticated granite with paired windows, the ninth floor's interior bays in round-arched triple windows (3-9); and a crown of dressed granite with a two-story arcade (10-11), a beltcourse, the 12th floor's small square windows and a heavy dentiled cornice (NHL). The light well over the Grand Court was built over in 1991. Heights from the LiDAR; tiers and bays scaled from a postcard.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1624244,
+    39.9521651
+   ],
+   [
+    -75.1622117,
+    39.952138
+   ],
+   [
+    -75.1615532,
+    39.952054
+   ],
+   [
+    -75.1615197,
+    39.9520498
+   ],
+   [
+    -75.1615251,
+    39.9520247
+   ],
+   [
+    -75.1616604,
+    39.951396
+   ],
+   [
+    -75.161825,
+    39.950631
+   ],
+   [
+    -75.1619452,
+    39.9506463
+   ],
+   [
+    -75.1627611,
+    39.9507503
+   ],
+   [
+    -75.162815,
+    39.9507572
+   ],
+   [
+    -75.1626858,
+    39.9513578
+   ],
+   [
+    -75.1626845,
+    39.9513636
+   ],
+   [
+    -75.1626737,
+    39.9514139
+   ],
+   [
+    -75.1626111,
+    39.9517049
+   ],
+   [
+    -75.1625449,
+    39.9520126
+   ],
+   [
+    -75.1625221,
+    39.9521184
+   ],
+   [
+    -75.1625097,
+    39.952176
+   ],
+   [
+    -75.1624244,
+    39.9521651
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 413737 (1301-25 CHESTNUT ST, 'Wanamaker Building'), about 159 x 85 m: the whole block. The NHL's 'approximately 480 feet long and 250 feet wide' is about 8% smaller; the footprint fits the published floor area better (research notes).",
+  "replaces": {
+   "li_footprint_ids": [
+    413737
+   ],
+   "osm_ways": [
+    198674659,
+    785232307,
+    336681364,
+    336681365
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 13.68,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 413737 (scripts/50_landmark_measure.py, output/landmarks/measure/wanamakers.json)."
+  },
+  "roof_m": {
+   "value": 75.0,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height inside L&I 413737 (the roof; the 1921 advertisement's 247 ft, 75.29 m, above the sidewalk agrees: Wanamaker advertisement, Evening Public Ledger, May 28, 1921, p. 7 (Penn State newspaper archive), https://panewsarchive.psu.edu/lccn/sn83045211/1921-05-28/ed-1/seq-7/ocr.txt) (scripts/50_landmark_measure.py, output/landmarks/measure/wanamakers.json)."
+  },
+  "stories": {
+   "value": 12,
+   "unit": "stories",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/ed1b94de-5e3a-4b63-8f64-1251cbf34238",
+   "note": "National Register/NHL nomination, 'John Wanamaker Store' (1977-78, NRIS 78002459): 'the above-ground portion of the flat-roofed building rises 12 stories'."
+  },
+  "base_m": {
+   "value": 16.95,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Top of the base (stories 1-2), about 22.6% of the roof height; Scaled from the public-domain Detroit Publishing postcard (Newberry Library NBY 6951, https://commons.wikimedia.org/wiki/File:John_Wanamaker_Building,_Philadelphia,_PA.,_Juniper_and_Market_Streets,_Architects_D.H._Burnham..._(NBY_6951).jpg) along the Juniper/Market corner, as shares of the sidewalk-to-cornice height (research notes); about +-10%."
+  },
+  "crown_m": {
+   "value": 56.85,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Bottom of the crown (stories 10-12), about 75.8% of the roof height; Scaled from the public-domain Detroit Publishing postcard (Newberry Library NBY 6951, https://commons.wikimedia.org/wiki/File:John_Wanamaker_Building,_Philadelphia,_PA.,_Juniper_and_Market_Streets,_Architects_D.H._Burnham..._(NBY_6951).jpg) along the Juniper/Market corner, as shares of the sidewalk-to-cornice height (research notes); about +-10%."
+  },
+  "bay_m": {
+   "value": 7.6,
+   "unit": "m",
+   "estimate": true,
+   "reason": "About 21 bays on Juniper and 11 on Market, about 23-25 ft each over the footprint (research notes, Scaled from the public-domain Detroit Publishing postcard (Newberry Library NBY 6951, https://commons.wikimedia.org/wiki/File:John_Wanamaker_Building,_Philadelphia,_PA.,_Juniper_and_Market_Streets,_Architects_D.H._Burnham..._(NBY_6951).jpg) along the Juniper/Market corner, as shares of the sidewalk-to-cornice height (research notes); about +-10%)."
+  },
+  "penthouse_m": {
+   "value": 88.7,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: 90th-percentile surface height in profiles across L&I 413737 over the two raised areas near the roof's middle (mechanical penthouses; research notes: 'numerous structures and equipment on the roof') (scripts/50_landmark_measure.py, output/landmarks/measure/wanamakers.json)."
+  }
+ },
+ "colors": {
+  "granite": {
+   "rgb": [
+    206,
+    202,
+    184
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Light gray to cream Maine granite (NHL; Wanamaker advertisement, Evening Public Ledger, May 28, 1921, p. 7 (Penn State newspaper archive)). The only whole-building view is a colorized postcard (https://commons.wikimedia.org/wiki/File:John_Wanamaker_Building,_Philadelphia,_PA.,_Juniper_and_Market_Streets,_Architects_D.H._Burnham..._(NBY_6951).jpg; a wall reads 188,191,169 with the print's green cast), so this pale cream-gray is our pick."
+  },
+  "limestone": {
+   "rgb": [
+    216,
+    208,
+    188
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The base's limestone ashlar and pilasters (NHL), a shade warmer than the granite; our pick."
+  },
+  "shade": {
+   "rgb": [
+    150,
+    146,
+    134
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Granite in shade, for the cornices' and beltcourses' shadow lines (a drawing cue, our pick)."
+  },
+  "window": {
+   "rgb": [
+    52,
+    54,
+    60
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark window openings; our pick."
+  },
+  "roof": {
+   "rgb": [
+    195,
+    192,
+    176
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:413737"
+   },
+   "note": "The roof seen from above: median of the lit pixels (darkest 25% dropped) inside li 413737 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/wanamakers.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": "footprint",
+    "eave_m": "roof_m",
+    "wall_color": "granite",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 1.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The 'very large cornice' (PHC Architectural Committee, Dec. 16, 2025); its projection isn't published, drawn 1.5 m for its shadow."
+     },
+     "thick_m": {
+      "value": 1.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "granite"
+    },
+    "facade": {
+     "bay_m": "bay_m",
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The first story's show windows between the giant pilasters (NHL); Scaled from the public-domain Detroit Publishing postcard (Newberry Library NBY 6951, https://commons.wikimedia.org/wiki/File:John_Wanamaker_Building,_Philadelphia,_PA.,_Juniper_and_Market_Streets,_Architects_D.H._Burnham..._(NBY_6951).jpg) along the Juniper/Market corner, as shares of the sidewalk-to-cornice height (research notes); about +-10%."
+       },
+       "t1_m": {
+        "value": 8.475,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the spandrel between the first and second stories (NHL)."
+       },
+       "width_m": {
+        "value": 5.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The bay less its pilaster."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 9.831,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The second story, over 'limestone spandrels with recessed panels' (NHL)."
+       },
+       "t1_m": {
+        "value": 15.35,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up under the base's entablature."
+       },
+       "width_m": {
+        "value": 5.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The bay less its pilaster."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 17.95,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Story 3: 'regularly spaced pairs of six-over-six sash-type windows' (NHL), a body floor above the last (Scaled from the public-domain Detroit Publishing postcard (Newberry Library NBY 6951, https://commons.wikimedia.org/wiki/File:John_Wanamaker_Building,_Philadelphia,_PA.,_Juniper_and_Market_Streets,_Architects_D.H._Burnham..._(NBY_6951).jpg) along the Juniper/Market corner, as shares of the sidewalk-to-cornice height (research notes); about +-10%)."
+       },
+       "t1_m": {
+        "value": 21.25,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The same floor's window head."
+       },
+       "width_m": {
+        "value": 3.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A pair of windows, about 45% of the bay."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 23.65,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Story 4: 'regularly spaced pairs of six-over-six sash-type windows' (NHL), a body floor above the last (Scaled from the public-domain Detroit Publishing postcard (Newberry Library NBY 6951, https://commons.wikimedia.org/wiki/File:John_Wanamaker_Building,_Philadelphia,_PA.,_Juniper_and_Market_Streets,_Architects_D.H._Burnham..._(NBY_6951).jpg) along the Juniper/Market corner, as shares of the sidewalk-to-cornice height (research notes); about +-10%)."
+       },
+       "t1_m": {
+        "value": 26.95,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The same floor's window head."
+       },
+       "width_m": {
+        "value": 3.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A pair of windows, about 45% of the bay."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 29.35,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Story 5: 'regularly spaced pairs of six-over-six sash-type windows' (NHL), a body floor above the last (Scaled from the public-domain Detroit Publishing postcard (Newberry Library NBY 6951, https://commons.wikimedia.org/wiki/File:John_Wanamaker_Building,_Philadelphia,_PA.,_Juniper_and_Market_Streets,_Architects_D.H._Burnham..._(NBY_6951).jpg) along the Juniper/Market corner, as shares of the sidewalk-to-cornice height (research notes); about +-10%)."
+       },
+       "t1_m": {
+        "value": 32.65,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The same floor's window head."
+       },
+       "width_m": {
+        "value": 3.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A pair of windows, about 45% of the bay."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 35.05,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Story 6: 'regularly spaced pairs of six-over-six sash-type windows' (NHL), a body floor above the last (Scaled from the public-domain Detroit Publishing postcard (Newberry Library NBY 6951, https://commons.wikimedia.org/wiki/File:John_Wanamaker_Building,_Philadelphia,_PA.,_Juniper_and_Market_Streets,_Architects_D.H._Burnham..._(NBY_6951).jpg) along the Juniper/Market corner, as shares of the sidewalk-to-cornice height (research notes); about +-10%)."
+       },
+       "t1_m": {
+        "value": 38.35,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The same floor's window head."
+       },
+       "width_m": {
+        "value": 3.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A pair of windows, about 45% of the bay."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 40.75,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Story 7: 'regularly spaced pairs of six-over-six sash-type windows' (NHL), a body floor above the last (Scaled from the public-domain Detroit Publishing postcard (Newberry Library NBY 6951, https://commons.wikimedia.org/wiki/File:John_Wanamaker_Building,_Philadelphia,_PA.,_Juniper_and_Market_Streets,_Architects_D.H._Burnham..._(NBY_6951).jpg) along the Juniper/Market corner, as shares of the sidewalk-to-cornice height (research notes); about +-10%)."
+       },
+       "t1_m": {
+        "value": 44.05,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The same floor's window head."
+       },
+       "width_m": {
+        "value": 3.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A pair of windows, about 45% of the bay."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 46.45,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Story 8: 'regularly spaced pairs of six-over-six sash-type windows' (NHL), a body floor above the last (Scaled from the public-domain Detroit Publishing postcard (Newberry Library NBY 6951, https://commons.wikimedia.org/wiki/File:John_Wanamaker_Building,_Philadelphia,_PA.,_Juniper_and_Market_Streets,_Architects_D.H._Burnham..._(NBY_6951).jpg) along the Juniper/Market corner, as shares of the sidewalk-to-cornice height (research notes); about +-10%)."
+       },
+       "t1_m": {
+        "value": 49.75,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The same floor's window head."
+       },
+       "width_m": {
+        "value": 3.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A pair of windows, about 45% of the bay."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 51.95,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The ninth story's 'round-arched triple windows set under heavy, radiating, stone voussoirs' (NHL)."
+       },
+       "t1_m": {
+        "value": 55.45,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up under the body's entablature."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A triple window, about two-thirds of the bay."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 57.85,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The crown's 'two-story arcade' over the 10th and 11th stories (NHL)."
+       },
+       "t1_m": {
+        "value": 70.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the beltcourse under the 12th story."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "An arch of the arcade."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 71.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The 12th story's 'small square windows' (NHL)."
+       },
+       "t1_m": {
+        "value": 73.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 1.6 m square."
+       },
+       "width_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 1.6 m square."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The base's limestone ashlar (NHL)."
+       },
+       "t1_m": "base_m",
+       "color": "limestone"
+      },
+      {
+       "t0_m": {
+        "value": 15.75,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The 'massive stone entablature and dentiled cornice' at the base of the third story (NHL)."
+       },
+       "t1_m": "base_m",
+       "color": "shade"
+      },
+      {
+       "t0_m": {
+        "value": 55.85,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The entablature and dentiled cornice topping the body (NHL)."
+       },
+       "t1_m": "crown_m",
+       "color": "shade"
+      },
+      {
+       "t0_m": {
+        "value": 70.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The stone beltcourse between the 11th and 12th floors (NHL)."
+       },
+       "t1_m": {
+        "value": 71.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 0.6 m, the thinnest line kept."
+       },
+       "color": "shade"
+      }
+     ],
+     "min_len_m": {
+      "value": 30.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The four fronts."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1621825,
+       39.951057
+      ],
+      [
+       -75.1621557,
+       39.9511819
+      ],
+      [
+       -75.1622713,
+       39.9511967
+      ],
+      [
+       -75.1622981,
+       39.9510718
+      ],
+      [
+       -75.1621825,
+       39.951057
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A mechanical penthouse: the raised area about 14 m long and 10 m wide centered about 31 m from the roof's middle along its long axis in LiDAR profiles across L&I 413737."
+    },
+    "z0_m": "roof_m",
+    "eave_m": "penthouse_m",
+    "wall_color": "shade",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1620635,
+       39.9516103
+      ],
+      [
+       -75.1620366,
+       39.9517352
+      ],
+      [
+       -75.1621522,
+       39.95175
+      ],
+      [
+       -75.1621791,
+       39.9516251
+      ],
+      [
+       -75.1620635,
+       39.9516103
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A mechanical penthouse: the raised area about 14 m long and 10 m wide centered about 31 m from the roof's middle along its long axis in LiDAR profiles across L&I 413737."
+    },
+    "z0_m": "roof_m",
+    "eave_m": "penthouse_m",
+    "wall_color": "shade",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): show windows and second-story windows in the base, paired windows on stories 3-8, the ninth story's arched triples, the crown's arcade and the 12th story's square windows"
+ },
+ "credits": [
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Description: National Register/NHL nomination, 'John Wanamaker Store' (1977-78, NRIS 78002459), https://npgallery.nps.gov/NRHP/GetAsset/ed1b94de-5e3a-4b63-8f64-1251cbf34238; Philadelphia Register interior nomination, https://www.phila.gov/media/20190401093001/1301-25-Chestnut-St-interior-nomination.pdf",
+  "Reference photo (shape only): Detroit Publishing postcard, Newberry Library, public domain, https://commons.wikimedia.org/wiki/File:John_Wanamaker_Building,_Philadelphia,_PA.,_Juniper_and_Market_Streets,_Architects_D.H._Burnham..._(NBY_6951).jpg"
+ ],
+ "review": {
+  "open_questions": [
+   "No measured elevations: tiers, bays and windows are scaled from a colorized postcard; window sizes and the cornice's projection aren't published.",
+   "The roof over the Grand Court since the 1991 overbuild, and the rooftop structures' exact plan; the penthouses are LiDAR-placed boxes.",
+   "The Chestnut front's bay count (about 11, by the Market front's) and entrance positions; the giant fluted pilasters aren't painted separately."
+  ]
+ }
+}

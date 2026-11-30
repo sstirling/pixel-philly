@@ -1,0 +1,888 @@
+{
+ "slug": "university_ave_bridge",
+ "name": "University Avenue Bridge",
+ "wikidata": "Q7894519",
+ "kit": "bridge_spans",
+ "about": "University Avenue over the Schuylkill between Grays Ferry and University City (city engineers John A. Vogelson and Stephen H. Noyes, architect Paul Philippe Cret; built 1927-33): a double-leaf simple-trunnion bascule over a 100 ft channel between Indiana limestone piers, with two girder approach spans at each end, 536 ft long and 73 ft wide. Two limestone towers, plain shafts under an octagonal colonnade and a drum, rise from the upstream (east) side of the bascule piers; on the downstream (west) side each pier has a sidewalk recess with two square lantern columns. Modeled with the leaves down, as the LiDAR caught them.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1966267,
+    39.9434529
+   ],
+   [
+    -75.1966122,
+    39.9434481
+   ],
+   [
+    -75.1966017,
+    39.9434442
+   ],
+   [
+    -75.1965109,
+    39.9434129
+   ],
+   [
+    -75.1964178,
+    39.9433807
+   ],
+   [
+    -75.1964043,
+    39.9433764
+   ],
+   [
+    -75.1963911,
+    39.943372
+   ],
+   [
+    -75.1966654,
+    39.942887
+   ],
+   [
+    -75.1966136,
+    39.9428698
+   ],
+   [
+    -75.1966191,
+    39.9428601
+   ],
+   [
+    -75.1965933,
+    39.9428515
+   ],
+   [
+    -75.1966265,
+    39.9427933
+   ],
+   [
+    -75.196646,
+    39.9427999
+   ],
+   [
+    -75.1966518,
+    39.9427897
+   ],
+   [
+    -75.1967087,
+    39.9428088
+   ],
+   [
+    -75.1968539,
+    39.9425554
+   ],
+   [
+    -75.1968006,
+    39.9425375
+   ],
+   [
+    -75.1968072,
+    39.9425259
+   ],
+   [
+    -75.1967854,
+    39.9425186
+   ],
+   [
+    -75.1968131,
+    39.9424703
+   ],
+   [
+    -75.196829,
+    39.9424756
+   ],
+   [
+    -75.1968348,
+    39.9424655
+   ],
+   [
+    -75.1968884,
+    39.9424836
+   ],
+   [
+    -75.1972018,
+    39.9419374
+   ],
+   [
+    -75.1972163,
+    39.941943
+   ],
+   [
+    -75.1972292,
+    39.9419466
+   ],
+   [
+    -75.1973191,
+    39.9419764
+   ],
+   [
+    -75.1974113,
+    39.9420068
+   ],
+   [
+    -75.197422,
+    39.9420103
+   ],
+   [
+    -75.1974439,
+    39.9420176
+   ],
+   [
+    -75.1971335,
+    39.9425673
+   ],
+   [
+    -75.1971888,
+    39.9425857
+   ],
+   [
+    -75.1971756,
+    39.9426091
+   ],
+   [
+    -75.1972041,
+    39.9426186
+   ],
+   [
+    -75.1971869,
+    39.9426491
+   ],
+   [
+    -75.1971537,
+    39.9426381
+   ],
+   [
+    -75.197143,
+    39.9426571
+   ],
+   [
+    -75.1970897,
+    39.9426395
+   ],
+   [
+    -75.1969436,
+    39.9428981
+   ],
+   [
+    -75.1969962,
+    39.9429156
+   ],
+   [
+    -75.1969886,
+    39.9429291
+   ],
+   [
+    -75.1970146,
+    39.9429377
+   ],
+   [
+    -75.1969924,
+    39.9429771
+   ],
+   [
+    -75.1969643,
+    39.9429677
+   ],
+   [
+    -75.1969563,
+    39.9429818
+   ],
+   [
+    -75.1969028,
+    39.9429641
+   ],
+   [
+    -75.1966267,
+    39.9434529
+   ]
+  ],
+  "source": "https://www.openstreetmap.org/way/658846572",
+  "note": "OSM way 658846572 (man_made=bridge, ODbL).",
+  "replaces": {
+   "li_footprint_ids": [],
+   "osm_ways": [
+    658846572,
+    12144161,
+    658846573
+   ]
+  }
+ },
+ "dims": {
+  "total_length_m": {
+   "value": 163.373,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3674/data/pa3674data.pdf",
+   "note": "Published as 536 ft. HAER PA-503 data pages (Helen P. Ross, 1998, rev. Justin M. Spivey, 2001), p. 4: 'bringing the bridge's total length to 536'-0\"'. Wikipedia agrees (https://en.wikipedia.org/w/index.php?title=University_Avenue_Bridge&action=raw)."
+  },
+  "deck_width_m": {
+   "value": 22.25,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3674/data/pa3674data.pdf",
+   "note": "Published as 73 ft. HAER PA-503 data pages (Helen P. Ross, 1998, rev. Justin M. Spivey, 2001), p. 5: 'overall width is 73'-0\", consisting of a 54'-0\" roadway with 9'-6\" sidewalks.' Wikipedia's 100 ft is contradicted by the LiDAR (about 23 m)."
+  },
+  "channel_clear_m": {
+   "value": 30.48,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3674/data/pa3674data.pdf",
+   "note": "Published as 100 ft. HAER PA-503 data pages (Helen P. Ross, 1998, rev. Justin M. Spivey, 2001), p. 3: 'a clear channel of 100'-0\"'; the Coast Pilot agrees (https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp3/CPB3_C06_WEB.pdf)."
+  },
+  "approaches_each_m": {
+   "value": 57.302,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3674/data/pa3674data.pdf",
+   "note": "Published as 188 ft. HAER PA-503 data pages (Helen P. Ross, 1998, rev. Justin M. Spivey, 2001), p. 4: 'From face of abutment to face of bascule pier, the approaches measure 188'-0\", divided into two equal spans by an intermediate pier.'"
+  },
+  "clearance_closed_m": {
+   "value": 9.754,
+   "unit": "m",
+   "source": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp3/CPB3_C06_WEB.pdf",
+   "note": "Published as 32 ft. Coast Pilot 3, above mean high water; HAER p. 3 gives 30 ft."
+  },
+  "leaf_length_m": {
+   "value": 18.313,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3674/data/pa3674data.pdf",
+   "note": "Published as 60 ft 1 in. HAER PA-503 data pages (Helen P. Ross, 1998, rev. Justin M. Spivey, 2001), p. 3: four riveted plate girders per leaf, each 60'-1\" long."
+  },
+  "deck_mid_navd88_m": {
+   "value": 12.78,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: deck median over the bascule (s 85 m along the measured line) (scripts/50_landmark_measure.py, output/landmarks/measure/university_ave_bridge.json)."
+  }
+ },
+ "colors": {
+  "asphalt": {
+   "rgb": [
+    74,
+    74,
+    78
+   ],
+   "estimate": true,
+   "method": "none",
+   "reason": "Same as the v18 bridges' deck (config/bridge_structures.json, Ben Franklin dims): Asphalt gray."
+  },
+  "lane_paint": {
+   "rgb": [
+    230,
+    230,
+    225
+   ],
+   "estimate": true,
+   "method": "none",
+   "reason": "Same as the v18 bridges' deck (config/bridge_structures.json, Ben Franklin dims): Worn white paint."
+  },
+  "limestone": {
+   "rgb": [
+    196,
+    189,
+    172
+   ],
+   "estimate": true,
+   "method": "none",
+   "reason": "Indiana limestone (HAER p. 7) reads light gray to cream-buff in the photos the research viewed; the license-OK photos (HAER, 1999) are black and white, so this tone is our pick."
+  },
+  "girder": {
+   "rgb": [
+    200,
+    200,
+    194
+   ],
+   "estimate": true,
+   "method": "none",
+   "reason": "Girder fascias read pale gray to off-white (research notes); no license-OK color photo, so our pick."
+  }
+ },
+ "kit_params": {
+  "path": {
+   "value": [
+    [
+     -75.1964962,
+     39.9434234
+    ],
+    [
+     -75.1973189,
+     39.941957
+    ]
+   ],
+   "unit": "lon, lat",
+   "estimate": true,
+   "reason": "The deck's center line: the measured OSM way's line turned about 7 degrees to the bridge's axis, which the two towers' and the deck edges' LiDAR positions both give (research notes (research_batch5_platt_university_connecting.md, Nov. 28, 2026))."
+  },
+  "datum_navd88_m": {
+   "value": 0.972,
+   "unit": "m NAVD88",
+   "source": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8545240/datums.json?units=metric",
+   "note": "Mean high water, NOAA station 8545240 Philadelphia (MHW 3.082 m minus NAVD88 2.110 m), the datum of the v18 bridges (config/bridge_structures.json) and of the Coast Pilot's clearance."
+  },
+  "ground_knots": {
+   "value": [
+    [
+     0.0,
+     11.57
+    ],
+    [
+     5.0,
+     8.12
+    ],
+    [
+     15.0,
+     4.92
+    ],
+    [
+     25.0,
+     0.97
+    ],
+    [
+     35.0,
+     0.97
+    ],
+    [
+     45.0,
+     0.97
+    ],
+    [
+     55.0,
+     0.97
+    ],
+    [
+     60.0,
+     0.97
+    ],
+    [
+     65.0,
+     0.97
+    ],
+    [
+     70.0,
+     0.97
+    ],
+    [
+     80.0,
+     0.97
+    ],
+    [
+     90.0,
+     0.97
+    ],
+    [
+     100.0,
+     0.97
+    ],
+    [
+     105.0,
+     0.97
+    ],
+    [
+     110.0,
+     0.97
+    ],
+    [
+     115.0,
+     0.97
+    ],
+    [
+     125.0,
+     0.97
+    ],
+    [
+     135.0,
+     0.97
+    ],
+    [
+     145.0,
+     0.97
+    ],
+    [
+     155.0,
+     1.17
+    ],
+    [
+     165.0,
+     3.81
+    ],
+    [
+     175.0,
+     11.42
+    ]
+   ],
+   "unit": "[s m along path, ground m NAVD88]",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured (scripts/50_landmark_measure.py, output/landmarks/measure/university_ave_bridge.json, the 'path' bins of OSM way 658846572, which walk the outline's rim): each 10 m bin's median classified ground, placed on the deck's axis and averaged across the two edges per 5 m (rim_ground() in this script). Bins with no ground returns (water, or hidden under the deck) take the datum, so over the river the scene's zero stays the datum."
+  },
+  "deck": {
+   "s0_m": {
+    "value": 0.0,
+    "unit": "m along path",
+    "estimate": true,
+    "reason": "The OSM bridge outline's north end, on the north abutment (its face is 188 ft north of the north bascule pier, HAER), where the deck meets the bank's ground."
+   },
+   "s1_m": {
+    "value": 176.7,
+    "unit": "m along path",
+    "estimate": true,
+    "reason": "The outline's south end, on the south abutment (HAER: 536 ft between the abutment faces)."
+   },
+   "width_m": "deck_width_m",
+   "thickness_m": {
+    "value": 2.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Girders and deck: the LiDAR deck over the bascule (12.8 m NAVD88) less mean high water (0.97 m) and the 32 ft (9.75 m) closed clearance."
+   },
+   "step_m": {
+    "value": 9.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Deck boxes about 9 m long."
+   },
+   "knots": {
+    "value": [
+     [
+      5.04,
+      11.66
+     ],
+     [
+      15.12,
+      11.81
+     ],
+     [
+      25.19,
+      12.0
+     ],
+     [
+      35.27,
+      12.11
+     ],
+     [
+      45.35,
+      12.26
+     ],
+     [
+      55.42,
+      12.4
+     ],
+     [
+      65.5,
+      12.53
+     ],
+     [
+      75.58,
+      12.62
+     ],
+     [
+      85.66,
+      12.78
+     ],
+     [
+      95.73,
+      12.61
+     ],
+     [
+      105.81,
+      12.51
+     ],
+     [
+      115.89,
+      12.39
+     ],
+     [
+      125.96,
+      12.25
+     ],
+     [
+      136.04,
+      12.14
+     ],
+     [
+      146.12,
+      12.0
+     ],
+     [
+      156.19,
+      11.86
+     ],
+     [
+      166.27,
+      11.73
+     ],
+     [
+      176.35,
+      11.56
+     ]
+    ],
+    "unit": "[s m along path, deck top m NAVD88]",
+    "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+    "note": "Measured (scripts/50_landmark_measure.py, output/landmarks/measure/university_ave_bridge.json, way 658846572): the 10 m bin medians (11.6 m at the ends, 12.8 m over the bascule), s scaled from the measured line to the path."
+   },
+   "color": "girder",
+   "top_color": "asphalt",
+   "smooth_top": true,
+   "lanes": {
+    "count": {
+     "value": 4,
+     "unit": "lanes",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3674/data/pa3674data.pdf",
+     "note": "'It carries four lanes of University Avenue (State Route 3003) and two sidewalks' (HAER p. 2)."
+    },
+    "roadway_width_m": {
+     "value": 16.46,
+     "unit": "m",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3674/data/pa3674data.pdf",
+     "note": "'a 54'-0\" roadway with 9'-6\" sidewalks' (HAER p. 5)."
+    },
+    "line_width_m": {
+     "value": 0.4,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Stylized: real lines are ~0.1-0.15 m; wider so they survive at map scale."
+    },
+    "line_height_m": {
+     "value": 0.1,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Raised just above the deck top so the lines draw over the asphalt."
+    },
+    "dash_m": {
+     "value": 3.05,
+     "unit": "m",
+     "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm",
+     "note": "MUTCD 3A.06: broken lines are 10 ft segments with 30 ft gaps."
+    },
+    "gap_m": {
+     "value": 9.14,
+     "unit": "m",
+     "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm"
+    },
+    "color": "lane_paint"
+   }
+  },
+  "piers": [
+   {
+    "s_m": {
+     "value": [
+      67.31,
+      107.02
+     ],
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Bascule piers centered on the towers (LiDAR, s 66.8 and 106.2 m); HAER's figures put their centers 130 ft (39.6 m) apart, the LiDAR 39.4 m."
+    },
+    "along_m": {
+     "value": 9.14,
+     "unit": "m",
+     "estimate": true,
+     "reason": "30 ft each: 536 ft less two 188 ft approaches less the 100 ft channel, split between the two piers (HAER figures)."
+    },
+    "across_m": {
+     "value": 36.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "From the west lantern recess (columns about 17 m west of the center line) to the east tower (about 18 m east), LiDAR blobs in the research notes."
+    },
+    "color": "limestone"
+   },
+   {
+    "s_m": {
+     "value": [
+      2.95,
+      171.39
+     ],
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "The abutments: 4 m of limestone behind each abutment face, which stands 188 ft from its bascule pier (HAER p. 4)."
+    },
+    "along_m": {
+     "value": 4.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The abutment's face wall, drawn 4 m deep; not published."
+    },
+    "across_m": {
+     "value": 24.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The 73 ft deck plus about 0.8 m each side."
+    },
+    "color": "limestone"
+   },
+   {
+    "s_m": {
+     "value": [
+      33.84,
+      140.5
+     ],
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Intermediate piers halfway along each 188 ft approach (HAER p. 4)."
+    },
+    "along_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Plain round-nosed limestone piers in the HAER photos; no size published."
+    },
+    "across_m": {
+     "value": 24.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The 73 ft deck plus about 0.8 m each side."
+    },
+    "color": "limestone"
+   }
+  ],
+  "boxes": [
+   {
+    "s_m": {
+     "value": 67.31,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Tower center on the LiDAR (research notes): cells over 16.5 m NAVD88."
+    },
+    "offset_m": {
+     "value": 14.4,
+     "unit": "m east of the center line",
+     "estimate": true,
+     "reason": "Half the 73 ft deck plus half the tower; the towers stand just outside the east deck edge (HAER p. 7: 'rising from the upstream (east) side of the bascule piers')."
+    },
+    "along_m": {
+     "value": 6.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The towers' part above 16.5 m measures about 6 by 6.5-7 m on the LiDAR (research notes)."
+    },
+    "across_m": {
+     "value": 6.75,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As along: about 6.5-7 m on the LiDAR."
+    },
+    "z0_navd88_m": {
+     "value": 0.0,
+     "unit": "m NAVD88",
+     "estimate": true,
+     "reason": "From the pier at the water (the kit clamps to the datum)."
+    },
+    "z1_navd88_m": {
+     "value": 23.8,
+     "unit": "m NAVD88",
+     "estimate": true,
+     "reason": "Tower tops on the LiDAR, about 11 m above the deck (research notes)."
+    },
+    "color": "limestone"
+   },
+   {
+    "s_m": {
+     "value": 107.02,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Tower center on the LiDAR (research notes): cells over 16.5 m NAVD88."
+    },
+    "offset_m": {
+     "value": 14.4,
+     "unit": "m east of the center line",
+     "estimate": true,
+     "reason": "Half the 73 ft deck plus half the tower; the towers stand just outside the east deck edge (HAER p. 7: 'rising from the upstream (east) side of the bascule piers')."
+    },
+    "along_m": {
+     "value": 6.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The towers' part above 16.5 m measures about 6 by 6.5-7 m on the LiDAR (research notes)."
+    },
+    "across_m": {
+     "value": 6.75,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As along: about 6.5-7 m on the LiDAR."
+    },
+    "z0_navd88_m": {
+     "value": 0.0,
+     "unit": "m NAVD88",
+     "estimate": true,
+     "reason": "From the pier at the water (the kit clamps to the datum)."
+    },
+    "z1_navd88_m": {
+     "value": 23.8,
+     "unit": "m NAVD88",
+     "estimate": true,
+     "reason": "Tower tops on the LiDAR, about 11 m above the deck (research notes)."
+    },
+    "color": "limestone"
+   },
+   {
+    "s_m": {
+     "value": 61.47,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Lantern columns in the west sidewalk recesses, in pairs about 3.5-4 m apart; LiDAR blobs at s 60-65.5 and 99-105 m (research notes)."
+    },
+    "offset_m": {
+     "value": -16.9,
+     "unit": "m (west of the center line)",
+     "estimate": true,
+     "reason": "The blobs at t about -13 (s 60-65.5) and -18 (s 99-105), relative to the skewed center line. Positions in the research notes' LiDAR blobs, converted to the deck's center line."
+    },
+    "along_m": {
+     "value": 1.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Square limestone columns (HAER p. 8); drawn 1.2 m (the 1 m rule), size not published."
+    },
+    "across_m": {
+     "value": 1.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Square columns: the same 1.2 m as along the deck."
+    },
+    "z0_navd88_m": {
+     "value": 0.0,
+     "unit": "m NAVD88",
+     "estimate": true,
+     "reason": "On the pier."
+    },
+    "z1_navd88_m": {
+     "value": 19.9,
+     "unit": "m NAVD88",
+     "estimate": true,
+     "reason": "Column tops with their lanterns on the LiDAR, about 7 m above the deck (research notes)."
+    },
+    "color": "limestone"
+   },
+   {
+    "s_m": {
+     "value": 65.1,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Lantern columns in the west sidewalk recesses, in pairs about 3.5-4 m apart; LiDAR blobs at s 60-65.5 and 99-105 m (research notes)."
+    },
+    "offset_m": {
+     "value": -16.9,
+     "unit": "m (west of the center line)",
+     "estimate": true,
+     "reason": "The blobs at t about -13 (s 60-65.5) and -18 (s 99-105), relative to the skewed center line. Positions in the research notes' LiDAR blobs, converted to the deck's center line."
+    },
+    "along_m": {
+     "value": 1.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Square limestone columns (HAER p. 8); drawn 1.2 m (the 1 m rule), size not published."
+    },
+    "across_m": {
+     "value": 1.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Square columns: the same 1.2 m as along the deck."
+    },
+    "z0_navd88_m": {
+     "value": 0.0,
+     "unit": "m NAVD88",
+     "estimate": true,
+     "reason": "On the pier."
+    },
+    "z1_navd88_m": {
+     "value": 19.9,
+     "unit": "m NAVD88",
+     "estimate": true,
+     "reason": "Column tops with their lanterns on the LiDAR, about 7 m above the deck (research notes)."
+    },
+    "color": "limestone"
+   },
+   {
+    "s_m": {
+     "value": 100.97,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Lantern columns in the west sidewalk recesses, in pairs about 3.5-4 m apart; LiDAR blobs at s 60-65.5 and 99-105 m (research notes)."
+    },
+    "offset_m": {
+     "value": -16.9,
+     "unit": "m (west of the center line)",
+     "estimate": true,
+     "reason": "The blobs at t about -13 (s 60-65.5) and -18 (s 99-105), relative to the skewed center line. Positions in the research notes' LiDAR blobs, converted to the deck's center line."
+    },
+    "along_m": {
+     "value": 1.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Square limestone columns (HAER p. 8); drawn 1.2 m (the 1 m rule), size not published."
+    },
+    "across_m": {
+     "value": 1.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Square columns: the same 1.2 m as along the deck."
+    },
+    "z0_navd88_m": {
+     "value": 0.0,
+     "unit": "m NAVD88",
+     "estimate": true,
+     "reason": "On the pier."
+    },
+    "z1_navd88_m": {
+     "value": 19.9,
+     "unit": "m NAVD88",
+     "estimate": true,
+     "reason": "Column tops with their lanterns on the LiDAR, about 7 m above the deck (research notes)."
+    },
+    "color": "limestone"
+   },
+   {
+    "s_m": {
+     "value": 104.6,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Lantern columns in the west sidewalk recesses, in pairs about 3.5-4 m apart; LiDAR blobs at s 60-65.5 and 99-105 m (research notes)."
+    },
+    "offset_m": {
+     "value": -16.9,
+     "unit": "m (west of the center line)",
+     "estimate": true,
+     "reason": "The blobs at t about -13 (s 60-65.5) and -18 (s 99-105), relative to the skewed center line. Positions in the research notes' LiDAR blobs, converted to the deck's center line."
+    },
+    "along_m": {
+     "value": 1.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Square limestone columns (HAER p. 8); drawn 1.2 m (the 1 m rule), size not published."
+    },
+    "across_m": {
+     "value": 1.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Square columns: the same 1.2 m as along the deck."
+    },
+    "z0_navd88_m": {
+     "value": 0.0,
+     "unit": "m NAVD88",
+     "estimate": true,
+     "reason": "On the pier."
+    },
+    "z1_navd88_m": {
+     "value": 19.9,
+     "unit": "m NAVD88",
+     "estimate": true,
+     "reason": "Column tops with their lanterns on the LiDAR, about 7 m above the deck (research notes)."
+    },
+    "color": "limestone"
+   }
+  ],
+  "spans": [],
+  "leaves": "The bascule's leaves are four plate girders below the deck (HAER p. 3), drawn closed as deck; nothing stands above it."
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Historic American Engineering Record PA-503 (public domain): https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3674/data/pa3674data.pdf",
+  "Reference photo (recommended pick, not yet in the manifest): Jet Lowe, HAER PA-503-3, 1999, public domain, https://commons.wikimedia.org/wiki/File:Bascule_span_and_towers,_from_NNW._-_University_Avenue_Bridge,_Spanning_Schuylkill_River_at_University_Avenue_(State_Route_3003),_Philadelphia,_Philadelphia_County,_PA_HAER_PA,51-PHILA,730-3.tif",
+  "Reference photo (west face, alternate): Stanley Elmore Stady, public domain, https://commons.wikimedia.org/wiki/File:University_Avenue_bridge_crossing_the_Schuylkill_River_in_Philadelphia_-_DPLA_-_5f8c101895b147d58657165232feee55.jpg"
+ ],
+ "review": {
+  "open_questions": [
+   "No license-OK color photo: limestone and girder tones are estimates.",
+   "Closed clearance 30 ft (HAER) vs. 32 ft above MHW (Coast Pilot).",
+   "Operator's house: southeast tower (HAER text) vs. north tower (HAER photo captions); both towers are drawn alike.",
+   "Tower plan and height and pier sizes come from the LiDAR or are derived; the towers' colonnade and drum aren't modeled (under the 1 m rule at this height they'd read as the shaft).",
+   "Reference photo: pick one for the manifest (HAER PA-503-3 recommended)."
+  ]
+ }
+}

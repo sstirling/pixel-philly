@@ -1,0 +1,208 @@
+{
+  "buildings_downloaded": 730,
+  "buildings_in_scene": 2050,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 726,
+    "max_hgt": 4
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 37831,
+      "address": "212-18 N 11TH ST",
+      "approx_hgt_ft": 26,
+      "max_hgt_ft": 79.750156
+    },
+    {
+      "objectid": 203013,
+      "address": "1216-32 WOOD ST",
+      "approx_hgt_ft": 29,
+      "max_hgt_ft": 146.86015132999998
+    },
+    {
+      "objectid": 297754,
+      "address": "1004-06 WOOD ST",
+      "approx_hgt_ft": 16,
+      "max_hgt_ft": 250.55015107999998
+    },
+    {
+      "objectid": 298665,
+      "address": "214 N 13TH ST",
+      "approx_hgt_ft": 36,
+      "max_hgt_ft": 118.44002925
+    },
+    {
+      "objectid": 300413,
+      "address": "1419A-27 ARCH ST",
+      "approx_hgt_ft": 31,
+      "max_hgt_ft": 128.58005442
+    },
+    {
+      "objectid": 306845,
+      "address": "930 ARCH ST",
+      "approx_hgt_ft": 36,
+      "max_hgt_ft": 116.51011425
+    },
+    {
+      "objectid": 308206,
+      "address": "1221-23 RACE ST",
+      "approx_hgt_ft": 16,
+      "max_hgt_ft": 49.339969
+    },
+    {
+      "objectid": 313529,
+      "address": "1016-18 RACE ST",
+      "approx_hgt_ft": 21,
+      "max_hgt_ft": 114.880006
+    },
+    {
+      "objectid": 313829,
+      "address": "1008 RACE ST",
+      "approx_hgt_ft": 28,
+      "max_hgt_ft": 107.48015382999999
+    },
+    {
+      "objectid": 316140,
+      "address": "1217-19 CHESTNUT ST",
+      "approx_hgt_ft": 45,
+      "max_hgt_ft": 186.52014183
+    },
+    {
+      "objectid": 319037,
+      "address": "1424-26 CHESTNUT ST",
+      "approx_hgt_ft": 85,
+      "max_hgt_ft": 333.31997467
+    },
+    {
+      "objectid": 319289,
+      "address": "1412-14 CHESTNUT ST",
+      "approx_hgt_ft": 81,
+      "max_hgt_ft": 323.33016325
+    },
+    {
+      "objectid": 492359,
+      "address": "1400 JOHN F KENNEDY BLVD",
+      "approx_hgt_ft": 170,
+      "max_hgt_ft": 558.2099034199999
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": 401687,
+      "h": 176.17
+    },
+    {
+      "id": 319281,
+      "h": 158.19
+    },
+    {
+      "id": 493657,
+      "h": 151.18
+    },
+    {
+      "id": "492359-62",
+      "h": 150.05
+    },
+    {
+      "id": "492359-63",
+      "h": 150.05
+    },
+    {
+      "id": 20444,
+      "h": 149.96
+    },
+    {
+      "id": 492170,
+      "h": 149.66
+    },
+    {
+      "id": 320040,
+      "h": 146.61
+    },
+    {
+      "id": 303226,
+      "h": 144.48
+    },
+    {
+      "id": "9354-16",
+      "h": 141.74
+    }
+  ],
+  "trees_in_scene": 757,
+  "ground_texture_px": [
+    6144,
+    5888
+  ],
+  "ground_texture_source_px": [
+    6144,
+    5888
+  ],
+  "uv_fit_max_residual_m": 5.704164157459667e-06,
+  "ground_median_filter_px": 5,
+  "frames": 14,
+  "lidar_buildings_shaped": 270,
+  "lidar_fallback_single_height": 3,
+  "lidar_parts": 1557,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 15,
+  "lidar_structure_parts": 197,
+  "lidar_structure_area_m2": 49329.0,
+  "lidar_structures_dropped_photo": 12,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 27236.6,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "convention_center": {
+      "kit": "shed",
+      "prisms": 32,
+      "tubes": 0,
+      "facet_groups": 107,
+      "replaced_parts": 196,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 32,
+        "rms_m": 2.57,
+        "worst_m": -7.15
+      }
+    }
+  },
+  "facade_join": {
+    "unmatched": 20,
+    "address": 19,
+    "point": 14,
+    "parcel": 677
+  },
+  "facade_match_rate": 0.973,
+  "facade_styles": {
+    "mixed_storefront": 183,
+    "apartment_low": 149,
+    "row_typical": 116,
+    "other": 116,
+    "institutional": 42,
+    "office_tower": 40,
+    "warehouse": 30,
+    "row_postwar": 17,
+    "row_modern": 9,
+    "river_row": 5,
+    "twin": 3
+  },
+  "facade_materials": {
+    "brick": 696,
+    "glass": 7,
+    "stone": 4,
+    "frame": 2,
+    "metal": 1
+  },
+  "facade_colour_source": {
+    "palette": 547,
+    "aerial": 152,
+    "osm_material": 4,
+    "osm": 7
+  },
+  "facade_osm_footprints": 11,
+  "facade_osm_items": 78,
+  "facade_street_fronts": 181,
+  "facade_unmatched": "plain walls (no facade)"
+}

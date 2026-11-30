@@ -107,3 +107,16 @@ def test_selection_file_dropped_entries_have_reasons():
     for d in sel.get("dropped", []):
         assert d["dropped"]["reason"] and d["dropped"]["date"]
         assert d["slug"] not in live
+
+
+def test_additions_can_carry_their_own_reference_photos():
+    """Additions (batch 5's University Avenue, Strawberry Mansion, Falls and
+    Connecting Railway bridges) aren't in the photo manifest; a selection
+    addition's own "references" list is read the same way."""
+    man = {"landmarks": [{"slug": "m", "references": [{"reviewed": True, "pick": "primary", "local_path": "x"}]}]}
+    sel = {"additions": [{"slug": "a", "references": [{"reviewed": True, "pick": "primary", "local_path": "y"}]},
+                         {"slug": "b"}]}
+    assert li.ref_entry("m", man, sel)["slug"] == "m"
+    assert li.ref_entry("a", man, sel)["references"][0]["local_path"] == "y"
+    assert li.ref_entry("b", man, sel) is None
+    assert li.ref_entry("zzz", man, sel) is None

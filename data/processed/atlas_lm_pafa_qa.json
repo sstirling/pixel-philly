@@ -1,0 +1,220 @@
+{
+  "buildings_downloaded": 396,
+  "buildings_in_scene": 1553,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 393,
+    "max_hgt": 3
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 454,
+      "address": "1800 BENJAMIN FRANKLIN PKWY",
+      "approx_hgt_ft": 104,
+      "max_hgt_ft": 380.1101385
+    },
+    {
+      "objectid": 37831,
+      "address": "212-18 N 11TH ST",
+      "approx_hgt_ft": 26,
+      "max_hgt_ft": 79.750156
+    },
+    {
+      "objectid": 203013,
+      "address": "1216-32 WOOD ST",
+      "approx_hgt_ft": 29,
+      "max_hgt_ft": 146.86015132999998
+    },
+    {
+      "objectid": 283086,
+      "address": "1625 CHESTNUT ST",
+      "approx_hgt_ft": 56,
+      "max_hgt_ft": 699.959931
+    },
+    {
+      "objectid": 298665,
+      "address": "214 N 13TH ST",
+      "approx_hgt_ft": 36,
+      "max_hgt_ft": 118.44002925
+    },
+    {
+      "objectid": 300413,
+      "address": "1419A-27 ARCH ST",
+      "approx_hgt_ft": 31,
+      "max_hgt_ft": 128.58005442
+    },
+    {
+      "objectid": 308206,
+      "address": "1221-23 RACE ST",
+      "approx_hgt_ft": 16,
+      "max_hgt_ft": 49.339969
+    },
+    {
+      "objectid": 312975,
+      "address": "1800 MARKET ST",
+      "approx_hgt_ft": 92,
+      "max_hgt_ft": 504.68992192
+    },
+    {
+      "objectid": 326266,
+      "address": "113-15 S 16TH ST",
+      "approx_hgt_ft": 39,
+      "max_hgt_ft": 131.9000375
+    },
+    {
+      "objectid": 332613,
+      "address": "126 S 16TH ST",
+      "approx_hgt_ft": 55,
+      "max_hgt_ft": 292.58016333
+    },
+    {
+      "objectid": 400612,
+      "address": "1435 VINE ST",
+      "approx_hgt_ft": 14,
+      "max_hgt_ft": 106.79991883
+    },
+    {
+      "objectid": 427431,
+      "address": "400 N BROAD ST",
+      "approx_hgt_ft": 103,
+      "max_hgt_ft": 336.10015408
+    },
+    {
+      "objectid": 485747,
+      "address": "1605-27 SANSOM ST",
+      "approx_hgt_ft": 89,
+      "max_hgt_ft": 310.959915
+    },
+    {
+      "objectid": 492359,
+      "address": "1400 JOHN F KENNEDY BLVD",
+      "approx_hgt_ft": 170,
+      "max_hgt_ft": 558.2099034199999
+    },
+    {
+      "objectid": 499448,
+      "address": "124 S 16TH ST",
+      "approx_hgt_ft": 55,
+      "max_hgt_ft": 318.34984917
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": 916,
+      "h": 297.48
+    },
+    {
+      "id": 283023,
+      "h": 229.82
+    },
+    {
+      "id": 493161,
+      "h": 226.77
+    },
+    {
+      "id": 315613,
+      "h": 221.59
+    },
+    {
+      "id": 316654,
+      "h": 206.35
+    },
+    {
+      "id": 401687,
+      "h": 176.17
+    },
+    {
+      "id": "492359-61",
+      "h": 166.46
+    },
+    {
+      "id": 319281,
+      "h": 158.19
+    },
+    {
+      "id": "493657-6",
+      "h": 154.26
+    },
+    {
+      "id": 306907,
+      "h": 154.23
+    }
+  ],
+  "trees_in_scene": 861,
+  "ground_texture_px": [
+    5632,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5632,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.047248167570865e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 176,
+  "lidar_fallback_single_height": 2,
+  "lidar_parts": 1238,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 12,
+  "lidar_structure_parts": 109,
+  "lidar_structure_area_m2": 19293.5,
+  "lidar_structures_dropped_photo": 13,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 27217.9,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "pafa": {
+      "kit": "block_detail",
+      "prisms": 4,
+      "tubes": 0,
+      "facet_groups": 6,
+      "replaced_parts": 18,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 4,
+        "rms_m": 5.59,
+        "worst_m": -8.02
+      }
+    }
+  },
+  "facade_join": {
+    "address": 13,
+    "point": 4,
+    "unmatched": 13,
+    "parcel": 366
+  },
+  "facade_match_rate": 0.967,
+  "facade_styles": {
+    "other": 86,
+    "row_typical": 86,
+    "office_tower": 63,
+    "apartment_low": 48,
+    "mixed_storefront": 39,
+    "institutional": 38,
+    "warehouse": 12,
+    "row_postwar": 3,
+    "river_row": 3,
+    "detached": 3,
+    "twin": 1,
+    "row_modern": 1
+  },
+  "facade_materials": {
+    "brick": 366,
+    "glass": 14,
+    "stone": 2,
+    "metal": 1
+  },
+  "facade_colour_source": {
+    "aerial": 127,
+    "palette": 241,
+    "osm_material": 5,
+    "osm": 10
+  },
+  "facade_osm_footprints": 15,
+  "facade_osm_items": 149,
+  "facade_street_fronts": 39,
+  "facade_unmatched": "plain walls (no facade)"
+}

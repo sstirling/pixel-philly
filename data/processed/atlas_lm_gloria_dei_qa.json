@@ -1,0 +1,164 @@
+{
+  "buildings_downloaded": 1624,
+  "buildings_in_scene": 3217,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 1616,
+    "default": 3,
+    "max_hgt": 5
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 5432,
+      "address": "765 S CHRISTOPHER COLUMBUS BLVD",
+      "approx_hgt_ft": 3,
+      "max_hgt_ft": 26.07984192
+    },
+    {
+      "objectid": 335821,
+      "address": "101-31 CARPENTER ST",
+      "approx_hgt_ft": 25,
+      "max_hgt_ft": 147.08988492
+    },
+    {
+      "objectid": 354226,
+      "address": "327 WHARTON ST",
+      "approx_hgt_ft": 11,
+      "max_hgt_ft": 34.77986992
+    },
+    {
+      "objectid": 360546,
+      "address": "958-60 S FRONT ST",
+      "approx_hgt_ft": 11,
+      "max_hgt_ft": 33.390114919999995
+    },
+    {
+      "objectid": 370704,
+      "address": "1309 S PHILIP ST",
+      "approx_hgt_ft": 10,
+      "max_hgt_ft": 36.91983667
+    },
+    {
+      "objectid": 423918,
+      "address": "235-39 QUEEN ST",
+      "approx_hgt_ft": 13,
+      "max_hgt_ft": 55.13485031
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": 20417,
+      "h": 57.61
+    },
+    {
+      "id": 2180,
+      "h": 57.3
+    },
+    {
+      "id": "335821-6",
+      "h": 44.41
+    },
+    {
+      "id": "335821-5",
+      "h": 43.46
+    },
+    {
+      "id": 357849,
+      "h": 23.77
+    },
+    {
+      "id": "347215-3",
+      "h": 22.47
+    },
+    {
+      "id": "839-44",
+      "h": 21.56
+    },
+    {
+      "id": "839-45",
+      "h": 21.56
+    },
+    {
+      "id": "17692-4",
+      "h": 21.42
+    },
+    {
+      "id": "839-38",
+      "h": 20.97
+    }
+  ],
+  "trees_in_scene": 1112,
+  "ground_texture_px": [
+    5888,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5888,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.305073697656361e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 772,
+  "lidar_fallback_single_height": 3,
+  "lidar_parts": 2347,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 8,
+  "lidar_structure_parts": 19,
+  "lidar_structure_area_m2": 811.0,
+  "lidar_structures_dropped_photo": 0,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 35192.5,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "gloria_dei": {
+      "kit": "church",
+      "prisms": 9,
+      "tubes": 0,
+      "facet_groups": 13,
+      "replaced_parts": 10,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 8,
+        "rms_m": 7.73,
+        "worst_m": -14.71
+      }
+    }
+  },
+  "facade_join": {
+    "point": 156,
+    "address": 28,
+    "unmatched": 28,
+    "parcel": 1412
+  },
+  "facade_match_rate": 0.983,
+  "facade_styles": {
+    "row_typical": 641,
+    "river_row": 344,
+    "row_modern": 317,
+    "apartment_low": 88,
+    "other": 70,
+    "mixed_storefront": 32,
+    "warehouse": 31,
+    "row_postwar": 30,
+    "twin": 21,
+    "institutional": 10,
+    "row_porch": 6,
+    "detached": 4,
+    "office_tower": 2
+  },
+  "facade_materials": {
+    "brick": 1572,
+    "frame": 24
+  },
+  "facade_colour_source": {
+    "palette": 1593,
+    "aerial": 3
+  },
+  "facade_osm_footprints": 0,
+  "facade_osm_items": 1,
+  "facade_street_fronts": 38,
+  "facade_unmatched": "plain walls (no facade)"
+}

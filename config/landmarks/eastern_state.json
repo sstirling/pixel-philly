@@ -1,0 +1,5987 @@
+{
+ "slug": "eastern_state",
+ "name": "Eastern State Penitentiary",
+ "wikidata": "Q489417",
+ "kit": "walled_complex",
+ "about": "John Haviland's penitentiary on Fairmount Avenue (1822-36; a National Historic Landmark): a 30 ft granite wall around a square of about 10 acres, its four corner towers (half-octagons on the south, square on the north), the castellated front building centered on the south wall (two end towers, crenellated wings with shed roofs, the octagonal central tower and the 1937-38 barbican over the old gate), and the cellblocks radiating from the central Observatory, the original one-story blocks and Haviland's two-story ones under gable roofs over flat former yard wings, Block 12's three concrete stories, and the low later blocks. The wall and front building are fitted on the LiDAR; the blocks are traced along rays from the hub, the rest LiDAR height tiers.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1716248,
+    39.9684002
+   ],
+   [
+    -75.1716251,
+    39.9683902
+   ],
+   [
+    -75.1716194,
+    39.9683899
+   ],
+   [
+    -75.1716209,
+    39.9683498
+   ],
+   [
+    -75.1716221,
+    39.9683148
+   ],
+   [
+    -75.1716238,
+    39.9682704
+   ],
+   [
+    -75.1716285,
+    39.9682704
+   ],
+   [
+    -75.1716297,
+    39.9682179
+   ],
+   [
+    -75.1716302,
+    39.9682179
+   ],
+   [
+    -75.1720483,
+    39.9682268
+   ],
+   [
+    -75.1720489,
+    39.9682081
+   ],
+   [
+    -75.1720489,
+    39.9682081
+   ],
+   [
+    -75.1718196,
+    39.9681091
+   ],
+   [
+    -75.1717955,
+    39.9681453
+   ],
+   [
+    -75.1716262,
+    39.9680746
+   ],
+   [
+    -75.171629,
+    39.9679656
+   ],
+   [
+    -75.17163,
+    39.9679269
+   ],
+   [
+    -75.1716315,
+    39.9678687
+   ],
+   [
+    -75.1716316,
+    39.9678663
+   ],
+   [
+    -75.1716316,
+    39.9678662
+   ],
+   [
+    -75.1716525,
+    39.9676939
+   ],
+   [
+    -75.1716526,
+    39.9676938
+   ],
+   [
+    -75.1716126,
+    39.9676616
+   ],
+   [
+    -75.1716146,
+    39.9676533
+   ],
+   [
+    -75.1716146,
+    39.9676532
+   ],
+   [
+    -75.1716193,
+    39.9676486
+   ],
+   [
+    -75.1716176,
+    39.9676399
+   ],
+   [
+    -75.1716176,
+    39.9676398
+   ],
+   [
+    -75.1717849,
+    39.9675171
+   ],
+   [
+    -75.1717984,
+    39.9675173
+   ],
+   [
+    -75.1718197,
+    39.9675017
+   ],
+   [
+    -75.1724317,
+    39.9679954
+   ],
+   [
+    -75.1724317,
+    39.9679955
+   ],
+   [
+    -75.1724292,
+    39.9679981
+   ],
+   [
+    -75.1725278,
+    39.9680776
+   ],
+   [
+    -75.1724969,
+    39.9681003
+   ],
+   [
+    -75.1725046,
+    39.9681066
+   ],
+   [
+    -75.1725067,
+    39.9681082
+   ],
+   [
+    -75.1725388,
+    39.9680846
+   ],
+   [
+    -75.1726077,
+    39.9681401
+   ],
+   [
+    -75.1726103,
+    39.9681422
+   ],
+   [
+    -75.1726242,
+    39.968132
+   ],
+   [
+    -75.1719404,
+    39.9675804
+   ],
+   [
+    -75.17194,
+    39.9675801
+   ],
+   [
+    -75.1720002,
+    39.9675359
+   ],
+   [
+    -75.1721575,
+    39.9675367
+   ],
+   [
+    -75.1724355,
+    39.9677609
+   ],
+   [
+    -75.1729279,
+    39.9677686
+   ],
+   [
+    -75.1732124,
+    39.9675597
+   ],
+   [
+    -75.1732127,
+    39.9675595
+   ],
+   [
+    -75.173229,
+    39.9675599
+   ],
+   [
+    -75.1733718,
+    39.9675631
+   ],
+   [
+    -75.1734229,
+    39.9676043
+   ],
+   [
+    -75.1734281,
+    39.9676085
+   ],
+   [
+    -75.1726964,
+    39.9681456
+   ],
+   [
+    -75.1726892,
+    39.9682883
+   ],
+   [
+    -75.1727204,
+    39.9682653
+   ],
+   [
+    -75.1727207,
+    39.9682651
+   ],
+   [
+    -75.1727404,
+    39.9682507
+   ],
+   [
+    -75.1727326,
+    39.9682414
+   ],
+   [
+    -75.1727285,
+    39.9682318
+   ],
+   [
+    -75.1727284,
+    39.9682315
+   ],
+   [
+    -75.1727283,
+    39.9682311
+   ],
+   [
+    -75.1727262,
+    39.9682173
+   ],
+   [
+    -75.1727303,
+    39.9682062
+   ],
+   [
+    -75.1727484,
+    39.9681865
+   ],
+   [
+    -75.17275,
+    39.9681847
+   ],
+   [
+    -75.1727534,
+    39.968181
+   ],
+   [
+    -75.1732237,
+    39.9678359
+   ],
+   [
+    -75.1731815,
+    39.9678019
+   ],
+   [
+    -75.1735177,
+    39.9675552
+   ],
+   [
+    -75.173681,
+    39.9676869
+   ],
+   [
+    -75.1737237,
+    39.9677214
+   ],
+   [
+    -75.1737235,
+    39.9677215
+   ],
+   [
+    -75.173702,
+    39.9677373
+   ],
+   [
+    -75.1737201,
+    39.967752
+   ],
+   [
+    -75.1737204,
+    39.9677522
+   ],
+   [
+    -75.1737421,
+    39.9677697
+   ],
+   [
+    -75.1737422,
+    39.9677697
+   ],
+   [
+    -75.1737419,
+    39.9677699
+   ],
+   [
+    -75.1737409,
+    39.9677706
+   ],
+   [
+    -75.1737406,
+    39.9677708
+   ],
+   [
+    -75.1737173,
+    39.967788
+   ],
+   [
+    -75.1737177,
+    39.9677883
+   ],
+   [
+    -75.1737401,
+    39.9678063
+   ],
+   [
+    -75.1737532,
+    39.9677968
+   ],
+   [
+    -75.1737702,
+    39.9678106
+   ],
+   [
+    -75.1737433,
+    39.9678303
+   ],
+   [
+    -75.1737593,
+    39.9678432
+   ],
+   [
+    -75.1737569,
+    39.9678451
+   ],
+   [
+    -75.1737694,
+    39.9678552
+   ],
+   [
+    -75.1737425,
+    39.9678749
+   ],
+   [
+    -75.1737289,
+    39.9678639
+   ],
+   [
+    -75.1737268,
+    39.9678655
+   ],
+   [
+    -75.1737098,
+    39.9678518
+   ],
+   [
+    -75.1737372,
+    39.9678317
+   ],
+   [
+    -75.173721,
+    39.9678187
+   ],
+   [
+    -75.1737129,
+    39.9678247
+   ],
+   [
+    -75.173692,
+    39.9678078
+   ],
+   [
+    -75.1736909,
+    39.9678069
+   ],
+   [
+    -75.1736892,
+    39.9678082
+   ],
+   [
+    -75.1736903,
+    39.9678091
+   ],
+   [
+    -75.1736906,
+    39.9678093
+   ],
+   [
+    -75.1737159,
+    39.9678297
+   ],
+   [
+    -75.1736952,
+    39.9678449
+   ],
+   [
+    -75.173695,
+    39.9678451
+   ],
+   [
+    -75.1736942,
+    39.9678456
+   ],
+   [
+    -75.173706,
+    39.9678551
+   ],
+   [
+    -75.1737062,
+    39.9678553
+   ],
+   [
+    -75.173715,
+    39.9678623
+   ],
+   [
+    -75.1737147,
+    39.9678626
+   ],
+   [
+    -75.1737145,
+    39.9678627
+   ],
+   [
+    -75.1736203,
+    39.9679319
+   ],
+   [
+    -75.1736206,
+    39.9679322
+   ],
+   [
+    -75.1736209,
+    39.9679324
+   ],
+   [
+    -75.1736416,
+    39.9679491
+   ],
+   [
+    -75.1736138,
+    39.9679696
+   ],
+   [
+    -75.1735932,
+    39.967953
+   ],
+   [
+    -75.1735789,
+    39.9679636
+   ],
+   [
+    -75.1735782,
+    39.967963
+   ],
+   [
+    -75.1735723,
+    39.9679583
+   ],
+   [
+    -75.173571,
+    39.9679592
+   ],
+   [
+    -75.1735568,
+    39.9679696
+   ],
+   [
+    -75.1735388,
+    39.9679829
+   ],
+   [
+    -75.1735385,
+    39.9679831
+   ],
+   [
+    -75.1735191,
+    39.9679973
+   ],
+   [
+    -75.1735189,
+    39.9679975
+   ],
+   [
+    -75.1735175,
+    39.9679985
+   ],
+   [
+    -75.1734568,
+    39.9679496
+   ],
+   [
+    -75.1734589,
+    39.967948
+   ],
+   [
+    -75.1734594,
+    39.9679477
+   ],
+   [
+    -75.1734378,
+    39.9679303
+   ],
+   [
+    -75.1733744,
+    39.9679768
+   ],
+   [
+    -75.1734015,
+    39.9680236
+   ],
+   [
+    -75.173353,
+    39.9680397
+   ],
+   [
+    -75.1733122,
+    39.9680532
+   ],
+   [
+    -75.1733119,
+    39.968053
+   ],
+   [
+    -75.1733117,
+    39.9680528
+   ],
+   [
+    -75.1733044,
+    39.968047
+   ],
+   [
+    -75.1732936,
+    39.9680383
+   ],
+   [
+    -75.1732215,
+    39.9680913
+   ],
+   [
+    -75.1731944,
+    39.9680694
+   ],
+   [
+    -75.1731772,
+    39.9680555
+   ],
+   [
+    -75.1729072,
+    39.9682537
+   ],
+   [
+    -75.172916,
+    39.9682513
+   ],
+   [
+    -75.1729379,
+    39.9682455
+   ],
+   [
+    -75.172964,
+    39.9682263
+   ],
+   [
+    -75.1730339,
+    39.9682059
+   ],
+   [
+    -75.173022,
+    39.968181
+   ],
+   [
+    -75.1730448,
+    39.9681643
+   ],
+   [
+    -75.1730997,
+    39.9681496
+   ],
+   [
+    -75.1731001,
+    39.9681495
+   ],
+   [
+    -75.1732324,
+    39.968114
+   ],
+   [
+    -75.1736038,
+    39.968
+   ],
+   [
+    -75.1736042,
+    39.9679999
+   ],
+   [
+    -75.1736161,
+    39.9679962
+   ],
+   [
+    -75.1736364,
+    39.9680369
+   ],
+   [
+    -75.1736456,
+    39.9680344
+   ],
+   [
+    -75.1736636,
+    39.9680707
+   ],
+   [
+    -75.1736544,
+    39.9680731
+   ],
+   [
+    -75.1736541,
+    39.9680732
+   ],
+   [
+    -75.1736528,
+    39.9680736
+   ],
+   [
+    -75.1736734,
+    39.9681136
+   ],
+   [
+    -75.1736738,
+    39.9681144
+   ],
+   [
+    -75.1736291,
+    39.9681276
+   ],
+   [
+    -75.1731036,
+    39.9682827
+   ],
+   [
+    -75.1730734,
+    39.9682817
+   ],
+   [
+    -75.1730614,
+    39.968257
+   ],
+   [
+    -75.1729893,
+    39.9682793
+   ],
+   [
+    -75.1729569,
+    39.9682781
+   ],
+   [
+    -75.1728749,
+    39.9682972
+   ],
+   [
+    -75.1729452,
+    39.9682986
+   ],
+   [
+    -75.1729462,
+    39.9682858
+   ],
+   [
+    -75.1733311,
+    39.9682927
+   ],
+   [
+    -75.1733318,
+    39.9682475
+   ],
+   [
+    -75.173701,
+    39.9682537
+   ],
+   [
+    -75.1737007,
+    39.9682612
+   ],
+   [
+    -75.1736975,
+    39.9683696
+   ],
+   [
+    -75.1736942,
+    39.968478
+   ],
+   [
+    -75.1730424,
+    39.9684677
+   ],
+   [
+    -75.1729466,
+    39.9684369
+   ],
+   [
+    -75.1729244,
+    39.968419
+   ],
+   [
+    -75.172924,
+    39.9684083
+   ],
+   [
+    -75.1728486,
+    39.9684065
+   ],
+   [
+    -75.1728322,
+    39.9684037
+   ],
+   [
+    -75.1728178,
+    39.9683981
+   ],
+   [
+    -75.1728073,
+    39.9683896
+   ],
+   [
+    -75.1728023,
+    39.96838
+   ],
+   [
+    -75.1728017,
+    39.9683703
+   ],
+   [
+    -75.1727286,
+    39.9683675
+   ],
+   [
+    -75.1727279,
+    39.968372
+   ],
+   [
+    -75.1727233,
+    39.9683754
+   ],
+   [
+    -75.1727762,
+    39.968418
+   ],
+   [
+    -75.1727876,
+    39.9684096
+   ],
+   [
+    -75.172798,
+    39.9684093
+   ],
+   [
+    -75.1728198,
+    39.9684124
+   ],
+   [
+    -75.1728864,
+    39.9684374
+   ],
+   [
+    -75.1729094,
+    39.968456
+   ],
+   [
+    -75.1730534,
+    39.9685721
+   ],
+   [
+    -75.173305,
+    39.9687751
+   ],
+   [
+    -75.1733491,
+    39.9687427
+   ],
+   [
+    -75.1735159,
+    39.9688772
+   ],
+   [
+    -75.1735427,
+    39.9688575
+   ],
+   [
+    -75.1735943,
+    39.9688991
+   ],
+   [
+    -75.1735676,
+    39.9689187
+   ],
+   [
+    -75.1736826,
+    39.9690115
+   ],
+   [
+    -75.1736838,
+    39.9690124
+   ],
+   [
+    -75.1734811,
+    39.9691612
+   ],
+   [
+    -75.1734724,
+    39.9691676
+   ],
+   [
+    -75.1734414,
+    39.9691427
+   ],
+   [
+    -75.1728654,
+    39.968678
+   ],
+   [
+    -75.1728509,
+    39.9686827
+   ],
+   [
+    -75.1727936,
+    39.9687015
+   ],
+   [
+    -75.1727869,
+    39.9689125
+   ],
+   [
+    -75.1727794,
+    39.9691489
+   ],
+   [
+    -75.1727199,
+    39.969147
+   ],
+   [
+    -75.1727199,
+    39.969149
+   ],
+   [
+    -75.172703,
+    39.9691485
+   ],
+   [
+    -75.1727027,
+    39.9691535
+   ],
+   [
+    -75.1726631,
+    39.9691529
+   ],
+   [
+    -75.172604,
+    39.9691519
+   ],
+   [
+    -75.1725595,
+    39.9691513
+   ],
+   [
+    -75.1725593,
+    39.9691468
+   ],
+   [
+    -75.1724927,
+    39.9691446
+   ],
+   [
+    -75.1724876,
+    39.9691444
+   ],
+   [
+    -75.1724875,
+    39.9691444
+   ],
+   [
+    -75.1724899,
+    39.9690515
+   ],
+   [
+    -75.1724604,
+    39.9690514
+   ],
+   [
+    -75.1724612,
+    39.9690165
+   ],
+   [
+    -75.1724677,
+    39.9690164
+   ],
+   [
+    -75.1724921,
+    39.9690162
+   ],
+   [
+    -75.1725015,
+    39.9686396
+   ],
+   [
+    -75.1725515,
+    39.9685549
+   ],
+   [
+    -75.1725652,
+    39.9685554
+   ],
+   [
+    -75.1725659,
+    39.9685369
+   ],
+   [
+    -75.1725773,
+    39.9685166
+   ],
+   [
+    -75.1725783,
+    39.9684863
+   ],
+   [
+    -75.1726206,
+    39.9684863
+   ],
+   [
+    -75.1726239,
+    39.9684051
+   ],
+   [
+    -75.1726187,
+    39.9684057
+   ],
+   [
+    -75.1725034,
+    39.9684903
+   ],
+   [
+    -75.1725457,
+    39.9685244
+   ],
+   [
+    -75.1724727,
+    39.9686479
+   ],
+   [
+    -75.1723408,
+    39.9687447
+   ],
+   [
+    -75.1723368,
+    39.9687415
+   ],
+   [
+    -75.1720131,
+    39.968979
+   ],
+   [
+    -75.1719879,
+    39.9689587
+   ],
+   [
+    -75.1719879,
+    39.9689586
+   ],
+   [
+    -75.1717339,
+    39.969145
+   ],
+   [
+    -75.1716748,
+    39.9690974
+   ],
+   [
+    -75.1715887,
+    39.9690279
+   ],
+   [
+    -75.1715886,
+    39.9690279
+   ],
+   [
+    -75.1715918,
+    39.9690257
+   ],
+   [
+    -75.171844,
+    39.9688473
+   ],
+   [
+    -75.1718393,
+    39.9688411
+   ],
+   [
+    -75.1718378,
+    39.968842
+   ],
+   [
+    -75.1717142,
+    39.9689138
+   ],
+   [
+    -75.1716177,
+    39.9689699
+   ],
+   [
+    -75.1716126,
+    39.9689678
+   ],
+   [
+    -75.1716113,
+    39.9689673
+   ],
+   [
+    -75.1716134,
+    39.9688842
+   ],
+   [
+    -75.1716145,
+    39.9688394
+   ],
+   [
+    -75.1716147,
+    39.9688308
+   ],
+   [
+    -75.1716692,
+    39.9687993
+   ],
+   [
+    -75.1717371,
+    39.9687599
+   ],
+   [
+    -75.1718911,
+    39.9686993
+   ],
+   [
+    -75.171917,
+    39.9686891
+   ],
+   [
+    -75.1719171,
+    39.9686891
+   ],
+   [
+    -75.1719235,
+    39.968698
+   ],
+   [
+    -75.1719245,
+    39.9686974
+   ],
+   [
+    -75.1719821,
+    39.9686622
+   ],
+   [
+    -75.1720107,
+    39.9686448
+   ],
+   [
+    -75.1717901,
+    39.9687323
+   ],
+   [
+    -75.1716124,
+    39.9688028
+   ],
+   [
+    -75.1716124,
+    39.9688017
+   ],
+   [
+    -75.1716248,
+    39.9684002
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 486033, the radial cellblock complex; the front building (OSM 50193080, L&I 275841) and the wall are modeled as parts.",
+  "replaces": {
+   "li_footprint_ids": [
+    486033,
+    275841
+   ],
+   "osm_ways": [
+    50193080
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 29.61,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 486033 (the yard, made level inside the walls, HABS p. 45) (scripts/50_landmark_measure.py, output/landmarks/measure/eastern_state.json)."
+  },
+  "front_ground_navd88_m": {
+   "value": 27.77,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around OSM 50193080 (the Fairmount Avenue sidewalk; the front building's heights stand on it) (scripts/50_landmark_measure.py, output/landmarks/measure/eastern_state.json)."
+  },
+  "wall_m": {
+   "value": 9.144,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf",
+   "note": "Published as 30 ft. HABS PA-1729, Eastern State Penitentiary: data pages, 1996 addendum by Sarah E. Zurier (Library of Congress, public domain), p. 45: 'The walls reach a height of 30' above grade and extend another 10' below grade'. The LiDAR: 9.1 m above the yard on the south (research notes)."
+  },
+  "wall_thick_m": {
+   "value": 1.2,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Drawn 1.2 m: between the written top, 2 ft (HABS p. 45) or 2.75 ft (NHL p. 2), and the LiDAR's 1.5-2 m top band, at the 1 m drawing rule. The battered 12 ft base (HABS p. 45) isn't modeled."
+  },
+  "wall_rotation_deg": {
+   "value": 1.3,
+   "unit": "degrees",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the rotation (clockwise of true north) at which the wall-top cells line up best (research notes: 1.2-1.4 degrees)."
+  },
+  "wall_span_ew_m": {
+   "value": 196.75,
+   "unit": "m",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the east and west walls' centerlines apart. HABS p. 45 gives 'approximately 670'' (204.2 m) to a side; the LiDAR's square is 2-3% smaller (research notes: about 197 m)."
+  },
+  "wall_span_ns_m": {
+   "value": 197.25,
+   "unit": "m",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the north and south walls' centerlines apart (as wall_span_ew_m)."
+  },
+  "front_length_m": {
+   "value": 200,
+   "unit": "ft",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000680_text",
+   "note": "NHL/NRHP nomination, Eastern State Penitentiary (ref. 66000680, NPS, 1974), p. 2: 'This main building, pierced through the middle by the gateway, is 200' long, and has at its eastern and western termini two 50' towers'. The LiDAR: the end towers' outer faces 62.8 m apart."
+  },
+  "end_tower_top_m": {
+   "value": 17.8,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the end towers' battlements (90th percentile of the cells over 42.5 m NAVD88 in each tower's box); NHL p. 2 gives 'two 50' towers' (15.24 m), written before the 1830s lowering of Fairmount Avenue (HSR IV.Z), above the front building's ground ring."
+  },
+  "central_tower_apex_m": {
+   "value": 24.57,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the octagonal central tower's pyramidal roof apex (the highest cell in its box), above the front building's ground ring."
+  },
+  "height_total_m": {
+   "value": 24.57,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the model's top, the front building's central tower apex, above the front building's ground ring."
+  },
+  "hub_eave_m": {
+   "value": 10.668,
+   "unit": "m",
+   "source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+   "note": "Eastern State Penitentiary Historic Structures Report, vol. I (copyrighted; written figures only), IV.Q: 'Its footprint was an octagon 40 feet across ... It described it as 35 feet in height, probably meaning the observatory walls'. The LiDAR reads 9.9-10.6 m around the octagon."
+  },
+  "hub_d_m": {
+   "value": 13.197,
+   "unit": "m",
+   "estimate": true,
+   "reason": "40 ft across the flats (NHL p. 2: 'this center building 40' in diameter'), drawn as the octagon's circumscribed diameter."
+  },
+  "guard_tower_top_m": {
+   "value": 20.21,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the central guard tower's tent roof (the highest cell near the hub), above the yard's ground ring."
+  },
+  "sw_tower_top_m": {
+   "value": 14.72,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the SW corner tower's top (95th percentile within 9 m of the wall corner, guard house included), above the yard's ground ring."
+  },
+  "se_tower_top_m": {
+   "value": 14.63,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the SE corner tower's top (95th percentile within 9 m of the wall corner, guard house included), above the yard's ground ring."
+  },
+  "ne_tower_top_m": {
+   "value": 13.79,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the NE corner tower's top (95th percentile within 9 m of the wall corner, guard house included), above the yard's ground ring."
+  },
+  "nw_tower_top_m": {
+   "value": 13.81,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the NW corner tower's top (95th percentile within 9 m of the wall corner, guard house included), above the yard's ground ring."
+  }
+ },
+ "colors": {
+  "stone": {
+   "rgb": [
+    167,
+    153,
+    136
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Eastern_state_penitentiary09.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/eastern_state/1_wikimedia_commons.jpg",
+    "box": [
+     120,
+     520,
+     420,
+     760
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The perimeter wall's granite ashlar in sun: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "stone_shade": {
+   "rgb": [
+    89,
+    78,
+    71
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Eastern_state_penitentiary09.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/eastern_state/1_wikimedia_commons.jpg",
+    "box": [
+     800,
+     420,
+     1000,
+     700
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The corner tower's ashlar in shade (a drawing cue for machicolations and lancets): median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "stone_dark": {
+   "rgb": [
+    126,
+    118,
+    106
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The cellblocks' 'rough, dark gray stone' (HSR IV.M), darker than the dressed south front; our pick."
+  },
+  "concrete": {
+   "rgb": [
+    196,
+    190,
+    176
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Block 12's 'light-colored concrete walls' (HSR IV.M); our pick."
+  },
+  "metal": {
+   "rgb": [
+    150,
+    150,
+    146
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The guard tower's corrugated sheet metal (HABS p. 50); our pick."
+  },
+  "skylight": {
+   "rgb": [
+    226,
+    226,
+    218
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "White-painted skylight boxes (research notes: HABS color photo 170); our pick."
+  },
+  "glass": {
+   "rgb": [
+    120,
+    132,
+    138
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Skylight glazing; our pick."
+  },
+  "opening": {
+   "rgb": [
+    52,
+    50,
+    48
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark lancet and gate openings; our pick."
+  },
+  "roof": {
+   "rgb": [
+    128,
+    118,
+    103
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:486033"
+   },
+   "note": "The cellblocks' roofs seen from above (metal and asphalt): median of the lit pixels (darkest 25% dropped) inside li 486033 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/eastern_state.json)."
+  },
+  "roof_cellblock_4": {
+   "rgb": [
+    169,
+    166,
+    143
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "ring": [
+     [
+      -75.1727263,
+      39.968394
+     ],
+     [
+      -75.1727094,
+      39.9691459
+     ],
+     [
+      -75.1725689,
+      39.969144
+     ],
+     [
+      -75.1725859,
+      39.9683921
+     ],
+     [
+      -75.1727263,
+      39.968394
+     ]
+    ]
+   },
+   "note": "Cellblock 4's roof seen from above: median of the lit pixels (darkest 25% dropped) inside the traced ring in the 2024 aerial (scripts/dossiers/dossier_lib.py aerial_ring_color)."
+  },
+  "roof_cellblock_5": {
+   "rgb": [
+    90,
+    91,
+    80
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "ring": [
+     [
+      -75.1727545,
+      39.9683423
+     ],
+     [
+      -75.1736288,
+      39.9690448
+     ],
+     [
+      -75.1735294,
+      39.969118
+     ],
+     [
+      -75.1726552,
+      39.9684154
+     ],
+     [
+      -75.1727545,
+      39.9683423
+     ]
+    ]
+   },
+   "note": "Cellblock 5's roof seen from above: median of the lit pixels (darkest 25% dropped) inside the traced ring in the 2024 aerial (scripts/dossiers/dossier_lib.py aerial_ring_color)."
+  },
+  "roof_cellblock_6": {
+   "rgb": [
+    90,
+    92,
+    81
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "ring": [
+     [
+      -75.1727294,
+      39.9682864
+     ],
+     [
+      -75.1737006,
+      39.9683059
+     ],
+     [
+      -75.1736969,
+      39.968414
+     ],
+     [
+      -75.1727257,
+      39.9683945
+     ],
+     [
+      -75.1727294,
+      39.9682864
+     ]
+    ]
+   },
+   "note": "Cellblock 6's roof seen from above: median of the lit pixels (darkest 25% dropped) inside the traced ring in the 2024 aerial (scripts/dossiers/dossier_lib.py aerial_ring_color)."
+  },
+  "roof_cellblock_7": {
+   "rgb": [
+    169,
+    167,
+    148
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "ring": [
+     [
+      -75.1726443,
+      39.9682495
+     ],
+     [
+      -75.173565,
+      39.967583
+     ],
+     [
+      -75.1736893,
+      39.9676847
+     ],
+     [
+      -75.1727686,
+      39.9683512
+     ],
+     [
+      -75.1726443,
+      39.9682495
+     ]
+    ]
+   },
+   "note": "Cellblock 7's roof seen from above: median of the lit pixels (darkest 25% dropped) inside the traced ring in the 2024 aerial (scripts/dossiers/dossier_lib.py aerial_ring_color)."
+  },
+  "roof_cellblock_12": {
+   "rgb": [
+    75,
+    80,
+    72
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "ring": [
+     [
+      -75.1729027,
+      39.9682011
+     ],
+     [
+      -75.1737085,
+      39.9679692
+     ],
+     [
+      -75.1737639,
+      39.9680831
+     ],
+     [
+      -75.1729581,
+      39.968315
+     ],
+     [
+      -75.1729027,
+      39.9682011
+     ]
+    ]
+   },
+   "note": "Cellblock 12's roof seen from above: median of the lit pixels (darkest 25% dropped) inside the traced ring in the 2024 aerial (scripts/dossiers/dossier_lib.py aerial_ring_color)."
+  },
+  "roof_cellblock_3": {
+   "rgb": [
+    155,
+    138,
+    117
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "ring": [
+     [
+      -75.1726683,
+      39.9684251
+     ],
+     [
+      -75.1717251,
+      39.9691322
+     ],
+     [
+      -75.1716026,
+      39.9690354
+     ],
+     [
+      -75.1725458,
+      39.9683284
+     ],
+     [
+      -75.1726683,
+      39.9684251
+     ]
+    ]
+   },
+   "note": "Cellblock 3's roof seen from above: median of the lit pixels (darkest 25% dropped) inside the traced ring in the 2024 aerial (scripts/dossiers/dossier_lib.py aerial_ring_color)."
+  },
+  "roof_cellblock_2": {
+   "rgb": [
+    186,
+    149,
+    126
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "ring": [
+     [
+      -75.1725858,
+      39.9683966
+     ],
+     [
+      -75.1716203,
+      39.9683837
+     ],
+     [
+      -75.1716229,
+      39.9682667
+     ],
+     [
+      -75.1725884,
+      39.9682796
+     ],
+     [
+      -75.1725858,
+      39.9683966
+     ]
+    ]
+   },
+   "note": "Cellblock 2's roof seen from above: median of the lit pixels (darkest 25% dropped) inside the traced ring in the 2024 aerial (scripts/dossiers/dossier_lib.py aerial_ring_color)."
+  },
+  "roof_cellblock_1": {
+   "rgb": [
+    104,
+    100,
+    83
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "ring": [
+     [
+      -75.1725158,
+      39.9683685
+     ],
+     [
+      -75.1716132,
+      39.9676432
+     ],
+     [
+      -75.1718077,
+      39.9674999
+     ],
+     [
+      -75.1727102,
+      39.9682253
+     ],
+     [
+      -75.1725158,
+      39.9683685
+     ]
+    ]
+   },
+   "note": "Cellblock 1's roof seen from above: median of the lit pixels (darkest 25% dropped) inside the traced ring in the 2024 aerial (scripts/dossiers/dossier_lib.py aerial_ring_color)."
+  },
+  "front_roof": {
+   "rgb": [
+    65,
+    65,
+    59
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "osm:50193080"
+   },
+   "note": "The front building's metal shed roofs seen from above: median of the lit pixels (darkest 25% dropped) inside osm 50193080 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/eastern_state.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "wall",
+    "outline": {
+     "value": [
+      [
+       -75.1738389,
+       39.9674635
+      ],
+      [
+       -75.1715225,
+       39.9674232
+      ],
+      [
+       -75.17147,
+       39.96921
+      ],
+      [
+       -75.1737865,
+       39.9692503
+      ],
+      [
+       -75.1738389,
+       39.9674635
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The fitted wall square (wall_rotation_deg, wall_span_ew_m, wall_span_ns_m), its outer face half wall_thick_m outside the centerlines."
+    },
+    "thick_m": "wall_thick_m",
+    "top_m": "wall_m",
+    "color": "stone"
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1738081,
+       39.9675101
+      ],
+      [
+       -75.1738529,
+       39.9675109
+      ],
+      [
+       -75.1738853,
+       39.967487
+      ],
+      [
+       -75.1738863,
+       39.9674523
+      ],
+      [
+       -75.1738553,
+       39.9674273
+      ],
+      [
+       -75.1738105,
+       39.9674265
+      ],
+      [
+       -75.1737781,
+       39.9674504
+      ],
+      [
+       -75.1737771,
+       39.9674851
+      ],
+      [
+       -75.1738081,
+       39.9675101
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The south corner towers 'project beyond the walls in a partial octagon' (HABS p. 46); drawn as an octagon 10 m across on the corner (LiDAR: about 9-10 m)."
+    },
+    "eave_m": {
+     "value": 13.52,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Under a 1.2 m parapet (HABS p. 46: 'battlements that extend above the perimeter wall'); our estimate."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "parapet": {
+     "height_m": {
+      "value": 1.2,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The battlement, to the LiDAR top; our estimate."
+     },
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1715058,
+       39.9674701
+      ],
+      [
+       -75.1715506,
+       39.9674709
+      ],
+      [
+       -75.171583,
+       39.967447
+      ],
+      [
+       -75.171584,
+       39.9674123
+      ],
+      [
+       -75.171553,
+       39.9673873
+      ],
+      [
+       -75.1715082,
+       39.9673865
+      ],
+      [
+       -75.1714758,
+       39.9674104
+      ],
+      [
+       -75.1714748,
+       39.9674451
+      ],
+      [
+       -75.1715058,
+       39.9674701
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The south corner towers 'project beyond the walls in a partial octagon' (HABS p. 46); drawn as an octagon 10 m across on the corner (LiDAR: about 9-10 m)."
+    },
+    "eave_m": {
+     "value": 13.43,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Under a 1.2 m parapet (HABS p. 46: 'battlements that extend above the perimeter wall'); our estimate."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "parapet": {
+     "height_m": {
+      "value": 1.2,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The battlement, to the LiDAR top; our estimate."
+     },
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1713934,
+       39.9692665
+      ],
+      [
+       -75.1714871,
+       39.9692681
+      ],
+      [
+       -75.1714892,
+       39.9691957
+      ],
+      [
+       -75.1713955,
+       39.9691941
+      ],
+      [
+       -75.1713934,
+       39.9692665
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The 'squared north corner towers project very slightly from the perimeter walls' (HABS p. 46); drawn 8 m square, projecting 1 m (LiDAR: about 8 m)."
+    },
+    "eave_m": {
+     "value": 12.59,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Under a 1.2 m parapet (HABS p. 46: 'battlements that extend above the perimeter wall'); our estimate."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "parapet": {
+     "height_m": {
+      "value": 1.2,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The battlement, to the LiDAR top; our estimate."
+     },
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.173766,
+       39.9693078
+      ],
+      [
+       -75.1738597,
+       39.9693094
+      ],
+      [
+       -75.1738618,
+       39.969237
+      ],
+      [
+       -75.1737681,
+       39.9692354
+      ],
+      [
+       -75.173766,
+       39.9693078
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The 'squared north corner towers project very slightly from the perimeter walls' (HABS p. 46); drawn 8 m square, projecting 1 m (LiDAR: about 8 m)."
+    },
+    "eave_m": {
+     "value": 12.61,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Under a 1.2 m parapet (HABS p. 46: 'battlements that extend above the perimeter wall'); our estimate."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "parapet": {
+     "height_m": {
+      "value": 1.2,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The battlement, to the LiDAR top; our estimate."
+     },
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.173052,
+       39.9674189
+      ],
+      [
+       -75.1729268,
+       39.9674167
+      ],
+      [
+       -75.1729241,
+       39.9675086
+      ],
+      [
+       -75.1730493,
+       39.9675108
+      ],
+      [
+       -75.173052,
+       39.9674189
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The west end tower, traced on the LiDAR in the wall's frame (its cells over 42.5 m NAVD88): about 10.7 x 10.2 m, 2.9 m proud of the wings."
+    },
+    "eave_m": {
+     "value": 15.88,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the west end tower's shed roof inside its battlements (median of its inner box), above the front building's ground ring."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "front_roof"
+    },
+    "parapet": {
+     "height_m": {
+      "value": 0.91,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The parapet wall under the merlons: from the roof to 1 m below the battlement's top."
+     },
+     "color": "stone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 2.6,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Three pointed-arch windows per face (HABS p. 47: 'a bank of three pointed arch windows ... beneath three narrow rectangular windows')."
+     },
+     "window_color": "opening",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 5.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The pointed windows' sills; scaled from the HABS photos (research notes), our estimate."
+       },
+       "t1_m": {
+        "value": 10.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Their heads; our estimate."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Drawn 1.2 m wide (the 1 m rule); our estimate."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 11.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The narrow rectangular windows above; our estimate."
+       },
+       "t1_m": {
+        "value": 13.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Their heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 14.28,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The machicolations' shadow under the parapet (HABS p. 47), a drawing cue."
+       },
+       "t1_m": {
+        "value": 15.28,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A 1 m band."
+       },
+       "color": "stone_shade"
+      }
+     ],
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The tower faces."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1730385,
+       39.9674187
+      ],
+      [
+       -75.1730245,
+       39.9674184
+      ],
+      [
+       -75.1730244,
+       39.9674229
+      ],
+      [
+       -75.1730384,
+       39.9674232
+      ],
+      [
+       -75.1730385,
+       39.9674187
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1730105,
+       39.9674182
+      ],
+      [
+       -75.1729964,
+       39.967418
+      ],
+      [
+       -75.1729963,
+       39.9674225
+      ],
+      [
+       -75.1730103,
+       39.9674227
+      ],
+      [
+       -75.1730105,
+       39.9674182
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1729824,
+       39.9674177
+      ],
+      [
+       -75.1729683,
+       39.9674175
+      ],
+      [
+       -75.1729682,
+       39.967422
+      ],
+      [
+       -75.1729822,
+       39.9674222
+      ],
+      [
+       -75.1729824,
+       39.9674177
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1729543,
+       39.9674172
+      ],
+      [
+       -75.1729403,
+       39.967417
+      ],
+      [
+       -75.1729401,
+       39.9674215
+      ],
+      [
+       -75.1729542,
+       39.9674217
+      ],
+      [
+       -75.1729543,
+       39.9674172
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1730518,
+       39.967427
+      ],
+      [
+       -75.1730459,
+       39.9674269
+      ],
+      [
+       -75.1730456,
+       39.9674377
+      ],
+      [
+       -75.1730514,
+       39.9674378
+      ],
+      [
+       -75.1730518,
+       39.967427
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1730511,
+       39.9674486
+      ],
+      [
+       -75.1730453,
+       39.9674485
+      ],
+      [
+       -75.173045,
+       39.9674593
+      ],
+      [
+       -75.1730508,
+       39.9674594
+      ],
+      [
+       -75.1730511,
+       39.9674486
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1730505,
+       39.9674702
+      ],
+      [
+       -75.1730446,
+       39.9674701
+      ],
+      [
+       -75.1730443,
+       39.9674809
+      ],
+      [
+       -75.1730502,
+       39.967481
+      ],
+      [
+       -75.1730505,
+       39.9674702
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1730499,
+       39.9674919
+      ],
+      [
+       -75.173044,
+       39.9674918
+      ],
+      [
+       -75.1730437,
+       39.9675026
+      ],
+      [
+       -75.1730495,
+       39.9675027
+      ],
+      [
+       -75.1730499,
+       39.9674919
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1729324,
+       39.9674249
+      ],
+      [
+       -75.1729266,
+       39.9674248
+      ],
+      [
+       -75.1729262,
+       39.9674357
+      ],
+      [
+       -75.1729321,
+       39.9674358
+      ],
+      [
+       -75.1729324,
+       39.9674249
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1729318,
+       39.9674466
+      ],
+      [
+       -75.1729259,
+       39.9674465
+      ],
+      [
+       -75.1729256,
+       39.9674573
+      ],
+      [
+       -75.1729315,
+       39.9674574
+      ],
+      [
+       -75.1729318,
+       39.9674466
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1729311,
+       39.9674682
+      ],
+      [
+       -75.1729253,
+       39.9674681
+      ],
+      [
+       -75.172925,
+       39.9674789
+      ],
+      [
+       -75.1729308,
+       39.967479
+      ],
+      [
+       -75.1729311,
+       39.9674682
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1729305,
+       39.9674898
+      ],
+      [
+       -75.1729247,
+       39.9674897
+      ],
+      [
+       -75.1729243,
+       39.9675005
+      ],
+      [
+       -75.1729302,
+       39.9675006
+      ],
+      [
+       -75.1729305,
+       39.9674898
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.173036,
+       39.967506
+      ],
+      [
+       -75.1730219,
+       39.9675058
+      ],
+      [
+       -75.1730218,
+       39.9675103
+      ],
+      [
+       -75.1730358,
+       39.9675105
+      ],
+      [
+       -75.173036,
+       39.967506
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1730079,
+       39.9675055
+      ],
+      [
+       -75.1729939,
+       39.9675053
+      ],
+      [
+       -75.1729937,
+       39.9675098
+      ],
+      [
+       -75.1730078,
+       39.96751
+      ],
+      [
+       -75.1730079,
+       39.9675055
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1729798,
+       39.967505
+      ],
+      [
+       -75.1729658,
+       39.9675048
+      ],
+      [
+       -75.1729656,
+       39.9675093
+      ],
+      [
+       -75.1729797,
+       39.9675096
+      ],
+      [
+       -75.1729798,
+       39.967505
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1729517,
+       39.9675046
+      ],
+      [
+       -75.1729377,
+       39.9675043
+      ],
+      [
+       -75.1729376,
+       39.9675088
+      ],
+      [
+       -75.1729516,
+       39.9675091
+      ],
+      [
+       -75.1729517,
+       39.9675046
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1724423,
+       39.9674083
+      ],
+      [
+       -75.1723171,
+       39.9674061
+      ],
+      [
+       -75.1723144,
+       39.967498
+      ],
+      [
+       -75.1724396,
+       39.9675002
+      ],
+      [
+       -75.1724423,
+       39.9674083
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The east end tower, traced on the LiDAR in the wall's frame (its cells over 42.5 m NAVD88): about 10.7 x 10.2 m, 2.9 m proud of the wings."
+    },
+    "eave_m": {
+     "value": 15.88,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the east end tower's shed roof inside its battlements (median of its inner box), above the front building's ground ring."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "front_roof"
+    },
+    "parapet": {
+     "height_m": {
+      "value": 0.91,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The parapet wall under the merlons: from the roof to 1 m below the battlement's top."
+     },
+     "color": "stone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 2.6,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Three pointed-arch windows per face (HABS p. 47: 'a bank of three pointed arch windows ... beneath three narrow rectangular windows')."
+     },
+     "window_color": "opening",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 5.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The pointed windows' sills; scaled from the HABS photos (research notes), our estimate."
+       },
+       "t1_m": {
+        "value": 10.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Their heads; our estimate."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Drawn 1.2 m wide (the 1 m rule); our estimate."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 11.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The narrow rectangular windows above; our estimate."
+       },
+       "t1_m": {
+        "value": 13.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Their heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 14.28,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The machicolations' shadow under the parapet (HABS p. 47), a drawing cue."
+       },
+       "t1_m": {
+        "value": 15.28,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A 1 m band."
+       },
+       "color": "stone_shade"
+      }
+     ],
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The tower faces."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1724289,
+       39.9674081
+      ],
+      [
+       -75.1724148,
+       39.9674078
+      ],
+      [
+       -75.1724147,
+       39.9674123
+      ],
+      [
+       -75.1724287,
+       39.9674126
+      ],
+      [
+       -75.1724289,
+       39.9674081
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1724008,
+       39.9674076
+      ],
+      [
+       -75.1723868,
+       39.9674073
+      ],
+      [
+       -75.1723866,
+       39.9674119
+      ],
+      [
+       -75.1724007,
+       39.9674121
+      ],
+      [
+       -75.1724008,
+       39.9674076
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1723727,
+       39.9674071
+      ],
+      [
+       -75.1723587,
+       39.9674069
+      ],
+      [
+       -75.1723585,
+       39.9674114
+      ],
+      [
+       -75.1723726,
+       39.9674116
+      ],
+      [
+       -75.1723727,
+       39.9674071
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1723446,
+       39.9674066
+      ],
+      [
+       -75.1723306,
+       39.9674064
+      ],
+      [
+       -75.1723304,
+       39.9674109
+      ],
+      [
+       -75.1723445,
+       39.9674111
+      ],
+      [
+       -75.1723446,
+       39.9674066
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1724421,
+       39.9674164
+      ],
+      [
+       -75.1724362,
+       39.9674163
+      ],
+      [
+       -75.1724359,
+       39.9674271
+      ],
+      [
+       -75.1724418,
+       39.9674272
+      ],
+      [
+       -75.1724421,
+       39.9674164
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1724415,
+       39.967438
+      ],
+      [
+       -75.1724356,
+       39.9674379
+      ],
+      [
+       -75.1724353,
+       39.9674487
+      ],
+      [
+       -75.1724411,
+       39.9674488
+      ],
+      [
+       -75.1724415,
+       39.967438
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1724408,
+       39.9674596
+      ],
+      [
+       -75.172435,
+       39.9674595
+      ],
+      [
+       -75.1724347,
+       39.9674703
+      ],
+      [
+       -75.1724405,
+       39.9674704
+      ],
+      [
+       -75.1724408,
+       39.9674596
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1724402,
+       39.9674812
+      ],
+      [
+       -75.1724343,
+       39.9674811
+      ],
+      [
+       -75.172434,
+       39.967492
+      ],
+      [
+       -75.1724399,
+       39.9674921
+      ],
+      [
+       -75.1724402,
+       39.9674812
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1723227,
+       39.9674143
+      ],
+      [
+       -75.1723169,
+       39.9674142
+      ],
+      [
+       -75.1723166,
+       39.967425
+      ],
+      [
+       -75.1723224,
+       39.9674251
+      ],
+      [
+       -75.1723227,
+       39.9674143
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1723221,
+       39.967436
+      ],
+      [
+       -75.1723163,
+       39.9674359
+      ],
+      [
+       -75.1723159,
+       39.9674467
+      ],
+      [
+       -75.1723218,
+       39.9674468
+      ],
+      [
+       -75.1723221,
+       39.967436
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1723215,
+       39.9674576
+      ],
+      [
+       -75.1723156,
+       39.9674575
+      ],
+      [
+       -75.1723153,
+       39.9674683
+      ],
+      [
+       -75.1723212,
+       39.9674684
+      ],
+      [
+       -75.1723215,
+       39.9674576
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1723208,
+       39.9674792
+      ],
+      [
+       -75.172315,
+       39.9674791
+      ],
+      [
+       -75.1723147,
+       39.9674899
+      ],
+      [
+       -75.1723205,
+       39.96749
+      ],
+      [
+       -75.1723208,
+       39.9674792
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1724263,
+       39.9674954
+      ],
+      [
+       -75.1724123,
+       39.9674952
+      ],
+      [
+       -75.1724121,
+       39.9674997
+      ],
+      [
+       -75.1724262,
+       39.9674999
+      ],
+      [
+       -75.1724263,
+       39.9674954
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1723982,
+       39.9674949
+      ],
+      [
+       -75.1723842,
+       39.9674947
+      ],
+      [
+       -75.1723841,
+       39.9674992
+      ],
+      [
+       -75.1723981,
+       39.9674994
+      ],
+      [
+       -75.1723982,
+       39.9674949
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1723701,
+       39.9674944
+      ],
+      [
+       -75.1723561,
+       39.9674942
+      ],
+      [
+       -75.172356,
+       39.9674987
+      ],
+      [
+       -75.17237,
+       39.9674989
+      ],
+      [
+       -75.1723701,
+       39.9674944
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1723421,
+       39.967494
+      ],
+      [
+       -75.172328,
+       39.9674937
+      ],
+      [
+       -75.1723279,
+       39.9674982
+      ],
+      [
+       -75.1723419,
+       39.9674985
+      ],
+      [
+       -75.1723421,
+       39.967494
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Crenellated parapets (HABS: 'pointed arch machicolations beneath crenellated parapets'); merlons drawn 1.2 m wide every 2.4 m, 1 m tall and 0.5 m deep at the 1 m drawing rule, our estimate."
+    },
+    "z0_m": {
+     "value": 16.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The battlement's top (LiDAR)."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.172926,
+       39.9674429
+      ],
+      [
+       -75.1724416,
+       39.9674344
+      ],
+      [
+       -75.1724389,
+       39.9675245
+      ],
+      [
+       -75.1729234,
+       39.9675329
+      ],
+      [
+       -75.172926,
+       39.9674429
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The east and west wings and the gate between them, traced on the LiDAR in the wall's frame: between the end towers, 10 m deep."
+    },
+    "eave_m": {
+     "value": 10.44,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the wings' rear (north) eave (median of the cells 9-10 m behind the front face), above the front building's ground ring."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "shed",
+     "color": "front_roof",
+     "rise_deg": {
+      "value": 181.3,
+      "unit": "degrees",
+      "estimate": true,
+      "reason": "Rising toward the front (south) battlements, square to the wall."
+     },
+     "ridge_m": {
+      "value": 12.51,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the wings' shed roof just behind the front battlements (HABS p. 47: 'The battlements of the main block guard a shed roof'), above the front building's ground ring."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1729262,
+       39.9674375
+      ],
+      [
+       -75.1724417,
+       39.967429
+      ],
+      [
+       -75.1724415,
+       39.9674353
+      ],
+      [
+       -75.172926,
+       39.9674438
+      ],
+      [
+       -75.1729262,
+       39.9674375
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The wings' front screen wall and battlements, 0.7 m deep along the front face."
+    },
+    "eave_m": {
+     "value": 13.48,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the wings' front battlements (90th percentile of the cells along the front face), above the front building's ground ring."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 4.6,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The tall blind lancets of the front screen walls (HSR IV.Z: 'The tall lancets in the front screen walls were apparently always blind'), spacing our estimate."
+     },
+     "window_color": "stone_shade",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The lancets' sills; our estimate from the HABS facade photo (research notes)."
+       },
+       "t1_m": {
+        "value": 10.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Their heads; our estimate."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Drawn 1.4 m wide; our estimate."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 30.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The long front face only."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1726579,
+       39.9675668
+      ],
+      [
+       -75.1727021,
+       39.9675675
+      ],
+      [
+       -75.172734,
+       39.967544
+      ],
+      [
+       -75.172735,
+       39.9675099
+      ],
+      [
+       -75.1727045,
+       39.9674852
+      ],
+      [
+       -75.1726603,
+       39.9674845
+      ],
+      [
+       -75.1726284,
+       39.967508
+      ],
+      [
+       -75.1726274,
+       39.9675421
+      ],
+      [
+       -75.1726579,
+       39.9675668
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The octagonal central tower (HABS p. 47) over the rear of the gate, traced on the LiDAR: about 9.1 m across the flats, centered 12 m behind the end towers' faces."
+    },
+    "eave_m": {
+     "value": 23.37,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Under a crenellated parapet (HABS p. 47: 'The octagonal central tower also has a crenellated parapet'), 1 m below its LiDAR top."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "front_roof"
+    },
+    "parapet": {
+     "height_m": {
+      "value": 1.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "To the LiDAR top (90th percentile of the tower's cells)."
+     },
+     "color": "stone"
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1726812,
+      39.967526
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The central tower's center."
+    },
+    "z0_m": {
+     "value": 23.37,
+     "unit": "m",
+     "estimate": true,
+     "reason": "From the tower's roof deck."
+    },
+    "base_d_m": {
+     "value": 8.25,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Inside the parapet."
+    },
+    "top_d_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "To a point."
+    },
+    "top_m": "height_total_m",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "estimate": true,
+     "reason": "An octagonal pyramid (HABS p. 47: 'Its pyramidal roof is covered with flat seam metal')."
+    },
+    "face_deg": "wall_rotation_deg",
+    "color": "front_roof"
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.172763,
+       39.9674112
+      ],
+      [
+       -75.1726109,
+       39.9674085
+      ],
+      [
+       -75.1726101,
+       39.9674374
+      ],
+      [
+       -75.1727622,
+       39.96744
+      ],
+      [
+       -75.172763,
+       39.9674112
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The 1937-38 barbican centered on the south facade (HABS p. 47), traced on the LiDAR: about 13 m wide, 3 m proud of the wings."
+    },
+    "eave_m": {
+     "value": 12.93,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the barbican's top (90th percentile of its cells over 31.5 m NAVD88), above the front building's ground ring."
+    },
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 13.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One portal on the front."
+     },
+     "window_color": "opening",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The portal from the sidewalk."
+       },
+       "t1_m": {
+        "value": 4.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arch's head; our estimate."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 3.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The portal about 3 m wide; our estimate."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The front face only."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1726261,
+       39.9683936
+      ],
+      [
+       -75.1726853,
+       39.9683947
+      ],
+      [
+       -75.1727281,
+       39.9683631
+      ],
+      [
+       -75.1727294,
+       39.9683174
+      ],
+      [
+       -75.1726885,
+       39.9682844
+      ],
+      [
+       -75.1726293,
+       39.9682833
+      ],
+      [
+       -75.1725865,
+       39.9683149
+      ],
+      [
+       -75.1725852,
+       39.9683606
+      ],
+      [
+       -75.1726261,
+       39.9683936
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The Observatory, an octagon (HABS p. 50) on the LiDAR's hub, square to the wall."
+    },
+    "eave_m": "hub_eave_m",
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1726399,
+       39.9683695
+      ],
+      [
+       -75.1726729,
+       39.96837
+      ],
+      [
+       -75.1726968,
+       39.9683524
+      ],
+      [
+       -75.1726975,
+       39.968327
+      ],
+      [
+       -75.1726747,
+       39.9683085
+      ],
+      [
+       -75.1726417,
+       39.968308
+      ],
+      [
+       -75.1726178,
+       39.9683256
+      ],
+      [
+       -75.1726171,
+       39.968351
+      ],
+      [
+       -75.1726399,
+       39.9683695
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The central guard tower (HABS p. 50: steel with corrugated sheet metal, rebuilt 1950-51), about 6.8 m across the flats: the LiDAR's cells over 15 m cover about 38 m2."
+    },
+    "z0_m": "hub_eave_m",
+    "eave_m": {
+     "value": 18.01,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The tower's walls under its tent roof: the LiDAR's ring 1.5-3 m out reads about 18.5 m; set 2.2 m under the top."
+    },
+    "wall_color": "metal",
+    "roof": {
+     "form": "flat",
+     "color": "metal"
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1726573,
+      39.968339
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The guard tower's center."
+    },
+    "z0_m": {
+     "value": 18.01,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The tower's wall top."
+    },
+    "base_d_m": {
+     "value": 7.36,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the tower."
+    },
+    "top_d_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "To a point."
+    },
+    "top_m": "guard_tower_top_m",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "estimate": true,
+     "reason": "The tent roof over the octagon (HABS p. 50: 'The tent roof is covered with sheet metal')."
+    },
+    "face_deg": "wall_rotation_deg",
+    "color": "metal"
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1728024,
+       39.968395
+      ],
+      [
+       -75.1727854,
+       39.9691469
+      ],
+      [
+       -75.1724929,
+       39.969143
+      ],
+      [
+       -75.1725098,
+       39.9683911
+      ],
+      [
+       -75.1728024,
+       39.968395
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) along a ray from the hub at bearing 1.0 degrees, 6.0-89.5 m out, -12.5 to 12.5 m across; our tracing. The former exercise-yard wings, flat-roofed today (HABS p. 52)."
+    },
+    "eave_m": {
+     "value": 3.15,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the median of Cellblock 4's profile over its yard wings, above the yard's ground ring."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1727263,
+       39.968394
+      ],
+      [
+       -75.1727094,
+       39.9691459
+      ],
+      [
+       -75.1725689,
+       39.969144
+      ],
+      [
+       -75.1725859,
+       39.9683921
+      ],
+      [
+       -75.1727263,
+       39.968394
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) along a ray from the hub at bearing 1.0 degrees, 6.0-89.5 m out, -6.0 to 6.0 m across; our tracing. The cell ranges under the gable (the second story narrower, HABS p. 56)."
+    },
+    "eave_m": {
+     "value": 7.55,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), Cellblock 4's profile 0.5 m in from its body's edges, above the yard's ground ring."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "gable",
+     "axis": "long",
+     "color": "roof_cellblock_4",
+     "gable_color": "stone_dark",
+     "ridge_m": {
+      "value": 10.19,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the top of Cellblock 4's profile across the ray, above the yard's ground ring."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1728116,
+       39.9683002
+      ],
+      [
+       -75.1736859,
+       39.9690028
+      ],
+      [
+       -75.1734745,
+       39.9691585
+      ],
+      [
+       -75.1726002,
+       39.9684559
+      ],
+      [
+       -75.1728116,
+       39.9683002
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) along a ray from the hub at bearing 316.25 degrees, 6.0-114.0 m out, -12.5 to 12.5 m across; our tracing. The former exercise-yard wings, flat-roofed today (HABS p. 52)."
+    },
+    "eave_m": {
+     "value": 3.17,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the median of Cellblock 5's profile over its yard wings, above the yard's ground ring."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1727545,
+       39.9683423
+      ],
+      [
+       -75.1736288,
+       39.9690448
+      ],
+      [
+       -75.1735294,
+       39.969118
+      ],
+      [
+       -75.1726552,
+       39.9684154
+      ],
+      [
+       -75.1727545,
+       39.9683423
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) along a ray from the hub at bearing 316.25 degrees, 6.0-114.0 m out, -5.75 to 6.0 m across; our tracing. The cell ranges under the gable (the second story narrower, HABS p. 56)."
+    },
+    "eave_m": {
+     "value": 7.67,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), Cellblock 5's profile 0.5 m in from its body's edges, above the yard's ground ring."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "gable",
+     "axis": "long",
+     "color": "roof_cellblock_5",
+     "gable_color": "stone_dark",
+     "ridge_m": {
+      "value": 10.31,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the top of Cellblock 5's profile across the ray, above the yard's ground ring."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1727314,
+       39.9682279
+      ],
+      [
+       -75.1737026,
+       39.9682474
+      ],
+      [
+       -75.1736949,
+       39.9684725
+      ],
+      [
+       -75.1727237,
+       39.968453
+      ],
+      [
+       -75.1727314,
+       39.9682279
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) along a ray from the hub at bearing 271.5 degrees, 6.0-89.0 m out, -12.5 to 12.5 m across; our tracing. The former exercise-yard wings, flat-roofed today (HABS p. 52)."
+    },
+    "eave_m": {
+     "value": 3.24,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the median of Cellblock 6's profile over its yard wings, above the yard's ground ring."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1727294,
+       39.9682864
+      ],
+      [
+       -75.1737006,
+       39.9683059
+      ],
+      [
+       -75.1736969,
+       39.968414
+      ],
+      [
+       -75.1727257,
+       39.9683945
+      ],
+      [
+       -75.1727294,
+       39.9682864
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) along a ray from the hub at bearing 271.5 degrees, 6.0-89.0 m out, -6.0 to 6.0 m across; our tracing. The cell ranges under the gable (the second story narrower, HABS p. 56)."
+    },
+    "eave_m": {
+     "value": 7.58,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), Cellblock 6's profile 0.5 m in from its body's edges, above the yard's ground ring."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "gable",
+     "axis": "long",
+     "color": "roof_cellblock_6",
+     "gable_color": "stone_dark",
+     "ridge_m": {
+      "value": 10.15,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the top of Cellblock 6's profile across the ray, above the yard's ground ring."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1726042,
+       39.9682167
+      ],
+      [
+       -75.1735249,
+       39.9675502
+      ],
+      [
+       -75.1737415,
+       39.9677273
+      ],
+      [
+       -75.1728208,
+       39.9683938
+      ],
+      [
+       -75.1726042,
+       39.9682167
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) along a ray from the hub at bearing 226.75 degrees, 6.0-114.0 m out, -13.0 to 14.0 m across; our tracing. The former exercise-yard wings, flat-roofed today (HABS p. 52)."
+    },
+    "eave_m": {
+     "value": 3.46,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the median of Cellblock 7's profile over its yard wings, above the yard's ground ring."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1726443,
+       39.9682495
+      ],
+      [
+       -75.173565,
+       39.967583
+      ],
+      [
+       -75.1736893,
+       39.9676847
+      ],
+      [
+       -75.1727686,
+       39.9683512
+      ],
+      [
+       -75.1726443,
+       39.9682495
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) along a ray from the hub at bearing 226.75 degrees, 6.0-114.0 m out, -8.0 to 7.5 m across; our tracing. The cell ranges under the gable (the second story narrower, HABS p. 56)."
+    },
+    "eave_m": {
+     "value": 7.69,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), Cellblock 7's profile 0.5 m in from its body's edges, above the yard's ground ring."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "gable",
+     "axis": "long",
+     "color": "roof_cellblock_7",
+     "gable_color": "stone_dark",
+     "ridge_m": {
+      "value": 11.19,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the top of Cellblock 7's profile across the ray, above the yard's ground ring."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1729027,
+       39.9682011
+      ],
+      [
+       -75.1737085,
+       39.9679692
+      ],
+      [
+       -75.1737639,
+       39.9680831
+      ],
+      [
+       -75.1729581,
+       39.968315
+      ],
+      [
+       -75.1729027,
+       39.9682011
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) along a ray from the hub at bearing 249.5 degrees, 25.0-98.5 m out, -7.0 to 6.5 m across; our tracing. The cell ranges under the gable (the second story narrower, HABS p. 56)."
+    },
+    "eave_m": {
+     "value": 9.49,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), Cellblock 12's profile 0.5 m in from its body's edges, above the yard's ground ring."
+    },
+    "wall_color": "concrete",
+    "roof": {
+     "form": "gable",
+     "axis": "long",
+     "color": "roof_cellblock_12",
+     "gable_color": "concrete",
+     "ridge_m": {
+      "value": 10.82,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the top of Cellblock 12's profile across the ray, above the yard's ground ring."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1727051,
+       39.9684542
+      ],
+      [
+       -75.1717619,
+       39.9691612
+      ],
+      [
+       -75.1716026,
+       39.9690354
+      ],
+      [
+       -75.1725458,
+       39.9683284
+      ],
+      [
+       -75.1727051,
+       39.9684542
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) along a ray from the hub at bearing 45.75 degrees, 6.0-118.5 m out, -12.0 to 7.5 m across; our tracing. The former exercise-yard wings, flat-roofed today (HABS p. 52)."
+    },
+    "eave_m": {
+     "value": 3.14,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the median of Cellblock 3's profile over its yard wings, above the yard's ground ring."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1726683,
+       39.9684251
+      ],
+      [
+       -75.1717251,
+       39.9691322
+      ],
+      [
+       -75.1716026,
+       39.9690354
+      ],
+      [
+       -75.1725458,
+       39.9683284
+      ],
+      [
+       -75.1726683,
+       39.9684251
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) along a ray from the hub at bearing 45.75 degrees, 6.0-118.5 m out, -7.5 to 7.5 m across; our tracing. The corridor and cell ranges under one gable."
+    },
+    "eave_m": {
+     "value": 3.85,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), Cellblock 3's profile 0.5 m in from its body's edges, above the yard's ground ring."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "gable",
+     "axis": "long",
+     "color": "roof_cellblock_3",
+     "gable_color": "stone_dark",
+     "ridge_m": {
+      "value": 6.35,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the top of Cellblock 3's profile across the ray, above the yard's ground ring."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1725845,
+       39.9684552
+      ],
+      [
+       -75.171619,
+       39.9684423
+      ],
+      [
+       -75.1716242,
+       39.9682081
+      ],
+      [
+       -75.1725898,
+       39.968221
+      ],
+      [
+       -75.1725845,
+       39.9684552
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) along a ray from the hub at bearing 91.0 degrees, 6.0-88.5 m out, -13.0 to 13.0 m across; our tracing. The former exercise-yard wings, flat-roofed today (HABS p. 52)."
+    },
+    "eave_m": {
+     "value": 3.29,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the median of Cellblock 2's profile over its yard wings, above the yard's ground ring."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1725858,
+       39.9683966
+      ],
+      [
+       -75.1716203,
+       39.9683837
+      ],
+      [
+       -75.1716229,
+       39.9682667
+      ],
+      [
+       -75.1725884,
+       39.9682796
+      ],
+      [
+       -75.1725858,
+       39.9683966
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) along a ray from the hub at bearing 91.0 degrees, 6.0-88.5 m out, -6.5 to 6.5 m across; our tracing. The corridor and cell ranges under one gable."
+    },
+    "eave_m": {
+     "value": 3.75,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), Cellblock 2's profile 0.5 m in from its body's edges, above the yard's ground ring."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "gable",
+     "axis": "long",
+     "color": "roof_cellblock_2",
+     "gable_color": "stone_dark",
+     "ridge_m": {
+      "value": 6.38,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the top of Cellblock 2's profile across the ray, above the yard's ground ring."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1724904,
+       39.9683872
+      ],
+      [
+       -75.1715878,
+       39.9676619
+      ],
+      [
+       -75.1718161,
+       39.9674937
+      ],
+      [
+       -75.1727187,
+       39.968219
+      ],
+      [
+       -75.1724904,
+       39.9683872
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) along a ray from the hub at bearing 136.25 degrees, 6.0-117.5 m out, -14.0 to 13.0 m across; our tracing. The former exercise-yard wings, flat-roofed today (HABS p. 52)."
+    },
+    "eave_m": {
+     "value": 3.64,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the median of Cellblock 1's profile over its yard wings, above the yard's ground ring."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1725158,
+       39.9683685
+      ],
+      [
+       -75.1716132,
+       39.9676432
+      ],
+      [
+       -75.1718077,
+       39.9674999
+      ],
+      [
+       -75.1727102,
+       39.9682253
+      ],
+      [
+       -75.1725158,
+       39.9683685
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) along a ray from the hub at bearing 136.25 degrees, 6.0-117.5 m out, -11.0 to 12.0 m across; our tracing. The corridor and cell ranges under one gable."
+    },
+    "eave_m": {
+     "value": 3.67,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), Cellblock 1's profile 0.5 m in from its body's edges, above the yard's ground ring."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "gable",
+     "axis": "long",
+     "color": "roof_cellblock_1",
+     "gable_color": "stone_dark",
+     "ridge_m": {
+      "value": 6.64,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured on the LiDAR (PASDA 7154) by this builder (scripts/dossiers/eastern_state.py), the top of Cellblock 1's profile across the ray, above the yard's ground ring."
+     },
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The skylight boxes drawn 1.2 m across (the 1 m rule); our estimate."
+       },
+       "h_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 9.29,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Twelve skylights along the corridor (HABS p. 52: 'twelve metal skylights on wood bases daylight the corridor')."
+       },
+       "shape": "rect",
+       "color": "skylight",
+       "opening_color": "glass"
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1720959,
+       39.9680809
+      ],
+      [
+       -75.1720783,
+       39.9680899
+      ],
+      [
+       -75.1716335,
+       39.9679053
+      ],
+      [
+       -75.1716511,
+       39.9677207
+      ],
+      [
+       -75.1720959,
+       39.9680809
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 2.5 and 4.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 453.8 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 3.72,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 2.5 and 4.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 453.8 m2; height is their median."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1732722,
+       39.9675765
+      ],
+      [
+       -75.1726989,
+       39.9679908
+      ],
+      [
+       -75.1726961,
+       39.9679252
+      ],
+      [
+       -75.1726421,
+       39.9679257
+      ],
+      [
+       -75.1726285,
+       39.9679863
+      ],
+      [
+       -75.1720724,
+       39.9675362
+      ],
+      [
+       -75.1721602,
+       39.967536
+      ],
+      [
+       -75.1724436,
+       39.9677611
+      ],
+      [
+       -75.1729213,
+       39.9677698
+      ],
+      [
+       -75.1731961,
+       39.9675675
+      ],
+      [
+       -75.1732663,
+       39.9675584
+      ],
+      [
+       -75.1732722,
+       39.9675765
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 2.5 and 4.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 1091.6 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 3.72,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 2.5 and 4.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 1091.6 m2; height is their median."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1726401,
+       39.9680673
+      ],
+      [
+       -75.1726285,
+       39.9681439
+      ],
+      [
+       -75.1720081,
+       39.9676396
+      ],
+      [
+       -75.1719437,
+       39.9675855
+      ],
+      [
+       -75.1719846,
+       39.967545
+      ],
+      [
+       -75.172605,
+       39.9680358
+      ],
+      [
+       -75.1725762,
+       39.9680593
+      ],
+      [
+       -75.1726167,
+       39.9680493
+      ],
+      [
+       -75.1726401,
+       39.9680673
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 2.5 and 4.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 519.3 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 3.81,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 2.5 and 4.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 519.3 m2; height is their median."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1721602,
+       39.968198
+      ],
+      [
+       -75.1721603,
+       39.9682115
+      ],
+      [
+       -75.1720491,
+       39.9682115
+      ],
+      [
+       -75.171826,
+       39.9681081
+      ],
+      [
+       -75.1717799,
+       39.9681394
+      ],
+      [
+       -75.1716277,
+       39.9680719
+      ],
+      [
+       -75.1716277,
+       39.9679773
+      ],
+      [
+       -75.1717623,
+       39.9680224
+      ],
+      [
+       -75.1719191,
+       39.9681026
+      ],
+      [
+       -75.1721602,
+       39.968198
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 2.5 and 4.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 331.2 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 3.86,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 2.5 and 4.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 331.2 m2; height is their median."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1734185,
+       39.967599
+      ],
+      [
+       -75.1733951,
+       39.9676305
+      ],
+      [
+       -75.1729705,
+       39.9679342
+      ],
+      [
+       -75.1729679,
+       39.9679502
+      ],
+      [
+       -75.1729353,
+       39.9679609
+      ],
+      [
+       -75.1727221,
+       39.9681259
+      ],
+      [
+       -75.1726928,
+       39.9681304
+      ],
+      [
+       -75.1726928,
+       39.9680628
+      ],
+      [
+       -75.1727162,
+       39.9680403
+      ],
+      [
+       -75.172886,
+       39.9679142
+      ],
+      [
+       -75.1729419,
+       39.9678942
+      ],
+      [
+       -75.1729445,
+       39.9678737
+      ],
+      [
+       -75.1729653,
+       39.9678762
+      ],
+      [
+       -75.1729913,
+       39.9678377
+      ],
+      [
+       -75.1730115,
+       39.9678361
+      ],
+      [
+       -75.1730147,
+       39.9678196
+      ],
+      [
+       -75.1730349,
+       39.9678181
+      ],
+      [
+       -75.1731844,
+       39.9676935
+      ],
+      [
+       -75.1732111,
+       39.9676871
+      ],
+      [
+       -75.1732254,
+       39.9676575
+      ],
+      [
+       -75.1733658,
+       39.9675629
+      ],
+      [
+       -75.1734185,
+       39.967599
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 2.5 and 4.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 553.5 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 3.91,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 2.5 and 4.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 553.5 m2; height is their median."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1720725,
+       39.9685807
+      ],
+      [
+       -75.1719555,
+       39.9686618
+      ],
+      [
+       -75.1716102,
+       39.9687924
+      ],
+      [
+       -75.171616,
+       39.9687429
+      ],
+      [
+       -75.1720199,
+       39.9685852
+      ],
+      [
+       -75.1720725,
+       39.9685807
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 2.5 and 4.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 193.7 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 4.15,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 2.5 and 4.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 193.7 m2; height is their median."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1721369,
+       39.9684546
+      ],
+      [
+       -75.1718326,
+       39.9685897
+      ],
+      [
+       -75.171616,
+       39.9686708
+      ],
+      [
+       -75.171616,
+       39.9686303
+      ],
+      [
+       -75.171765,
+       39.968575
+      ],
+      [
+       -75.1717975,
+       39.9685267
+      ],
+      [
+       -75.1718325,
+       39.9685222
+      ],
+      [
+       -75.1718512,
+       39.9685352
+      ],
+      [
+       -75.1720432,
+       39.9684546
+      ],
+      [
+       -75.1721369,
+       39.9684546
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 2.5 and 4.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 207.3 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 4.16,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 2.5 and 4.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 207.3 m2; height is their median."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1733716,
+       39.967581
+      ],
+      [
+       -75.17334,
+       39.967582
+      ],
+      [
+       -75.1733424,
+       39.9676035
+      ],
+      [
+       -75.1733113,
+       39.9676043
+      ],
+      [
+       -75.1732571,
+       39.967641
+      ],
+      [
+       -75.1732429,
+       39.9676755
+      ],
+      [
+       -75.1732169,
+       39.9676726
+      ],
+      [
+       -75.1732136,
+       39.9676935
+      ],
+      [
+       -75.1731616,
+       39.967715
+      ],
+      [
+       -75.1731668,
+       39.9677341
+      ],
+      [
+       -75.1731411,
+       39.9677306
+      ],
+      [
+       -75.1731142,
+       39.9677701
+      ],
+      [
+       -75.1730933,
+       39.9677671
+      ],
+      [
+       -75.1730966,
+       39.9677836
+      ],
+      [
+       -75.1730693,
+       39.9677861
+      ],
+      [
+       -75.1730439,
+       39.9678286
+      ],
+      [
+       -75.1730169,
+       39.9678215
+      ],
+      [
+       -75.1730205,
+       39.9678421
+      ],
+      [
+       -75.1729939,
+       39.9678396
+      ],
+      [
+       -75.1729971,
+       39.9678602
+      ],
+      [
+       -75.1729703,
+       39.9678619
+      ],
+      [
+       -75.1729737,
+       39.9678782
+      ],
+      [
+       -75.1729484,
+       39.9678793
+      ],
+      [
+       -75.1729445,
+       39.9678962
+      ],
+      [
+       -75.1729167,
+       39.9678992
+      ],
+      [
+       -75.172921,
+       39.9679142
+      ],
+      [
+       -75.1728706,
+       39.9679296
+      ],
+      [
+       -75.1728684,
+       39.9679502
+      ],
+      [
+       -75.1728417,
+       39.9679477
+      ],
+      [
+       -75.172845,
+       39.9679682
+      ],
+      [
+       -75.1728224,
+       39.9679703
+      ],
+      [
+       -75.1728216,
+       39.9679908
+      ],
+      [
+       -75.1727933,
+       39.9679898
+      ],
+      [
+       -75.1727982,
+       39.9680088
+      ],
+      [
+       -75.1727761,
+       39.9680035
+      ],
+      [
+       -75.1727461,
+       39.9680253
+      ],
+      [
+       -75.1727455,
+       39.9680448
+      ],
+      [
+       -75.1727186,
+       39.968042
+      ],
+      [
+       -75.1727279,
+       39.9680583
+      ],
+      [
+       -75.172693,
+       39.9680679
+      ],
+      [
+       -75.1726928,
+       39.9681484
+      ],
+      [
+       -75.1726579,
+       39.9681664
+      ],
+      [
+       -75.1726343,
+       39.9681484
+      ],
+      [
+       -75.1726383,
+       39.9680695
+      ],
+      [
+       -75.172129,
+       39.967655
+      ],
+      [
+       -75.1721075,
+       39.9676531
+      ],
+      [
+       -75.1719905,
+       39.9675407
+      ],
+      [
+       -75.17209,
+       39.967545
+      ],
+      [
+       -75.1726309,
+       39.9679777
+      ],
+      [
+       -75.1726404,
+       39.9679232
+      ],
+      [
+       -75.1726987,
+       39.9679232
+      ],
+      [
+       -75.1726989,
+       39.9679688
+      ],
+      [
+       -75.1727254,
+       39.9679756
+      ],
+      [
+       -75.1727279,
+       39.9679548
+      ],
+      [
+       -75.172755,
+       39.9679529
+      ],
+      [
+       -75.1727572,
+       39.9679322
+      ],
+      [
+       -75.1727781,
+       39.9679369
+      ],
+      [
+       -75.1727806,
+       39.9679142
+      ],
+      [
+       -75.1728025,
+       39.9679157
+      ],
+      [
+       -75.1727982,
+       39.9678962
+      ],
+      [
+       -75.1728305,
+       39.9678992
+      ],
+      [
+       -75.1728508,
+       39.9678602
+      ],
+      [
+       -75.1728754,
+       39.9678639
+      ],
+      [
+       -75.1728801,
+       39.9678422
+      ],
+      [
+       -75.1729024,
+       39.9678397
+      ],
+      [
+       -75.1729035,
+       39.9678197
+      ],
+      [
+       -75.1729298,
+       39.9678229
+      ],
+      [
+       -75.1729269,
+       39.9678061
+      ],
+      [
+       -75.1729525,
+       39.9678052
+      ],
+      [
+       -75.1729782,
+       39.9677899
+      ],
+      [
+       -75.1729796,
+       39.9677701
+      ],
+      [
+       -75.1730304,
+       39.9677499
+      ],
+      [
+       -75.1730264,
+       39.9677341
+      ],
+      [
+       -75.1730525,
+       39.967733
+      ],
+      [
+       -75.1730557,
+       39.9677161
+      ],
+      [
+       -75.1730817,
+       39.967719
+      ],
+      [
+       -75.1730791,
+       39.9676981
+      ],
+      [
+       -75.1731292,
+       39.9676829
+      ],
+      [
+       -75.1731551,
+       39.967644
+      ],
+      [
+       -75.1731754,
+       39.9676475
+      ],
+      [
+       -75.1731844,
+       39.967626
+      ],
+      [
+       -75.1732644,
+       39.9675835
+      ],
+      [
+       -75.1732605,
+       39.9675629
+      ],
+      [
+       -75.1733658,
+       39.9675629
+      ],
+      [
+       -75.1733716,
+       39.967581
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 4.5 and 6.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 1081.7 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 4.79,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 4.5 and 6.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 1081.7 m2; height is their median."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1723242,
+       39.9684546
+      ],
+      [
+       -75.1722788,
+       39.9684756
+      ],
+      [
+       -75.1722656,
+       39.9685267
+      ],
+      [
+       -75.1722305,
+       39.9685357
+      ],
+      [
+       -75.1722099,
+       39.9685054
+      ],
+      [
+       -75.1721768,
+       39.9685002
+      ],
+      [
+       -75.1721336,
+       39.9685197
+      ],
+      [
+       -75.172131,
+       39.9685447
+      ],
+      [
+       -75.1720725,
+       39.9685807
+      ],
+      [
+       -75.1719368,
+       39.9686173
+      ],
+      [
+       -75.171616,
+       39.9687429
+      ],
+      [
+       -75.171616,
+       39.9686708
+      ],
+      [
+       -75.1716863,
+       39.9686348
+      ],
+      [
+       -75.1721135,
+       39.9684682
+      ],
+      [
+       -75.1723242,
+       39.9684546
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 4.5 and 6.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 482.3 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 4.9,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 4.5 and 6.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 482.3 m2; height is their median."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1722597,
+       39.9682115
+      ],
+      [
+       -75.172131,
+       39.9681934
+      ],
+      [
+       -75.1717876,
+       39.9680367
+      ],
+      [
+       -75.1717681,
+       39.9680404
+      ],
+      [
+       -75.1716991,
+       39.9680006
+      ],
+      [
+       -75.1716394,
+       39.9679863
+      ],
+      [
+       -75.1716277,
+       39.9679053
+      ],
+      [
+       -75.1717271,
+       39.9679323
+      ],
+      [
+       -75.1717369,
+       39.9679496
+      ],
+      [
+       -75.1720421,
+       39.9680713
+      ],
+      [
+       -75.1720666,
+       39.9680629
+      ],
+      [
+       -75.172069,
+       39.9680792
+      ],
+      [
+       -75.1720959,
+       39.9680809
+      ],
+      [
+       -75.1720984,
+       39.9680969
+      ],
+      [
+       -75.1721837,
+       39.9681439
+      ],
+      [
+       -75.1722597,
+       39.9682115
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 4.5 and 6.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 419.4 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 4.92,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 4.5 and 6.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 419.4 m2; height is their median."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1737404,
+       39.96777
+      ],
+      [
+       -75.1736757,
+       39.9678159
+      ],
+      [
+       -75.1737111,
+       39.9678601
+      ],
+      [
+       -75.1736819,
+       39.9678871
+      ],
+      [
+       -75.1736585,
+       39.9678826
+      ],
+      [
+       -75.1736058,
+       39.9678286
+      ],
+      [
+       -75.1737111,
+       39.967752
+      ],
+      [
+       -75.1737404,
+       39.96777
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 4.5 and 6.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 70.4 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 5.63,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 4.5 and 6.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 70.4 m2; height is their median."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1717798,
+       39.9684592
+      ],
+      [
+       -75.171774,
+       39.9685717
+      ],
+      [
+       -75.171616,
+       39.9686303
+      ],
+      [
+       -75.1716219,
+       39.9684457
+      ],
+      [
+       -75.1717798,
+       39.9684592
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 4.5 and 6.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 221.4 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 5.79,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 4.5 and 6.5 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 221.4 m2; height is their median."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1722481,
+       39.9685447
+      ],
+      [
+       -75.1720023,
+       39.9687338
+      ],
+      [
+       -75.1718702,
+       39.9688074
+      ],
+      [
+       -75.1718501,
+       39.9688464
+      ],
+      [
+       -75.1717429,
+       39.9688833
+      ],
+      [
+       -75.1716102,
+       39.9689545
+      ],
+      [
+       -75.1716278,
+       39.9688194
+      ],
+      [
+       -75.1717389,
+       39.9687564
+      ],
+      [
+       -75.1719406,
+       39.9686876
+      ],
+      [
+       -75.1719496,
+       39.9686618
+      ],
+      [
+       -75.1720934,
+       39.9685703
+      ],
+      [
+       -75.1721486,
+       39.9685087
+      ],
+      [
+       -75.1721896,
+       39.9684997
+      ],
+      [
+       -75.1722481,
+       39.9685447
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 9.0 and 12.0 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 623.9 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 9.52,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the cellblock footprint's 0.5 m cells between 9.0 and 12.0 m above the yard (PASDA 7154; dossier_lib.lidar_tiers, the traced blocks and the hub left out), 623.9 m2; height is their median."
+    },
+    "wall_color": "stone_dark",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): the end towers' pointed-arch windows over slits, the wings' blind lancets and the barbican's arch"
+ },
+ "credits": [
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "Data pages: HABS PA-1729, Eastern State Penitentiary: data pages, 1996 addendum by Sarah E. Zurier (Library of Congress, public domain), https://www.loc.gov/item/pa1207/",
+  "Reference photo: Davidt8 / Wikimedia Commons, public domain, https://commons.wikimedia.org/wiki/File:Eastern_state_penitentiary09.JPG"
+ ],
+ "review": {
+  "open_questions": [
+   "The wall square: the LiDAR gives about 196.5 x 197.5 m between centerlines against the written 'approximately 670'' (204 m) a side; the LiDAR is used.",
+   "No written plan or height for the corner towers or the central guard tower; they are LiDAR readings, and the towers' guard houses aren't drawn separately.",
+   "Block widths, Blocks 8-15's forms and which blocks are roofless today aren't documented; the low V of Blocks 8 and 9, Blocks 10-15 and the infill are LiDAR tiers with flat tops.",
+   "The front building stands on the Fairmount Avenue sidewalk, about 1.8 m below the yard; its heights are above its own ground ring, the rest above the yard's.",
+   "The south wall's fourteen blind lancets and the buttresses on the other walls aren't drawn."
+  ]
+ }
+}

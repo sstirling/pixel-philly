@@ -1,0 +1,897 @@
+{
+ "slug": "franklin_institute",
+ "name": "The Franklin Institute",
+ "wikidata": "Q339484",
+ "kit": "colonnade_portico",
+ "about": "The science museum on Logan Square (John T. Windrim, 1934). Only its north and east wings were built: buff Indiana limestone over a pink granite base, two window tiers between giant pilasters, a dentilled cornice and a balustrade, with six-column pedimented porticos east (Logan Square) and north (the Parkway), and a taller hall block with its own pediment over the rotunda of the Benjamin Franklin National Memorial (82 ft in length, width and height, the museum). The west and south sides, the ones the map's camera sees, are the 1990 Mandell Center and the 2014 Karabots Pavilion with Ned Kahn's Shimmer Wall; they are drawn as plain limestone walls. Heights are photo-scaled estimates checked on the LiDAR.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1732754,
+    39.9588124
+   ],
+   [
+    -75.1732727,
+    39.9588244
+   ],
+   [
+    -75.173271,
+    39.9588241
+   ],
+   [
+    -75.1729877,
+    39.9587882
+   ],
+   [
+    -75.1729876,
+    39.9587882
+   ],
+   [
+    -75.1729907,
+    39.9587754
+   ],
+   [
+    -75.1729931,
+    39.9587655
+   ],
+   [
+    -75.1729557,
+    39.9587602
+   ],
+   [
+    -75.172959,
+    39.9587465
+   ],
+   [
+    -75.1726672,
+    39.9587095
+   ],
+   [
+    -75.1726665,
+    39.9587124
+   ],
+   [
+    -75.172484,
+    39.9586888
+   ],
+   [
+    -75.1724852,
+    39.9586841
+   ],
+   [
+    -75.1724803,
+    39.9586833
+   ],
+   [
+    -75.172481,
+    39.9586799
+   ],
+   [
+    -75.1724754,
+    39.9586793
+   ],
+   [
+    -75.1725058,
+    39.9585378
+   ],
+   [
+    -75.1725101,
+    39.9585386
+   ],
+   [
+    -75.1725605,
+    39.9583181
+   ],
+   [
+    -75.1725605,
+    39.9583181
+   ],
+   [
+    -75.1725619,
+    39.9583119
+   ],
+   [
+    -75.1725638,
+    39.9583037
+   ],
+   [
+    -75.1725356,
+    39.9582996
+   ],
+   [
+    -75.172541,
+    39.9582736
+   ],
+   [
+    -75.1725065,
+    39.958269
+   ],
+   [
+    -75.1725101,
+    39.9582538
+   ],
+   [
+    -75.1725132,
+    39.9582408
+   ],
+   [
+    -75.1725541,
+    39.9580695
+   ],
+   [
+    -75.1725569,
+    39.9580578
+   ],
+   [
+    -75.1725593,
+    39.9580479
+   ],
+   [
+    -75.1725819,
+    39.9580508
+   ],
+   [
+    -75.1725876,
+    39.9580246
+   ],
+   [
+    -75.1726074,
+    39.9580267
+   ],
+   [
+    -75.1726097,
+    39.9580182
+   ],
+   [
+    -75.1726144,
+    39.9580187
+   ],
+   [
+    -75.1726306,
+    39.9580206
+   ],
+   [
+    -75.1726342,
+    39.958021
+   ],
+   [
+    -75.1726821,
+    39.9577905
+   ],
+   [
+    -75.1726788,
+    39.9577897
+   ],
+   [
+    -75.1727048,
+    39.9576662
+   ],
+   [
+    -75.1727086,
+    39.9576667
+   ],
+   [
+    -75.1727103,
+    39.9576596
+   ],
+   [
+    -75.1727168,
+    39.9576606
+   ],
+   [
+    -75.1727199,
+    39.9576479
+   ],
+   [
+    -75.1728852,
+    39.9576713
+   ],
+   [
+    -75.1728836,
+    39.9576783
+   ],
+   [
+    -75.172911,
+    39.9576822
+   ],
+   [
+    -75.1729163,
+    39.9576602
+   ],
+   [
+    -75.1729187,
+    39.9576502
+   ],
+   [
+    -75.1731697,
+    39.9576859
+   ],
+   [
+    -75.1731673,
+    39.9576958
+   ],
+   [
+    -75.1731631,
+    39.9577135
+   ],
+   [
+    -75.1731632,
+    39.9577135
+   ],
+   [
+    -75.1732484,
+    39.9577256
+   ],
+   [
+    -75.17325,
+    39.9577258
+   ],
+   [
+    -75.1732478,
+    39.9577349
+   ],
+   [
+    -75.1732476,
+    39.9577357
+   ],
+   [
+    -75.1732444,
+    39.957749
+   ],
+   [
+    -75.1732446,
+    39.9577491
+   ],
+   [
+    -75.1733007,
+    39.957757
+   ],
+   [
+    -75.1733028,
+    39.9577573
+   ],
+   [
+    -75.1732953,
+    39.9577926
+   ],
+   [
+    -75.1732845,
+    39.9578439
+   ],
+   [
+    -75.1732732,
+    39.9578971
+   ],
+   [
+    -75.1733975,
+    39.9579123
+   ],
+   [
+    -75.173462,
+    39.9579202
+   ],
+   [
+    -75.1736598,
+    39.9579444
+   ],
+   [
+    -75.1737597,
+    39.957946
+   ],
+   [
+    -75.1737604,
+    39.9580215
+   ],
+   [
+    -75.173702,
+    39.9580202
+   ],
+   [
+    -75.17368,
+    39.9580947
+   ],
+   [
+    -75.1737435,
+    39.9581037
+   ],
+   [
+    -75.1737178,
+    39.9582071
+   ],
+   [
+    -75.1736622,
+    39.9581991
+   ],
+   [
+    -75.1736608,
+    39.9582063
+   ],
+   [
+    -75.1736528,
+    39.9582053
+   ],
+   [
+    -75.1736436,
+    39.9582435
+   ],
+   [
+    -75.1736583,
+    39.9582456
+   ],
+   [
+    -75.1736598,
+    39.9582393
+   ],
+   [
+    -75.1736994,
+    39.9582547
+   ],
+   [
+    -75.173728,
+    39.9582726
+   ],
+   [
+    -75.1737637,
+    39.9583065
+   ],
+   [
+    -75.1737812,
+    39.958341
+   ],
+   [
+    -75.1737869,
+    39.9583659
+   ],
+   [
+    -75.1737866,
+    39.9583867
+   ],
+   [
+    -75.1737839,
+    39.9584163
+   ],
+   [
+    -75.1737731,
+    39.9584428
+   ],
+   [
+    -75.173733,
+    39.9584881
+   ],
+   [
+    -75.1736828,
+    39.9585125
+   ],
+   [
+    -75.1736317,
+    39.9585292
+   ],
+   [
+    -75.1735955,
+    39.9585331
+   ],
+   [
+    -75.1735634,
+    39.9585286
+   ],
+   [
+    -75.1735656,
+    39.9585191
+   ],
+   [
+    -75.1733783,
+    39.9584925
+   ],
+   [
+    -75.1733649,
+    39.9585482
+   ],
+   [
+    -75.1734278,
+    39.9585572
+   ],
+   [
+    -75.173409,
+    39.9586481
+   ],
+   [
+    -75.1734013,
+    39.9586471
+   ],
+   [
+    -75.1733983,
+    39.9586627
+   ],
+   [
+    -75.1736164,
+    39.9586915
+   ],
+   [
+    -75.1736254,
+    39.9586541
+   ],
+   [
+    -75.173709,
+    39.9586659
+   ],
+   [
+    -75.1737013,
+    39.9586982
+   ],
+   [
+    -75.1738243,
+    39.9587165
+   ],
+   [
+    -75.1738341,
+    39.958718
+   ],
+   [
+    -75.1738321,
+    39.9587275
+   ],
+   [
+    -75.1738261,
+    39.958755
+   ],
+   [
+    -75.1738053,
+    39.9588514
+   ],
+   [
+    -75.1738031,
+    39.958851
+   ],
+   [
+    -75.1737988,
+    39.9588504
+   ],
+   [
+    -75.1737979,
+    39.958855
+   ],
+   [
+    -75.1737929,
+    39.9588543
+   ],
+   [
+    -75.1737917,
+    39.9588593
+   ],
+   [
+    -75.1736097,
+    39.9588344
+   ],
+   [
+    -75.1736104,
+    39.9588313
+   ],
+   [
+    -75.173318,
+    39.9587938
+   ],
+   [
+    -75.1733154,
+    39.9588078
+   ],
+   [
+    -75.1732774,
+    39.9588033
+   ],
+   [
+    -75.1732754,
+    39.9588124
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 99017 (201 N 21ST ST), about 118 x 123 m: the 1934 wings and both additions.",
+  "replaces": {
+   "li_footprint_ids": [
+    99017
+   ],
+   "osm_ways": []
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 9.46,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 99017 (scripts/50_landmark_measure.py, output/landmarks/measure/franklin_institute.json)."
+  },
+  "roof_m": {
+   "value": 22.82,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height inside L&I 99017 (the wings' roofs) (scripts/50_landmark_measure.py, output/landmarks/measure/franklin_institute.json)."
+  },
+  "hall_peak_m": {
+   "value": 34.2,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: 99th-percentile surface height inside L&I 99017: the hall block's ridge (photo scaling: about 105 ft, 32 m) (scripts/50_landmark_measure.py, output/landmarks/measure/franklin_institute.json)."
+  },
+  "hall_m": {
+   "value": 24.994,
+   "unit": "m",
+   "source": "https://fi.edu/exhibit/benjamin-franklin-memorial",
+   "note": "Published as 82 ft. The Franklin Institute: the Memorial rotunda 'measures 82 feet in length, width, and height'."
+  },
+  "column_height_m": {
+   "value": 15.24,
+   "unit": "m",
+   "estimate": true,
+   "reason": "About 50 ft; Scaled from a CC BY 3.0 photo (https://commons.wikimedia.org/wiki/File:Philly042107-010-FranklinInstitute.jpg) against a person on the steps and cross-checked against the 82 ft hall; about +-20%."
+  },
+  "column_diameter_m": {
+   "value": 1.676,
+   "unit": "m",
+   "estimate": true,
+   "reason": "About 5 ft 6 in; Scaled from a CC BY 3.0 photo (https://commons.wikimedia.org/wiki/File:Philly042107-010-FranklinInstitute.jpg) against a person on the steps and cross-checked against the 82 ft hall; about +-20%."
+  },
+  "column_count": {
+   "value": 6,
+   "unit": "columns per portico",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Benjamin_Franklin_Memorial_and_Franklin_Institute,_Philadelphia,_Pa_(61769).jpg",
+   "note": "Six freestanding Corinthian columns east and north (photos; research notes)."
+  },
+  "main_height_m": {
+   "value": 21.946,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The wings' cornice about 72 ft; Scaled from a CC BY 3.0 photo (https://commons.wikimedia.org/wiki/File:Philly042107-010-FranklinInstitute.jpg) against a person on the steps and cross-checked against the 82 ft hall; about +-20%."
+  },
+  "balustrade_m": {
+   "value": 25.298,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The balustrade's top about 83 ft; Scaled from a CC BY 3.0 photo (https://commons.wikimedia.org/wiki/File:Philly042107-010-FranklinInstitute.jpg) against a person on the steps and cross-checked against the 82 ft hall; about +-20%."
+  }
+ },
+ "colors": {
+  "limestone": {
+   "rgb": [
+    214,
+    204,
+    180
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Buff Indiana limestone (research notes); the only whole-building reference is a colorized postcard (https://commons.wikimedia.org/wiki/File:The_Benjamin_Franklin_Memorial_and_Franklin_Institute,_Philadelphia,_Pa_(61769).jpg), unfit for sampling, so this buff is our pick."
+  },
+  "granite": {
+   "rgb": [
+    176,
+    150,
+    138
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The pinkish rusticated granite base (research notes); our pick, for the same reason."
+  },
+  "shade": {
+   "rgb": [
+    156,
+    148,
+    130
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The limestone in shade, for shadow lines (a drawing cue, our pick)."
+  },
+  "roof": {
+   "rgb": [
+    201,
+    197,
+    176
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:99017"
+   },
+   "note": "The roofs seen from above: median of the lit pixels (darkest 25% dropped) inside li 99017 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/franklin_institute.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": "footprint",
+    "eave_m": "main_height_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.8,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The dentilled cornice's projection; drawn as a slab for its shadow line."
+     },
+     "thick_m": {
+      "value": 1.2,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "limestone"
+    },
+    "parapet": {
+     "height_m": {
+      "value": 3.353,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The balustrade, cornice to top; Scaled from a CC BY 3.0 photo (https://commons.wikimedia.org/wiki/File:Philly042107-010-FranklinInstitute.jpg) against a person on the steps and cross-checked against the 82 ft hall; about +-20%."
+     },
+     "color": "limestone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 30.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No window bays: the additions' galleries are windowless (https://www.associationforpublicart.org/artwork/shimmer-wall/)."
+     },
+     "window_color": "shade",
+     "rows": [],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A darker base course, as the original's granite base (research notes); the additions' base isn't documented."
+       },
+       "t1_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 4 ft; a drawing cue."
+       },
+       "color": "granite"
+      },
+      {
+       "t0_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A coursing line on the limestone cladding (https://www.bdcnetwork.com/franklin-institute-philadelphia-selects-skanska-construct-new-pavilion), about every 4.5 m (a drawing cue, not a measured joint)."
+       },
+       "t1_m": {
+        "value": 5.1,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 0.6 m, the thinnest line kept in the pilot drawings (a drawing cue)."
+       },
+       "color": "shade"
+      },
+      {
+       "t0_m": {
+        "value": 9.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A coursing line on the limestone cladding (https://www.bdcnetwork.com/franklin-institute-philadelphia-selects-skanska-construct-new-pavilion), about every 4.5 m (a drawing cue, not a measured joint)."
+       },
+       "t1_m": {
+        "value": 9.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 0.6 m, the thinnest line kept in the pilot drawings (a drawing cue)."
+       },
+       "color": "shade"
+      },
+      {
+       "t0_m": {
+        "value": 13.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A coursing line on the limestone cladding (https://www.bdcnetwork.com/franklin-institute-philadelphia-selects-skanska-construct-new-pavilion), about every 4.5 m (a drawing cue, not a measured joint)."
+       },
+       "t1_m": {
+        "value": 14.1,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 0.6 m, the thinnest line kept in the pilot drawings (a drawing cue)."
+       },
+       "color": "shade"
+      },
+      {
+       "t0_m": {
+        "value": 18.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A coursing line on the limestone cladding (https://www.bdcnetwork.com/franklin-institute-philadelphia-selects-skanska-construct-new-pavilion), about every 4.5 m (a drawing cue, not a measured joint)."
+       },
+       "t1_m": {
+        "value": 18.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 0.6 m, the thinnest line kept in the pilot drawings (a drawing cue)."
+       },
+       "color": "shade"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Every wall the camera sees."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1726396,
+       39.958066
+      ],
+      [
+       -75.1726,
+       39.9583447
+      ],
+      [
+       -75.172961,
+       39.9583753
+      ],
+      [
+       -75.1730007,
+       39.9580966
+      ],
+      [
+       -75.1726396,
+       39.958066
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The hall block over the 82 ft rotunda (with its walls), centered on the east front's axis just behind the east portico and its front wing; its exact position isn't published."
+    },
+    "eave_m": {
+     "value": 28.004,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The hall block's cornice, about 4 m under its ridge; Scaled from a CC BY 3.0 photo (https://commons.wikimedia.org/wiki/File:Philly042107-010-FranklinInstitute.jpg) against a person on the steps and cross-checked against the 82 ft hall; about +-20%."
+    },
+    "wall_color": "limestone",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "hall_peak_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "limestone"
+    }
+   },
+   {
+    "type": "portico",
+    "block": {
+     "value": 0,
+     "unit": "index",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Benjamin_Franklin_Memorial_and_Franklin_Institute,_Philadelphia,_Pa_(61769).jpg",
+     "note": "The main outline above."
+    },
+    "face_deg": {
+     "value": 96.3,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "The east portico (Logan Square, 20th Street); placed on the outline's edge facing that way."
+    },
+    "width_m": {
+     "value": 23.012,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Six columns at about 14 ft spacing; Scaled from a CC BY 3.0 photo (https://commons.wikimedia.org/wiki/File:Philly042107-010-FranklinInstitute.jpg) against a person on the steps and cross-checked against the 82 ft hall; about +-20%."
+    },
+    "depth_m": {
+     "value": 4.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Portico depth, about two column diameters plus the steps' landing; Scaled from a CC BY 3.0 photo (https://commons.wikimedia.org/wiki/File:Philly042107-010-FranklinInstitute.jpg) against a person on the steps and cross-checked against the 82 ft hall; about +-20%."
+    },
+    "columns": "column_count",
+    "column_d_m": "column_diameter_m",
+    "z0_m": {
+     "value": 4.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The granite base's top, up the steps; Scaled from a CC BY 3.0 photo (https://commons.wikimedia.org/wiki/File:Philly042107-010-FranklinInstitute.jpg) against a person on the steps and cross-checked against the 82 ft hall; about +-20%."
+    },
+    "column_top_m": {
+     "value": 19.24,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The base plus the columns."
+    },
+    "entablature_m": {
+     "value": 2.706,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Column tops to the cornice."
+    },
+    "pediment_slope": {
+     "value": 0.27,
+     "unit": "rise per run",
+     "estimate": true,
+     "reason": "Read off the photos (Scaled from a CC BY 3.0 photo (https://commons.wikimedia.org/wiki/File:Philly042107-010-FranklinInstitute.jpg) against a person on the steps and cross-checked against the 82 ft hall; about +-20%)."
+    },
+    "color": "limestone",
+    "roof_color": "roof",
+    "tympanum_color": "limestone"
+   },
+   {
+    "type": "portico",
+    "block": {
+     "value": 0,
+     "unit": "index",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Benjamin_Franklin_Memorial_and_Franklin_Institute,_Philadelphia,_Pa_(61769).jpg",
+     "note": "The main outline above."
+    },
+    "face_deg": {
+     "value": 6.3,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "The north portico (the Parkway); placed on the outline's edge facing that way."
+    },
+    "width_m": {
+     "value": 23.012,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Six columns at about 14 ft spacing; Scaled from a CC BY 3.0 photo (https://commons.wikimedia.org/wiki/File:Philly042107-010-FranklinInstitute.jpg) against a person on the steps and cross-checked against the 82 ft hall; about +-20%."
+    },
+    "depth_m": {
+     "value": 4.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Portico depth, about two column diameters plus the steps' landing; Scaled from a CC BY 3.0 photo (https://commons.wikimedia.org/wiki/File:Philly042107-010-FranklinInstitute.jpg) against a person on the steps and cross-checked against the 82 ft hall; about +-20%."
+    },
+    "columns": "column_count",
+    "column_d_m": "column_diameter_m",
+    "z0_m": {
+     "value": 4.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The granite base's top, up the steps; Scaled from a CC BY 3.0 photo (https://commons.wikimedia.org/wiki/File:Philly042107-010-FranklinInstitute.jpg) against a person on the steps and cross-checked against the 82 ft hall; about +-20%."
+    },
+    "column_top_m": {
+     "value": 19.24,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The base plus the columns."
+    },
+    "entablature_m": {
+     "value": 2.706,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Column tops to the cornice."
+    },
+    "pediment_slope": {
+     "value": 0.27,
+     "unit": "rise per run",
+     "estimate": true,
+     "reason": "Read off the photos (Scaled from a CC BY 3.0 photo (https://commons.wikimedia.org/wiki/File:Philly042107-010-FranklinInstitute.jpg) against a person on the steps and cross-checked against the 82 ft hall; about +-20%)."
+    },
+    "color": "limestone",
+    "roof_color": "roof",
+    "tympanum_color": "limestone"
+   }
+  ],
+  "windows": "none: the camera sees the 1990 and 2014 additions; the Karabots Pavilion's galleries are windowless (APA), so their walls get coursing lines and a base (kit_params.parts facade bands)"
+ },
+ "credits": [
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Reference photo (shape only): Tichnor Bros. postcard, public domain, https://commons.wikimedia.org/wiki/File:The_Benjamin_Franklin_Memorial_and_Franklin_Institute,_Philadelphia,_Pa_(61769).jpg"
+ ],
+ "review": {
+  "open_questions": [
+   "No published dimensions or heights for the building; all are photo-scaled estimates.",
+   "The additions' heights and the Mandell Center's walls (reportedly rounded tan brick on 21st St, unconfirmed); the Shimmer Wall (about 3,000 sq ft of aluminum on the south wall near 20th and Race, https://www.associationforpublicart.org/artwork/shimmer-wall/) isn't drawn: no dimensions or position were found.",
+   "No license-OK photo of the west or south faces was found (research Nov. 28)."
+  ]
+ }
+}

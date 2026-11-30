@@ -1,0 +1,146 @@
+{
+  "buildings_downloaded": 801,
+  "buildings_in_scene": 1881,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 789,
+    "max_hgt": 12
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 454,
+      "address": "1800 BENJAMIN FRANKLIN PKWY",
+      "approx_hgt_ft": 104,
+      "max_hgt_ft": 380.1101385
+    },
+    {
+      "objectid": 298174,
+      "address": "1815-25 ARCH ST",
+      "approx_hgt_ft": 59,
+      "max_hgt_ft": 434.02001592
+    },
+    {
+      "objectid": 413962,
+      "address": "1601 VINE ST",
+      "approx_hgt_ft": 33,
+      "max_hgt_ft": 118.70628054
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": 9600,
+      "h": 278.59
+    },
+    {
+      "id": 315613,
+      "h": 221.59
+    },
+    {
+      "id": 492821,
+      "h": 169.16
+    },
+    {
+      "id": 301193,
+      "h": 138.38
+    },
+    {
+      "id": "401418-9",
+      "h": 122.5
+    },
+    {
+      "id": "401418-4",
+      "h": 122.14
+    },
+    {
+      "id": "401418-7",
+      "h": 122.12
+    },
+    {
+      "id": "401418-5",
+      "h": 121.86
+    },
+    {
+      "id": "401418-10",
+      "h": 121.78
+    },
+    {
+      "id": "401418-8",
+      "h": 121.65
+    }
+  ],
+  "trees_in_scene": 1857,
+  "ground_texture_px": [
+    5888,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5888,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.30267524664201e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 308,
+  "lidar_fallback_single_height": 7,
+  "lidar_parts": 1324,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 23,
+  "lidar_structure_parts": 68,
+  "lidar_structure_area_m2": 4200.6,
+  "lidar_structures_dropped_photo": 10,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 31310.1,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "parkway_central_library": {
+      "kit": "colonnade_portico",
+      "prisms": 28,
+      "tubes": 0,
+      "facet_groups": 8,
+      "replaced_parts": 32,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 5,
+        "rms_m": 13.64,
+        "worst_m": 22.13
+      }
+    }
+  },
+  "facade_join": {
+    "address": 13,
+    "point": 26,
+    "unmatched": 21,
+    "parcel": 741
+  },
+  "facade_match_rate": 0.974,
+  "facade_styles": {
+    "row_typical": 229,
+    "apartment_low": 205,
+    "row_postwar": 125,
+    "row_modern": 64,
+    "other": 62,
+    "office_tower": 30,
+    "institutional": 29,
+    "mixed_storefront": 28,
+    "twin": 6,
+    "warehouse": 1,
+    "detached": 1
+  },
+  "facade_materials": {
+    "brick": 774,
+    "glass": 3,
+    "stone": 2,
+    "frame": 1
+  },
+  "facade_colour_source": {
+    "aerial": 62,
+    "palette": 716,
+    "osm": 2
+  },
+  "facade_osm_footprints": 2,
+  "facade_osm_items": 50,
+  "facade_street_fronts": 28,
+  "facade_unmatched": "plain walls (no facade)"
+}

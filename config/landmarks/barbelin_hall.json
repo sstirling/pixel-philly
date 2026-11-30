@@ -1,0 +1,3143 @@
+{
+ "slug": "barbelin_hall",
+ "name": "Barbelin Hall (Saint Joseph's University)",
+ "wikidata": "Q4859560",
+ "kit": "steeple_block",
+ "about": "Barbelin Hall, Saint Joseph's University's Collegiate Gothic main building on City Avenue (F. Ferdinand Durang, 1925-27), with the Lonergan wing (1932-33) along City Avenue: Wissahickon schist with limestone trim under steep slate gables, around a quadrangle open on one side, and the 150 ft bell tower ('the soaring 150-foot-high Barbelin Tower,' Croce) at the south corner. The ranges are traced on the LiDAR; the tower's stages are scaled from the c. 1927 Wallace photo and checked against the LiDAR.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.2377114,
+    39.9956557
+   ],
+   [
+    -75.2377067,
+    39.9956579
+   ],
+   [
+    -75.2376895,
+    39.9956357
+   ],
+   [
+    -75.237633,
+    39.995563
+   ],
+   [
+    -75.237626,
+    39.9955539
+   ],
+   [
+    -75.2374903,
+    39.9956163
+   ],
+   [
+    -75.2374855,
+    39.9956184
+   ],
+   [
+    -75.2374685,
+    39.9955965
+   ],
+   [
+    -75.23746,
+    39.995602
+   ],
+   [
+    -75.2374289,
+    39.9955618
+   ],
+   [
+    -75.2374392,
+    39.9955571
+   ],
+   [
+    -75.2374123,
+    39.9955224
+   ],
+   [
+    -75.2374931,
+    39.9954853
+   ],
+   [
+    -75.2374901,
+    39.9954813
+   ],
+   [
+    -75.2375484,
+    39.9954545
+   ],
+   [
+    -75.2375529,
+    39.9954575
+   ],
+   [
+    -75.2376334,
+    39.9954205
+   ],
+   [
+    -75.2375591,
+    39.9953248
+   ],
+   [
+    -75.2375259,
+    39.9952821
+   ],
+   [
+    -75.2375189,
+    39.995273
+   ],
+   [
+    -75.2374922,
+    39.9952853
+   ],
+   [
+    -75.2374874,
+    39.9952875
+   ],
+   [
+    -75.2374441,
+    39.9952317
+   ],
+   [
+    -75.23746,
+    39.9952244
+   ],
+   [
+    -75.2374514,
+    39.9952134
+   ],
+   [
+    -75.2374677,
+    39.9952059
+   ],
+   [
+    -75.2374548,
+    39.9951893
+   ],
+   [
+    -75.2374539,
+    39.995188
+   ],
+   [
+    -75.2374574,
+    39.9951864
+   ],
+   [
+    -75.2375752,
+    39.9951323
+   ],
+   [
+    -75.2376811,
+    39.9950836
+   ],
+   [
+    -75.2377146,
+    39.9950683
+   ],
+   [
+    -75.2378808,
+    39.9949919
+   ],
+   [
+    -75.2378964,
+    39.995012
+   ],
+   [
+    -75.2379832,
+    39.9949721
+   ],
+   [
+    -75.237997,
+    39.9949724
+   ],
+   [
+    -75.2380022,
+    39.9949791
+   ],
+   [
+    -75.2380451,
+    39.9950343
+   ],
+   [
+    -75.2380361,
+    39.9950523
+   ],
+   [
+    -75.2376508,
+    39.9952294
+   ],
+   [
+    -75.2377573,
+    39.9953666
+   ],
+   [
+    -75.2377631,
+    39.9953657
+   ],
+   [
+    -75.237765,
+    39.9953654
+   ],
+   [
+    -75.2378026,
+    39.9954139
+   ],
+   [
+    -75.2377982,
+    39.9954168
+   ],
+   [
+    -75.2378153,
+    39.9954389
+   ],
+   [
+    -75.237903,
+    39.9953987
+   ],
+   [
+    -75.2379811,
+    39.9953628
+   ],
+   [
+    -75.2380772,
+    39.9953187
+   ],
+   [
+    -75.2381122,
+    39.9953026
+   ],
+   [
+    -75.2381194,
+    39.9952836
+   ],
+   [
+    -75.2381208,
+    39.9952797
+   ],
+   [
+    -75.2381,
+    39.9952529
+   ],
+   [
+    -75.2380988,
+    39.9952514
+   ],
+   [
+    -75.2381016,
+    39.9952403
+   ],
+   [
+    -75.2381331,
+    39.9952258
+   ],
+   [
+    -75.2381171,
+    39.9952052
+   ],
+   [
+    -75.2381708,
+    39.9951805
+   ],
+   [
+    -75.2381362,
+    39.9951359
+   ],
+   [
+    -75.2381524,
+    39.9951285
+   ],
+   [
+    -75.2381466,
+    39.9951209
+   ],
+   [
+    -75.2382088,
+    39.9950924
+   ],
+   [
+    -75.238216,
+    39.9950983
+   ],
+   [
+    -75.2382307,
+    39.9950916
+   ],
+   [
+    -75.2382374,
+    39.9950973
+   ],
+   [
+    -75.2383402,
+    39.9950501
+   ],
+   [
+    -75.2383319,
+    39.9950393
+   ],
+   [
+    -75.2383729,
+    39.9950205
+   ],
+   [
+    -75.2383805,
+    39.9950303
+   ],
+   [
+    -75.2384793,
+    39.9949849
+   ],
+   [
+    -75.2384881,
+    39.9949961
+   ],
+   [
+    -75.2384922,
+    39.9949942
+   ],
+   [
+    -75.2385283,
+    39.9950407
+   ],
+   [
+    -75.2385241,
+    39.9950426
+   ],
+   [
+    -75.2385325,
+    39.9950533
+   ],
+   [
+    -75.238511,
+    39.9950632
+   ],
+   [
+    -75.2385309,
+    39.9950888
+   ],
+   [
+    -75.2384859,
+    39.9951094
+   ],
+   [
+    -75.2384945,
+    39.9951205
+   ],
+   [
+    -75.2384511,
+    39.9951404
+   ],
+   [
+    -75.2384459,
+    39.9951338
+   ],
+   [
+    -75.2383779,
+    39.995165
+   ],
+   [
+    -75.238382,
+    39.9951702
+   ],
+   [
+    -75.2383476,
+    39.995186
+   ],
+   [
+    -75.2383446,
+    39.9951822
+   ],
+   [
+    -75.2383127,
+    39.9951968
+   ],
+   [
+    -75.2383154,
+    39.9952003
+   ],
+   [
+    -75.2383027,
+    39.9952062
+   ],
+   [
+    -75.2383089,
+    39.9952141
+   ],
+   [
+    -75.2382936,
+    39.9952211
+   ],
+   [
+    -75.2382619,
+    39.9952357
+   ],
+   [
+    -75.2382434,
+    39.9952442
+   ],
+   [
+    -75.2382372,
+    39.9952362
+   ],
+   [
+    -75.2382223,
+    39.9952431
+   ],
+   [
+    -75.2382154,
+    39.9952342
+   ],
+   [
+    -75.2381864,
+    39.9952475
+   ],
+   [
+    -75.2382605,
+    39.995343
+   ],
+   [
+    -75.2382645,
+    39.9953411
+   ],
+   [
+    -75.2382923,
+    39.9953769
+   ],
+   [
+    -75.2382891,
+    39.9953795
+   ],
+   [
+    -75.2382954,
+    39.9953876
+   ],
+   [
+    -75.2381848,
+    39.9954384
+   ],
+   [
+    -75.2381842,
+    39.9954386
+   ],
+   [
+    -75.2381648,
+    39.9954137
+   ],
+   [
+    -75.2381578,
+    39.9954047
+   ],
+   [
+    -75.2381331,
+    39.995416
+   ],
+   [
+    -75.2381386,
+    39.9954231
+   ],
+   [
+    -75.2378142,
+    39.9955721
+   ],
+   [
+    -75.2378321,
+    39.995595
+   ],
+   [
+    -75.2377985,
+    39.9956105
+   ],
+   [
+    -75.2378045,
+    39.9956133
+   ],
+   [
+    -75.2377914,
+    39.9956193
+   ],
+   [
+    -75.2377969,
+    39.9956265
+   ],
+   [
+    -75.2377217,
+    39.995661
+   ],
+   [
+    -75.237716,
+    39.9956536
+   ],
+   [
+    -75.2377114,
+    39.9956557
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 7114 ('Barbelin/Lonergan Hall'), about 110 x 58 m along its axes, Barbelin and the Lonergan wing together.",
+  "replaces": {
+   "li_footprint_ids": [
+    7114
+   ],
+   "osm_ways": [
+    599873818
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 84.12,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 7114 (the site falls toward the athletic field, so grade at the tower is likely lower) (scripts/50_landmark_measure.py, output/landmarks/measure/barbelin_hall.json)."
+  },
+  "belfry_base_m": {
+   "value": 23.47,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The belfry stage's sloped sill about 77 ft up; Scaled from the Philip B. Wallace photo, c. 1927 (public domain, https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg), the tower seen corner-on, grade to the tallest pinnacle set to SJU's 150 ft (research notes); about +-10%."
+  },
+  "deck_m": {
+   "value": 33.2,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the tower's roof deck inside the parapet, the LiDAR's flat cells at the tower top (scripts/50_landmark_measure.py, output/landmarks/measure/barbelin_hall.json)."
+  },
+  "parapet_top_m": {
+   "value": 37.186,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Top of the crenellated parapet about 122 ft; Scaled from the Philip B. Wallace photo, c. 1927 (public domain, https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg), the tower seen corner-on, grade to the tallest pinnacle set to SJU's 150 ft (research notes); about +-10%. The LiDAR's tower-top cells run 35-40 m."
+  },
+  "height_total_m": {
+   "value": 45.72,
+   "unit": "m",
+   "source": "https://web.archive.org/web/2020id_/https://sites.sju.edu/library/files/2017/08/WelcomeToBarbelinHall_aug2017.pdf",
+   "note": "Published as 150 ft. Croce, 'Welcome to Saint Joseph's University and to Barbelin Hall,' SJU Library, August 2017: 'the soaring 150-foot-high Barbelin Tower' (p. 1; '150' high tower,' p. 6). Wikipedia's 165 ft is unsourced. The LiDAR's maximum is 42.6 m, but 0.5 m cells undersample thin pinnacle tips, so the pinnacles take SJU's figure and the tower body the LiDAR's."
+  }
+ },
+ "colors": {
+  "schist": {
+   "rgb": [
+    126,
+    120,
+    108
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Random-coursed Wissahickon schist, mixed gray and gray-brown (Hawk 2025, research notes); no license-OK color photo is on file, so this is our pick."
+  },
+  "limestone": {
+   "rgb": [
+    206,
+    196,
+    170
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Buff limestone trim, quoins, copings and the belfry stage (research notes); our pick."
+  },
+  "slate": {
+   "rgb": [
+    84,
+    88,
+    96
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Gray slate roofs (Hawk 2025: a new slate roof in 2025, color not published); our pick."
+  },
+  "window": {
+   "rgb": [
+    44,
+    44,
+    50
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark leaded windows and belfry openings; our pick."
+  },
+  "roof": {
+   "rgb": [
+    185,
+    178,
+    151
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:7114"
+   },
+   "note": "The roofs seen from above (slate, copings and flat decks): median of the lit pixels (darkest 25% dropped) inside li 7114 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/barbelin_hall.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2375026,
+       39.9952847
+      ],
+      [
+       -75.2379358,
+       39.9950856
+      ],
+      [
+       -75.2378608,
+       39.9949884
+      ],
+      [
+       -75.2374276,
+       39.9951875
+      ],
+      [
+       -75.2375026,
+       39.9952847
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -35..8 m by t 17..29.5 m in L&I footprint 7114's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 12.66,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the two long edges of the quadrangle range (southeast)'s median height profile across its ridge, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "schist",
+    "facade": {
+     "bay_m": {
+      "value": 4.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Grouped stone-mullioned windows, two to four lights, along the ranges (Wallace photo, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three floors of mullioned windows over a raised basement (Wallace photo); heights are our estimates."
+       },
+       "t1_m": {
+        "value": 5.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of three lights, about 8 ft (Wallace photo, our estimate)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three floors of mullioned windows over a raised basement (Wallace photo); heights are our estimates."
+       },
+       "t1_m": {
+        "value": 8.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of three lights, about 8 ft (Wallace photo, our estimate)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 9.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three floors of mullioned windows over a raised basement (Wallace photo); heights are our estimates."
+       },
+       "t1_m": {
+        "value": 11.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of three lights, about 8 ft (Wallace photo, our estimate)."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The raised basement under a limestone water table (Wallace photo)."
+       },
+       "t1_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Water table about 8 ft up; Scaled from the Philip B. Wallace photo, c. 1927 (public domain, https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg), the tower seen corner-on, grade to the tallest pinnacle set to SJU's 150 ft (research notes); about +-10%."
+       },
+       "color": "limestone"
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.3,
+       "unit": "m",
+       "estimate": true,
+       "reason": "Limestone window surrounds (research notes), a drawing cue."
+      },
+      "color": "limestone"
+     },
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 8 m or longer."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "axis": "long",
+     "color": "slate",
+     "gable_color": "schist",
+     "ridge_m": {
+      "value": 18.55,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the quadrangle range (southeast)'s median height profile across its ridge, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+     },
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Small gabled dormers along the long range (Wallace photo), about 4.5 ft wide; our estimate."
+       },
+       "h_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 6.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A row of dormers, spacing scaled loosely from the Wallace photo; our estimate."
+       },
+       "shape": "rect",
+       "color": "limestone",
+       "opening_color": "window"
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2376928,
+       39.9954868
+      ],
+      [
+       -75.2378188,
+       39.995429
+      ],
+      [
+       -75.2376538,
+       39.9952152
+      ],
+      [
+       -75.2375278,
+       39.9952731
+      ],
+      [
+       -75.2376928,
+       39.9954868
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -32.5..-20 m by t -10.5..17 m in L&I footprint 7114's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 12.69,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the two long edges of the west range's median height profile across its ridge, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "schist",
+    "facade": {
+     "bay_m": {
+      "value": 4.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Grouped stone-mullioned windows, two to four lights, along the ranges (Wallace photo, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three floors of mullioned windows over a raised basement (Wallace photo); heights are our estimates."
+       },
+       "t1_m": {
+        "value": 5.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of three lights, about 8 ft (Wallace photo, our estimate)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three floors of mullioned windows over a raised basement (Wallace photo); heights are our estimates."
+       },
+       "t1_m": {
+        "value": 8.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of three lights, about 8 ft (Wallace photo, our estimate)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 9.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three floors of mullioned windows over a raised basement (Wallace photo); heights are our estimates."
+       },
+       "t1_m": {
+        "value": 11.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of three lights, about 8 ft (Wallace photo, our estimate)."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The raised basement under a limestone water table (Wallace photo)."
+       },
+       "t1_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Water table about 8 ft up; Scaled from the Philip B. Wallace photo, c. 1927 (public domain, https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg), the tower seen corner-on, grade to the tallest pinnacle set to SJU's 150 ft (research notes); about +-10%."
+       },
+       "color": "limestone"
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.3,
+       "unit": "m",
+       "estimate": true,
+       "reason": "Limestone window surrounds (research notes), a drawing cue."
+      },
+      "color": "limestone"
+     },
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 8 m or longer."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "axis": "long",
+     "color": "slate",
+     "gable_color": "schist",
+     "ridge_m": {
+      "value": 17.95,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the west range's median height profile across its ridge, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+     },
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Small gabled dormers along the long range (Wallace photo), about 4.5 ft wide; our estimate."
+       },
+       "h_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 6.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A row of dormers, spacing scaled loosely from the Wallace photo; our estimate."
+       },
+       "shape": "rect",
+       "color": "limestone",
+       "opening_color": "window"
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2376953,
+       39.9956226
+      ],
+      [
+       -75.2382897,
+       39.9953495
+      ],
+      [
+       -75.2382117,
+       39.9952484
+      ],
+      [
+       -75.2376173,
+       39.9955215
+      ],
+      [
+       -75.2376953,
+       39.9956226
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -40..19 m by t -23.5..-10.5 m in L&I footprint 7114's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 12.85,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the two long edges of the City Avenue range (northwest)'s median height profile across its ridge, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "schist",
+    "facade": {
+     "bay_m": {
+      "value": 4.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Grouped stone-mullioned windows, two to four lights, along the ranges (Wallace photo, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three floors of mullioned windows over a raised basement (Wallace photo); heights are our estimates."
+       },
+       "t1_m": {
+        "value": 5.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of three lights, about 8 ft (Wallace photo, our estimate)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three floors of mullioned windows over a raised basement (Wallace photo); heights are our estimates."
+       },
+       "t1_m": {
+        "value": 8.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of three lights, about 8 ft (Wallace photo, our estimate)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 9.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three floors of mullioned windows over a raised basement (Wallace photo); heights are our estimates."
+       },
+       "t1_m": {
+        "value": 11.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of three lights, about 8 ft (Wallace photo, our estimate)."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The raised basement under a limestone water table (Wallace photo)."
+       },
+       "t1_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Water table about 8 ft up; Scaled from the Philip B. Wallace photo, c. 1927 (public domain, https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg), the tower seen corner-on, grade to the tallest pinnacle set to SJU's 150 ft (research notes); about +-10%."
+       },
+       "color": "limestone"
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.3,
+       "unit": "m",
+       "estimate": true,
+       "reason": "Limestone window surrounds (research notes), a drawing cue."
+      },
+      "color": "limestone"
+     },
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 8 m or longer."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "axis": "long",
+     "color": "slate",
+     "gable_color": "schist",
+     "ridge_m": {
+      "value": 17.9,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the City Avenue range (northwest)'s median height profile across its ridge, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+     },
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Small gabled dormers along the long range (Wallace photo), about 4.5 ft wide; our estimate."
+       },
+       "h_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 6.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A row of dormers, spacing scaled loosely from the Wallace photo; our estimate."
+       },
+       "shape": "rect",
+       "color": "limestone",
+       "opening_color": "window"
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2374872,
+       39.9956182
+      ],
+      [
+       -75.2377138,
+       39.995514
+      ],
+      [
+       -75.2376388,
+       39.9954169
+      ],
+      [
+       -75.2374122,
+       39.995521
+      ],
+      [
+       -75.2374872,
+       39.9956182
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -55..-32.5 m by t -14..-1.5 m in L&I footprint 7114's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 12.29,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the two long edges of the low range at the northeast end's median height profile across its ridge, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "schist",
+    "facade": {
+     "bay_m": {
+      "value": 4.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Grouped stone-mullioned windows, two to four lights, along the ranges (Wallace photo, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three floors of mullioned windows over a raised basement (Wallace photo); heights are our estimates."
+       },
+       "t1_m": {
+        "value": 5.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of three lights, about 8 ft (Wallace photo, our estimate)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three floors of mullioned windows over a raised basement (Wallace photo); heights are our estimates."
+       },
+       "t1_m": {
+        "value": 8.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of three lights, about 8 ft (Wallace photo, our estimate)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 9.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three floors of mullioned windows over a raised basement (Wallace photo); heights are our estimates."
+       },
+       "t1_m": {
+        "value": 11.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of three lights, about 8 ft (Wallace photo, our estimate)."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The raised basement under a limestone water table (Wallace photo)."
+       },
+       "t1_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Water table about 8 ft up; Scaled from the Philip B. Wallace photo, c. 1927 (public domain, https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg), the tower seen corner-on, grade to the tallest pinnacle set to SJU's 150 ft (research notes); about +-10%."
+       },
+       "color": "limestone"
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.3,
+       "unit": "m",
+       "estimate": true,
+       "reason": "Limestone window surrounds (research notes), a drawing cue."
+      },
+      "color": "limestone"
+     },
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 8 m or longer."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "axis": "long",
+     "color": "slate",
+     "gable_color": "schist",
+     "ridge_m": {
+      "value": 14.77,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the low range at the northeast end's median height profile across its ridge, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+     },
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Small gabled dormers along the long range (Wallace photo), about 4.5 ft wide; our estimate."
+       },
+       "h_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 6.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A row of dormers, spacing scaled loosely from the Wallace photo; our estimate."
+       },
+       "shape": "rect",
+       "color": "limestone",
+       "opening_color": "window"
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2382127,
+       39.9952321
+      ],
+      [
+       -75.2385553,
+       39.9950747
+      ],
+      [
+       -75.2384743,
+       39.9949698
+      ],
+      [
+       -75.2381317,
+       39.9951272
+      ],
+      [
+       -75.2382127,
+       39.9952321
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s 20..54 m by t -9..4.5 m in L&I footprint 7114's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 13.66,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the two long edges of the Lonergan wing's median height profile across its ridge, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "schist",
+    "facade": {
+     "bay_m": {
+      "value": 4.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Grouped stone-mullioned windows, two to four lights, along the ranges (Wallace photo, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three floors of mullioned windows over a raised basement (Wallace photo); heights are our estimates."
+       },
+       "t1_m": {
+        "value": 5.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of three lights, about 8 ft (Wallace photo, our estimate)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three floors of mullioned windows over a raised basement (Wallace photo); heights are our estimates."
+       },
+       "t1_m": {
+        "value": 8.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of three lights, about 8 ft (Wallace photo, our estimate)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 9.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three floors of mullioned windows over a raised basement (Wallace photo); heights are our estimates."
+       },
+       "t1_m": {
+        "value": 11.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of three lights, about 8 ft (Wallace photo, our estimate)."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The raised basement under a limestone water table (Wallace photo)."
+       },
+       "t1_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Water table about 8 ft up; Scaled from the Philip B. Wallace photo, c. 1927 (public domain, https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg), the tower seen corner-on, grade to the tallest pinnacle set to SJU's 150 ft (research notes); about +-10%."
+       },
+       "color": "limestone"
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.3,
+       "unit": "m",
+       "estimate": true,
+       "reason": "Limestone window surrounds (research notes), a drawing cue."
+      },
+      "color": "limestone"
+     },
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 8 m or longer."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "axis": "long",
+     "color": "slate",
+     "gable_color": "schist",
+     "ridge_m": {
+      "value": 18.87,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the Lonergan wing's median height profile across its ridge, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+     },
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Small gabled dormers along the long range (Wallace photo), about 4.5 ft wide; our estimate."
+       },
+       "h_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 6.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A row of dormers, spacing scaled loosely from the Wallace photo; our estimate."
+       },
+       "shape": "rect",
+       "color": "limestone",
+       "opening_color": "window"
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2381161,
+       39.995266
+      ],
+      [
+       -75.2382067,
+       39.9952244
+      ],
+      [
+       -75.2381677,
+       39.9951738
+      ],
+      [
+       -75.2380771,
+       39.9952155
+      ],
+      [
+       -75.2381161,
+       39.995266
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s 11..20 m by t -8..-1.5 m in L&I footprint 7114's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 14.98,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the edges and top of the link to the Lonergan wing's median height profile across its ridge, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "schist",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2377223,
+       39.9956576
+      ],
+      [
+       -75.2378532,
+       39.9955974
+      ],
+      [
+       -75.2378262,
+       39.9955624
+      ],
+      [
+       -75.2376953,
+       39.9956226
+      ],
+      [
+       -75.2377223,
+       39.9956576
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -40..-27 m by t -28..-23.5 m in L&I footprint 7114's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 14.56,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the edges and top of the northwest spur's median height profile across its ridge, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "schist",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.238226,
+       39.9954261
+      ],
+      [
+       -75.2383167,
+       39.9953844
+      ],
+      [
+       -75.2382897,
+       39.9953495
+      ],
+      [
+       -75.238199,
+       39.9953911
+      ],
+      [
+       -75.238226,
+       39.9954261
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s 10..19 m by t -28..-23.5 m in L&I footprint 7114's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 11.6,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the edges and top of the link at the tower's northwest's median height profile across its ridge, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "schist",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2379347,
+       39.9950761
+      ],
+      [
+       -75.2380334,
+       39.9950308
+      ],
+      [
+       -75.2379746,
+       39.9949546
+      ],
+      [
+       -75.2378759,
+       39.995
+      ],
+      [
+       -75.2379347,
+       39.9950761
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The tower's shaft between its buttresses, about the belfry stage's 32 ft (9.8 m); Scaled from the Philip B. Wallace photo, c. 1927 (public domain, https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg), the tower seen corner-on, grade to the tallest pinnacle set to SJU's 150 ft (research notes); about +-10%. Centered on the LiDAR's tower cells."
+    },
+    "eave_m": "belfry_base_m",
+    "wall_color": "schist",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The limestone string course under the belfry stage (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')), drawn as a slab for its shadow line."
+     },
+     "thick_m": {
+      "value": 0.8,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "limestone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 4.9,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One window axis per face half (Wallace photo)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 6.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Narrow tower windows (Wallace photo); our estimate."
+       },
+       "t1_m": {
+        "value": 8.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The basement band (Wallace photo)."
+       },
+       "t1_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Water table, as the ranges'."
+       },
+       "color": "limestone"
+      },
+      {
+       "t0_m": {
+        "value": 15.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The weathered drip course about 52 ft up; Scaled from the Philip B. Wallace photo, c. 1927 (public domain, https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg), the tower seen corner-on, grade to the tallest pinnacle set to SJU's 150 ft (research notes); about +-10%."
+       },
+       "t1_m": {
+        "value": 16.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A 1 m line (the drawing rule)."
+       },
+       "color": "limestone"
+      }
+     ],
+     "min_len_m": {
+      "value": 6.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The shaft's faces."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2379316,
+       39.9950854
+      ],
+      [
+       -75.2379497,
+       39.9950771
+      ],
+      [
+       -75.2379389,
+       39.9950631
+      ],
+      [
+       -75.2379208,
+       39.9950714
+      ],
+      [
+       -75.2379316,
+       39.9950854
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A corner buttress, 1.8 m square, bringing the base to about 37 ft (11.3 m) overall; Scaled from the Philip B. Wallace photo, c. 1927 (public domain, https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg), the tower seen corner-on, grade to the tallest pinnacle set to SJU's 150 ft (research notes); about +-10%."
+    },
+    "eave_m": {
+     "value": 24.97,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Up past the string course, its weathering ending under the belfry's corner pinnacle (Wallace photo); our estimate."
+    },
+    "wall_color": "schist",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2378746,
+       39.9950116
+      ],
+      [
+       -75.2378927,
+       39.9950033
+      ],
+      [
+       -75.2378819,
+       39.9949893
+      ],
+      [
+       -75.2378638,
+       39.9949976
+      ],
+      [
+       -75.2378746,
+       39.9950116
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A corner buttress, 1.8 m square, bringing the base to about 37 ft (11.3 m) overall; Scaled from the Philip B. Wallace photo, c. 1927 (public domain, https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg), the tower seen corner-on, grade to the tallest pinnacle set to SJU's 150 ft (research notes); about +-10%."
+    },
+    "eave_m": {
+     "value": 24.97,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Up past the string course, its weathering ending under the belfry's corner pinnacle (Wallace photo); our estimate."
+    },
+    "wall_color": "schist",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2380273,
+       39.9950415
+      ],
+      [
+       -75.2380454,
+       39.9950331
+      ],
+      [
+       -75.2380346,
+       39.9950191
+      ],
+      [
+       -75.2380165,
+       39.9950275
+      ],
+      [
+       -75.2380273,
+       39.9950415
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A corner buttress, 1.8 m square, bringing the base to about 37 ft (11.3 m) overall; Scaled from the Philip B. Wallace photo, c. 1927 (public domain, https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg), the tower seen corner-on, grade to the tallest pinnacle set to SJU's 150 ft (research notes); about +-10%."
+    },
+    "eave_m": {
+     "value": 24.97,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Up past the string course, its weathering ending under the belfry's corner pinnacle (Wallace photo); our estimate."
+    },
+    "wall_color": "schist",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2379703,
+       39.9949676
+      ],
+      [
+       -75.2379884,
+       39.9949593
+      ],
+      [
+       -75.2379776,
+       39.9949453
+      ],
+      [
+       -75.2379595,
+       39.9949536
+      ],
+      [
+       -75.2379703,
+       39.9949676
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A corner buttress, 1.8 m square, bringing the base to about 37 ft (11.3 m) overall; Scaled from the Philip B. Wallace photo, c. 1927 (public domain, https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg), the tower seen corner-on, grade to the tallest pinnacle set to SJU's 150 ft (research notes); about +-10%."
+    },
+    "eave_m": {
+     "value": 24.97,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Up past the string course, its weathering ending under the belfry's corner pinnacle (Wallace photo); our estimate."
+    },
+    "wall_color": "schist",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2379332,
+       39.9950805
+      ],
+      [
+       -75.238039,
+       39.9950319
+      ],
+      [
+       -75.237976,
+       39.9949503
+      ],
+      [
+       -75.2378702,
+       39.9949989
+      ],
+      [
+       -75.2379332,
+       39.9950805
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The belfry stage: the LiDAR's cells above 34 m span about 10.5 m (Wallace photo: about 32 ft, 9.8 m)."
+    },
+    "z0_m": "belfry_base_m",
+    "eave_m": "deck_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "parapet": {
+     "height_m": {
+      "value": 2.49,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The parapet wall below its merlons: the LiDAR deck (deck_m) up to 1.5 m under the crown (parapet_top_m)."
+     },
+     "color": "limestone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 4.8,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two tall pointed belfry openings per face (Wallace photo)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 0.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Belfry openings from just above the sloped sill; Scaled from the Philip B. Wallace photo, c. 1927 (public domain, https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg), the tower seen corner-on, grade to the tallest pinnacle set to SJU's 150 ft (research notes); about +-10%."
+       },
+       "t1_m": {
+        "value": 9.14,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Opening heads about 107 ft, the stage's base about 77 ft; Scaled from the Philip B. Wallace photo, c. 1927 (public domain, https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg), the tower seen corner-on, grade to the tallest pinnacle set to SJU's 150 ft (research notes); about +-10%."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Openings about 6 ft wide; Scaled from the Philip B. Wallace photo, c. 1927 (public domain, https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg), the tower seen corner-on, grade to the tallest pinnacle set to SJU's 150 ft (research notes); about +-10%."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The belfry's faces."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2380277,
+       39.995026
+      ],
+      [
+       -75.2380327,
+       39.9950237
+      ],
+      [
+       -75.2380255,
+       39.9950144
+      ],
+      [
+       -75.2380205,
+       39.9950167
+      ],
+      [
+       -75.2380277,
+       39.995026
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A merlon of the crenellated parapet, 1.2 m wide every 2.4 m, 0.5 m deep (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')); sizes are our estimate at the 1 m drawing rule."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": "parapet_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2380133,
+       39.9950074
+      ],
+      [
+       -75.2380183,
+       39.9950051
+      ],
+      [
+       -75.2380111,
+       39.9949957
+      ],
+      [
+       -75.2380061,
+       39.994998
+      ],
+      [
+       -75.2380133,
+       39.9950074
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A merlon of the crenellated parapet, 1.2 m wide every 2.4 m, 0.5 m deep (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')); sizes are our estimate at the 1 m drawing rule."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": "parapet_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2379989,
+       39.9949887
+      ],
+      [
+       -75.2380039,
+       39.9949864
+      ],
+      [
+       -75.2379967,
+       39.9949771
+      ],
+      [
+       -75.2379917,
+       39.9949794
+      ],
+      [
+       -75.2379989,
+       39.9949887
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A merlon of the crenellated parapet, 1.2 m wide every 2.4 m, 0.5 m deep (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')); sizes are our estimate at the 1 m drawing rule."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": "parapet_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2379845,
+       39.9949701
+      ],
+      [
+       -75.2379895,
+       39.9949677
+      ],
+      [
+       -75.2379823,
+       39.9949584
+      ],
+      [
+       -75.2379773,
+       39.9949607
+      ],
+      [
+       -75.2379845,
+       39.9949701
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A merlon of the crenellated parapet, 1.2 m wide every 2.4 m, 0.5 m deep (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')); sizes are our estimate at the 1 m drawing rule."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": "parapet_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2379269,
+       39.9950723
+      ],
+      [
+       -75.237932,
+       39.99507
+      ],
+      [
+       -75.2379248,
+       39.9950607
+      ],
+      [
+       -75.2379197,
+       39.995063
+      ],
+      [
+       -75.2379269,
+       39.9950723
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A merlon of the crenellated parapet, 1.2 m wide every 2.4 m, 0.5 m deep (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')); sizes are our estimate at the 1 m drawing rule."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": "parapet_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2379125,
+       39.9950537
+      ],
+      [
+       -75.2379176,
+       39.9950513
+      ],
+      [
+       -75.2379104,
+       39.995042
+      ],
+      [
+       -75.2379053,
+       39.9950443
+      ],
+      [
+       -75.2379125,
+       39.9950537
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A merlon of the crenellated parapet, 1.2 m wide every 2.4 m, 0.5 m deep (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')); sizes are our estimate at the 1 m drawing rule."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": "parapet_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2378981,
+       39.995035
+      ],
+      [
+       -75.2379032,
+       39.9950327
+      ],
+      [
+       -75.237896,
+       39.9950234
+      ],
+      [
+       -75.2378909,
+       39.9950257
+      ],
+      [
+       -75.2378981,
+       39.995035
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A merlon of the crenellated parapet, 1.2 m wide every 2.4 m, 0.5 m deep (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')); sizes are our estimate at the 1 m drawing rule."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": "parapet_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2378837,
+       39.9950164
+      ],
+      [
+       -75.2378888,
+       39.995014
+      ],
+      [
+       -75.2378816,
+       39.9950047
+      ],
+      [
+       -75.2378765,
+       39.995007
+      ],
+      [
+       -75.2378837,
+       39.9950164
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A merlon of the crenellated parapet, 1.2 m wide every 2.4 m, 0.5 m deep (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')); sizes are our estimate at the 1 m drawing rule."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": "parapet_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2378838,
+       39.9949979
+      ],
+      [
+       -75.2378959,
+       39.9949923
+      ],
+      [
+       -75.2378929,
+       39.9949885
+      ],
+      [
+       -75.2378808,
+       39.994994
+      ],
+      [
+       -75.2378838,
+       39.9949979
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A merlon of the crenellated parapet, 1.2 m wide every 2.4 m, 0.5 m deep (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')); sizes are our estimate at the 1 m drawing rule."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": "parapet_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.237908,
+       39.9949868
+      ],
+      [
+       -75.2379201,
+       39.9949812
+      ],
+      [
+       -75.2379171,
+       39.9949773
+      ],
+      [
+       -75.237905,
+       39.9949829
+      ],
+      [
+       -75.237908,
+       39.9949868
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A merlon of the crenellated parapet, 1.2 m wide every 2.4 m, 0.5 m deep (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')); sizes are our estimate at the 1 m drawing rule."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": "parapet_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2379322,
+       39.9949757
+      ],
+      [
+       -75.2379443,
+       39.9949701
+      ],
+      [
+       -75.2379413,
+       39.9949662
+      ],
+      [
+       -75.2379292,
+       39.9949718
+      ],
+      [
+       -75.2379322,
+       39.9949757
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A merlon of the crenellated parapet, 1.2 m wide every 2.4 m, 0.5 m deep (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')); sizes are our estimate at the 1 m drawing rule."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": "parapet_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2379563,
+       39.9949646
+      ],
+      [
+       -75.2379684,
+       39.994959
+      ],
+      [
+       -75.2379654,
+       39.9949551
+      ],
+      [
+       -75.2379533,
+       39.9949607
+      ],
+      [
+       -75.2379563,
+       39.9949646
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A merlon of the crenellated parapet, 1.2 m wide every 2.4 m, 0.5 m deep (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')); sizes are our estimate at the 1 m drawing rule."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": "parapet_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2379438,
+       39.9950756
+      ],
+      [
+       -75.2379559,
+       39.9950701
+      ],
+      [
+       -75.2379529,
+       39.9950662
+      ],
+      [
+       -75.2379408,
+       39.9950717
+      ],
+      [
+       -75.2379438,
+       39.9950756
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A merlon of the crenellated parapet, 1.2 m wide every 2.4 m, 0.5 m deep (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')); sizes are our estimate at the 1 m drawing rule."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": "parapet_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.237968,
+       39.9950645
+      ],
+      [
+       -75.2379801,
+       39.995059
+      ],
+      [
+       -75.2379771,
+       39.9950551
+      ],
+      [
+       -75.237965,
+       39.9950606
+      ],
+      [
+       -75.237968,
+       39.9950645
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A merlon of the crenellated parapet, 1.2 m wide every 2.4 m, 0.5 m deep (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')); sizes are our estimate at the 1 m drawing rule."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": "parapet_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2379922,
+       39.9950534
+      ],
+      [
+       -75.2380043,
+       39.9950478
+      ],
+      [
+       -75.2380013,
+       39.995044
+      ],
+      [
+       -75.2379892,
+       39.9950495
+      ],
+      [
+       -75.2379922,
+       39.9950534
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A merlon of the crenellated parapet, 1.2 m wide every 2.4 m, 0.5 m deep (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')); sizes are our estimate at the 1 m drawing rule."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": "parapet_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.2380164,
+       39.9950423
+      ],
+      [
+       -75.2380284,
+       39.9950367
+      ],
+      [
+       -75.2380254,
+       39.9950328
+      ],
+      [
+       -75.2380134,
+       39.9950384
+      ],
+      [
+       -75.2380164,
+       39.9950423
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A merlon of the crenellated parapet, 1.2 m wide every 2.4 m, 0.5 m deep (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between')); sizes are our estimate at the 1 m drawing rule."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The parapet wall's top."
+    },
+    "eave_m": "parapet_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "limestone"
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.2379369,
+      39.9950693
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A corner pinnacle's shaft, 0.9 m in from the belfry's corner (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between'))."
+    },
+    "z0_m": "deck_m",
+    "base_d_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The corner pinnacles' octagonal shafts drawn 2 m across, so they read at the map's scale; our estimate."
+    },
+    "top_d_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A straight shaft."
+    },
+    "top_m": {
+     "value": 39.19,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The shafts rise about 2 m above the crown before their spires (Wallace photo); our estimate."
+    },
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "estimate": true,
+     "reason": "Octagonal shafts."
+    },
+    "color": "limestone"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.2378847,
+      39.9950017
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A corner pinnacle's shaft, 0.9 m in from the belfry's corner (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between'))."
+    },
+    "z0_m": "deck_m",
+    "base_d_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The corner pinnacles' octagonal shafts drawn 2 m across, so they read at the map's scale; our estimate."
+    },
+    "top_d_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A straight shaft."
+    },
+    "top_m": {
+     "value": 39.19,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The shafts rise about 2 m above the crown before their spires (Wallace photo); our estimate."
+    },
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "estimate": true,
+     "reason": "Octagonal shafts."
+    },
+    "color": "limestone"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.2380246,
+      39.995029
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A corner pinnacle's shaft, 0.9 m in from the belfry's corner (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between'))."
+    },
+    "z0_m": "deck_m",
+    "base_d_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The corner pinnacles' octagonal shafts drawn 2 m across, so they read at the map's scale; our estimate."
+    },
+    "top_d_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A straight shaft."
+    },
+    "top_m": {
+     "value": 39.19,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The shafts rise about 2 m above the crown before their spires (Wallace photo); our estimate."
+    },
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "estimate": true,
+     "reason": "Octagonal shafts."
+    },
+    "color": "limestone"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.2379723,
+      39.9949614
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A corner pinnacle's shaft, 0.9 m in from the belfry's corner (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between'))."
+    },
+    "z0_m": "deck_m",
+    "base_d_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The corner pinnacles' octagonal shafts drawn 2 m across, so they read at the map's scale; our estimate."
+    },
+    "top_d_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A straight shaft."
+    },
+    "top_m": {
+     "value": 39.19,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The shafts rise about 2 m above the crown before their spires (Wallace photo); our estimate."
+    },
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "estimate": true,
+     "reason": "Octagonal shafts."
+    },
+    "color": "limestone"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.2379369,
+      39.9950693
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A corner pinnacle's crocketed spire, on its shaft."
+    },
+    "z0_m": {
+     "value": 39.19,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The shaft's top."
+    },
+    "base_d_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the shaft."
+    },
+    "top_d_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "To a point."
+    },
+    "top_m": "height_total_m",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "estimate": true,
+     "reason": "Octagonal spires."
+    },
+    "color": "limestone"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.2378847,
+      39.9950017
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A corner pinnacle's crocketed spire, on its shaft."
+    },
+    "z0_m": {
+     "value": 39.19,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The shaft's top."
+    },
+    "base_d_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the shaft."
+    },
+    "top_d_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "To a point."
+    },
+    "top_m": "height_total_m",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "estimate": true,
+     "reason": "Octagonal spires."
+    },
+    "color": "limestone"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.2380246,
+      39.995029
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A corner pinnacle's crocketed spire, on its shaft."
+    },
+    "z0_m": {
+     "value": 39.19,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The shaft's top."
+    },
+    "base_d_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the shaft."
+    },
+    "top_d_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "To a point."
+    },
+    "top_m": "height_total_m",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "estimate": true,
+     "reason": "Octagonal spires."
+    },
+    "color": "limestone"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.2379723,
+      39.9949614
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A corner pinnacle's crocketed spire, on its shaft."
+    },
+    "z0_m": {
+     "value": 39.19,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The shaft's top."
+    },
+    "base_d_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the shaft."
+    },
+    "top_d_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "To a point."
+    },
+    "top_m": "height_total_m",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "estimate": true,
+     "reason": "Octagonal spires."
+    },
+    "color": "limestone"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.2380015,
+      39.9949938
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A smaller pinnacle at the middle of each parapet face (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between'))."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "From the parapet wall's top."
+    },
+    "base_d_m": {
+     "value": 1.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Drawn 1.2 m across (the 1 m rule); our estimate."
+    },
+    "top_d_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "To a point."
+    },
+    "top_m": {
+     "value": 40.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "About 3.5 m above the crown, well under the corner pinnacles (Wallace photo); our estimate."
+    },
+    "sides": {
+     "value": 4,
+     "unit": "count",
+     "estimate": true,
+     "reason": "Square pinnacles."
+    },
+    "face_deg": {
+     "value": 239.2,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Square to the tower: the footprint's long axis (dossier_lib axes_m)."
+    },
+    "color": "limestone"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.2379078,
+      39.9950369
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A smaller pinnacle at the middle of each parapet face (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between'))."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "From the parapet wall's top."
+    },
+    "base_d_m": {
+     "value": 1.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Drawn 1.2 m across (the 1 m rule); our estimate."
+    },
+    "top_d_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "To a point."
+    },
+    "top_m": {
+     "value": 40.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "About 3.5 m above the crown, well under the corner pinnacles (Wallace photo); our estimate."
+    },
+    "sides": {
+     "value": 4,
+     "unit": "count",
+     "estimate": true,
+     "reason": "Square pinnacles."
+    },
+    "face_deg": {
+     "value": 239.2,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Square to the tower: the footprint's long axis (dossier_lib axes_m)."
+    },
+    "color": "limestone"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.2379267,
+      39.9949792
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A smaller pinnacle at the middle of each parapet face (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between'))."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "From the parapet wall's top."
+    },
+    "base_d_m": {
+     "value": 1.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Drawn 1.2 m across (the 1 m rule); our estimate."
+    },
+    "top_d_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "To a point."
+    },
+    "top_m": {
+     "value": 40.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "About 3.5 m above the crown, well under the corner pinnacles (Wallace photo); our estimate."
+    },
+    "sides": {
+     "value": 4,
+     "unit": "count",
+     "estimate": true,
+     "reason": "Square pinnacles."
+    },
+    "face_deg": {
+     "value": 239.2,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Square to the tower: the footprint's long axis (dossier_lib axes_m)."
+    },
+    "color": "limestone"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.2379825,
+      39.9950515
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A smaller pinnacle at the middle of each parapet face (Wallace photo (research notes: 'crenellated parapet with a tall crocketed pinnacle at each corner and smaller pinnacles between'))."
+    },
+    "z0_m": {
+     "value": 35.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "From the parapet wall's top."
+    },
+    "base_d_m": {
+     "value": 1.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Drawn 1.2 m across (the 1 m rule); our estimate."
+    },
+    "top_d_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "To a point."
+    },
+    "top_m": {
+     "value": 40.69,
+     "unit": "m",
+     "estimate": true,
+     "reason": "About 3.5 m above the crown, well under the corner pinnacles (Wallace photo); our estimate."
+    },
+    "sides": {
+     "value": 4,
+     "unit": "count",
+     "estimate": true,
+     "reason": "Square pinnacles."
+    },
+    "face_deg": {
+     "value": 239.2,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Square to the tower: the footprint's long axis (dossier_lib axes_m)."
+    },
+    "color": "limestone"
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): three floors of mullioned windows over a limestone water table; two pointed belfry openings per tower face; painted dormers on the slate gables"
+ },
+ "credits": [
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "Sources: Croce, 'Welcome to Saint Joseph's University and to Barbelin Hall,' SJU Library, August 2017 (https://web.archive.org/web/2020id_/https://sites.sju.edu/library/files/2017/08/WelcomeToBarbelinHall_aug2017.pdf); The Hawk, Sept. 24, 2025 (https://sjuhawknews.com/?p=37940)",
+  "Geometry reference: Philip B. Wallace, 'Saint Joseph's building,' Temple University Libraries Urban Archives, public domain (https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg)"
+ ],
+ "review": {
+  "open_questions": [
+   "No license-OK reference photo is on file. Candidates for Stephen's pick: the public-domain Wallace photo (https://commons.wikimedia.org/wiki/File:Saint_Joseph%27s_building_-_DPLA_-_4caa5f3d575dc9ddcf9e35d8c1970d00.jpg, c. 1927, before the Lonergan wing) and Finnessey.JPG (CC BY 3.0, https://commons.wikimedia.org/wiki/File:Finnessey.JPG, the camera-facing side); colors are our picks until one is chosen.",
+   "No written plan sizes or eave and ridge heights; the ranges are LiDAR tracings and the tower stages photo-scaled estimates.",
+   "Tower height: SJU's 150 ft (used for the pinnacle tips) against Wikipedia's unsourced 165 ft; the tower body stops at the LiDAR's parapet, about 37 m.",
+   "The crenellated minor tower over the City Avenue entrance, the fire tower and the chimneys aren't drawn (no sizes; the minor tower faces away).",
+   "The tower's buttresses, merlons and pinnacle sizes are drawn from the Wallace photo at the 1 m drawing rule, not measured.",
+   "Window counts and bay spacing on the quadrangle side and the Lonergan end aren't documented; the pattern is our estimate."
+  ]
+ }
+}

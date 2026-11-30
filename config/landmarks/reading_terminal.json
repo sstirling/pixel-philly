@@ -1,0 +1,1288 @@
+{
+ "slug": "reading_terminal",
+ "name": "Reading Terminal",
+ "wikidata": "Q339098",
+ "kit": "shed",
+ "about": "The Reading Railroad's 1893 terminal: the eight-story headhouse on Market Street at 12th (F.H. Kimball with Wilson Brothers), 'pink eastern granite for the height of the basement and first story, and above that of pink brick and cream-white terra cotta' under a copper cornice, its center recessed above a second-floor loggia; behind it the 50 ft concourse and the train shed, one 259 ft 8 in span of paired three-hinged arches 50 ft 2 in apart over the Reading Terminal Market, roofed since 2017 in a reflective gray membrane, with a central glazed monitor; and the enclosed bridge over Arch Street into the Convention Center. The shed is now the Convention Center's Grand Hall.",
+ "footprint": {
+  "polygons": [
+   [
+    [
+     -75.1587265,
+     39.9523527
+    ],
+    [
+     -75.1587112,
+     39.9524294
+    ],
+    [
+     -75.1586918,
+     39.9525222
+    ],
+    [
+     -75.1586444,
+     39.9527611
+    ],
+    [
+     -75.1586421,
+     39.9527721
+    ],
+    [
+     -75.1586279,
+     39.9528316
+    ],
+    [
+     -75.1586184,
+     39.9528854
+    ],
+    [
+     -75.1584412,
+     39.9537324
+    ],
+    [
+     -75.1586885,
+     39.9537629
+    ],
+    [
+     -75.1586852,
+     39.9537773
+    ],
+    [
+     -75.1586656,
+     39.953858
+    ],
+    [
+     -75.1586517,
+     39.9539369
+    ],
+    [
+     -75.1586467,
+     39.9539624
+    ],
+    [
+     -75.159073,
+     39.9540149
+    ],
+    [
+     -75.1590784,
+     39.9539905
+    ],
+    [
+     -75.1590964,
+     39.9539126
+    ],
+    [
+     -75.1591091,
+     39.9538343
+    ],
+    [
+     -75.1591148,
+     39.9538156
+    ],
+    [
+     -75.159388,
+     39.9538493
+    ],
+    [
+     -75.1594845,
+     39.9533834
+    ],
+    [
+     -75.1594921,
+     39.9533467
+    ],
+    [
+     -75.1595761,
+     39.9529414
+    ],
+    [
+     -75.1596785,
+     39.9524676
+    ],
+    [
+     -75.1587265,
+     39.9523527
+    ]
+   ],
+   [
+    [
+     -75.1597622,
+     39.9520935
+    ],
+    [
+     -75.1597055,
+     39.9523485
+    ],
+    [
+     -75.1587508,
+     39.9522313
+    ],
+    [
+     -75.158757,
+     39.9521968
+    ],
+    [
+     -75.1587966,
+     39.9520136
+    ],
+    [
+     -75.1588087,
+     39.9519519
+    ],
+    [
+     -75.1588425,
+     39.9519555
+    ],
+    [
+     -75.1588459,
+     39.9519399
+    ],
+    [
+     -75.15911,
+     39.9519734
+    ],
+    [
+     -75.1594823,
+     39.9520227
+    ],
+    [
+     -75.1597461,
+     39.9520562
+    ],
+    [
+     -75.1597387,
+     39.9520905
+    ],
+    [
+     -75.1597622,
+     39.9520935
+    ]
+   ]
+  ],
+  "source": "https://www.openstreetmap.org/way/42784822",
+  "note": "OSM ways 42784822 (the shed with the Arch Street bridge) and 335293079 (the headhouse), ODbL.",
+  "replaces": {
+   "li_footprint_ids": [
+    131711,
+    10665
+   ],
+   "osm_ways": [
+    42784822,
+    335828056,
+    335293079,
+    335828068,
+    335512395
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 12.75,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around OSM way 335828056 (scripts/50_landmark_measure.py, output/landmarks/measure/reading_terminal.json)."
+  },
+  "span_pins_m": {
+   "value": 79.146,
+   "unit": "m",
+   "source": "https://archive.org/download/transactionsofam34amer/transactionsofam34amer_djvu.txt",
+   "note": "Published as 259 ft 8 in. Joseph M. Wilson, 'The Philadelphia and Reading Terminal Railroad and Station in Philadelphia,' Trans. ASCE vol. XXXIV (1895), public domain (archive.org OCR text), p. 135: 'Span, center to center of pins at springing 259 8'; the NHL agrees."
+  },
+  "span_out_m": {
+   "value": 81.229,
+   "unit": "m",
+   "source": "https://archive.org/download/transactionsofam34amer/transactionsofam34amer_djvu.txt",
+   "note": "Published as 266 ft 6 in. Joseph M. Wilson, 'The Philadelphia and Reading Terminal Railroad and Station in Philadelphia,' Trans. ASCE vol. XXXIV (1895), public domain (archive.org OCR text), p. 135: 'Total span out to out of building line 266 6'."
+  },
+  "springing_m": {
+   "value": 6.248,
+   "unit": "m",
+   "source": "https://archive.org/download/transactionsofam34amer/transactionsofam34amer_djvu.txt",
+   "note": "Published as 20 ft 6 in. Joseph M. Wilson, 'The Philadelphia and Reading Terminal Railroad and Station in Philadelphia,' Trans. ASCE vol. XXXIV (1895), public domain (archive.org OCR text), p. 135: 'Height from pavement to center of pin at springing 20 6'."
+  },
+  "ventilator_m": {
+   "value": 37.414,
+   "unit": "m",
+   "source": "https://archive.org/download/transactionsofam34amer/transactionsofam34amer_djvu.txt",
+   "note": "Published as 122 ft 9 in. Joseph M. Wilson, 'The Philadelphia and Reading Terminal Railroad and Station in Philadelphia,' Trans. ASCE vol. XXXIV (1895), public domain (archive.org OCR text), p. 135: 'Extreme height from pavement 122 9' (the ventilator ridge); a cross-check for monitor_top_m."
+  },
+  "arch_pair_m": {
+   "value": 15.291,
+   "unit": "m",
+   "source": "https://archive.org/download/transactionsofam34amer/transactionsofam34amer_djvu.txt",
+   "note": "Published as 50 ft 2 in. Joseph M. Wilson, 'The Philadelphia and Reading Terminal Railroad and Station in Philadelphia,' Trans. ASCE vol. XXXIV (1895), public domain (archive.org OCR text), p. 136: 'the arches are arranged in pairs, placed 50 ft. 2 ins. apart, center to center'."
+  },
+  "shed_length_m": {
+   "value": 152.908,
+   "unit": "m",
+   "source": "https://archive.org/download/transactionsofam34amer/transactionsofam34amer_djvu.txt",
+   "note": "Published as 501 ft 8 in. Joseph M. Wilson, 'The Philadelphia and Reading Terminal Railroad and Station in Philadelphia,' Trans. ASCE vol. XXXIV (1895), public domain (archive.org OCR text), p. 135: 'Length of train-shed, center to center of end trusses 501 8'."
+  },
+  "track_deck_m": {
+   "value": 7.62,
+   "unit": "m",
+   "source": "https://archive.org/download/transactionsofam34amer/transactionsofam34amer_djvu.txt",
+   "note": "Published as 25 ft. Joseph M. Wilson, 'The Philadelphia and Reading Terminal Railroad and Station in Philadelphia,' Trans. ASCE vol. XXXIV (1895), public domain (archive.org OCR text), p. 127: 'The elevation of the railway tracks being about 25 ft. above the street grades'."
+  },
+  "shed_eave_m": {
+   "value": 17.49,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the shed's median height profile across its ridge, 0.5 m in from each eave (the LiDAR (PASDA 7154) in the shed's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid), our tracing; scripts/dossiers/dossier_lib.py lidar_wing). Wilson's figures give about 16.4 m (springing pin 20 ft 6 in plus 33 ft 4.5 in to the eave)."
+  },
+  "shed_crown_m": {
+   "value": 32.9,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The crown of the circular arc through both eaves that best fits the LiDAR's cross-section (the LiDAR (PASDA 7154) in the shed's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid), our tracing), leaving out the monitor; rms misfit 0.9 m. The real arch is pointed and three-centered (Wilson: radii of 120 and 310 ft), steeper at the haunches; the monitor hides its apex."
+  },
+  "monitor_top_m": {
+   "value": 37.93,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median of the cross-section within 3 m of the ridge, over the middle 120 m (the LiDAR (PASDA 7154) in the shed's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid), our tracing). Wilson's ventilator: 37.4 m."
+  },
+  "bridge_top_m": {
+   "value": 21.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The enclosed bridge over Arch Street, about 21 m above the street on the LiDAR's profile north of the shed (the LiDAR (PASDA 7154) in the shed's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid), our tracing)."
+  },
+  "bridge_side_m": {
+   "value": 16.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Lower strips along the bridge's sides, about 16 m on the same profile."
+  },
+  "headhouse_width_m": {
+   "value": 81.382,
+   "unit": "m",
+   "source": "https://npgallery.nps.gov/GetAsset/4610585f-2c0a-40f2-8419-5971375b3c70",
+   "note": "Published as 267 ft. NHL nomination, Philadelphia and Reading Railroad: Terminal Station and Trainshed (NRIS 72001170, 1976): 'It is 267 feet wide and 100 feet deep'."
+  },
+  "headhouse_depth_m": {
+   "value": 30.632,
+   "unit": "m",
+   "source": "https://archive.org/download/transactionsofam34amer/transactionsofam34amer_djvu.txt",
+   "note": "Published as 100 ft 6 in. Joseph M. Wilson, 'The Philadelphia and Reading Terminal Railroad and Station in Philadelphia,' Trans. ASCE vol. XXXIV (1895), public domain (archive.org OCR text), p. 129: 'the depth of the structure on Twelfth Street is 100 ft. 6 ins.'"
+  },
+  "headhouse_roof_m": {
+   "value": 44.55,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height over OSM way 335293079, the headhouse's roof plane (Wilson's story table gives about 43.3 m to the apex, his stated total about 47 m; the LiDAR sits between) (scripts/50_landmark_measure.py, output/landmarks/measure/reading_terminal.json)."
+  },
+  "loggia_top_m": {
+   "value": 19.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The balustrade over the second-floor loggia in the recessed center, about 19 m on the LiDAR (OSM 335293079's front strip); the photo gives about 20.3 m (Scaled from Carol M. Highsmith's near-frontal photo of the Market Street front (public domain, https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif; research notes), 267 ft across; about +-10%)."
+  },
+  "concourse_m": {
+   "value": 16.37,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height over OSM way 335512395, the one-story concourse behind the headhouse (scripts/50_landmark_measure.py, output/landmarks/measure/reading_terminal.json)."
+  },
+  "bay_m": {
+   "value": 6.096,
+   "unit": "m",
+   "source": "https://archive.org/download/transactionsofam34amer/transactionsofam34amer_djvu.txt",
+   "note": "Published as 20 ft. Joseph M. Wilson, 'The Philadelphia and Reading Terminal Railroad and Station in Philadelphia,' Trans. ASCE vol. XXXIV (1895), public domain (archive.org OCR text), p. 129: the planning unit 'of 16 ft. north and south by 20 ft. east and west'; the Market front's 12 arched bays fall on it (photo, research notes)."
+  },
+  "height_total_m": {
+   "value": 44.55,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the headhouse's roof plane, the model's top (the shed's monitor is lower) (scripts/50_landmark_measure.py, output/landmarks/measure/reading_terminal.json)."
+  }
+ },
+ "colors": {
+  "pink_brick": {
+   "rgb": [
+    196,
+    142,
+    122
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Wilson p. 130: 'pink brick and cream-white terra cotta'; no license-OK color photo of the front is on file, so this is our pick (the 1891 lithograph shows salmon pink)."
+  },
+  "granite": {
+   "rgb": [
+    176,
+    140,
+    128
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Wilson p. 130: 'pink eastern granite' for the basement and first story; our pick."
+  },
+  "terracotta": {
+   "rgb": [
+    228,
+    216,
+    194
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Wilson p. 130: 'cream-white terra cotta'; our pick."
+  },
+  "copper": {
+   "rgb": [
+    112,
+    142,
+    126
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Wilson p. 130: 'The upper part of the cornice ... is of copper'; weathered copper, our pick."
+  },
+  "brick": {
+   "rgb": [
+    150,
+    84,
+    68
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The shed's side walls, 'brick with pink granite base-course and caps' (Wilson p. 138); our pick."
+  },
+  "window": {
+   "rgb": [
+    44,
+    46,
+    52
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark window openings and the iron-and-glass upper walls; our pick."
+  },
+  "end_glass": {
+   "rgb": [
+    96,
+    108,
+    116
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The glazed gable ends with copper on the unglazed parts (Wilson p. 138); today's north end isn't described (research notes). Our pick."
+  },
+  "skylight": {
+   "rgb": [
+    64,
+    74,
+    84
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The dark glazing along part of the central monitor on the 2024 aerial (observation); our pick."
+  },
+  "bridge": {
+   "rgb": [
+    198,
+    192,
+    182
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The enclosed bridge's light cladding (2024 aerial, observation); our pick."
+  },
+  "roof": {
+   "rgb": [
+    248,
+    249,
+    240
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "osm:42784822"
+   },
+   "note": "The shed's membrane roof seen from above (Sika: 'reflective gray', 2017): median of the lit pixels (darkest 25% dropped) inside osm 42784822 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/reading_terminal.json)."
+  },
+  "hh_roof": {
+   "rgb": [
+    133,
+    128,
+    112
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "osm:335293079"
+   },
+   "note": "The headhouse's roof seen from above: median of the lit pixels (darkest 25% dropped) inside osm 335293079 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/reading_terminal.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1593844,
+       39.9538546
+      ],
+      [
+       -75.1596726,
+       39.952461
+      ],
+      [
+       -75.1587006,
+       39.9523412
+      ],
+      [
+       -75.1584124,
+       39.9537348
+      ],
+      [
+       -75.1593844,
+       39.9538546
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The shed traced on the LiDAR: s -78..78 m, t -40.5..43.5 m in OSM way 335828056's axes (the LiDAR (PASDA 7154) in the shed's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid), our tracing). About 156 x 84 m against Wilson's 501 ft 8 in (center to center of end trusses) and 266 ft 6 in out to out."
+    },
+    "eave_m": "shed_eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "barrel",
+     "ridge_m": "shed_crown_m",
+     "color": "roof",
+     "gable_color": "end_glass",
+     "segments": {
+      "value": 16,
+      "unit": "count",
+      "estimate": true,
+      "reason": "Sixteen flat strips across the span, each shading as one band."
+     }
+    },
+    "facade": {
+     "bay_m": {
+      "value": 5.097,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Three window axes per arch bay, as the 1891 lithograph shows on the 12th Street wall (https://commons.wikimedia.org/wiki/File:New_Terminal_Depot_at_Philadelphia_LOC_01533v.jpg)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The market's large windows between pilasters (Wilson p. 139: 'large windows occupying almost the whole area'); sizes are our estimate from the lithograph."
+       },
+       "t1_m": {
+        "value": 5.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 3.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Opening width; Scaled from Carol M. Highsmith's near-frontal photo of the Market Street front (public domain, https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif; research notes), 267 ft across; about +-10%."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 9.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The iron-and-glass wall above the track deck (Wilson p. 138); arched heads as the lithograph shows; sizes are our estimate."
+       },
+       "t1_m": {
+        "value": 16.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 3.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Opening width; Scaled from Carol M. Highsmith's near-frontal photo of the Market Street front (public domain, https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif; research notes), 267 ft across; about +-10%."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The pink granite base course (Wilson p. 138)."
+       },
+       "t1_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Drawn 1.2 m (the 1 m rule)."
+       },
+       "color": "granite"
+      },
+      {
+       "t0_m": {
+        "value": 6.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The granite caps at the track deck (Wilson p. 138), about 21-25 ft up."
+       },
+       "t1_m": {
+        "value": 7.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "To the track deck (track_deck_m)."
+       },
+       "color": "granite"
+      }
+     ],
+     "min_len_m": {
+      "value": 60.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The long side walls (12th Street faces the camera); the ends are glazed."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1589613,
+       39.9537658
+      ],
+      [
+       -75.159111,
+       39.9530422
+      ],
+      [
+       -75.1590184,
+       39.9530308
+      ],
+      [
+       -75.1588688,
+       39.9537544
+      ],
+      [
+       -75.1589613,
+       39.9537658
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The central monitor, 8 m wide along the ridge (LiDAR: a 2.3 m step up either side), s -74.0..7.0 m. Membrane-covered (2024 aerial)."
+    },
+    "z0_m": {
+     "value": 31.9,
+     "unit": "m",
+     "estimate": true,
+     "reason": "From just inside the vault."
+    },
+    "eave_m": "monitor_top_m",
+    "wall_color": "end_glass",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.159111,
+       39.9530422
+      ],
+      [
+       -75.1592052,
+       39.9525866
+      ],
+      [
+       -75.1591126,
+       39.9525752
+      ],
+      [
+       -75.1590184,
+       39.9530308
+      ],
+      [
+       -75.159111,
+       39.9530422
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The central monitor, 8 m wide along the ridge (LiDAR: a 2.3 m step up either side), s 7.0..58.0 m. The dark glazed stretch on the 2024 aerial, about 20-71 m from the south end (our measurement)."
+    },
+    "z0_m": {
+     "value": 31.9,
+     "unit": "m",
+     "estimate": true,
+     "reason": "From just inside the vault."
+    },
+    "eave_m": "monitor_top_m",
+    "wall_color": "end_glass",
+    "roof": {
+     "form": "flat",
+     "color": "skylight"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1592052,
+       39.9525866
+      ],
+      [
+       -75.1592347,
+       39.9524436
+      ],
+      [
+       -75.1591422,
+       39.9524322
+      ],
+      [
+       -75.1591126,
+       39.9525752
+      ],
+      [
+       -75.1592052,
+       39.9525866
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The central monitor, 8 m wide along the ridge (LiDAR: a 2.3 m step up either side), s 58.0..74.0 m. Membrane-covered (2024 aerial)."
+    },
+    "z0_m": {
+     "value": 31.9,
+     "unit": "m",
+     "estimate": true,
+     "reason": "From just inside the vault."
+    },
+    "eave_m": "monitor_top_m",
+    "wall_color": "end_glass",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1590269,
+       39.9540056
+      ],
+      [
+       -75.1590662,
+       39.9538153
+      ],
+      [
+       -75.1587075,
+       39.9537711
+      ],
+      [
+       -75.1586681,
+       39.9539614
+      ],
+      [
+       -75.1590269,
+       39.9540056
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The enclosed bridge over Arch Street, about 31 m wide, from the shed's north end to the Convention Center's face (the LiDAR (PASDA 7154) in the shed's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid), our tracing)."
+    },
+    "eave_m": "bridge_top_m",
+    "wall_color": "bridge",
+    "roof": {
+     "form": "flat",
+     "color": "bridge"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1590789,
+       39.954012
+      ],
+      [
+       -75.1591183,
+       39.9538218
+      ],
+      [
+       -75.1590662,
+       39.9538153
+      ],
+      [
+       -75.1590269,
+       39.9540056
+      ],
+      [
+       -75.1590789,
+       39.954012
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A lower strip along the bridge's side (the LiDAR (PASDA 7154) in the shed's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid), our tracing)."
+    },
+    "eave_m": "bridge_side_m",
+    "wall_color": "bridge",
+    "roof": {
+     "form": "flat",
+     "color": "bridge"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1586681,
+       39.9539614
+      ],
+      [
+       -75.1587075,
+       39.9537711
+      ],
+      [
+       -75.1586554,
+       39.9537647
+      ],
+      [
+       -75.158616,
+       39.953955
+      ],
+      [
+       -75.1586681,
+       39.9539614
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A lower strip along the bridge's side (the LiDAR (PASDA 7154) in the shed's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid), our tracing)."
+    },
+    "eave_m": "bridge_side_m",
+    "wall_color": "bridge",
+    "roof": {
+     "form": "flat",
+     "color": "bridge"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1596785,
+       39.9524676
+      ],
+      [
+       -75.1596859,
+       39.9524298
+      ],
+      [
+       -75.1596974,
+       39.9523814
+      ],
+      [
+       -75.1597055,
+       39.9523485
+      ],
+      [
+       -75.1587508,
+       39.9522313
+      ],
+      [
+       -75.1587265,
+       39.9523527
+      ],
+      [
+       -75.1596785,
+       39.9524676
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/335512395",
+     "note": "OSM way 335512395, the concourse ('great passenger corridor or lobby, 50 ft. wide', Wilson p. 134), ODbL."
+    },
+    "eave_m": "concourse_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "hh_roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1597055,
+       39.9523485
+      ],
+      [
+       -75.1587508,
+       39.9522313
+      ],
+      [
+       -75.158757,
+       39.9521968
+      ],
+      [
+       -75.1587966,
+       39.9520136
+      ],
+      [
+       -75.1588087,
+       39.9519519
+      ],
+      [
+       -75.1588425,
+       39.9519555
+      ],
+      [
+       -75.1588459,
+       39.9519399
+      ],
+      [
+       -75.1591052,
+       39.9519728
+      ],
+      [
+       -75.1590987,
+       39.9520037
+      ],
+      [
+       -75.1594687,
+       39.9520507
+      ],
+      [
+       -75.1594749,
+       39.9520217
+      ],
+      [
+       -75.1594823,
+       39.9520227
+      ],
+      [
+       -75.1597461,
+       39.9520562
+      ],
+      [
+       -75.1597387,
+       39.9520905
+      ],
+      [
+       -75.1597622,
+       39.9520935
+      ],
+      [
+       -75.1597055,
+       39.9523485
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "OSM way 335293079 (ODbL) less the recessed center of the Market front (Scaled from Carol M. Highsmith's near-frontal photo of the Market Street front (public domain, https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif; research notes), 267 ft across; about +-10%; the LiDAR's roof edge steps back about 3.5 m over the middle 32 m)."
+    },
+    "eave_m": "headhouse_roof_m",
+    "wall_color": "pink_brick",
+    "roof": {
+     "form": "flat",
+     "color": "hh_roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 1.2,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The projecting copper cornice (Wilson p. 130; photo), drawn as a slab for its shadow line."
+     },
+     "thick_m": {
+      "value": 1.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "copper"
+    },
+    "facade": {
+     "bay_m": "bay_m",
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The ground floor's 12 arched bays (photo, research notes); sizes are our estimate."
+       },
+       "t1_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 3.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Opening width; Scaled from Carol M. Highsmith's near-frontal photo of the Market Street front (public domain, https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif; research notes), 267 ft across; about +-10%."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 9.39,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The tall second story (35 ft floor to floor, Wilson's story table (Joseph M. Wilson, 'The Philadelphia and Reading Terminal Railroad and Station in Philadelphia,' Trans. ASCE vol. XXXIV (1895), public domain (archive.org OCR text), p. 130), from a first floor about 0.8 m above the curb); arched windows, sizes our estimate."
+       },
+       "t1_m": {
+        "value": 16.55,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 2.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Opening width; Scaled from Carol M. Highsmith's near-frontal photo of the Market Street front (public domain, https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif; research notes), 267 ft across; about +-10%."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 19.55,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Third floor, Wilson's story table (Joseph M. Wilson, 'The Philadelphia and Reading Terminal Railroad and Station in Philadelphia,' Trans. ASCE vol. XXXIV (1895), public domain (archive.org OCR text), p. 130), from a first floor about 0.8 m above the curb; arched (photo)."
+       },
+       "t1_m": {
+        "value": 22.43,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Opening width; Scaled from Carol M. Highsmith's near-frontal photo of the Market Street front (public domain, https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif; research notes), 267 ft across; about +-10%."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 24.43,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Fourth floor, Wilson's story table (Joseph M. Wilson, 'The Philadelphia and Reading Terminal Railroad and Station in Philadelphia,' Trans. ASCE vol. XXXIV (1895), public domain (archive.org OCR text), p. 130), from a first floor about 0.8 m above the curb; arched (photo)."
+       },
+       "t1_m": {
+        "value": 26.75,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Opening width; Scaled from Carol M. Highsmith's near-frontal photo of the Market Street front (public domain, https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif; research notes), 267 ft across; about +-10%."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 28.55,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Fifth floor, Wilson's story table (Joseph M. Wilson, 'The Philadelphia and Reading Terminal Railroad and Station in Philadelphia,' Trans. ASCE vol. XXXIV (1895), public domain (archive.org OCR text), p. 130), from a first floor about 0.8 m above the curb; arched (photo)."
+       },
+       "t1_m": {
+        "value": 30.86,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Opening width; Scaled from Carol M. Highsmith's near-frontal photo of the Market Street front (public domain, https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif; research notes), 267 ft across; about +-10%."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 32.66,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Sixth floor, Wilson's story table (Joseph M. Wilson, 'The Philadelphia and Reading Terminal Railroad and Station in Philadelphia,' Trans. ASCE vol. XXXIV (1895), public domain (archive.org OCR text), p. 130), from a first floor about 0.8 m above the curb; arched (photo: four tiers of arched windows above the second story)."
+       },
+       "t1_m": {
+        "value": 34.98,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Opening width; Scaled from Carol M. Highsmith's near-frontal photo of the Market Street front (public domain, https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif; research notes), 267 ft across; about +-10%."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 36.78,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Seventh floor, Wilson's story table (Joseph M. Wilson, 'The Philadelphia and Reading Terminal Railroad and Station in Philadelphia,' Trans. ASCE vol. XXXIV (1895), public domain (archive.org OCR text), p. 130), from a first floor about 0.8 m above the curb; square-headed (photo)."
+       },
+       "t1_m": {
+        "value": 38.99,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "rect",
+       "width_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Opening width; Scaled from Carol M. Highsmith's near-frontal photo of the Market Street front (public domain, https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif; research notes), 267 ft across; about +-10%."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 40.69,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The attic frieze's round oculi (photo), drawn 1.2 m (the 1 m rule)."
+       },
+       "t1_m": {
+        "value": 41.89,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Opening width; Scaled from Carol M. Highsmith's near-frontal photo of the Market Street front (public domain, https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif; research notes), 267 ft across; about +-10%."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Wilson p. 130: 'pink eastern granite for the height of the basement and first story'."
+       },
+       "t1_m": {
+        "value": 8.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The granite's top, about 28 ft; Scaled from Carol M. Highsmith's near-frontal photo of the Market Street front (public domain, https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif; research notes), 267 ft across; about +-10%."
+       },
+       "color": "granite"
+      },
+      {
+       "t0_m": {
+        "value": 17.95,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A terra cotta string course at the third floor (photo), a drawing cue."
+       },
+       "t1_m": {
+        "value": 18.95,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A 1 m line (the drawing rule)."
+       },
+       "color": "terracotta"
+      },
+      {
+       "t0_m": {
+        "value": 39.39,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The terra cotta band under the attic frieze (photo), a drawing cue."
+       },
+       "t1_m": {
+        "value": 40.39,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A 1 m line."
+       },
+       "color": "terracotta"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The Market front, the 12th Street side and the recess's walls."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1590987,
+       39.9520037
+      ],
+      [
+       -75.1594687,
+       39.9520507
+      ],
+      [
+       -75.1594754,
+       39.9520194
+      ],
+      [
+       -75.1591053,
+       39.9519725
+      ],
+      [
+       -75.1590987,
+       39.9520037
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The recessed center of the Market front: about 32 m long and 3.5 m deep (LiDAR roof edge; photo: about 117 ft), up to the loggia's balustrade."
+    },
+    "eave_m": "loggia_top_m",
+    "wall_color": "pink_brick",
+    "roof": {
+     "form": "flat",
+     "color": "terracotta"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 5.333,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The loggia's six tall arches across the recess (photo; Wilson p. 133: 'The open porch or loggia')."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The ground floor's arched bays continue under the loggia (photo)."
+       },
+       "t1_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 3.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Opening width; Scaled from Carol M. Highsmith's near-frontal photo of the Market Street front (public domain, https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif; research notes), 267 ft across; about +-10%."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 8.89,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The loggia's tall arches (photo), up to the balustrade; sizes our estimate."
+       },
+       "t1_m": {
+        "value": 18.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Opening width; Scaled from Carol M. Highsmith's near-frontal photo of the Market Street front (public domain, https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif; research notes), 267 ft across; about +-10%."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The granite base, as the front."
+       },
+       "t1_m": {
+        "value": 8.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the front."
+       },
+       "color": "granite"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The recess's front wall."
+     }
+    }
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): the headhouse's arched tiers over a granite base; the shed's two rows of arched openings over its granite base course"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Dimensions: Joseph M. Wilson, 'The Philadelphia and Reading Terminal Railroad and Station in Philadelphia,' Trans. ASCE vol. XXXIV (1895), public domain (archive.org OCR text), https://archive.org/download/transactionsofam34amer/transactionsofam34amer_djvu.txt; NHL nomination, Philadelphia and Reading Railroad: Terminal Station and Trainshed (NRIS 72001170, 1976), https://npgallery.nps.gov/GetAsset/4610585f-2c0a-40f2-8419-5971375b3c70",
+  "Reference images: Heffron & Phelps lithograph, ca. 1891, public domain, https://commons.wikimedia.org/wiki/File:New_Terminal_Depot_at_Philadelphia_LOC_01533v.jpg; Carol M. Highsmith, public domain, https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif"
+ ],
+ "review": {
+  "open_questions": [
+   "The shed's arch is pointed and three-centered (Wilson); the model's barrel is a circular arc fitted to the LiDAR, a little high at the haunches and low near the monitor.",
+   "Wilson's four side ventilators: the LiDAR shows asymmetric 1-2 m steps that may be them; not built.",
+   "Today's north end of the shed (where the Arch Street bridge joins) isn't described; drawn as glazed, like the original ends.",
+   "The headhouse's roof: Wilson's story table and his stated total disagree by about 13 ft; the LiDAR roof (44.6 m) is used.",
+   "No license-OK color photo of the Market front is on file; the headhouse colors are picks from Wilson's material list. The Highsmith photo (public domain) could be added.",
+   "Filbert Street passes under the shed; the street openings in the 12th Street wall aren't drawn."
+  ]
+ }
+}

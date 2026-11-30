@@ -1,0 +1,16 @@
+{
+ "about": "Landmark batches for drawing and review (docs/landmarks_phase3_plan.md). scripts/52_landmark_pilot.py --batch <name> and scripts/51_landmark_review.py --batch <name> take their slugs from here. The 47 structures to model: the pilot eight plus the five Phase 3 batches (39).",
+ "batches": {
+  "pilot": ["city_hall", "liberty_place", "lincoln_financial_field", "citizens_bank_park", "xfinity_mobile_arena",
+            "art_museum", "boathouse_row", "tacony_palmyra_bridge"],
+  "classical": ["30th_street_station", "franklin_institute", "girard_college", "parkway_central_library", "rodin_museum",
+                "second_bank", "merchants_exchange", "fairmount_water_works"],
+  "towers_blocks": ["psfs", "comcast_center", "comcast_technology_center", "divine_lorraine", "academy_natural_sciences",
+                    "pafa", "wanamakers", "penn_museum", "lit_brothers", "union_league"],
+  "steeples_churches": ["independence_hall", "carpenters_hall", "college_hall", "fisher_fine_arts_library", "barbelin_hall",
+                        "cathedral_basilica", "christ_church", "baptist_temple", "gloria_dei", "old_st_josephs"],
+  "sheds_walls_rows": ["reading_terminal", "convention_center", "eastern_state", "elfreths_alley"],
+  "bridges": ["betsy_ross_bridge", "girard_point_bridge", "platt_bridge", "university_ave_bridge", "strawberry_mansion_bridge",
+              "falls_bridge", "connecting_railroad_bridge"]
+ }
+}

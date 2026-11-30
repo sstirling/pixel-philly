@@ -1,0 +1,125 @@
+{
+  "buildings_downloaded": 1092,
+  "buildings_in_scene": 2131,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 1084,
+    "max_hgt": 8
+  },
+  "height_outliers_max_gt_ratio_x_approx": [],
+  "tallest_buildings_m": [
+    {
+      "id": 414829,
+      "h": 92.35
+    },
+    {
+      "id": "492816-27",
+      "h": 80.88
+    },
+    {
+      "id": "492816-26",
+      "h": 80.77
+    },
+    {
+      "id": "492816-25",
+      "h": 80.72
+    },
+    {
+      "id": "492816-28",
+      "h": 80.63
+    },
+    {
+      "id": "492816-22",
+      "h": 77.29
+    },
+    {
+      "id": 298102,
+      "h": 77.11
+    },
+    {
+      "id": "492816-24",
+      "h": 76.03
+    },
+    {
+      "id": "492816-23",
+      "h": 75.5
+    },
+    {
+      "id": "492816-21",
+      "h": 75.49
+    }
+  ],
+  "trees_in_scene": 1960,
+  "ground_texture_px": [
+    5632,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5632,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.068560633038707e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 412,
+  "lidar_fallback_single_height": 13,
+  "lidar_parts": 1380,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 21,
+  "lidar_structure_parts": 69,
+  "lidar_structure_area_m2": 4783.2,
+  "lidar_structures_dropped_photo": 2,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 38108.4,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "rodin_museum": {
+      "kit": "colonnade_portico",
+      "prisms": 6,
+      "tubes": 0,
+      "facet_groups": 0,
+      "replaced_parts": 4,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 3,
+        "rms_m": 3.23,
+        "worst_m": -3.29
+      }
+    }
+  },
+  "facade_join": {
+    "address": 15,
+    "point": 17,
+    "unmatched": 19,
+    "parcel": 1041
+  },
+  "facade_match_rate": 0.983,
+  "facade_styles": {
+    "row_typical": 516,
+    "apartment_low": 244,
+    "row_postwar": 97,
+    "twin": 55,
+    "other": 49,
+    "row_modern": 42,
+    "mixed_storefront": 34,
+    "institutional": 18,
+    "office_tower": 12,
+    "detached": 6
+  },
+  "facade_materials": {
+    "brick": 1067,
+    "stone": 5,
+    "frame": 1
+  },
+  "facade_colour_source": {
+    "palette": 1039,
+    "aerial": 33,
+    "osm": 1
+  },
+  "facade_osm_footprints": 1,
+  "facade_osm_items": 15,
+  "facade_street_fronts": 34,
+  "facade_unmatched": "plain walls (no facade)"
+}

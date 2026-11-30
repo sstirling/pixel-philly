@@ -1,0 +1,1404 @@
+{
+ "slug": "college_hall",
+ "name": "College Hall (University of Pennsylvania)",
+ "wikidata": "Q5146410",
+ "kit": "steeple_block",
+ "about": "College Hall (Thomas W. Richards, 1870-72): 'Random green serpentine ashlar with Leiperville stone, brownstone, and Ohio stone trim' (HABS), 'a large 4 to 5 story masonry structure' topped by 'a slate mansarded story with wooden dormers, a story higher over the chapel' (NRHP 1977), 254 ft along College Green. Its towers came down in 1914 and 1929, 'leaving only their bases'; modeled as it stands today. Masses traced on the LiDAR; cornices from a photo-scaled mansard depth.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1937434,
+    39.9516832
+   ],
+   [
+    -75.1936993,
+    39.9516778
+   ],
+   [
+    -75.1937053,
+    39.9516485
+   ],
+   [
+    -75.1936623,
+    39.9516432
+   ],
+   [
+    -75.1936565,
+    39.9516461
+   ],
+   [
+    -75.1936486,
+    39.9516501
+   ],
+   [
+    -75.1936402,
+    39.9516416
+   ],
+   [
+    -75.1936347,
+    39.9516409
+   ],
+   [
+    -75.193637,
+    39.9516296
+   ],
+   [
+    -75.1935665,
+    39.9516209
+   ],
+   [
+    -75.1935789,
+    39.9515607
+   ],
+   [
+    -75.1934698,
+    39.9515473
+   ],
+   [
+    -75.1934665,
+    39.9515632
+   ],
+   [
+    -75.1934322,
+    39.951559
+   ],
+   [
+    -75.1934316,
+    39.9515618
+   ],
+   [
+    -75.1934089,
+    39.951559
+   ],
+   [
+    -75.1934066,
+    39.9515704
+   ],
+   [
+    -75.1933848,
+    39.9515836
+   ],
+   [
+    -75.1933485,
+    39.9515792
+   ],
+   [
+    -75.1933321,
+    39.9515613
+   ],
+   [
+    -75.1933349,
+    39.951548
+   ],
+   [
+    -75.1932767,
+    39.9515409
+   ],
+   [
+    -75.1932833,
+    39.9515088
+   ],
+   [
+    -75.1932644,
+    39.9515064
+   ],
+   [
+    -75.1932711,
+    39.9514742
+   ],
+   [
+    -75.1932832,
+    39.9514756
+   ],
+   [
+    -75.1932911,
+    39.9514766
+   ],
+   [
+    -75.1932965,
+    39.9514502
+   ],
+   [
+    -75.1932799,
+    39.9514482
+   ],
+   [
+    -75.1932912,
+    39.9513939
+   ],
+   [
+    -75.1932919,
+    39.9513904
+   ],
+   [
+    -75.1932965,
+    39.9513909
+   ],
+   [
+    -75.1933044,
+    39.9513919
+   ],
+   [
+    -75.1933126,
+    39.951352
+   ],
+   [
+    -75.1932902,
+    39.9513492
+   ],
+   [
+    -75.1932993,
+    39.9513051
+   ],
+   [
+    -75.1933,
+    39.9513016
+   ],
+   [
+    -75.1933249,
+    39.9513046
+   ],
+   [
+    -75.1933361,
+    39.9512501
+   ],
+   [
+    -75.1933713,
+    39.9512544
+   ],
+   [
+    -75.1933768,
+    39.9512281
+   ],
+   [
+    -75.1934404,
+    39.9512359
+   ],
+   [
+    -75.1934345,
+    39.9512644
+   ],
+   [
+    -75.1934672,
+    39.9512684
+   ],
+   [
+    -75.1934618,
+    39.9512946
+   ],
+   [
+    -75.193483,
+    39.9512972
+   ],
+   [
+    -75.1934969,
+    39.9513079
+   ],
+   [
+    -75.1934953,
+    39.951316
+   ],
+   [
+    -75.193553,
+    39.951323
+   ],
+   [
+    -75.1935407,
+    39.9513824
+   ],
+   [
+    -75.193639,
+    39.9513944
+   ],
+   [
+    -75.1936513,
+    39.9513959
+   ],
+   [
+    -75.193674,
+    39.9513987
+   ],
+   [
+    -75.1936818,
+    39.9513997
+   ],
+   [
+    -75.1937024,
+    39.9512999
+   ],
+   [
+    -75.1937031,
+    39.9512964
+   ],
+   [
+    -75.1937459,
+    39.9513016
+   ],
+   [
+    -75.1937538,
+    39.9513026
+   ],
+   [
+    -75.1937586,
+    39.9512792
+   ],
+   [
+    -75.1937593,
+    39.9512757
+   ],
+   [
+    -75.1938534,
+    39.9512872
+   ],
+   [
+    -75.193848,
+    39.9513137
+   ],
+   [
+    -75.1938852,
+    39.9513183
+   ],
+   [
+    -75.1938636,
+    39.951423
+   ],
+   [
+    -75.1938753,
+    39.9514244
+   ],
+   [
+    -75.1939076,
+    39.9514284
+   ],
+   [
+    -75.1939279,
+    39.9514308
+   ],
+   [
+    -75.1940061,
+    39.9514404
+   ],
+   [
+    -75.1940183,
+    39.9513811
+   ],
+   [
+    -75.1940891,
+    39.9513898
+   ],
+   [
+    -75.1940908,
+    39.9513812
+   ],
+   [
+    -75.1941054,
+    39.9513736
+   ],
+   [
+    -75.194115,
+    39.9513747
+   ],
+   [
+    -75.1941204,
+    39.9513483
+   ],
+   [
+    -75.194155,
+    39.9513525
+   ],
+   [
+    -75.1941606,
+    39.9513255
+   ],
+   [
+    -75.194171,
+    39.9513267
+   ],
+   [
+    -75.1941789,
+    39.9513213
+   ],
+   [
+    -75.1942189,
+    39.9513262
+   ],
+   [
+    -75.1942234,
+    39.9513334
+   ],
+   [
+    -75.1942176,
+    39.9513618
+   ],
+   [
+    -75.1942472,
+    39.9513654
+   ],
+   [
+    -75.1942182,
+    39.9515059
+   ],
+   [
+    -75.1942277,
+    39.9515071
+   ],
+   [
+    -75.1942269,
+    39.9515109
+   ],
+   [
+    -75.194223,
+    39.9515301
+   ],
+   [
+    -75.1942191,
+    39.9515488
+   ],
+   [
+    -75.1942156,
+    39.9515658
+   ],
+   [
+    -75.1942076,
+    39.9515658
+   ],
+   [
+    -75.1942052,
+    39.9515658
+   ],
+   [
+    -75.1942046,
+    39.9515684
+   ],
+   [
+    -75.1941874,
+    39.9516521
+   ],
+   [
+    -75.1941389,
+    39.9516462
+   ],
+   [
+    -75.194136,
+    39.9516602
+   ],
+   [
+    -75.1941094,
+    39.9516741
+   ],
+   [
+    -75.1940781,
+    39.9516702
+   ],
+   [
+    -75.1940613,
+    39.9516515
+   ],
+   [
+    -75.1940643,
+    39.9516368
+   ],
+   [
+    -75.1940079,
+    39.9516298
+   ],
+   [
+    -75.194011,
+    39.9516146
+   ],
+   [
+    -75.1938876,
+    39.9515995
+   ],
+   [
+    -75.1938752,
+    39.9516593
+   ],
+   [
+    -75.1938064,
+    39.9516509
+   ],
+   [
+    -75.1938043,
+    39.9516609
+   ],
+   [
+    -75.1937572,
+    39.9516552
+   ],
+   [
+    -75.1937512,
+    39.9516842
+   ],
+   [
+    -75.1937434,
+    39.9516832
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 490558, about 82 x 45 m along its axes (porch and bays included).",
+  "replaces": {
+   "li_footprint_ids": [
+    490558
+   ],
+   "osm_ways": [
+    51367353
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 18.31,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 490558 (scripts/50_landmark_measure.py, output/landmarks/measure/college_hall.json)."
+  },
+  "front_length_m": {
+   "value": 77.419,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0600/pa0674/data/pa0674data.pdf",
+   "note": "Published as 254 ft. HABS PA-1643, University of Pennsylvania, College Hall: architectural data form (Susan McCown, 1984): '254'-0\" (twenty-five bay front) X 102'-4\"' (Nitzsche 1918 and the 1978 district form: 256 x 136 ft)."
+  },
+  "wing_top_m": {
+   "value": 19.95,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the mean of the two long edges of the long range's median height profile across it, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges); the profile is flat, 19.2-20.7 m: the mansard's top."
+  },
+  "mansard_m": {
+   "value": 7.01,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The mansard's depth, cornice to top, about 27% of the central pavilion's height in the public-domain photo https://commons.wikimedia.org/wiki/File:College_Hall_U_Penn.JPG (cornice at pixel row 600, mansard top at 230, grass at 1,600), applied to its LiDAR top (25.96 m); the wings' mansards take the same depth (the mansarded story, NRHP 1977). About +-15%."
+  },
+  "wing_cornice_m": {
+   "value": 12.94,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The wings' cornice: the long range's LiDAR top less the mansard's depth (mansard_m)."
+  },
+  "cornice_band_m": {
+   "value": 11.94,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The brownstone and 'Ohio stone' cornice (NRHP 1977), a 1 m band under the wings' cornice."
+  },
+  "center_cornice_m": {
+   "value": 18.95,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The central pavilion's cornice: its LiDAR top less the mansard's depth (mansard_m)."
+  },
+  "height_total_m": {
+   "value": 25.96,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the top of the central pavilion's median height profile across it, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges); the City footprint gives 94 ft (28.7 m, method not stated), and the LiDAR's 43.7 m maximum is probably the roof's flagpole."
+  }
+ },
+ "colors": {
+  "serpentine": {
+   "rgb": [
+    125,
+    120,
+    91
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:College_Hall_U_Penn.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/college_hall/0_wikimedia_commons.jpg",
+    "box": [
+     600,
+     950,
+     700,
+     1150
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The green serpentine ashlar of the walls: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "schist": {
+   "rgb": [
+    97,
+    90,
+    79
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:College_Hall_U_Penn.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/college_hall/0_wikimedia_commons.jpg",
+    "box": [
+     750,
+     1500,
+     950,
+     1600
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The dark schist base: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "slate": {
+   "rgb": [
+    110,
+    104,
+    100
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:College_Hall_U_Penn.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/college_hall/0_wikimedia_commons.jpg",
+    "box": [
+     1125,
+     325,
+     1200,
+     475
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The slate mansard: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "brownstone": {
+   "rgb": [
+    132,
+    110,
+    83
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:College_Hall_U_Penn.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/college_hall/0_wikimedia_commons.jpg",
+    "box": [
+     990,
+     590,
+     1150,
+     610
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The brownstone and Ohio stone cornice band: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "trim": {
+   "rgb": [
+    134,
+    94,
+    93
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:College_Hall_U_Penn.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/college_hall/0_wikimedia_commons.jpg",
+    "box": [
+     862,
+     150,
+     888,
+     275
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The dormers' red-brown painted trim and pinnacles: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "window": {
+   "rgb": [
+    40,
+    38,
+    40
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark window openings; our pick."
+  },
+  "roof": {
+   "rgb": [
+    172,
+    150,
+    126
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:490558"
+   },
+   "note": "The roofs seen from above (slate, the metal flats behind the mansards and dormers): median of the lit pixels (darkest 25% dropped) inside li 490558 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/college_hall.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1932601,
+       39.9515032
+      ],
+      [
+       -75.1942103,
+       39.9516136
+      ],
+      [
+       -75.1942435,
+       39.9514436
+      ],
+      [
+       -75.1932933,
+       39.9513332
+      ],
+      [
+       -75.1932601,
+       39.9515032
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -41..41 m by t -9..10 m in L&I footprint 490558's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The long east-west range (HABS: 'E-plan with center entry hall and longitudinal corridors')."
+    },
+    "eave_m": "wing_cornice_m",
+    "wall_color": "serpentine",
+    "facade": {
+     "bay_m": {
+      "value": 3.1,
+      "unit": "m",
+      "estimate": true,
+      "reason": "HABS: a '254'-0\" (twenty-five bay front)', 10.2 ft a bay on average; the rear takes the same spacing (our estimate)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Tall segmental-headed lower windows over the raised basement (NRHP 1977; 1900-10 photo, research notes); our estimate."
+       },
+       "t1_m": {
+        "value": 6.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 7.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper single and paired pointed windows (NRHP 1977: 'two-centered lancet windows'); our estimate."
+       },
+       "t1_m": {
+        "value": 11.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The dark gray schist base (NRHP 1977: 'all on a base of dark grey schist')."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The raised basement, about 8.5 ft; our estimate."
+       },
+       "color": "schist"
+      },
+      {
+       "t0_m": "cornice_band_m",
+       "t1_m": "wing_cornice_m",
+       "color": "brownstone"
+      }
+     ],
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 8 m or longer."
+     }
+    },
+    "roof": {
+     "form": "hip_rect",
+     "ridge_m": "wing_top_m",
+     "run_m": {
+      "value": 2.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The steep mansard's run, cornice to its flat top (photo https://commons.wikimedia.org/wiki/File:College_Hall_U_Penn.JPG, a slope near 70 degrees); our estimate."
+     },
+     "color": "slate",
+     "top_color": "roof",
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Wooden dormers with pointed windows (NRHP 1977: 'a slate mansarded story with wooden dormers'), about 6.5 ft wide in the photo; our estimate."
+       },
+       "h_m": {
+        "value": 3.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope, about half the mansard; our estimate."
+       },
+       "pitch_m": {
+        "value": 6.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About one dormer every two bays (photo https://commons.wikimedia.org/wiki/File:College_Hall_U_Penn.JPG); our estimate."
+       },
+       "shape": "arch",
+       "color": "trim",
+       "opening_color": "window"
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1935787,
+       39.9516317
+      ],
+      [
+       -75.19388,
+       39.9516667
+      ],
+      [
+       -75.1939114,
+       39.9515057
+      ],
+      [
+       -75.1936101,
+       39.9514707
+      ],
+      [
+       -75.1935787,
+       39.9516317
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -12..14 m by t -19..-1 m in L&I footprint 490558's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The central pavilion on the north front, a story higher over the chapel (NRHP 1977)."
+    },
+    "eave_m": "center_cornice_m",
+    "wall_color": "serpentine",
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The chapel's tall lancet windows (NRHP 1977), spacing from the photo; our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower windows; our estimate."
+       },
+       "t1_m": {
+        "value": 7.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 1.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 9.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The chapel's two-light lancets (photo https://commons.wikimedia.org/wiki/File:College_Hall_U_Penn.JPG); our estimate."
+       },
+       "t1_m": {
+        "value": 16.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 2.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The schist base."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the wings'."
+       },
+       "color": "schist"
+      }
+     ],
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The pavilion's walls."
+     }
+    },
+    "roof": {
+     "form": "hip_rect",
+     "ridge_m": {
+      "value": 25.96,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the central pavilion's median height profile across it, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+     },
+     "run_m": {
+      "value": 2.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The steep mansard's run, cornice to its flat top (photo https://commons.wikimedia.org/wiki/File:College_Hall_U_Penn.JPG, a slope near 70 degrees); our estimate."
+     },
+     "color": "slate",
+     "top_color": "roof",
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Wooden dormers with pointed windows (NRHP 1977: 'a slate mansarded story with wooden dormers'), about 6.5 ft wide in the photo; our estimate."
+       },
+       "h_m": {
+        "value": 3.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope, about half the mansard; our estimate."
+       },
+       "pitch_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About one dormer every two bays (photo https://commons.wikimedia.org/wiki/File:College_Hall_U_Penn.JPG); our estimate."
+       },
+       "shape": "arch",
+       "color": "trim",
+       "opening_color": "window"
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1933222,
+       39.9513366
+      ],
+      [
+       -75.1934497,
+       39.9513514
+      ],
+      [
+       -75.1934671,
+       39.9512619
+      ],
+      [
+       -75.1933397,
+       39.9512471
+      ],
+      [
+       -75.1933222,
+       39.9513366
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -38.5..-27.5 m by t 10..20 m in L&I footprint 490558's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The east rear pavilion, projecting south and ending in a steep cross-gable (HABS: 'mansard roofs with cross-gables')."
+    },
+    "eave_m": "wing_cornice_m",
+    "wall_color": "serpentine",
+    "facade": {
+     "bay_m": {
+      "value": 3.1,
+      "unit": "m",
+      "estimate": true,
+      "reason": "HABS: a '254'-0\" (twenty-five bay front)', 10.2 ft a bay on average; the rear takes the same spacing (our estimate)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Tall segmental-headed lower windows over the raised basement (NRHP 1977; 1900-10 photo, research notes); our estimate."
+       },
+       "t1_m": {
+        "value": 6.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 7.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper single and paired pointed windows (NRHP 1977: 'two-centered lancet windows'); our estimate."
+       },
+       "t1_m": {
+        "value": 11.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The dark gray schist base (NRHP 1977: 'all on a base of dark grey schist')."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The raised basement, about 8.5 ft; our estimate."
+       },
+       "color": "schist"
+      },
+      {
+       "t0_m": "cornice_band_m",
+       "t1_m": "wing_cornice_m",
+       "color": "brownstone"
+      }
+     ],
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 8 m or longer."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "axis": "short",
+     "color": "slate",
+     "gable_color": "serpentine",
+     "ridge_m": {
+      "value": 21.53,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the east rear pavilion's median height profile across it, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges); the gable's ridge runs north-south."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.193693,
+       39.9513797
+      ],
+      [
+       -75.1938611,
+       39.9513992
+      ],
+      [
+       -75.1938785,
+       39.9513097
+      ],
+      [
+       -75.1937105,
+       39.9512902
+      ],
+      [
+       -75.193693,
+       39.9513797
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -6.5..8 m by t 10..20 m in L&I footprint 490558's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The middle rear pavilion, projecting south and ending in a steep cross-gable (HABS: 'mansard roofs with cross-gables')."
+    },
+    "eave_m": "wing_cornice_m",
+    "wall_color": "serpentine",
+    "facade": {
+     "bay_m": {
+      "value": 3.1,
+      "unit": "m",
+      "estimate": true,
+      "reason": "HABS: a '254'-0\" (twenty-five bay front)', 10.2 ft a bay on average; the rear takes the same spacing (our estimate)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Tall segmental-headed lower windows over the raised basement (NRHP 1977; 1900-10 photo, research notes); our estimate."
+       },
+       "t1_m": {
+        "value": 6.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 7.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper single and paired pointed windows (NRHP 1977: 'two-centered lancet windows'); our estimate."
+       },
+       "t1_m": {
+        "value": 11.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The dark gray schist base (NRHP 1977: 'all on a base of dark grey schist')."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The raised basement, about 8.5 ft; our estimate."
+       },
+       "color": "schist"
+      },
+      {
+       "t0_m": "cornice_band_m",
+       "t1_m": "wing_cornice_m",
+       "color": "brownstone"
+      }
+     ],
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 8 m or longer."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "axis": "short",
+     "color": "slate",
+     "gable_color": "serpentine",
+     "ridge_m": {
+      "value": 21.24,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the middle rear pavilion's median height profile across it, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges); the gable's ridge runs north-south."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1940986,
+       39.9514268
+      ],
+      [
+       -75.1942203,
+       39.9514409
+      ],
+      [
+       -75.194236,
+       39.9513604
+      ],
+      [
+       -75.1941143,
+       39.9513463
+      ],
+      [
+       -75.1940986,
+       39.9514268
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s 28.5..39 m by t 10..19 m in L&I footprint 490558's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The west rear pavilion, projecting south and ending in a steep cross-gable (HABS: 'mansard roofs with cross-gables')."
+    },
+    "eave_m": "wing_cornice_m",
+    "wall_color": "serpentine",
+    "facade": {
+     "bay_m": {
+      "value": 3.1,
+      "unit": "m",
+      "estimate": true,
+      "reason": "HABS: a '254'-0\" (twenty-five bay front)', 10.2 ft a bay on average; the rear takes the same spacing (our estimate)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Tall segmental-headed lower windows over the raised basement (NRHP 1977; 1900-10 photo, research notes); our estimate."
+       },
+       "t1_m": {
+        "value": 6.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 7.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper single and paired pointed windows (NRHP 1977: 'two-centered lancet windows'); our estimate."
+       },
+       "t1_m": {
+        "value": 11.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The dark gray schist base (NRHP 1977: 'all on a base of dark grey schist')."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The raised basement, about 8.5 ft; our estimate."
+       },
+       "color": "schist"
+      },
+      {
+       "t0_m": "cornice_band_m",
+       "t1_m": "wing_cornice_m",
+       "color": "brownstone"
+      }
+     ],
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 8 m or longer."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "axis": "short",
+     "color": "slate",
+     "gable_color": "serpentine",
+     "ridge_m": {
+      "value": 21.28,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the west rear pavilion's median height profile across it, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges); the gable's ridge runs north-south."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1932613,
+       39.9515582
+      ],
+      [
+       -75.1934119,
+       39.9515757
+      ],
+      [
+       -75.1934224,
+       39.951522
+      ],
+      [
+       -75.1932717,
+       39.9515045
+      ],
+      [
+       -75.1932613,
+       39.9515582
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -40..-27 m by t -15..-9 m in L&I footprint 490558's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The northeast end projection of the end pavilions on the north front."
+    },
+    "eave_m": "wing_cornice_m",
+    "wall_color": "serpentine",
+    "roof": {
+     "form": "hip_rect",
+     "ridge_m": "wing_top_m",
+     "run_m": {
+      "value": 2.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The steep mansard's run, cornice to its flat top (photo https://commons.wikimedia.org/wiki/File:College_Hall_U_Penn.JPG, a slope near 70 degrees); our estimate."
+     },
+     "color": "slate",
+     "top_color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1940492,
+       39.9516498
+      ],
+      [
+       -75.1941883,
+       39.9516659
+      ],
+      [
+       -75.1941987,
+       39.9516122
+      ],
+      [
+       -75.1940597,
+       39.9515961
+      ],
+      [
+       -75.1940492,
+       39.9516498
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s 28..40 m by t -15..-9 m in L&I footprint 490558's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The northwest end projection of the end pavilions on the north front."
+    },
+    "eave_m": "wing_cornice_m",
+    "wall_color": "serpentine",
+    "roof": {
+     "form": "hip_rect",
+     "ridge_m": "wing_top_m",
+     "run_m": {
+      "value": 2.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The steep mansard's run, cornice to its flat top (photo https://commons.wikimedia.org/wiki/File:College_Hall_U_Penn.JPG, a slope near 70 degrees); our estimate."
+     },
+     "color": "slate",
+     "top_color": "roof"
+    }
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): segmental lower and pointed upper windows over a schist base, a brownstone cornice band, the chapel's lancets, painted dormers on the mansards"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Sources: HABS PA-1643, University of Pennsylvania, College Hall: architectural data form (Susan McCown, 1984) (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0600/pa0674/data/pa0674data.pdf); NRHP nomination, College Hall (78002444, Jeff Cohen, 1977) (https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/78002444.pdf); Penn University Archives (https://archives.upenn.edu/exhibits/penn-history/university-china/wedgwood-plates-1940/college-hall-portico/)",
+  "Reference photo: Smallbones / Wikimedia Commons, public domain, https://commons.wikimedia.org/wiki/File:College_Hall_U_Penn.JPG"
+ ],
+ "review": {
+  "open_questions": [
+   "No source gives cornice, eave or ridge heights or pitches; the masses are LiDAR tracings and the cornices come from one photo-scaled mansard depth.",
+   "The reference photo on file shows the north front; the camera sees the south. Better picks: HABS PA-1643-2, 'REAR SIDE' (public domain, https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0600/pa0674/photos/139181pu.tif) and the south face of the west wing (CC BY 4.0, https://commons.wikimedia.org/wiki/File:Image_of_Perelman_Quadrangle.jpg).",
+   "The tower stubs, the central pavilion's truncated corner spires and the tall south chimney aren't drawn (no sizes; the stubs don't stand clear of the roof in the LiDAR).",
+   "The west wing was re-clad in cast stone in 2021-25 (https://www.kmarchitects.com/project/college-hall-west-wing/), so its green may read more even than the east wing's.",
+   "The south face's bay count isn't documented; the front's 25-bay spacing is used."
+  ]
+ }
+}

@@ -1,0 +1,372 @@
+{
+ "slug": "girard_college",
+ "name": "Girard College, Founder's Hall",
+ "wikidata": "Q3768575",
+ "kit": "colonnade_portico",
+ "about": "Thomas U. Walter's Founder's Hall (1833-47): a three-story marble cella inside a full peristyle of 34 fluted Corinthian columns, 6 ft thick and 66 ft 9 in tall, on a stepped base, under one low gable roof running north-south. Sizes come from the HABS measured drawings and data pages; the roof's pitch from the 2022 LiDAR (about 13 degrees, as the HABS drawing). The college's other buildings stay as the map has them.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1703088,
+    39.9744006
+   ],
+   [
+    -75.1697174,
+    39.9743271
+   ],
+   [
+    -75.1698448,
+    39.9737166
+   ],
+   [
+    -75.1704322,
+    39.9737917
+   ],
+   [
+    -75.1703088,
+    39.9744006
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 234319 (2035 S COLLEGE AVE, Founder's Hall), about 73.1 x 51.4 m: the stepped base. Index point corrected to it Nov. 27 (data/landmarks/manifest.json coord_override).",
+  "replaces": {
+   "li_footprint_ids": [
+    234319
+   ],
+   "osm_ways": []
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 35.84,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 234319 (scripts/50_landmark_measure.py, output/landmarks/measure/girard_college.json)."
+  },
+  "roof_peak_m": {
+   "value": 30.04,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: 99th-percentile surface height inside L&I 234319: the ridge. HABS: 'ninety-nine feet' from the base of the steps to the top of the pediment (scripts/50_landmark_measure.py, output/landmarks/measure/girard_college.json)."
+  },
+  "cella_length_m": {
+   "value": 51.664,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/sheet/00001a.tif",
+   "note": "Published as 169 ft 6 in. HABS PA-1731, Girard College, Founder's Hall: data pages and measured drawings (Library of Congress, public domain), plan sheet 1 (the data pages' 114 x 216 ft cella is a slip)."
+  },
+  "cella_width_m": {
+   "value": 34.849,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/sheet/00001a.tif",
+   "note": "Published as 114 ft 4 in. HABS PA-1731, Girard College, Founder's Hall: data pages and measured drawings (Library of Congress, public domain), plan sheet 1."
+  },
+  "portico_floor_width_m": {
+   "value": 49.378,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/sheet/00001a.tif",
+   "note": "Published as 162 ft. HABS PA-1731, Girard College, Founder's Hall: data pages and measured drawings (Library of Congress, public domain), plan sheet 1: portico floor 162 ft 0 in x 216 ft 6 in."
+  },
+  "steps_m": {
+   "value": 2.083,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/sheet/00002a.tif",
+   "note": "Published as 6 ft 10 in. HABS PA-1731, Girard College, Founder's Hall: data pages and measured drawings (Library of Congress, public domain), column sheet 2: the steps."
+  },
+  "column_height_m": {
+   "value": 20.345,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/sheet/00002a.tif",
+   "note": "Published as 66 ft 9 in. HABS PA-1731, Girard College, Founder's Hall: data pages and measured drawings (Library of Congress, public domain), sheet 2: base to the top of the capital (shaft 55 ft, capital 8 ft, base about 3 ft 9 in)."
+  },
+  "column_diameter_m": {
+   "value": 1.829,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/sheet/00002a.tif",
+   "note": "Published as 6 ft. HABS PA-1731, Girard College, Founder's Hall: data pages and measured drawings (Library of Congress, public domain)."
+  },
+  "entablature_m": {
+   "value": 5.08,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/sheet/00002a.tif",
+   "note": "Published as 16 ft 8 in. HABS PA-1731, Girard College, Founder's Hall: data pages and measured drawings (Library of Congress, public domain), with dentils; to 90 ft 3 in at the cornice."
+  },
+  "main_height_m": {
+   "value": 27.508,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/sheet/00002a.tif",
+   "note": "Published as 90 ft 3 in. HABS PA-1731, Girard College, Founder's Hall: data pages and measured drawings (Library of Congress, public domain): the top of the cornice above the base of the steps."
+  },
+  "roof_rise_m": {
+   "value": 5.6,
+   "unit": "m",
+   "estimate": true,
+   "reason": "LiDAR profile across the roof's short axis through its center (PASDA 7154, 0.5 m grid): the roof rises from about 24.5 m above the ground ring at its edges to 30.1 m at the ridge, a pitch of about 13 degrees, as the HABS drawing's 12-13 degrees; the profile is read off data/processed/south_lidar_lidar_grid.npz, not by 50_landmark_measure.py."
+  },
+  "ridge_m": {
+   "value": 33.108,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The HABS cornice (90 ft 3 in above the steps' base) plus the LiDAR's 5.6 m rise: about 108 ft, as the HABS drawing's pitch gives (its text's 99 ft doesn't fit its own drawings)."
+  },
+  "column_count": {
+   "value": 34,
+   "unit": "columns",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/sheet/00001a.tif",
+   "note": "HABS PA-1731, Girard College, Founder's Hall: data pages and measured drawings (Library of Congress, public domain): 8 on each end, 11 on each flank (plan sheet 1)."
+  }
+ },
+ "colors": {
+  "marble": {
+   "rgb": [
+    218,
+    214,
+    205
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "White Chester County marble (HABS data pages). The HABS color photo (https://www.loc.gov/resource/hhh.pa0731.color.572365c) has a strong orange cast (the cella reads 180,123,85), so this light warm white is our pick."
+  },
+  "marble_shade": {
+   "rgb": [
+    168,
+    164,
+    156
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The same marble in the peristyle's shade, for shadow lines; our pick (see marble)."
+  },
+  "window": {
+   "rgb": [
+    44,
+    44,
+    50
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark casement windows in the cella's recessed groups (HABS photos); the color photo's cast rules out sampling."
+  },
+  "roof": {
+   "rgb": [
+    199,
+    198,
+    181
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:234319"
+   },
+   "note": "The roof seen from above (standing-seam metal since the 1880s, replaced 2005, HABS): median of the lit pixels (darkest 25% dropped) inside li 234319 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/girard_college.json)."
+  },
+  "roof_shade": {
+   "rgb": [
+    149,
+    148,
+    136
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The roof's aerial color (roof) darkened by a quarter, for the ridge line (a drawing cue, our pick)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1699198,
+       39.9738042
+      ],
+      [
+       -75.1698262,
+       39.9742659
+      ],
+      [
+       -75.1702298,
+       39.9743146
+      ],
+      [
+       -75.1703234,
+       39.9738529
+      ],
+      [
+       -75.1699198,
+       39.9738042
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The HABS cella (169 ft 6 in by 114 ft 4 in) centered in the L&I outline's rectangle."
+    },
+    "z0_m": "steps_m",
+    "eave_m": "main_height_m",
+    "wall_color": "marble",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "ridge_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "marble",
+     "extend_m": {
+      "value": 7.264,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The roof covers the peristyle out to the portico floor's edge: (162 ft - 114 ft 4 in) / 2 (HABS plan)."
+     },
+     "paint": {
+      "ridge": {
+       "w_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A ridge line about 1 m wide, the smallest mark that survived the pilot drawings (a drawing cue)."
+       },
+       "color": "roof_shade"
+      },
+      "rake": {
+       "w_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The shadow under the pediment's raking and horizontal cornices, about 1 m (HABS sheet 2 shows a cornice of about 3 ft; a drawing cue)."
+       },
+       "color": "marble_shade"
+      }
+     }
+    },
+    "facade": {
+     "bay_m": {
+      "value": 2.616,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Window bays about 8.6 ft apart in the flank's recessed groups, scaled from the HABS plan sheet 1 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/sheet/00001a.tif)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-story casements, scaled from HABS photos 1-3 against the 66 ft 9 in columns."
+       },
+       "t1_m": {
+        "value": 7.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 12-13 ft tall (the same photos)."
+       },
+       "width_m": {
+        "value": 1.676,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 5 ft 6 in wide (the same photos)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 10.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Second-story windows reach the floor (iron balconies), the same photos."
+       },
+       "t1_m": {
+        "value": 14.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 12-13 ft tall."
+       },
+       "width_m": {
+        "value": 1.676,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 5 ft 6 in wide, as the first-story casements (HABS photos 1-3)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 17.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Small third-story windows at floor level, the same photos."
+       },
+       "t1_m": {
+        "value": 18.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 5 ft tall."
+       },
+       "width_m": {
+        "value": 1.676,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 5 ft 6 in wide, as the first-story casements (HABS photos 1-3)."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 40.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Only the long flanks have window groups; the ends are plain walls with one great doorway (HABS)."
+     }
+    }
+   },
+   {
+    "type": "peristyle",
+    "block": {
+     "value": 0,
+     "unit": "index",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/sheet/00001a.tif",
+     "note": "The cella above."
+    },
+    "offset_m": {
+     "value": 7.264,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The columns' outer faces on the portico floor's edge (HABS plan)."
+    },
+    "columns_end": {
+     "value": 8,
+     "unit": "columns",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/sheet/00001a.tif",
+     "note": "HABS PA-1731, Girard College, Founder's Hall: data pages and measured drawings (Library of Congress, public domain), plan sheet 1."
+    },
+    "columns_side": {
+     "value": 11,
+     "unit": "columns",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/sheet/00001a.tif",
+     "note": "HABS PA-1731, Girard College, Founder's Hall: data pages and measured drawings (Library of Congress, public domain), plan sheet 1."
+    },
+    "column_d_m": "column_diameter_m",
+    "z0_m": "steps_m",
+    "column_top_m": {
+     "value": 22.428,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The steps (6 ft 10 in) plus the 66 ft 9 in columns (HABS sheet 2)."
+    },
+    "entablature_m": "entablature_m",
+    "color": "marble"
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): three rows on the long flanks behind the columns"
+ },
+ "credits": [
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Measured drawings and data: HABS PA-1731, Girard College, Founder's Hall: data pages and measured drawings (Library of Congress, public domain), https://www.loc.gov/item/pa0731/",
+  "Reference photo: Historic American Buildings Survey, Library of Congress, public domain, https://www.loc.gov/resource/hhh.pa0731.color.572365c"
+ ],
+ "review": {
+  "open_questions": [
+   "Height: the HABS text gives 99 ft to the pediment top, the drawing plus a 12-13 degree pitch about 108 ft; the LiDAR's rise (5.6 m, about 13 degrees) agrees with the drawing, so the ridge is the cornice plus that rise.",
+   "The LiDAR's ground ring sits about 3 m above the steps' base (the hall stands on lower ground than its surroundings, or the ring catches terraces); not checked on the ground."
+  ]
+ }
+}

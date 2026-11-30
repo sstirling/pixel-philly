@@ -428,6 +428,24 @@
           "local_path": "data/landmarks/refs/reading_terminal/2_loc_habs.jpg",
           "pick": null,
           "review_note": "Market interior"
+        },
+        {
+          "source": "wikimedia_commons",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Reading_Terminal_and_Market_Building%2C_extensively_renovated_in_the_1990s%2C_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia%2C_Pennsylvania_LCCN2011633558.tif/lossy-page1-3840px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Reading_Terminal_and_Market_Building%2C_extensively_renovated_in_the_1990s%2C_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia%2C_Pennsylvania_LCCN2011633558.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 3840,
+          "height": 2941,
+          "caption": "Reading Terminal and Market Building, extensively renovated in the 1990s, with parts of it becoming the new Pennsylvania Convention Center in Philadelphia, Pennsylvania",
+          "license": "Public domain",
+          "license_url": null,
+          "author": "Carol M. Highsmith",
+          "credit": "Carol M. Highsmith, Library of Congress (LCCN 2011633558) / Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Reading_Terminal_and_Market_Building,_extensively_renovated_in_the_1990s,_with_parts_of_it_becoming_the_new_Pennsylvania_Convention_Center_in_Philadelphia,_Pennsylvania_LCCN2011633558.tif)",
+          "local_path": "data/landmarks/refs/reading_terminal/3_wikimedia_commons.jpg",
+          "added_by": "batch 4 research notes (research_batch4_reading_convention.md); picked by Stephen, Nov. 28",
+          "reviewed": true,
+          "pick": "primary",
+          "review_note": "Market Street (south) front, near-frontal, elevated, 1990s; shed roof visible behind"
         }
       ],
       "status": "needs_ref",
@@ -1287,7 +1305,13 @@
           "review_note": "B&W oblique; same view"
         }
       ],
-      "status": "ok"
+      "status": "ok",
+      "coord_override": {
+        "lon": -75.17012,
+        "lat": 39.97413,
+        "source": "City L&I building footprint of Founder's Hall (centroid), data/raw/downtown_buildings.geojson",
+        "note": "Wikidata P625 (Q3768575) falls inside the 'Junior School' footprint about 350 m west; the model is Founder's Hall (Nov. 27 research)."
+      }
     },
     {
       "slug": "baptist_temple",
@@ -2202,7 +2226,13 @@
           "pick": "backup",
           "review_note": "Color oblique along the side; CC BY"
         }
-      ]
+      ],
+      "coord_override": {
+        "lon": -75.1636671,
+        "lat": 39.9552377,
+        "source": "OpenStreetMap way 333931830, 'Pennsylvania Academy of the Fine Arts' (centroid), output/landmarks/measure/pafa.json",
+        "note": "Wikidata P625 (Q1952033) falls on the Samuel M.V. Hamilton Building (L&I 290829) about 40 m east; the model is the 1876 Furness building (Nov. 28)."
+      }
     },
     {
       "slug": "liberty_place",
@@ -2435,7 +2465,13 @@
           "review_note": "The 15th St annex, not the 1865 building"
         }
       ],
-      "status": "ok"
+      "status": "ok",
+      "coord_override": {
+        "lon": -75.16461,
+        "lat": 39.949978,
+        "source": "OpenStreetMap way 334239472, 'Union League of Philadelphia' (centroid), output/landmarks/measure/union_league.json",
+        "note": "Wikidata P625 (Q16238498) falls on the Philadelphia Stock Exchange building (L&I 314918) about 17 m away; the model is the 1865 League house (Nov. 28)."
+      }
     },
     {
       "slug": "second_bank",
@@ -3103,7 +3139,13 @@
           "review_note": "Color oblique; Arch St facade and arched roofline (1993 building)"
         }
       ],
-      "status": "ok"
+      "status": "ok",
+      "coord_override": {
+        "lon": -75.160288,
+        "lat": 39.954961,
+        "source": "OpenStreetMap way 42784639 (the 1993 Pennsylvania Convention Center halls between 11th and 13th, north of Arch) centroid, output/landmarks/measure/convention_center.json",
+        "note": "The Wikidata point falls on the Reading Terminal's train shed, which is its own landmark (reading_terminal); the Convention Center dossier models the 1993 halls and the 2011 expansion (batch 4 research, Nov. 28)."
+      }
     },
     {
       "status": "ok",
@@ -3263,7 +3305,13 @@
       },
       "references": [],
       "status": "needs_ref",
-      "status_note": "All 9 files in its Commons category are CC BY-SA; searches found only a marker, interiors and drawings"
+      "status_note": "All 9 files in its Commons category are CC BY-SA; searches found only a marker, interiors and drawings",
+      "coord_override": {
+        "lon": -75.1475491,
+        "lat": 39.9468284,
+        "source": "OpenStreetMap way 338216569 (Old St. Joseph's Church; L&I footprint 326497) centroid, output/landmarks/measure/old_st_josephs.json",
+        "note": "The Wikidata point falls on L&I 490852 (316 Willings Alley), about 35 m south across the alley; the church stands north of the alley behind the courtyard (batch 3 research, Nov. 28)."
+      }
     },
     {
       "slug": "lit_brothers",
@@ -3388,8 +3436,10 @@
           "credit": "Jstuby / Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:Pennsauken_Creek_New_Jersey_2020.jpg)",
           "wikidata_p18": false,
           "heuristic_score": 7,
-          "reviewed": false,
-          "local_path": "data/landmarks/refs/betsy_ross_bridge/0_wikimedia_commons.jpg"
+          "reviewed": true,
+          "local_path": "data/landmarks/refs/betsy_ross_bridge/0_wikimedia_commons.jpg",
+          "pick": null,
+          "review_note": "Wrong subject: Pennsauken Creek aerial."
         },
         {
           "source": "wikimedia_commons",
@@ -3405,8 +3455,10 @@
           "credit": "SnowFire / Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Betsy_Ross_Bridge,_from_Delair_Bridge,_July_2024.jpg)",
           "wikidata_p18": false,
           "heuristic_score": 3,
-          "reviewed": false,
-          "local_path": "data/landmarks/refs/betsy_ross_bridge/1_wikimedia_commons.jpg"
+          "reviewed": true,
+          "local_path": "data/landmarks/refs/betsy_ross_bridge/1_wikimedia_commons.jpg",
+          "pick": null,
+          "review_note": "July 2024, CC BY: current paint, distant side view."
         },
         {
           "source": "wikimedia_commons",
@@ -3422,10 +3474,32 @@
           "credit": "SnowFire / Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Betsy_Ross_Bridge,_from_Delair_Bridge,_July_2024_2.jpg)",
           "wikidata_p18": false,
           "heuristic_score": 3,
-          "reviewed": false,
-          "local_path": "data/landmarks/refs/betsy_ross_bridge/2_wikimedia_commons.jpg"
+          "reviewed": true,
+          "local_path": "data/landmarks/refs/betsy_ross_bridge/2_wikimedia_commons.jpg",
+          "pick": "primary",
+          "review_note": "Same view as the backup. Primary per Stephen, Nov. 28 (batch 5 photo pick A)."
+        },
+        {
+          "source": "wikimedia_commons",
+          "source_url": "https://commons.wikimedia.org/wiki/File:BetsyRossBridge.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/BetsyRossBridge.jpg/1920px-BetsyRossBridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/BetsyRossBridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 2691,
+          "height": 1868,
+          "caption": "Betsy Ross Bridge, next to Philadelphia, Pennsylvania",
+          "title": "File:BetsyRossBridge.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "en:User:Ottseetotsee",
+          "credit": "en:User:Ottseetotsee / Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:BetsyRossBridge.jpg)",
+          "reviewed": true,
+          "pick": "backup",
+          "review_note": "2007, CC0: whole bridge from the side, color.",
+          "local_path": "data/landmarks/refs/betsy_ross_bridge/3_wikimedia_commons.jpg",
+          "added_by": "Commons search for the four named bridges, Nov. 26, 2026 (output/landmarks/bridge_photo_candidates/); picked by Stephen"
         }
-      ]
+      ],
+      "status": "ok"
     },
     {
       "slug": "tacony_palmyra_bridge",
@@ -3463,8 +3537,10 @@
           "credit": "Jstuby / Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:Pennsauken_Creek_New_Jersey_2020.jpg)",
           "wikidata_p18": false,
           "heuristic_score": 7,
-          "reviewed": false,
-          "local_path": "data/landmarks/refs/tacony_palmyra_bridge/0_wikimedia_commons.jpg"
+          "reviewed": true,
+          "local_path": "data/landmarks/refs/tacony_palmyra_bridge/0_wikimedia_commons.jpg",
+          "pick": null,
+          "review_note": "Wrong subject: Pennsauken Creek aerial."
         },
         {
           "source": "wikimedia_commons",
@@ -3480,10 +3556,72 @@
           "credit": "Doc Searls from Santa Barbara, USA / Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Betsy_Ross_and_Delair_Bridge.jpg)",
           "wikidata_p18": false,
           "heuristic_score": 1,
-          "reviewed": false,
-          "local_path": "data/landmarks/refs/tacony_palmyra_bridge/1_wikimedia_commons.jpg"
+          "reviewed": true,
+          "local_path": "data/landmarks/refs/tacony_palmyra_bridge/1_wikimedia_commons.jpg",
+          "pick": null,
+          "review_note": "Wrong subject: the Betsy Ross and Delair bridges."
+        },
+        {
+          "source": "wikimedia_commons",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Tacony-Palmyra_Bridge_-_DPLA_-_c7122f1c83915090bb07f837af53c41f.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Tacony-Palmyra_Bridge_-_DPLA_-_c7122f1c83915090bb07f837af53c41f.jpg/1920px-Tacony-Palmyra_Bridge_-_DPLA_-_c7122f1c83915090bb07f837af53c41f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Tacony-Palmyra_Bridge_-_DPLA_-_c7122f1c83915090bb07f837af53c41f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 5789,
+          "height": 3974,
+          "caption": "The new Tacony-Palmyra Bridge over the historic Delaware a private undertaking. (Taken Sept. 10, 1930 from pier on Penna. side below the bridge.)",
+          "title": "File:Tacony-Palmyra Bridge - DPLA - c7122f1c83915090bb07f837af53c41f.jpg",
+          "license": "Public domain",
+          "license_url": null,
+          "author": "Wallace, Philip B",
+          "credit": "Wallace, Philip B / Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Tacony-Palmyra_Bridge_-_DPLA_-_c7122f1c83915090bb07f837af53c41f.jpg)",
+          "reviewed": true,
+          "pick": "primary",
+          "review_note": "1930, black and white: arch, stone piers and truss spans from the side. Shape only; no license-OK color photo exists (50 Commons files are CC BY-SA).",
+          "local_path": "data/landmarks/refs/tacony_palmyra_bridge/2_wikimedia_commons.jpg",
+          "added_by": "Commons search for the four named bridges, Nov. 26, 2026 (output/landmarks/bridge_photo_candidates/); picked by Stephen"
+        },
+        {
+          "source": "wikimedia_commons",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Tacony-Palmyra_Bridge_construction,_Tacony,_Philadelphia_(30446652452)_cut.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Tacony-Palmyra_Bridge_construction%2C_Tacony%2C_Philadelphia_%2830446652452%29_cut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Tacony-Palmyra_Bridge_construction%2C_Tacony%2C_Philadelphia_%2830446652452%29_cut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 1345,
+          "height": 1039,
+          "caption": "Aerial view of the construction of the Tacony-Palmyra Bridge that spans the Delaware River at Levick Street from the Tacony section of Philadelphia to Palmyra, Burlington County, New Jersey (PA/NJ Route 73). Bridge designed by architect Paul Philippe Cret and engineer Ralph Modjeski. Taken by the Aero Service Corporation, 1928. (P.8990.8496).",
+          "title": "File:Tacony-Palmyra Bridge construction, Tacony, Philadelphia (30446652452) cut.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "Aero Service Corporation, 1928",
+          "credit": "Aero Service Corporation, 1928 / Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:Tacony-Palmyra_Bridge_construction,_Tacony,_Philadelphia_(30446652452)_cut.jpg)",
+          "reviewed": true,
+          "pick": "backup",
+          "review_note": "1928 construction aerial; piers and partial spans.",
+          "local_path": "data/landmarks/refs/tacony_palmyra_bridge/3_wikimedia_commons.jpg",
+          "added_by": "Commons search for the four named bridges, Nov. 26, 2026 (output/landmarks/bridge_photo_candidates/); picked by Stephen"
+        },
+        {
+          "source": "wikimedia_commons",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Tacony-Palmyra_Bridge_from_Philadelphia_(1),_Aug_2022.jpg",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tacony-Palmyra_Bridge_from_Philadelphia_%281%29%2C_Aug_2022.jpg/1920px-Tacony-Palmyra_Bridge_from_Philadelphia_%281%29%2C_Aug_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Tacony-Palmyra_Bridge_from_Philadelphia_%281%29%2C_Aug_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 3584,
+          "height": 1763,
+          "caption": "Photo of the Tacony–Palmyra Bridge as taken from Lardner's Point, Philadelphia, Pennsylvania looking southeast.",
+          "title": "File:Tacony-Palmyra Bridge from Philadelphia (1), Aug 2022.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "author": "Mr. Matté",
+          "credit": "Mr. Matté / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Tacony-Palmyra_Bridge_from_Philadelphia_(1),_Aug_2022.jpg)",
+          "reviewed": true,
+          "pick": "color",
+          "review_note": "Aug. 2022, after the 2018-19 repaint: pale green steel, trusses, arch and stone piers in sun, from the Pennsylvania shore. Color reference.",
+          "license_exception": "CC BY-SA allowed once by Stephen, Nov. 26, 2026, because no license-OK color photo of this bridge exists. Modeling reference only: colors are read from it; the image is not shown, redistributed or fed to the drawing model.",
+          "local_path": "data/landmarks/refs/tacony_palmyra_bridge/4_wikimedia_commons.jpg",
+          "added_by": "Commons search for CC BY-SA color photos of the Tacony-Palmyra, Nov. 26, 2026; exception approved by Stephen"
         }
-      ]
+      ],
+      "status": "weak",
+      "status_note": "Shape: 1930 black-and-white primary (public domain). Color: one CC BY-SA photo (Aug. 2022), allowed once by Stephen as a color reference only."
     },
     {
       "slug": "girard_point_bridge",
@@ -3520,8 +3658,10 @@
           "credit": "Jet Lowe / Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Basin_Bridge_of_Philadelphia_Naval_Shipyard_1995.jpg)",
           "wikidata_p18": true,
           "heuristic_score": 6,
-          "reviewed": false,
-          "local_path": "data/landmarks/refs/girard_point_bridge/0_wikimedia_commons.jpg"
+          "reviewed": true,
+          "local_path": "data/landmarks/refs/girard_point_bridge/0_wikimedia_commons.jpg",
+          "pick": null,
+          "review_note": "Wrong subject: the Navy Yard's Basin Bridge."
         },
         {
           "source": "wikimedia_commons",
@@ -3537,8 +3677,10 @@
           "credit": "michaelwm25 / Wikimedia Commons, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Girard_Point_Bridge_from_Platt_Bridge_-_panoramio.jpg)",
           "wikidata_p18": false,
           "heuristic_score": 2,
-          "reviewed": false,
-          "local_path": "data/landmarks/refs/girard_point_bridge/1_wikimedia_commons.jpg"
+          "reviewed": true,
+          "local_path": "data/landmarks/refs/girard_point_bridge/1_wikimedia_commons.jpg",
+          "pick": "primary",
+          "review_note": "Bridge far in the background. Primary per Stephen, Nov. 28 (batch 5 photo pick A)."
         },
         {
           "source": "wikimedia_commons",
@@ -3554,10 +3696,52 @@
           "credit": "Davidt8 / Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Phila_Girard_Point_Bridge01.png)",
           "wikidata_p18": false,
           "heuristic_score": 1,
-          "reviewed": false,
-          "local_path": "data/landmarks/refs/girard_point_bridge/2_wikimedia_commons.jpg"
+          "reviewed": true,
+          "local_path": "data/landmarks/refs/girard_point_bridge/2_wikimedia_commons.jpg",
+          "pick": null,
+          "review_note": "2010, green paint; GIR18 (Bridge04) is the closer view."
+        },
+        {
+          "source": "wikimedia_commons",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Phila_Girard_Point_Bridge04.png",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Phila_Girard_Point_Bridge04.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Phila_Girard_Point_Bridge04.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 1468,
+          "height": 1316,
+          "caption": "The Girard Point Bridge is a double-decked cantilever bridge carrying Interstate 95 across the Schuylkill River in Philadelphia, Pennsylvania,  The Pennsylvania Department of Transportation undertook the erection of the bridge in Southwest Philadelphia and selected American Bridge Company as the prime contractor. It opened in 1985.\n\nLooking south.",
+          "title": "File:Phila Girard Point Bridge04.png",
+          "license": "Public domain",
+          "license_url": null,
+          "author": "Davidt8",
+          "credit": "Davidt8 / Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Phila_Girard_Point_Bridge04.png)",
+          "reviewed": true,
+          "pick": "backup",
+          "review_note": "2010, PD: truss and piers, close oblique, for shape. Shows the old green paint; the bridge was repainted blue (see backup).",
+          "local_path": "data/landmarks/refs/girard_point_bridge/3_wikimedia_commons.jpg",
+          "added_by": "Commons search for the four named bridges, Nov. 26, 2026 (output/landmarks/bridge_photo_candidates/); picked by Stephen"
+        },
+        {
+          "source": "wikimedia_commons",
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_Girard_Point_Bridge_-_Philadelphia.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/The_Girard_Point_Bridge_-_Philadelphia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/The_Girard_Point_Bridge_-_Philadelphia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 640,
+          "caption": "The Girard Point Bridge is a double-decked cantilever bridge carrying Interstate 95 across the Schuylkill River in the American city of Philadelphia, Pennsylvania. The bridge was opened in 1973. It is the last crossing of the Schuylkill River, which empties into the Delaware River less than half a mile downstream.",
+          "title": "File:The Girard Point Bridge - Philadelphia.jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "author": "jaymarable",
+          "credit": "jaymarable / Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:The_Girard_Point_Bridge_-_Philadelphia.jpg)",
+          "reviewed": true,
+          "pick": null,
+          "review_note": "2015, CC BY: on the deck; current blue paint.",
+          "local_path": "data/landmarks/refs/girard_point_bridge/4_wikimedia_commons.jpg",
+          "added_by": "Commons search for the four named bridges, Nov. 26, 2026 (output/landmarks/bridge_photo_candidates/); picked by Stephen"
         }
-      ]
+      ],
+      "status": "ok",
+      "status_note": "Primary shows old green paint; backup shows the current blue."
     },
     {
       "slug": "platt_bridge",
@@ -3594,8 +3778,10 @@
           "credit": "Davidt8 / Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Phila_Platt_Bridge02.png)",
           "wikidata_p18": true,
           "heuristic_score": 4,
-          "reviewed": false,
-          "local_path": "data/landmarks/refs/platt_bridge/0_wikimedia_commons.jpg"
+          "reviewed": true,
+          "local_path": "data/landmarks/refs/platt_bridge/0_wikimedia_commons.jpg",
+          "pick": "primary",
+          "review_note": "2010, PD: the main truss span and approach piers from the side."
         },
         {
           "source": "wikimedia_commons",
@@ -3611,8 +3797,10 @@
           "credit": "Michael Murphy / Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:George_C_Platt_Bridge_sunset_-_US-PA.jpg)",
           "wikidata_p18": false,
           "heuristic_score": 1,
-          "reviewed": false,
-          "local_path": "data/landmarks/refs/platt_bridge/1_wikimedia_commons.jpg"
+          "reviewed": true,
+          "local_path": "data/landmarks/refs/platt_bridge/1_wikimedia_commons.jpg",
+          "pick": "backup",
+          "review_note": "2010, CC BY: on the deck at sunset; blue truss."
         },
         {
           "source": "wikimedia_commons",
@@ -3628,10 +3816,13 @@
           "credit": "Davidt8 / Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Phila_Platt_Bridge01.png)",
           "wikidata_p18": false,
           "heuristic_score": 1,
-          "reviewed": false,
-          "local_path": "data/landmarks/refs/platt_bridge/2_wikimedia_commons.jpg"
+          "reviewed": true,
+          "local_path": "data/landmarks/refs/platt_bridge/2_wikimedia_commons.jpg",
+          "pick": null,
+          "review_note": "Approach only; the primary shows more."
         }
-      ]
+      ],
+      "status": "ok"
     }
   ]
 }

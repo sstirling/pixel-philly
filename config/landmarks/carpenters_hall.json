@@ -1,0 +1,915 @@
+{
+ "slug": "carpenters_hall",
+ "name": "Carpenters' Hall",
+ "wikidata": "Q1093592",
+ "kit": "steeple_block",
+ "about": "Carpenters' Hall at 320 Chestnut St. (Robert Smith, 1770-74), at the end of Carpenters' Court: 'a two-story brick building with central pedimented pavilions projecting north and south which gives the structure a Greek cross plan' (NHL), Flemish bond with dark glazed headers and white trim, gable roofs 'crowned by a central octagonal cupola with chimneys located at the east and west gable ends'. No written dimensions exist: sizes are scaled from the 1932 HABS north front and the ca. 1898 Hillman plan; the LiDAR's top (21.8 m) matches the scaled ball.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1471131,
+    39.9481761
+   ],
+   [
+    -75.1471319,
+    39.9480895
+   ],
+   [
+    -75.1471699,
+    39.9480944
+   ],
+   [
+    -75.1471758,
+    39.9480672
+   ],
+   [
+    -75.1472174,
+    39.9480725
+   ],
+   [
+    -75.1472174,
+    39.9480685
+   ],
+   [
+    -75.1472174,
+    39.9480672
+   ],
+   [
+    -75.1471325,
+    39.9480563
+   ],
+   [
+    -75.1471249,
+    39.9480911
+   ],
+   [
+    -75.1471115,
+    39.9480894
+   ],
+   [
+    -75.1471093,
+    39.9480891
+   ],
+   [
+    -75.1471191,
+    39.948044
+   ],
+   [
+    -75.1471213,
+    39.9480443
+   ],
+   [
+    -75.1472208,
+    39.9480571
+   ],
+   [
+    -75.147222,
+    39.9480514
+   ],
+   [
+    -75.1472534,
+    39.9480554
+   ],
+   [
+    -75.1472496,
+    39.9480726
+   ],
+   [
+    -75.1472484,
+    39.9480781
+   ],
+   [
+    -75.1472912,
+    39.9480836
+   ],
+   [
+    -75.1472917,
+    39.9480837
+   ],
+   [
+    -75.1472865,
+    39.9481078
+   ],
+   [
+    -75.1473246,
+    39.9481127
+   ],
+   [
+    -75.1473042,
+    39.9482064
+   ],
+   [
+    -75.1472669,
+    39.9482016
+   ],
+   [
+    -75.1472609,
+    39.948229
+   ],
+   [
+    -75.1471432,
+    39.9482138
+   ],
+   [
+    -75.1471492,
+    39.9481861
+   ],
+   [
+    -75.147112,
+    39.9481813
+   ],
+   [
+    -75.1471131,
+    39.9481761
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 489057, about 18.9 x 18.6 m (it includes the north steps). OSM way 261314259 and its parts (the two arms, the cupola) cover the same building.",
+  "replaces": {
+   "li_footprint_ids": [
+    489057
+   ],
+   "osm_ways": [
+    261314259,
+    335689524,
+    335689523,
+    335689522,
+    335799889
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 7.35,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 489057 (scripts/50_landmark_measure.py, output/landmarks/measure/carpenters_hall.json)."
+  },
+  "ew_length_m": {
+   "value": 15.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The east-west arm about 48.3 ft between wall faces (50.2 ft on the 1932 front); 15.0 m taken, scaled on the ca. 1898 Hillman main floor plan (HABS photo PA-1398-10, https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1131/photos/137346pu.tif) at its 30 ft bar and checked against the 1932 north front (they differ by 4-6%; research notes)."
+  },
+  "ew_depth_m": {
+   "value": 8.6,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The main block's depth, the east and west arms, about 28.2 ft, scaled on the ca. 1898 Hillman main floor plan (HABS photo PA-1398-10, https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1131/photos/137346pu.tif) at its 30 ft bar and checked against the 1932 north front (they differ by 4-6%; research notes)."
+  },
+  "ns_length_m": {
+   "value": 14.8,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Pavilion to pavilion about 48.6 ft between wall faces, scaled on the ca. 1898 Hillman main floor plan (HABS photo PA-1398-10, https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1131/photos/137346pu.tif) at its 30 ft bar and checked against the 1932 north front (they differ by 4-6%; research notes)."
+  },
+  "ns_width_m": {
+   "value": 8.63,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The pavilions about 28.3 ft wide (30.1 ft on the 1932 front), scaled on the ca. 1898 Hillman main floor plan (HABS photo PA-1398-10, https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1131/photos/137346pu.tif) at its 30 ft bar and checked against the 1932 north front (they differ by 4-6%; research notes)."
+  },
+  "eave_m": {
+   "value": 10.759,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The main cornice's top, with its Greek fret: about 35.3 ft above grade, scaled on HABS sheet 1 (F. L. White, 1932; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1131/sheet/00001a.tif) at its 15 ft bar, 98.8 px/ft (research notes, research_batch3_independence_carpenters.md); about +-1 ft."
+  },
+  "ridge_m": {
+   "value": 13.716,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The east-west main ridge: about 45.0 ft above grade, scaled on HABS sheet 1 (F. L. White, 1932; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1131/sheet/00001a.tif) at its 15 ft bar, 98.8 px/ft (research notes, research_batch3_independence_carpenters.md); about +-1 ft."
+  },
+  "pediment_m": {
+   "value": 13.625,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The pavilions' pediment apex (the north-south ridge): about 44.7 ft above grade, scaled on HABS sheet 1 (F. L. White, 1932; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1131/sheet/00001a.tif) at its 15 ft bar, 98.8 px/ft (research notes, research_batch3_independence_carpenters.md); about +-1 ft."
+  },
+  "chimney_m": {
+   "value": 15.027,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The east and west chimney tops: about 49.3 ft above grade, scaled on HABS sheet 1 (F. L. White, 1932; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1131/sheet/00001a.tif) at its 15 ft bar, 98.8 px/ft (research notes, research_batch3_independence_carpenters.md); about +-1 ft."
+  },
+  "cupola_base_m": {
+   "value": 13.016,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The cupola drawn from just under the ridge, so it sits on the roof."
+  },
+  "cupola_top_m": {
+   "value": 17.404,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The octagonal cupola's cornice top: about 57.1 ft above grade, scaled on HABS sheet 1 (F. L. White, 1932; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1131/sheet/00001a.tif) at its 15 ft bar, 98.8 px/ft (research notes, research_batch3_independence_carpenters.md); about +-1 ft."
+  },
+  "cupola_d_m": {
+   "value": 3.332,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The cupola about 10.1 ft wide (flat to flat) on HABS sheet 1 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1131/sheet/00001a.tif), so about 10.9 ft across its corners; OSM part 335689522 is about 3.8 m across at its cornice."
+  },
+  "dome_top_m": {
+   "value": 19.02,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The cupola's dome top: about 62.4 ft above grade, scaled on HABS sheet 1 (F. L. White, 1932; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1131/sheet/00001a.tif) at its 15 ft bar, 98.8 px/ft (research notes, research_batch3_independence_carpenters.md); about +-1 ft."
+  },
+  "lantern_d_m": {
+   "value": 1.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The small lantern about 3 ft wide, scaled on HABS sheet 1 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1131/sheet/00001a.tif)."
+  },
+  "lantern_top_m": {
+   "value": 20.635,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The lantern's top: about 67.7 ft above grade, scaled on HABS sheet 1 (F. L. White, 1932; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1131/sheet/00001a.tif) at its 15 ft bar, 98.8 px/ft (research notes, research_batch3_independence_carpenters.md); about +-1 ft."
+  },
+  "height_total_m": {
+   "value": 21.941,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The gilded ball's center about 71.0 ft (HABS sheet 1, https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1131/sheet/00001a.tif) plus its radius; the weather vane above (about 79 ft) is too thin to draw or to register in the LiDAR, whose top is 21.8 m."
+  },
+  "lidar_top_m": {
+   "value": 21.82,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: maximum surface height inside L&I 489057 (the lantern and ball) (scripts/50_landmark_measure.py, output/landmarks/measure/carpenters_hall.json)."
+  }
+ },
+ "colors": {
+  "brick": {
+   "rgb": [
+    134,
+    64,
+    50
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Red brick in Flemish bond with dark glazed headers (NHL; the 1898 drawing: 'Black headers and Red stretchers'); the only color photo (HABS, faded film) has a strong magenta cast, so this is our pick."
+  },
+  "trim": {
+   "rgb": [
+    228,
+    226,
+    216
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "White cornice, pediments, belt course, surrounds and cupola (NHL; observed in the CC photos, research notes); our pick."
+  },
+  "dome": {
+   "rgb": [
+    168,
+    170,
+    170
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The cupola's dome painted silver-gray (observed in the CC BY and CC0 photos, research notes); our pick."
+  },
+  "gilt": {
+   "rgb": [
+    196,
+    160,
+    84
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The gilded ball and vane (observed, research notes); our pick."
+  },
+  "louver": {
+   "rgb": [
+    70,
+    72,
+    74
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The cupola's arched louvered openings, in shade; our pick."
+  },
+  "window": {
+   "rgb": [
+    44,
+    40,
+    40
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark window glass; our pick."
+  },
+  "roof": {
+   "rgb": [
+    150,
+    141,
+    115
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:489057"
+   },
+   "note": "The roofs seen from above (dark gray in the photos): median of the lit pixels (darkest 25% dropped) inside li 489057 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/carpenters_hall.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1473104,
+       39.9481161
+      ],
+      [
+       -75.1471377,
+       39.9480908
+      ],
+      [
+       -75.1471189,
+       39.9481673
+      ],
+      [
+       -75.1472916,
+       39.9481926
+      ],
+      [
+       -75.1473104,
+       39.9481161
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The east-west arm, ew_length_m by ew_depth_m, centered in OSM part 335689523 (traced at the eaves, 16.5 x 8.6 m)."
+    },
+    "eave_m": "eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "ridge_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "brick",
+     "paint": {
+      "rake": {
+       "w_m": {
+        "value": 0.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The gable ends' white raking cornices (four projecting gable ends, NHL), a drawing cue."
+       },
+       "color": "trim"
+      }
+     }
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.45,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The fret cornice's projection, drawn as a slab."
+     },
+     "thick_m": {
+      "value": 0.6,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "trim"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 2.95,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Bays about 9.7 ft apart: the side arms' one window per floor and the west gable's two bays flanking the chimney breast (1898 plan); our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor windows (shuttered), proportioned to the 1932 HABS north front: floor over a raised base, belt course at 22.2 ft; our estimate."
+       },
+       "t1_m": {
+        "value": 4.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 4 ft openings, as the north front's; our estimate."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 7.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Second-floor windows, between the belt course (22.2 ft) and the cornice (35.3 ft) on the 1932 north front; our estimate."
+       },
+       "t1_m": {
+        "value": 9.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the first floor's."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 6.55,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The white belt course at the second floor, 22.2 ft (HABS sheet 1; NHL: 'a white beltcourse'), drawn 0.5 m deep."
+       },
+       "t1_m": {
+        "value": 7.05,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the band's foot."
+       },
+       "color": "trim"
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.3,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White window surrounds and first-floor shutters (NHL: 'classical surrounds with white shutters'), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The pavilion fronts, the side arms' faces and the gable ends."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.147178,
+       39.9480687
+      ],
+      [
+       -75.1471479,
+       39.9482006
+      ],
+      [
+       -75.1472475,
+       39.9482142
+      ],
+      [
+       -75.1472776,
+       39.9480823
+      ],
+      [
+       -75.147178,
+       39.9480687
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The north-south arm with the pavilions, ns_length_m by ns_width_m, centered in OSM part 335689524."
+    },
+    "eave_m": "eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "pediment_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "brick",
+     "paint": {
+      "rake": {
+       "w_m": {
+        "value": 0.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The pavilions' pediment cornices, white (HABS sheet 1), a drawing cue."
+       },
+       "color": "trim"
+      }
+     }
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.45,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The fret cornice's projection, drawn as a slab."
+     },
+     "thick_m": {
+      "value": 0.6,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "trim"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 2.85,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Three axes across each pavilion: the center door and two windows below, three windows above (the 1898 south front, https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1131/photos/137344pu.tif)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor windows (shuttered), proportioned to the 1932 HABS north front: floor over a raised base, belt course at 22.2 ft; our estimate."
+       },
+       "t1_m": {
+        "value": 4.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 4 ft openings, as the north front's; our estimate."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 7.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Second-floor windows, between the belt course (22.2 ft) and the cornice (35.3 ft) on the 1932 north front; our estimate."
+       },
+       "t1_m": {
+        "value": 9.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the first floor's."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 6.55,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The white belt course at the second floor, 22.2 ft (HABS sheet 1; NHL: 'a white beltcourse'), drawn 0.5 m deep."
+       },
+       "t1_m": {
+        "value": 7.05,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the band's foot."
+       },
+       "color": "trim"
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.3,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White window surrounds and first-floor shutters (NHL: 'classical surrounds with white shutters'), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The pavilion fronts, the side arms' faces and the gable ends."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.147303,
+       39.9481463
+      ],
+      [
+       -75.1472926,
+       39.9481448
+      ],
+      [
+       -75.1472887,
+       39.9481608
+      ],
+      [
+       -75.147299,
+       39.9481623
+      ],
+      [
+       -75.147303,
+       39.9481463
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The west gable end's chimney, about 1.8 x 0.9 m (scaled on HABS sheet 1), on the end wall."
+    },
+    "z0_m": {
+     "value": 10.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Drawn from inside the roof, under the eave."
+    },
+    "eave_m": "chimney_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1471406,
+       39.9481226
+      ],
+      [
+       -75.1471303,
+       39.9481211
+      ],
+      [
+       -75.1471263,
+       39.9481371
+      ],
+      [
+       -75.1471367,
+       39.9481386
+      ],
+      [
+       -75.1471406,
+       39.9481226
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The east gable end's chimney, about 1.8 x 0.9 m (scaled on HABS sheet 1), on the end wall."
+    },
+    "z0_m": {
+     "value": 10.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Drawn from inside the roof, under the eave."
+    },
+    "eave_m": "chimney_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1472289,
+       39.9481328
+      ],
+      [
+       -75.1472142,
+       39.9481306
+      ],
+      [
+       -75.1472019,
+       39.9481371
+      ],
+      [
+       -75.1471991,
+       39.9481485
+      ],
+      [
+       -75.1472075,
+       39.948158
+      ],
+      [
+       -75.1472222,
+       39.9481602
+      ],
+      [
+       -75.1472345,
+       39.9481537
+      ],
+      [
+       -75.1472373,
+       39.9481423
+      ],
+      [
+       -75.1472289,
+       39.9481328
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The octagonal cupola, cupola_d_m across its corners, at OSM part 335689522's center, square to the arms."
+    },
+    "z0_m": "cupola_base_m",
+    "eave_m": "cupola_top_m",
+    "wall_color": "trim",
+    "roof": {
+     "form": "flat",
+     "color": "dome"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 1.2,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One arched louvered opening per face of the octagon (HABS sheet 1)."
+     },
+     "window_color": "louver",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The openings from about 3 ft above the ridge, scaled on HABS sheet 1."
+       },
+       "t1_m": {
+        "value": 3.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "To under the cupola's cornice; same sheet."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 0.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 2.6 ft wide; same sheet."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 1.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Each face of the octagon, about 1.3 m."
+     }
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1472182,
+      39.9481454
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The cupola's axis (OSM part 335689522)."
+    },
+    "z0_m": "cupola_top_m",
+    "base_d_m": "cupola_d_m",
+    "top_d_m": "lantern_d_m",
+    "top_m": "dome_top_m",
+    "color": "dome",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/70000552_text",
+     "note": "NRHP/NHL nomination, Carpenters' Hall (70000552): 'octagonal cupola'."
+    },
+    "face_deg": {
+     "value": 190.7,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Square to the arms."
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1472182,
+      39.9481454
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The cupola's axis."
+    },
+    "z0_m": "dome_top_m",
+    "base_d_m": "lantern_d_m",
+    "top_d_m": {
+     "value": 0.6,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The lantern's bell-cast cap narrowing to the ball, scaled on HABS sheet 1."
+    },
+    "top_m": "lantern_top_m",
+    "color": "trim",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/70000552_text",
+     "note": "NRHP/NHL nomination, Carpenters' Hall (70000552): the octagonal cupola's lantern."
+    },
+    "face_deg": {
+     "value": 190.7,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Square to the arms."
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1472182,
+      39.9481454
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The cupola's axis."
+    },
+    "z0_m": "lantern_top_m",
+    "base_d_m": {
+     "value": 0.6,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The ball about 2 ft across, drawn as a taper (under the 1 m rule)."
+    },
+    "top_d_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A point at the ball's top."
+    },
+    "top_m": "height_total_m",
+    "color": "gilt",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "estimate": true,
+     "reason": "Drawn as an octagonal taper, as the lantern."
+    },
+    "face_deg": {
+     "value": 190.7,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Square to the arms."
+    }
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): two rows of white-framed windows and the white belt course on the pavilions, side arms and gable ends; arched louvers on the cupola"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Measured drawings and photos: HABS PA-1398, Carpenters' Company Hall (Library of Congress, public domain), https://www.loc.gov/item/pa1131/",
+  "Description: NRHP/NHL nomination, Carpenters' Hall (70000552), https://npgallery.nps.gov/NRHP/GetAsset/NHLS/70000552_text",
+  "Reference photo: HABS, public domain, https://www.loc.gov/resource/hhh.pa1131.color.368257c"
+ ],
+ "review": {
+  "open_questions": [
+   "No written dimensions: every size and height is scaled from the 1932 HABS north front and the ca. 1898 plan, which disagree by 4-6%.",
+   "No measured south or west elevation and no license-OK photo of either face; the south windows follow the 1898 drawing, the west bays the 1898 plan.",
+   "Colors are picks: the only color photo on file (HABS) is faded to magenta.",
+   "The pavilions' pediment oculi, the north door's portico and the weather vane are under the 1 m drawing rule or not modeled."
+  ]
+ }
+}

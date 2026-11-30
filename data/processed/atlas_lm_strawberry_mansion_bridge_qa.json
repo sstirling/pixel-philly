@@ -1,0 +1,112 @@
+{
+  "buildings_downloaded": 331,
+  "buildings_in_scene": 471,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 331
+  },
+  "height_outliers_max_gt_ratio_x_approx": [],
+  "tallest_buildings_m": [
+    {
+      "id": "7204-14",
+      "h": 24.62
+    },
+    {
+      "id": "7204-15",
+      "h": 23.96
+    },
+    {
+      "id": "7204-11",
+      "h": 22.76
+    },
+    {
+      "id": "lm-strawberry_mansion_bridge-deck-29",
+      "h": 22.74
+    },
+    {
+      "id": "lm-strawberry_mansion_bridge-deck-28",
+      "h": 22.63
+    },
+    {
+      "id": "7204-13",
+      "h": 22.58
+    },
+    {
+      "id": "lm-strawberry_mansion_bridge-deck-27",
+      "h": 22.51
+    },
+    {
+      "id": "lm-strawberry_mansion_bridge-deck-26",
+      "h": 22.38
+    },
+    {
+      "id": "lm-strawberry_mansion_bridge-deck-25",
+      "h": 22.25
+    },
+    {
+      "id": "lm-strawberry_mansion_bridge-deck-24",
+      "h": 22.13
+    }
+  ],
+  "trees_in_scene": 1016,
+  "ground_texture_px": [
+    6400,
+    5888
+  ],
+  "ground_texture_source_px": [
+    6400,
+    5888
+  ],
+  "uv_fit_max_residual_m": 6.06282574667203e-06,
+  "ground_median_filter_px": 5,
+  "frames": 17,
+  "lidar_buildings_shaped": 18,
+  "lidar_fallback_single_height": 3,
+  "lidar_parts": 74,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 26,
+  "lidar_structure_parts": 42,
+  "lidar_structure_area_m2": 1585.9,
+  "lidar_structures_dropped_photo": 11,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 24367.5,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "strawberry_mansion_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 43,
+      "tubes": 239,
+      "facet_groups": 3,
+      "replaced_parts": 1,
+      "notes": []
+    }
+  },
+  "facade_join": {
+    "unmatched": 17,
+    "parcel": 314
+  },
+  "facade_match_rate": 0.949,
+  "facade_styles": {
+    "row_typical": 183,
+    "row_porch": 84,
+    "other": 30,
+    "apartment_low": 10,
+    "twin": 3,
+    "warehouse": 2,
+    "mixed_storefront": 2
+  },
+  "facade_materials": {
+    "brick": 314
+  },
+  "facade_colour_source": {
+    "palette": 314
+  },
+  "facade_osm_footprints": 0,
+  "facade_osm_items": 0,
+  "facade_street_fronts": 86,
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 242943,
+  "bridge_deck_shadow_kept_px": 3644
+}

@@ -443,6 +443,9 @@ SHADOW_WEAK_RATIO = 0.95
 # left each one's edge visible as a faint lattice (same render)
 SHADOW_CLOSE_PX = 40
 SHADOW_SOURCE_TOL = 40  # max channel distance from the zone's median river color
+# photo_shadow: dark lines narrower than about 2 x 3 + 1 = 7 px (1.6 m at
+# zoom 19) in the paint-out margin are photo-deck members, not shadow
+PHOTO_SHADOW_OPEN_PX = 3
 
 
 def _box_mean(a: np.ndarray, r: int) -> np.ndarray:
@@ -1435,29 +1438,73 @@ def deck_plan(buildings, margin_m: float = 5.0):
     return unary_union([p.buffer(0) for p in polys]).buffer(margin_m, join_style=2)
 
 
-def paint_out_decks(rgb: np.ndarray, hole: np.ndarray, water: np.ndarray) -> np.ndarray:
+def photo_shadow(rgb: np.ndarray, hole: np.ndarray, water: np.ndarray, core: np.ndarray,
+                 ratio: float = SHADOW_RATIO) -> np.ndarray:
+    """Pixels of `hole` to keep when painting a modeled deck out of the photo:
+    outside the deck's own plan (`core`), darker than `ratio` x the median
+    luminance of the same kind (water or land) around the hole. That's the
+    real bridge's shadow, which starts at the deck's edge; the paint-out
+    margin filled its first meters with lit river, and the Connecting
+    Railway drew with a pale strip between its deck and its shadow
+    (Nov. 29). The photo deck itself is light (stone, ballast) and inside
+    core, so it still goes, dark rails and all."""
+    rgb = np.asarray(rgb)
+    luma = rgb[..., :3].astype(np.float64) @ np.array([0.299, 0.587, 0.114])
+    keep = np.zeros(hole.shape, bool)
+    o = 2 * PHOTO_SHADOW_OPEN_PX + 1
+    for kind in (water, ~water):
+        around = kind & ~hole
+        sel = hole & kind & ~core
+        if not (around.any() and sel.any()):
+            continue
+        dark = luma < ratio * float(np.median(luma[around]))
+        # Broad dark only (opening): a leaning photo deck's truss members
+        # are thin dark lines in the margin, and kept they'd draw as ghost
+        # members on the water (Girard Point, Nov. 29)
+        broad = sel & dark
+        broad = _filter(_filter(broad, ImageFilter.MinFilter(o)), ImageFilter.MaxFilter(o)) & broad
+        # ...and joined to the shadow beyond the hole: the shadow runs on
+        # past the margin; a dark patch of photo deck doesn't
+        keep |= _connected_to(broad, around & dark) & sel
+    return keep
+
+
+def paint_out_decks(rgb: np.ndarray, hole: np.ndarray, water: np.ndarray, keep: np.ndarray | None = None,
+                    core: np.ndarray | None = None) -> np.ndarray:
     """rgb with `hole` filled: its water pixels from the water around it,
     its land pixels from the land around it (smooth fields, _fill_from), so
     river color never bleeds onto land or the reverse. Pixels outside the
-    hole are unchanged."""
+    hole, and `keep` pixels (photo_shadow), are unchanged. With keep and the
+    deck's own plan (`core`), the margin (hole outside core) fills from the
+    kept shadow too, so a gap in it, such as a lit pier top, fills dark
+    rather than drawing as a pale sliver off the deck (Nov. 29); the core
+    fills from lit surroundings only, as before."""
     rgb = np.asarray(rgb)
     out = rgb.copy()
-    for sel, src, is_water in ((hole & water, water & ~hole, True), (hole & ~water, ~water & ~hole, False)):
-        if not sel.any():
-            continue
-        if not src.any():
-            src = ~hole  # a hole with only the other kind around it
-        if not src.any():
-            continue
-        if is_water:
-            # Only river-colored pixels feed the river fill: the photo deck's
-            # lit railing and leftover blue-gray shadow next to the hole
-            # (both on mapped water) streaked it in the Nov. 9 test render
-            med = np.median(rgb[..., :3][src], axis=0).astype(np.int16)
-            ok = src & (np.abs(rgb[..., :3].astype(np.int16) - med).max(axis=2) <= SHADOW_SOURCE_TOL)
-            src = ok if ok.any() else src
-        filled = _fill_from(rgb[..., :3], src, sel)
-        out[..., :3][sel] = np.clip(np.round(filled[sel]), 0, 255).astype(np.uint8)
+    hole = hole & ~keep if keep is not None else hole
+    if keep is not None and core is not None and keep.any():
+        passes = ((hole & ~core, keep), (hole & core, None))
+    else:
+        passes = ((hole, None),)
+    for part, extra in passes:
+        for sel, src, is_water in ((part & water, water & ~hole, True), (part & ~water, ~water & ~hole, False)):
+            if not sel.any():
+                continue
+            if not src.any():
+                src = ~hole  # a hole with only the other kind around it
+            if not src.any():
+                continue
+            if is_water:
+                # Only river-colored pixels feed the river fill: the photo deck's
+                # lit railing and leftover blue-gray shadow next to the hole
+                # (both on mapped water) streaked it in the Nov. 9 test render
+                med = np.median(rgb[..., :3][src], axis=0).astype(np.int16)
+                ok = src & (np.abs(rgb[..., :3].astype(np.int16) - med).max(axis=2) <= SHADOW_SOURCE_TOL)
+                src = ok if ok.any() else src
+            if extra is not None:
+                src = src | (extra & (water if is_water else ~water))
+            filled = _fill_from(rgb[..., :3], src, sel)
+            out[..., :3][sel] = np.clip(np.round(filled[sel]), 0, 255).astype(np.uint8)
     return out
 
 

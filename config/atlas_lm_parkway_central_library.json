@@ -1,0 +1,38 @@
+{
+  "name": "atlas_lm_parkway_central_library",
+  "label": "v19 landmark spot: Parkway Central Library (kit colonnade_portico), Phase 3",
+  "bbox_wgs84": [
+    -75.17393,
+    39.95724,
+    -75.16807,
+    39.96176
+  ],
+  "camera": {
+    "view_bearing_deg": 54,
+    "elevation_deg": 45,
+    "meters_per_pixel": 0.2,
+    "frame_px": 1024
+  },
+  "max_height_m": 80,
+  "imagery_zoom": 19,
+  "default_building_height_m": 10.0,
+  "ground_filter": {
+    "median_px": 5
+  },
+  "wall_tint": {
+    "max_height_m": 20,
+    "color": [
+      150,
+      82,
+      62
+    ],
+    "mix": 0.55
+  },
+  "height_outlier_ratio": 3.0,
+  "building_shapes": "lidar",
+  "facades": "opa",
+  "clip_frames_to_area": true,
+  "landmarks3d": [
+    "parkway_central_library"
+  ]
+}

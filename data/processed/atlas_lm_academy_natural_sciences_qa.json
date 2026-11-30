@@ -1,0 +1,208 @@
+{
+  "buildings_downloaded": 741,
+  "buildings_in_scene": 1977,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 731,
+    "max_hgt": 10
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 454,
+      "address": "1800 BENJAMIN FRANKLIN PKWY",
+      "approx_hgt_ft": 104,
+      "max_hgt_ft": 380.1101385
+    },
+    {
+      "objectid": 298174,
+      "address": "1815-25 ARCH ST",
+      "approx_hgt_ft": 59,
+      "max_hgt_ft": 434.02001592
+    },
+    {
+      "objectid": 312310,
+      "address": "2015 CHESTNUT ST",
+      "approx_hgt_ft": 11,
+      "max_hgt_ft": 38.390134329999995
+    },
+    {
+      "objectid": 312357,
+      "address": "27 S 19TH ST",
+      "approx_hgt_ft": 34,
+      "max_hgt_ft": 130.520128
+    },
+    {
+      "objectid": 312888,
+      "address": "1821-27 RANSTEAD ST",
+      "approx_hgt_ft": 39,
+      "max_hgt_ft": 128.34991917
+    },
+    {
+      "objectid": 312975,
+      "address": "1800 MARKET ST",
+      "approx_hgt_ft": 92,
+      "max_hgt_ft": 504.68992192
+    },
+    {
+      "objectid": 321744,
+      "address": "1809 CHESTNUT ST",
+      "approx_hgt_ft": 18,
+      "max_hgt_ft": 54.00006867
+    },
+    {
+      "objectid": 326968,
+      "address": "1811-19 CHESTNUT ST",
+      "approx_hgt_ft": 22,
+      "max_hgt_ft": 108.59005675
+    },
+    {
+      "objectid": 400612,
+      "address": "1435 VINE ST",
+      "approx_hgt_ft": 14,
+      "max_hgt_ft": 106.79991883
+    },
+    {
+      "objectid": 413962,
+      "address": "1601 VINE ST",
+      "approx_hgt_ft": 33,
+      "max_hgt_ft": 118.70628054
+    },
+    {
+      "objectid": 424798,
+      "address": "1919-43 MARKET ST",
+      "approx_hgt_ft": 69,
+      "max_hgt_ft": 317.959929
+    },
+    {
+      "objectid": 494116,
+      "address": "2100-06 CHESTNUT ST",
+      "approx_hgt_ft": 58,
+      "max_hgt_ft": 176.41007767
+    },
+    {
+      "objectid": 501010,
+      "address": "33-35 S 19TH ST",
+      "approx_hgt_ft": 38,
+      "max_hgt_ft": 130.61986333
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": "9600-14",
+      "h": 345.33
+    },
+    {
+      "id": "9600-13",
+      "h": 341.97
+    },
+    {
+      "id": "9600-12",
+      "h": 303.39
+    },
+    {
+      "id": "916-24",
+      "h": 296.62
+    },
+    {
+      "id": "9600-10",
+      "h": 294.65
+    },
+    {
+      "id": "916-20",
+      "h": 290.26
+    },
+    {
+      "id": "916-22",
+      "h": 290.21
+    },
+    {
+      "id": "916-19",
+      "h": 290.2
+    },
+    {
+      "id": "916-21",
+      "h": 290.2
+    },
+    {
+      "id": "916-23",
+      "h": 286.7
+    }
+  ],
+  "trees_in_scene": 1681,
+  "ground_texture_px": [
+    6144,
+    5120
+  ],
+  "ground_texture_source_px": [
+    6144,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.613376439809473e-06,
+  "ground_median_filter_px": 5,
+  "frames": 13,
+  "lidar_buildings_shaped": 333,
+  "lidar_fallback_single_height": 4,
+  "lidar_parts": 1547,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 16,
+  "lidar_structure_parts": 50,
+  "lidar_structure_area_m2": 1560.1,
+  "lidar_structures_dropped_photo": 7,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 31667.5,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "academy_natural_sciences": {
+      "kit": "block_detail",
+      "prisms": 7,
+      "tubes": 0,
+      "facet_groups": 5,
+      "replaced_parts": 35,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 7,
+        "rms_m": 2.68,
+        "worst_m": -5.16
+      }
+    }
+  },
+  "facade_join": {
+    "address": 9,
+    "point": 27,
+    "unmatched": 19,
+    "parcel": 686
+  },
+  "facade_match_rate": 0.974,
+  "facade_styles": {
+    "row_typical": 201,
+    "apartment_low": 155,
+    "row_postwar": 86,
+    "other": 76,
+    "office_tower": 59,
+    "mixed_storefront": 52,
+    "row_modern": 48,
+    "institutional": 35,
+    "warehouse": 5,
+    "river_row": 2,
+    "detached": 2,
+    "twin": 1
+  },
+  "facade_materials": {
+    "brick": 700,
+    "glass": 18,
+    "metal": 2,
+    "frame": 2
+  },
+  "facade_colour_source": {
+    "palette": 635,
+    "aerial": 79,
+    "osm_material": 4,
+    "osm": 4
+  },
+  "facade_osm_footprints": 8,
+  "facade_osm_items": 101,
+  "facade_street_fronts": 52,
+  "facade_unmatched": "plain walls (no facade)"
+}

@@ -362,6 +362,26 @@
    },
    "note": "East pediment's tympanum, in shade: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
   },
+  "window": {
+   "rgb": [
+    50,
+    55,
+    58
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Philadelphia_Museum_of_Art,_main_building.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/art_museum/1_wikimedia_commons.jpg",
+    "box": [
+     122,
+     742,
+     152,
+     795
+    ],
+    "drop_dark": 0.0
+   },
+   "note": "An upper wing window (dark glass and sash): median of the box (pixels x0, y0, x1, y1), darkest 0% dropped. Reference photo, a modeling reference only."
+  },
   "roof_top_view": {
    "rgb": [
     177,
@@ -384,7 +404,40 @@
     "order": "Corinthian",
     "column_height_m": "column_height_m",
     "column_diameter_m": "column_diameter_m",
-    "pediment": true
+    "pediment": true,
+    "center": {
+     "value": [
+      -75.181103,
+      39.965582
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Midpoint of the L&I outline's court-facing edge of the central block (edge 12, 18.4 m, facing 134 degrees), the edge centered on the east court and its fountain in the 2024 aerial. No published plan."
+    },
+    "facing_deg": {
+     "value": 134.0,
+     "unit": "degrees clockwise from north",
+     "estimate": true,
+     "reason": "Outward normal of the same edge, toward the east court and the Parkway."
+    },
+    "width_m": {
+     "value": 36.63,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Outer column to outer column scaled from the frontal photo (https://commons.wikimedia.org/wiki/File:Philadelphia_Museum_of_Art,_main_building.jpg): 332 px of portico width against 188 px of column height (preview pixels), times column_height_m."
+    },
+    "depth_m": {
+     "value": 8.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Portico depth isn't published; about two column bays (2 x 4 diameters), typical of a Greek Revival portico."
+    },
+    "pediment_slope": {
+     "value": 0.29,
+     "unit": "rise per run",
+     "estimate": true,
+     "reason": "Read off the frontal photo (https://commons.wikimedia.org/wiki/File:Philadelphia_Museum_of_Art,_main_building.jpg): the pediment rises about 55 px over a 190 px half width."
+    }
    },
    {
     "facade": "west",
@@ -403,7 +456,80 @@
    "form": "pitched, with a pediment at each portico",
    "eave_m": "main_height_m",
    "ridge_m": "roof_peak_m",
-   "tile_m": "roof_tile_m"
+   "tile_m": "roof_tile_m",
+   "run_m": {
+    "value": 15.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Horizontal run from the eave to the ridge line. The LiDAR shows ridges reaching the 34.8 m peak over wings about 30 m deep, so the slope meets at the middle: half the wing depth."
+   }
+  },
+  "paint": {
+   "note": "Wing walls as in the frontal photo: a plinth, two rows of windows between broad pilasters, a frieze and a projecting cornice (Nov. 27). Shares are of the wall height, eave to ground.",
+   "plinth_share": {
+    "value": 0.04,
+    "unit": "share of the wall height",
+    "estimate": true,
+    "reason": "Proportion read off the wing wall in the frontal photo (https://commons.wikimedia.org/wiki/File:Philadelphia_Museum_of_Art,_main_building.jpg; 1920 px original, the wall from the eave at y 620 to the ground at about y 1005, 385 px), as a share of the wall height and applied to the model's eave (main_height_m). The wall's real height isn't published. The plinth under the lower windows."
+   },
+   "lower_window_share": {
+    "value": [
+     0.15,
+     0.4
+    ],
+    "unit": "shares of the wall height (bottom, top)",
+    "estimate": true,
+    "reason": "Proportion read off the wing wall in the frontal photo (https://commons.wikimedia.org/wiki/File:Philadelphia_Museum_of_Art,_main_building.jpg; 1920 px original, the wall from the eave at y 620 to the ground at about y 1005, 385 px), as a share of the wall height and applied to the model's eave (main_height_m). The wall's real height isn't published. Lower windows y 850-947."
+   },
+   "upper_window_share": {
+    "value": [
+     0.53,
+     0.7
+    ],
+    "unit": "shares of the wall height (bottom, top)",
+    "estimate": true,
+    "reason": "Proportion read off the wing wall in the frontal photo (https://commons.wikimedia.org/wiki/File:Philadelphia_Museum_of_Art,_main_building.jpg; 1920 px original, the wall from the eave at y 620 to the ground at about y 1005, 385 px), as a share of the wall height and applied to the model's eave (main_height_m). The wall's real height isn't published. Upper windows y 735-800."
+   },
+   "window_width_share": {
+    "value": 0.11,
+    "unit": "share of the wall height",
+    "estimate": true,
+    "reason": "Proportion read off the wing wall in the frontal photo (https://commons.wikimedia.org/wiki/File:Philadelphia_Museum_of_Art,_main_building.jpg; 1920 px original, the wall from the eave at y 620 to the ground at about y 1005, 385 px), as a share of the wall height and applied to the model's eave (main_height_m). The wall's real height isn't published. About 43 px wide."
+   },
+   "bay_share": {
+    "value": 0.26,
+    "unit": "share of the wall height",
+    "estimate": true,
+    "reason": "Proportion read off the wing wall in the frontal photo (https://commons.wikimedia.org/wiki/File:Philadelphia_Museum_of_Art,_main_building.jpg; 1920 px original, the wall from the eave at y 620 to the ground at about y 1005, 385 px), as a share of the wall height and applied to the model's eave (main_height_m). The wall's real height isn't published. Window axis to axis, about 99 px."
+   },
+   "pilaster_share": {
+    "value": 0.08,
+    "unit": "share of the wall height",
+    "estimate": true,
+    "reason": "Proportion read off the wing wall in the frontal photo (https://commons.wikimedia.org/wiki/File:Philadelphia_Museum_of_Art,_main_building.jpg; 1920 px original, the wall from the eave at y 620 to the ground at about y 1005, 385 px), as a share of the wall height and applied to the model's eave (main_height_m). The wall's real height isn't published. Pilasters about 30 px wide, up to their capitals at y 710."
+   },
+   "frieze_share": {
+    "value": [
+     0.77,
+     0.89
+    ],
+    "unit": "shares of the wall height (bottom, top)",
+    "estimate": true,
+    "reason": "Proportion read off the wing wall in the frontal photo (https://commons.wikimedia.org/wiki/File:Philadelphia_Museum_of_Art,_main_building.jpg; 1920 px original, the wall from the eave at y 620 to the ground at about y 1005, 385 px), as a share of the wall height and applied to the model's eave (main_height_m). The wall's real height isn't published. The frieze band between the capitals and the cornice, y 660-705."
+   },
+   "cornice_depth_m": {
+    "value": 0.8,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Projection of the cornice past the wall; drawn as a slab so the drawing gets a shadow line. Not published."
+   },
+   "cornice_m": {
+    "value": 1.2,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Proportion read off the wing wall in the frontal photo (https://commons.wikimedia.org/wiki/File:Philadelphia_Museum_of_Art,_main_building.jpg; 1920 px original, the wall from the eave at y 620 to the ground at about y 1005, 385 px), as a share of the wall height and applied to the model's eave (main_height_m). The wall's real height isn't published. The cornice, y 630-660, about 0.08 of the wall; drawn as a slab this thick."
+   },
+   "window": "window"
   },
   "court": "the east court between the wings stays open ground",
   "windows": "rows on the wing walls as detail paint, as in the photo; none on the porticos"

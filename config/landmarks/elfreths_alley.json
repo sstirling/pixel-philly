@@ -1,0 +1,6293 @@
+{
+ "slug": "elfreths_alley",
+ "name": "Elfreth's Alley",
+ "wikidata": "Q3050836",
+ "kit": "gabled_row",
+ "about": "The residential alley between Front and Second streets north of Arch (a National Historic Landmark district): small brick houses of two to four stories, built between about 1720 and 1836, 'typical urban dwellings of the period with their facades flush on the sidewalk' (NHL), either side of a 15 ft alley. Pitched roofs with their ridges along the alley, single or paired dormers, pent eaves on the 2 1/2-story houses and flat roofs on 125 and 136. Each house is a block on its own L&I footprint, its eave and ridge scaled from the 1931 HABS street elevations.",
+ "footprint": {
+  "polygons": [
+   [
+    [
+     -75.142712,
+     39.9529136
+    ],
+    [
+     -75.1427288,
+     39.952839
+    ],
+    [
+     -75.1427297,
+     39.9528348
+    ],
+    [
+     -75.1427391,
+     39.9528359
+    ],
+    [
+     -75.1427709,
+     39.9528397
+    ],
+    [
+     -75.14277,
+     39.952844
+    ],
+    [
+     -75.1427548,
+     39.9529191
+    ],
+    [
+     -75.142712,
+     39.9529136
+    ]
+   ],
+   [
+    [
+     -75.1427297,
+     39.9528348
+    ],
+    [
+     -75.1427288,
+     39.952839
+    ],
+    [
+     -75.142712,
+     39.9529136
+    ],
+    [
+     -75.142689,
+     39.9529107
+    ],
+    [
+     -75.1426525,
+     39.952906
+    ],
+    [
+     -75.1426697,
+     39.9528276
+    ],
+    [
+     -75.1427297,
+     39.9528348
+    ]
+   ],
+   [
+    [
+     -75.1426697,
+     39.9528276
+    ],
+    [
+     -75.1426525,
+     39.952906
+    ],
+    [
+     -75.1426453,
+     39.9529411
+    ],
+    [
+     -75.1426343,
+     39.9529402
+    ],
+    [
+     -75.1425728,
+     39.9529322
+    ],
+    [
+     -75.1425695,
+     39.9529318
+    ],
+    [
+     -75.1425707,
+     39.9529258
+    ],
+    [
+     -75.142527,
+     39.9529205
+    ],
+    [
+     -75.1425365,
+     39.9528734
+    ],
+    [
+     -75.1425528,
+     39.9528753
+    ],
+    [
+     -75.1425634,
+     39.952823
+    ],
+    [
+     -75.142565,
+     39.952815
+    ],
+    [
+     -75.1426679,
+     39.9528274
+    ],
+    [
+     -75.1426697,
+     39.9528276
+    ]
+   ],
+   [
+    [
+     -75.1424356,
+     39.9528566
+    ],
+    [
+     -75.1424461,
+     39.9528038
+    ],
+    [
+     -75.1424464,
+     39.9528022
+    ],
+    [
+     -75.1425064,
+     39.9528096
+    ],
+    [
+     -75.1425066,
+     39.9528097
+    ],
+    [
+     -75.1425058,
+     39.9528135
+    ],
+    [
+     -75.142485,
+     39.9529161
+    ],
+    [
+     -75.1424831,
+     39.9529161
+    ],
+    [
+     -75.1424747,
+     39.9529577
+    ],
+    [
+     -75.142431,
+     39.9529524
+    ],
+    [
+     -75.1424312,
+     39.9529512
+    ],
+    [
+     -75.1424501,
+     39.9528582
+    ],
+    [
+     -75.1424499,
+     39.9528582
+    ],
+    [
+     -75.1424356,
+     39.9528566
+    ]
+   ],
+   [
+    [
+     -75.142358,
+     39.9529363
+    ],
+    [
+     -75.142387,
+     39.9528007
+    ],
+    [
+     -75.1423876,
+     39.952798
+    ],
+    [
+     -75.1423879,
+     39.9527966
+    ],
+    [
+     -75.142388,
+     39.9527966
+    ],
+    [
+     -75.1424461,
+     39.9528038
+    ],
+    [
+     -75.1424356,
+     39.9528566
+    ],
+    [
+     -75.1424175,
+     39.9528547
+    ],
+    [
+     -75.1424066,
+     39.952905
+    ],
+    [
+     -75.142406,
+     39.9529077
+    ],
+    [
+     -75.1424039,
+     39.9529074
+    ],
+    [
+     -75.1423972,
+     39.9529385
+    ],
+    [
+     -75.1423966,
+     39.9529412
+    ],
+    [
+     -75.142358,
+     39.9529363
+    ]
+   ],
+   [
+    [
+     -75.1423096,
+     39.9528905
+    ],
+    [
+     -75.1423321,
+     39.952793
+    ],
+    [
+     -75.142387,
+     39.9528007
+    ],
+    [
+     -75.142358,
+     39.9529363
+    ],
+    [
+     -75.1423512,
+     39.9529354
+    ],
+    [
+     -75.1423509,
+     39.9529354
+    ],
+    [
+     -75.1423462,
+     39.9529576
+    ],
+    [
+     -75.1423457,
+     39.9529603
+    ],
+    [
+     -75.1423079,
+     39.9529555
+    ],
+    [
+     -75.1423213,
+     39.9528921
+    ],
+    [
+     -75.1423096,
+     39.9528905
+    ]
+   ],
+   [
+    [
+     -75.1422517,
+     39.9528318
+    ],
+    [
+     -75.1422636,
+     39.9527839
+    ],
+    [
+     -75.1422636,
+     39.9527837
+    ],
+    [
+     -75.1422639,
+     39.9527835
+    ],
+    [
+     -75.1423321,
+     39.952793
+    ],
+    [
+     -75.1423096,
+     39.9528905
+    ],
+    [
+     -75.1422709,
+     39.9528849
+    ],
+    [
+     -75.1422633,
+     39.9529155
+    ],
+    [
+     -75.1422493,
+     39.9529134
+    ],
+    [
+     -75.1422482,
+     39.9529177
+    ],
+    [
+     -75.1422381,
+     39.9529162
+    ],
+    [
+     -75.1422388,
+     39.9529134
+    ],
+    [
+     -75.1422392,
+     39.952912
+    ],
+    [
+     -75.142239,
+     39.952912
+    ],
+    [
+     -75.1422321,
+     39.952911
+    ],
+    [
+     -75.1422328,
+     39.9529082
+    ],
+    [
+     -75.1422517,
+     39.9528318
+    ]
+   ],
+   [
+    [
+     -75.1421585,
+     39.9529197
+    ],
+    [
+     -75.1421952,
+     39.9527746
+    ],
+    [
+     -75.1422636,
+     39.9527839
+    ],
+    [
+     -75.1422517,
+     39.9528318
+    ],
+    [
+     -75.1422516,
+     39.9528318
+    ],
+    [
+     -75.1422331,
+     39.9528289
+    ],
+    [
+     -75.1422329,
+     39.9528288
+    ],
+    [
+     -75.142221,
+     39.9528756
+    ],
+    [
+     -75.1422203,
+     39.9528785
+    ],
+    [
+     -75.142219,
+     39.9528783
+    ],
+    [
+     -75.1422188,
+     39.9528783
+    ],
+    [
+     -75.1422075,
+     39.9529229
+    ],
+    [
+     -75.1422067,
+     39.9529259
+    ],
+    [
+     -75.1421585,
+     39.9529197
+    ]
+   ],
+   [
+    [
+     -75.1421072,
+     39.9528197
+    ],
+    [
+     -75.1421196,
+     39.9527643
+    ],
+    [
+     -75.1421952,
+     39.9527746
+    ],
+    [
+     -75.1421585,
+     39.9529197
+    ],
+    [
+     -75.1421578,
+     39.9529227
+    ],
+    [
+     -75.1421081,
+     39.9529167
+    ],
+    [
+     -75.1421093,
+     39.952911
+    ],
+    [
+     -75.1421219,
+     39.9528527
+    ],
+    [
+     -75.1421231,
+     39.952847
+    ],
+    [
+     -75.1421233,
+     39.952847
+    ],
+    [
+     -75.1421355,
+     39.9528489
+    ],
+    [
+     -75.1421363,
+     39.952846
+    ],
+    [
+     -75.1421419,
+     39.9528242
+    ],
+    [
+     -75.1421085,
+     39.9528199
+    ],
+    [
+     -75.1421072,
+     39.9528197
+    ]
+   ],
+   [
+    [
+     -75.1420675,
+     39.9528761
+    ],
+    [
+     -75.1420674,
+     39.9528768
+    ],
+    [
+     -75.1420547,
+     39.9529392
+    ],
+    [
+     -75.1420117,
+     39.9529338
+    ],
+    [
+     -75.1420112,
+     39.9529337
+    ],
+    [
+     -75.1420056,
+     39.952933
+    ],
+    [
+     -75.1420189,
+     39.9528747
+    ],
+    [
+     -75.1420198,
+     39.9528702
+    ],
+    [
+     -75.1420339,
+     39.952798
+    ],
+    [
+     -75.1420426,
+     39.9527539
+    ],
+    [
+     -75.1421196,
+     39.9527643
+    ],
+    [
+     -75.1421072,
+     39.9528197
+    ],
+    [
+     -75.1421057,
+     39.9528261
+    ],
+    [
+     -75.1421052,
+     39.9528284
+    ],
+    [
+     -75.1420779,
+     39.952825
+    ],
+    [
+     -75.1420773,
+     39.9528249
+    ],
+    [
+     -75.1420696,
+     39.9528654
+    ],
+    [
+     -75.1420675,
+     39.9528761
+    ]
+   ],
+   [
+    [
+     -75.1419755,
+     39.9528693
+    ],
+    [
+     -75.1419858,
+     39.9528273
+    ],
+    [
+     -75.1419696,
+     39.9528253
+    ],
+    [
+     -75.1419852,
+     39.9527515
+    ],
+    [
+     -75.1419863,
+     39.9527463
+    ],
+    [
+     -75.1419869,
+     39.9527464
+    ],
+    [
+     -75.1420426,
+     39.9527539
+    ],
+    [
+     -75.1420198,
+     39.9528702
+    ],
+    [
+     -75.1420189,
+     39.9528748
+    ],
+    [
+     -75.1419755,
+     39.9528693
+    ]
+   ],
+   [
+    [
+     -75.1418807,
+     39.9528802
+    ],
+    [
+     -75.1419109,
+     39.9527381
+    ],
+    [
+     -75.1419614,
+     39.9527446
+    ],
+    [
+     -75.1419618,
+     39.9527447
+    ],
+    [
+     -75.1419608,
+     39.9527492
+    ],
+    [
+     -75.1419497,
+     39.9527999
+    ],
+    [
+     -75.1419285,
+     39.9527972
+    ],
+    [
+     -75.1419239,
+     39.9528177
+    ],
+    [
+     -75.1419237,
+     39.9528187
+    ],
+    [
+     -75.1419312,
+     39.9528197
+    ],
+    [
+     -75.1419316,
+     39.9528197
+    ],
+    [
+     -75.1419238,
+     39.9528553
+    ],
+    [
+     -75.1419236,
+     39.9528562
+    ],
+    [
+     -75.1419357,
+     39.9528578
+    ],
+    [
+     -75.141936,
+     39.9528579
+    ],
+    [
+     -75.1419297,
+     39.9528866
+    ],
+    [
+     -75.1418807,
+     39.9528802
+    ]
+   ],
+   [
+    [
+     -75.1418492,
+     39.9527832
+    ],
+    [
+     -75.1418602,
+     39.9527314
+    ],
+    [
+     -75.141911,
+     39.9527379
+    ],
+    [
+     -75.1419109,
+     39.9527381
+    ],
+    [
+     -75.1418807,
+     39.9528802
+    ],
+    [
+     -75.1418795,
+     39.9528856
+    ],
+    [
+     -75.1418277,
+     39.9528792
+    ],
+    [
+     -75.1418278,
+     39.9528784
+    ],
+    [
+     -75.1418349,
+     39.9528447
+    ],
+    [
+     -75.1418433,
+     39.9528458
+    ],
+    [
+     -75.1418503,
+     39.9528124
+    ],
+    [
+     -75.14185,
+     39.9528124
+    ],
+    [
+     -75.1418432,
+     39.9528116
+    ],
+    [
+     -75.1418434,
+     39.9528108
+    ],
+    [
+     -75.1418492,
+     39.9527832
+    ]
+   ],
+   [
+    [
+     -75.1417914,
+     39.9528208
+    ],
+    [
+     -75.1417983,
+     39.952788
+    ],
+    [
+     -75.1417944,
+     39.9527874
+    ],
+    [
+     -75.1418076,
+     39.9527247
+    ],
+    [
+     -75.1418602,
+     39.9527314
+    ],
+    [
+     -75.1418492,
+     39.9527832
+    ],
+    [
+     -75.141849,
+     39.9527832
+    ],
+    [
+     -75.141836,
+     39.9527815
+    ],
+    [
+     -75.141826,
+     39.9528286
+    ],
+    [
+     -75.1417907,
+     39.9528242
+    ],
+    [
+     -75.1417914,
+     39.9528208
+    ]
+   ],
+   [
+    [
+     -75.1417095,
+     39.9528341
+    ],
+    [
+     -75.1417155,
+     39.9528338
+    ],
+    [
+     -75.1417138,
+     39.9528122
+    ],
+    [
+     -75.1417138,
+     39.9528121
+    ],
+    [
+     -75.1417101,
+     39.9527643
+    ],
+    [
+     -75.1417102,
+     39.9527643
+    ],
+    [
+     -75.1417477,
+     39.9527682
+    ],
+    [
+     -75.1417591,
+     39.9527215
+    ],
+    [
+     -75.1417594,
+     39.9527201
+    ],
+    [
+     -75.1417604,
+     39.9527202
+    ],
+    [
+     -75.1418077,
+     39.9527243
+    ],
+    [
+     -75.1418076,
+     39.9527247
+    ],
+    [
+     -75.1417944,
+     39.9527874
+    ],
+    [
+     -75.1417983,
+     39.952788
+    ],
+    [
+     -75.1417914,
+     39.9528208
+    ],
+    [
+     -75.1417888,
+     39.9528205
+    ],
+    [
+     -75.141788,
+     39.9528204
+    ],
+    [
+     -75.1417774,
+     39.9528575
+    ],
+    [
+     -75.1417765,
+     39.9528607
+    ],
+    [
+     -75.1417177,
+     39.9528634
+    ],
+    [
+     -75.1417155,
+     39.9528635
+    ],
+    [
+     -75.1417151,
+     39.9528589
+    ],
+    [
+     -75.1417095,
+     39.9528591
+    ],
+    [
+     -75.1417075,
+     39.9528342
+    ],
+    [
+     -75.1417095,
+     39.9528341
+    ]
+   ],
+   [
+    [
+     -75.1418333,
+     39.9526903
+    ],
+    [
+     -75.1418422,
+     39.9526414
+    ],
+    [
+     -75.1418428,
+     39.9526381
+    ],
+    [
+     -75.1418483,
+     39.9526386
+    ],
+    [
+     -75.1418557,
+     39.9525977
+    ],
+    [
+     -75.1418947,
+     39.9526019
+    ],
+    [
+     -75.1418876,
+     39.9526411
+    ],
+    [
+     -75.1419015,
+     39.9526428
+    ],
+    [
+     -75.1418904,
+     39.9526974
+    ],
+    [
+     -75.1418333,
+     39.9526903
+    ]
+   ],
+   [
+    [
+     -75.1418904,
+     39.9526974
+    ],
+    [
+     -75.1419015,
+     39.9526428
+    ],
+    [
+     -75.1419258,
+     39.9526458
+    ],
+    [
+     -75.1419454,
+     39.9525585
+    ],
+    [
+     -75.1419895,
+     39.9525642
+    ],
+    [
+     -75.1419584,
+     39.9527057
+    ],
+    [
+     -75.1418904,
+     39.9526974
+    ]
+   ],
+   [
+    [
+     -75.1419584,
+     39.9527057
+    ],
+    [
+     -75.1419895,
+     39.9525642
+    ],
+    [
+     -75.1420284,
+     39.9525693
+    ],
+    [
+     -75.1420102,
+     39.9526541
+    ],
+    [
+     -75.142039,
+     39.952658
+    ],
+    [
+     -75.1420266,
+     39.9527103
+    ],
+    [
+     -75.1420265,
+     39.9527109
+    ],
+    [
+     -75.1420257,
+     39.9527141
+    ],
+    [
+     -75.1419584,
+     39.9527057
+    ]
+   ],
+   [
+    [
+     -75.1420451,
+     39.9527131
+    ],
+    [
+     -75.1420266,
+     39.9527103
+    ],
+    [
+     -75.142039,
+     39.952658
+    ],
+    [
+     -75.1420567,
+     39.9526605
+    ],
+    [
+     -75.1420726,
+     39.9525992
+    ],
+    [
+     -75.1421246,
+     39.9526072
+    ],
+    [
+     -75.1421102,
+     39.9526655
+    ],
+    [
+     -75.1420979,
+     39.9527151
+    ],
+    [
+     -75.1420968,
+     39.9527194
+    ],
+    [
+     -75.1420964,
+     39.9527211
+    ],
+    [
+     -75.1420451,
+     39.9527131
+    ]
+   ],
+   [
+    [
+     -75.1420996,
+     39.9527154
+    ],
+    [
+     -75.1420979,
+     39.9527151
+    ],
+    [
+     -75.1421102,
+     39.9526655
+    ],
+    [
+     -75.1421376,
+     39.9526691
+    ],
+    [
+     -75.1421531,
+     39.9525981
+    ],
+    [
+     -75.1422035,
+     39.9526046
+    ],
+    [
+     -75.1422017,
+     39.9526127
+    ],
+    [
+     -75.1421772,
+     39.9527254
+    ],
+    [
+     -75.1420996,
+     39.9527154
+    ]
+   ],
+   [
+    [
+     -75.1422249,
+     39.9527398
+    ],
+    [
+     -75.1421753,
+     39.9527343
+    ],
+    [
+     -75.1421772,
+     39.9527254
+    ],
+    [
+     -75.1422017,
+     39.9526127
+    ],
+    [
+     -75.142249,
+     39.9526185
+    ],
+    [
+     -75.1422417,
+     39.9526553
+    ],
+    [
+     -75.14224,
+     39.952664
+    ],
+    [
+     -75.1422249,
+     39.9527398
+    ]
+   ],
+   [
+    [
+     -75.1422797,
+     39.9527459
+    ],
+    [
+     -75.1422249,
+     39.9527398
+    ],
+    [
+     -75.14224,
+     39.952664
+    ],
+    [
+     -75.1422448,
+     39.9526645
+    ],
+    [
+     -75.1422524,
+     39.9526245
+    ],
+    [
+     -75.1423044,
+     39.9526306
+    ],
+    [
+     -75.1422797,
+     39.9527459
+    ]
+   ],
+   [
+    [
+     -75.1423355,
+     39.9527521
+    ],
+    [
+     -75.1422797,
+     39.9527459
+    ],
+    [
+     -75.1423044,
+     39.9526306
+    ],
+    [
+     -75.1423389,
+     39.9526347
+    ],
+    [
+     -75.1423295,
+     39.9526785
+    ],
+    [
+     -75.1423496,
+     39.9526811
+    ],
+    [
+     -75.1423355,
+     39.9527521
+    ]
+   ],
+   [
+    [
+     -75.1423905,
+     39.9527582
+    ],
+    [
+     -75.1423355,
+     39.9527521
+    ],
+    [
+     -75.1423496,
+     39.9526811
+    ],
+    [
+     -75.1423512,
+     39.9526728
+    ],
+    [
+     -75.1423903,
+     39.9526768
+    ],
+    [
+     -75.1423858,
+     39.9527025
+    ],
+    [
+     -75.1424002,
+     39.952704
+    ],
+    [
+     -75.1423905,
+     39.9527582
+    ]
+   ],
+   [
+    [
+     -75.142452,
+     39.952765
+    ],
+    [
+     -75.1423905,
+     39.9527582
+    ],
+    [
+     -75.1424002,
+     39.952704
+    ],
+    [
+     -75.1424173,
+     39.9527058
+    ],
+    [
+     -75.1424244,
+     39.9526656
+    ],
+    [
+     -75.1424691,
+     39.9526704
+    ],
+    [
+     -75.142452,
+     39.952765
+    ]
+   ],
+   [
+    [
+     -75.142504,
+     39.9527707
+    ],
+    [
+     -75.142452,
+     39.952765
+    ],
+    [
+     -75.1424691,
+     39.9526704
+    ],
+    [
+     -75.1424755,
+     39.9526351
+    ],
+    [
+     -75.1425274,
+     39.9526418
+    ],
+    [
+     -75.142504,
+     39.9527707
+    ]
+   ],
+   [
+    [
+     -75.142504,
+     39.9527707
+    ],
+    [
+     -75.1425274,
+     39.9526418
+    ],
+    [
+     -75.1425682,
+     39.9526471
+    ],
+    [
+     -75.1425595,
+     39.9526947
+    ],
+    [
+     -75.142588,
+     39.9526978
+    ],
+    [
+     -75.1425727,
+     39.9527783
+    ],
+    [
+     -75.142504,
+     39.9527707
+    ]
+   ],
+   [
+    [
+     -75.1426049,
+     39.9527861
+    ],
+    [
+     -75.142572,
+     39.952782
+    ],
+    [
+     -75.1425727,
+     39.9527783
+    ],
+    [
+     -75.142588,
+     39.9526978
+    ],
+    [
+     -75.1425918,
+     39.9526773
+    ],
+    [
+     -75.1426271,
+     39.9526817
+    ],
+    [
+     -75.1426049,
+     39.9527861
+    ]
+   ],
+   [
+    [
+     -75.1426049,
+     39.9527861
+    ],
+    [
+     -75.1426271,
+     39.9526817
+    ],
+    [
+     -75.1426289,
+     39.952673
+    ],
+    [
+     -75.1426653,
+     39.9526775
+    ],
+    [
+     -75.1426605,
+     39.9526999
+    ],
+    [
+     -75.1426666,
+     39.9527007
+    ],
+    [
+     -75.1426487,
+     39.952785
+    ],
+    [
+     -75.1426473,
+     39.9527914
+    ],
+    [
+     -75.1426049,
+     39.9527861
+    ]
+   ],
+   [
+    [
+     -75.1422038,
+     39.9526017
+    ],
+    [
+     -75.1421443,
+     39.9525938
+    ],
+    [
+     -75.1421545,
+     39.9525484
+    ],
+    [
+     -75.142214,
+     39.9525563
+    ],
+    [
+     -75.1422038,
+     39.9526017
+    ]
+   ],
+   [
+    [
+     -75.1419613,
+     39.9529275
+    ],
+    [
+     -75.1420112,
+     39.9529337
+    ],
+    [
+     -75.142002,
+     39.95298
+    ],
+    [
+     -75.1419405,
+     39.9529728
+    ],
+    [
+     -75.1419418,
+     39.9529662
+    ],
+    [
+     -75.1419497,
+     39.9529261
+    ],
+    [
+     -75.1419613,
+     39.9529275
+    ]
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "The L&I footprints addressed on Elfreth's Alley (29 houses and two rear pieces); 106, 136 and 138 have no footprint of their own in the L&I data and aren't modeled.",
+  "replaces": {
+   "li_footprint_ids": [
+    409037,
+    409044,
+    298592,
+    299226,
+    300227,
+    299098,
+    490257,
+    300166,
+    300150,
+    499296,
+    303007,
+    303183,
+    303077,
+    303776,
+    303285,
+    310612,
+    309774,
+    311302,
+    309638,
+    309803,
+    310054,
+    491089,
+    308543,
+    307641,
+    306562,
+    308029,
+    306684,
+    306811,
+    306455,
+    315291,
+    413473
+   ],
+   "osm_ways": [
+    338853375
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 11.01,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 307641 (124 Elfreth's Alley; the alley falls about 1.2 m toward Front Street) (scripts/50_landmark_measure.py, output/landmarks/measure/elfreths_alley.json)."
+  },
+  "alley_width_m": {
+   "value": 4.572,
+   "unit": "m",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000681_text",
+   "note": "Published as 15 ft. NHL nomination, Elfreth's Alley Historic District (ref. 66000681, NPS), p. 3: 'Wells donated 5 feet of land ... while Gilbert, who owned the land on the north, donated 10 feet.' The LiDAR's open strip: 4.0-4.8 m (research notes)."
+  },
+  "house_count": {
+   "value": 32,
+   "unit": "houses",
+   "source": "https://en.wikipedia.org/wiki/Elfreth%27s_Alley",
+   "note": "Wikipedia: 'The street has 32 houses, built between 1703 and 1836.' The NHL boundary text counts 15 buildings on the north side and 13 on the south."
+  },
+  "height_total_m": {
+   "value": 12.19,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The model's top: the tallest ridge scaled from the HABS elevations (121's 40 ft) or LiDAR reading among the houses."
+  }
+ },
+ "colors": {
+  "brick": {
+   "rgb": [
+    120,
+    90,
+    78
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley-2023_01.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/elfreths_alley/1_wikimedia_commons.jpg",
+    "box": [
+     1600,
+     1100,
+     1820,
+     1600
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "Red brick of a house front in sun: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "trim": {
+   "rgb": [
+    226,
+    218,
+    200
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "White or cream window trim and dormers (research notes: photos); our pick."
+  },
+  "window": {
+   "rgb": [
+    44,
+    44,
+    48
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark multi-pane sash openings; our pick."
+  },
+  "roof": {
+   "rgb": [
+    101,
+    92,
+    79
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:307641"
+   },
+   "note": "The museum's (124) roof seen from above, dark brown-gray; the north side's gables take it too: median of the lit pixels (darkest 25% dropped) inside li 307641 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/elfreths_alley.json)."
+  },
+  "roof_flat": {
+   "rgb": [
+    246,
+    245,
+    230
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:490257"
+   },
+   "note": "No. 125's flat roof seen from above: median of the lit pixels (darkest 25% dropped) inside li 490257 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/elfreths_alley.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.142712,
+       39.9529136
+      ],
+      [
+       -75.1427288,
+       39.952839
+      ],
+      [
+       -75.1427297,
+       39.9528348
+      ],
+      [
+       -75.1427391,
+       39.9528359
+      ],
+      [
+       -75.1427709,
+       39.9528397
+      ],
+      [
+       -75.14277,
+       39.952844
+      ],
+      [
+       -75.1427548,
+       39.9529191
+      ],
+      [
+       -75.142712,
+       39.9529136
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 409037 (139 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 8.11,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 139's front cornice, 26.6 ft; Scaled from the HABS PA-1103 street elevation, sheet 2 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). 3 stories, low roof."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 7.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 9.45,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 139's ridge, 31.0 ft; Scaled from the HABS PA-1103 street elevation, sheet 2 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1427297,
+       39.9528348
+      ],
+      [
+       -75.1427288,
+       39.952839
+      ],
+      [
+       -75.142712,
+       39.9529136
+      ],
+      [
+       -75.142689,
+       39.9529107
+      ],
+      [
+       -75.1426525,
+       39.952906
+      ],
+      [
+       -75.1426697,
+       39.9528276
+      ],
+      [
+       -75.1427297,
+       39.9528348
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 409044 (137 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 8.35,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 137's front cornice, 27.4 ft; Scaled from the HABS PA-1103 street elevation, sheet 2 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). gable, one dormer."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 7.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 11.55,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 137's ridge, 37.9 ft; Scaled from the HABS PA-1103 street elevation, sheet 2 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick",
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Dormers drawn 1.2 m wide (the 1 m rule); the HABS elevations draw them about 3-4 ft."
+       },
+       "h_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 20.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "1 dormer on the front (HABS sheet 2); the spacing centers one on the roof."
+       },
+       "shape": "rect",
+       "color": "trim",
+       "opening_color": "window",
+       "faces_deg": {
+        "value": 189.5,
+        "unit": "degrees",
+        "estimate": true,
+        "reason": "Only the front slope, toward the alley: square to its bearing (ALLEY_DEG); HABS draws no rear dormers."
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1426697,
+       39.9528276
+      ],
+      [
+       -75.1426525,
+       39.952906
+      ],
+      [
+       -75.1426453,
+       39.9529411
+      ],
+      [
+       -75.1426343,
+       39.9529402
+      ],
+      [
+       -75.1425728,
+       39.9529322
+      ],
+      [
+       -75.1425695,
+       39.9529318
+      ],
+      [
+       -75.1425707,
+       39.9529258
+      ],
+      [
+       -75.142527,
+       39.9529205
+      ],
+      [
+       -75.1425365,
+       39.9528734
+      ],
+      [
+       -75.1425528,
+       39.9528753
+      ],
+      [
+       -75.1425634,
+       39.952823
+      ],
+      [
+       -75.142565,
+       39.952815
+      ],
+      [
+       -75.1426679,
+       39.9528274
+      ],
+      [
+       -75.1426697,
+       39.9528276
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 298592 (133-35 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 8.5,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 133-35's front cornice, 27.9 ft; Scaled from the HABS PA-1103 street elevation, sheet 2 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). 133 and 135 on one outline (135 the 'Coach House' with its carriage arch); the mean of their eaves and ridges."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 7.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 11.28,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 133-35's ridge, 37.0 ft; Scaled from the HABS PA-1103 street elevation, sheet 2 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick",
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Dormers drawn 1.2 m wide (the 1 m rule); the HABS elevations draw them about 3-4 ft."
+       },
+       "h_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 6.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "2 dormers on the front (HABS sheet 2); the spacing centers two on the roof."
+       },
+       "shape": "rect",
+       "color": "trim",
+       "opening_color": "window",
+       "faces_deg": {
+        "value": 189.5,
+        "unit": "degrees",
+        "estimate": true,
+        "reason": "Only the front slope, toward the alley: square to its bearing (ALLEY_DEG); HABS draws no rear dormers."
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1424356,
+       39.9528566
+      ],
+      [
+       -75.1424461,
+       39.9528038
+      ],
+      [
+       -75.1424464,
+       39.9528022
+      ],
+      [
+       -75.1425064,
+       39.9528096
+      ],
+      [
+       -75.1425066,
+       39.9528097
+      ],
+      [
+       -75.1425058,
+       39.9528135
+      ],
+      [
+       -75.142485,
+       39.9529161
+      ],
+      [
+       -75.1424831,
+       39.9529161
+      ],
+      [
+       -75.1424747,
+       39.9529577
+      ],
+      [
+       -75.142431,
+       39.9529524
+      ],
+      [
+       -75.1424312,
+       39.9529512
+      ],
+      [
+       -75.1424501,
+       39.9528582
+      ],
+      [
+       -75.1424499,
+       39.9528582
+      ],
+      [
+       -75.1424356,
+       39.9528566
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 299226 (131 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 8.29,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 131's front cornice, 27.2 ft; Scaled from the HABS PA-1103 street elevation, sheet 2 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). twin with 129, two dormers for the pair."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 7.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 11.19,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 131's ridge, 36.7 ft; Scaled from the HABS PA-1103 street elevation, sheet 2 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick",
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Dormers drawn 1.2 m wide (the 1 m rule); the HABS elevations draw them about 3-4 ft."
+       },
+       "h_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 20.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "1 dormer on the front (HABS sheet 2); the spacing centers one on the roof."
+       },
+       "shape": "rect",
+       "color": "trim",
+       "opening_color": "window",
+       "faces_deg": {
+        "value": 189.5,
+        "unit": "degrees",
+        "estimate": true,
+        "reason": "Only the front slope, toward the alley: square to its bearing (ALLEY_DEG); HABS draws no rear dormers."
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.142358,
+       39.9529363
+      ],
+      [
+       -75.142387,
+       39.9528007
+      ],
+      [
+       -75.1423876,
+       39.952798
+      ],
+      [
+       -75.1423879,
+       39.9527966
+      ],
+      [
+       -75.142388,
+       39.9527966
+      ],
+      [
+       -75.1424461,
+       39.9528038
+      ],
+      [
+       -75.1424356,
+       39.9528566
+      ],
+      [
+       -75.1424175,
+       39.9528547
+      ],
+      [
+       -75.1424066,
+       39.952905
+      ],
+      [
+       -75.142406,
+       39.9529077
+      ],
+      [
+       -75.1424039,
+       39.9529074
+      ],
+      [
+       -75.1423972,
+       39.9529385
+      ],
+      [
+       -75.1423966,
+       39.9529412
+      ],
+      [
+       -75.142358,
+       39.9529363
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 300227 (129 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 8.29,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 129's front cornice, 27.2 ft; Scaled from the HABS PA-1103 street elevation, sheet 2 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). twin with 131."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 7.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 11.19,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 129's ridge, 36.7 ft; Scaled from the HABS PA-1103 street elevation, sheet 2 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick",
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Dormers drawn 1.2 m wide (the 1 m rule); the HABS elevations draw them about 3-4 ft."
+       },
+       "h_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 20.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "1 dormer on the front (HABS sheet 2); the spacing centers one on the roof."
+       },
+       "shape": "rect",
+       "color": "trim",
+       "opening_color": "window",
+       "faces_deg": {
+        "value": 189.5,
+        "unit": "degrees",
+        "estimate": true,
+        "reason": "Only the front slope, toward the alley: square to its bearing (ALLEY_DEG); HABS draws no rear dormers."
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1423096,
+       39.9528905
+      ],
+      [
+       -75.1423321,
+       39.952793
+      ],
+      [
+       -75.142387,
+       39.9528007
+      ],
+      [
+       -75.142358,
+       39.9529363
+      ],
+      [
+       -75.1423512,
+       39.9529354
+      ],
+      [
+       -75.1423509,
+       39.9529354
+      ],
+      [
+       -75.1423462,
+       39.9529576
+      ],
+      [
+       -75.1423457,
+       39.9529603
+      ],
+      [
+       -75.1423079,
+       39.9529555
+      ],
+      [
+       -75.1423213,
+       39.9528921
+      ],
+      [
+       -75.1423096,
+       39.9528905
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 299098 (127 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 9.08,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 127's front cornice, 29.8 ft; Scaled from the HABS PA-1103 street elevation, sheet 2 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). gable, an arched dormer."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 7.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 11.58,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 127's ridge, 38.0 ft; Scaled from the HABS PA-1103 street elevation, sheet 2 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick",
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Dormers drawn 1.2 m wide (the 1 m rule); the HABS elevations draw them about 3-4 ft."
+       },
+       "h_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 20.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "1 dormer on the front (HABS sheet 2); the spacing centers one on the roof."
+       },
+       "shape": "arch",
+       "color": "trim",
+       "opening_color": "window",
+       "faces_deg": {
+        "value": 189.5,
+        "unit": "degrees",
+        "estimate": true,
+        "reason": "Only the front slope, toward the alley: square to its bearing (ALLEY_DEG); HABS draws no rear dormers."
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1422517,
+       39.9528318
+      ],
+      [
+       -75.1422636,
+       39.9527839
+      ],
+      [
+       -75.1422636,
+       39.9527837
+      ],
+      [
+       -75.1422639,
+       39.9527835
+      ],
+      [
+       -75.1423321,
+       39.952793
+      ],
+      [
+       -75.1423096,
+       39.9528905
+      ],
+      [
+       -75.1422709,
+       39.9528849
+      ],
+      [
+       -75.1422633,
+       39.9529155
+      ],
+      [
+       -75.1422493,
+       39.9529134
+      ],
+      [
+       -75.1422482,
+       39.9529177
+      ],
+      [
+       -75.1422381,
+       39.9529162
+      ],
+      [
+       -75.1422388,
+       39.9529134
+      ],
+      [
+       -75.1422392,
+       39.952912
+      ],
+      [
+       -75.142239,
+       39.952912
+      ],
+      [
+       -75.1422321,
+       39.952911
+      ],
+      [
+       -75.1422328,
+       39.9529082
+      ],
+      [
+       -75.1422517,
+       39.9528318
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 490257 (125 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 10.36,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 125's front cornice, 34.0 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). 4 stories under a flat roof and cornice, 'the only four-story house on the alley' (NHL)."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 7.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 9.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 10.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "flat",
+     "color": "roof_flat"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1421585,
+       39.9529197
+      ],
+      [
+       -75.1421952,
+       39.9527746
+      ],
+      [
+       -75.1422636,
+       39.9527839
+      ],
+      [
+       -75.1422517,
+       39.9528318
+      ],
+      [
+       -75.1422516,
+       39.9528318
+      ],
+      [
+       -75.1422331,
+       39.9528289
+      ],
+      [
+       -75.1422329,
+       39.9528288
+      ],
+      [
+       -75.142221,
+       39.9528756
+      ],
+      [
+       -75.1422203,
+       39.9528785
+      ],
+      [
+       -75.142219,
+       39.9528783
+      ],
+      [
+       -75.1422188,
+       39.9528783
+      ],
+      [
+       -75.1422075,
+       39.9529229
+      ],
+      [
+       -75.1422067,
+       39.9529259
+      ],
+      [
+       -75.1421585,
+       39.9529197
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 300166 (123 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 9.39,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 123's front cornice, 30.8 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). gable, no dormer drawn."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 7.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 12.1,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 123's ridge, 39.7 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1421072,
+       39.9528197
+      ],
+      [
+       -75.1421196,
+       39.9527643
+      ],
+      [
+       -75.1421952,
+       39.9527746
+      ],
+      [
+       -75.1421585,
+       39.9529197
+      ],
+      [
+       -75.1421578,
+       39.9529227
+      ],
+      [
+       -75.1421081,
+       39.9529167
+      ],
+      [
+       -75.1421093,
+       39.952911
+      ],
+      [
+       -75.1421219,
+       39.9528527
+      ],
+      [
+       -75.1421231,
+       39.952847
+      ],
+      [
+       -75.1421233,
+       39.952847
+      ],
+      [
+       -75.1421355,
+       39.9528489
+      ],
+      [
+       -75.1421363,
+       39.952846
+      ],
+      [
+       -75.1421419,
+       39.9528242
+      ],
+      [
+       -75.1421085,
+       39.9528199
+      ],
+      [
+       -75.1421072,
+       39.9528197
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 300150 (121 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 9.39,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 121's front cornice, 30.8 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). gable, one pedimented dormer."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 7.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 12.19,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 121's ridge, 40.0 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick",
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Dormers drawn 1.2 m wide (the 1 m rule); the HABS elevations draw them about 3-4 ft."
+       },
+       "h_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 20.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "1 dormer on the front (HABS sheet 3); the spacing centers one on the roof."
+       },
+       "shape": "rect",
+       "color": "trim",
+       "opening_color": "window",
+       "faces_deg": {
+        "value": 189.5,
+        "unit": "degrees",
+        "estimate": true,
+        "reason": "Only the front slope, toward the alley: square to its bearing (ALLEY_DEG); HABS draws no rear dormers."
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1420675,
+       39.9528761
+      ],
+      [
+       -75.1420674,
+       39.9528768
+      ],
+      [
+       -75.1420547,
+       39.9529392
+      ],
+      [
+       -75.1420117,
+       39.9529338
+      ],
+      [
+       -75.1420112,
+       39.9529337
+      ],
+      [
+       -75.1420056,
+       39.952933
+      ],
+      [
+       -75.1420189,
+       39.9528747
+      ],
+      [
+       -75.1420198,
+       39.9528702
+      ],
+      [
+       -75.1420339,
+       39.952798
+      ],
+      [
+       -75.1420426,
+       39.9527539
+      ],
+      [
+       -75.1421196,
+       39.9527643
+      ],
+      [
+       -75.1421072,
+       39.9528197
+      ],
+      [
+       -75.1421057,
+       39.9528261
+      ],
+      [
+       -75.1421052,
+       39.9528284
+      ],
+      [
+       -75.1420779,
+       39.952825
+      ],
+      [
+       -75.1420773,
+       39.9528249
+      ],
+      [
+       -75.1420696,
+       39.9528654
+      ],
+      [
+       -75.1420675,
+       39.9528761
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 499296 (119 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 6.19,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 119's front cornice, 20.3 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). 2 1/2 stories, pent eave, dormer."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     },
+     "bands": [
+      {
+       "t0_m": {
+        "value": 2.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The pent eave between the first and second floors (HABS elevations: research notes), a dark band 0.6 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 3.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the band's base."
+       },
+       "color": "roof"
+      }
+     ]
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 8.96,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 119's ridge, 29.4 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick",
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Dormers drawn 1.2 m wide (the 1 m rule); the HABS elevations draw them about 3-4 ft."
+       },
+       "h_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 20.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "1 dormer on the front (HABS sheet 3); the spacing centers one on the roof."
+       },
+       "shape": "rect",
+       "color": "trim",
+       "opening_color": "window",
+       "faces_deg": {
+        "value": 189.5,
+        "unit": "degrees",
+        "estimate": true,
+        "reason": "Only the front slope, toward the alley: square to its bearing (ALLEY_DEG); HABS draws no rear dormers."
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1419755,
+       39.9528693
+      ],
+      [
+       -75.1419858,
+       39.9528273
+      ],
+      [
+       -75.1419696,
+       39.9528253
+      ],
+      [
+       -75.1419852,
+       39.9527515
+      ],
+      [
+       -75.1419863,
+       39.9527463
+      ],
+      [
+       -75.1419869,
+       39.9527464
+      ],
+      [
+       -75.1420426,
+       39.9527539
+      ],
+      [
+       -75.1420198,
+       39.9528702
+      ],
+      [
+       -75.1420189,
+       39.9528748
+      ],
+      [
+       -75.1419755,
+       39.9528693
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 303007 (117 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 6.61,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 117's front cornice, 21.7 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). 2 1/2 stories, pent eave, dormer."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     },
+     "bands": [
+      {
+       "t0_m": {
+        "value": 2.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The pent eave between the first and second floors (HABS elevations: research notes), a dark band 0.6 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 3.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the band's base."
+       },
+       "color": "roof"
+      }
+     ]
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 9.45,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 117's ridge, 31.0 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick",
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Dormers drawn 1.2 m wide (the 1 m rule); the HABS elevations draw them about 3-4 ft."
+       },
+       "h_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 20.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "1 dormer on the front (HABS sheet 3); the spacing centers one on the roof."
+       },
+       "shape": "rect",
+       "color": "trim",
+       "opening_color": "window",
+       "faces_deg": {
+        "value": 189.5,
+        "unit": "degrees",
+        "estimate": true,
+        "reason": "Only the front slope, toward the alley: square to its bearing (ALLEY_DEG); HABS draws no rear dormers."
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1418807,
+       39.9528802
+      ],
+      [
+       -75.1419109,
+       39.9527381
+      ],
+      [
+       -75.1419614,
+       39.9527446
+      ],
+      [
+       -75.1419618,
+       39.9527447
+      ],
+      [
+       -75.1419608,
+       39.9527492
+      ],
+      [
+       -75.1419497,
+       39.9527999
+      ],
+      [
+       -75.1419285,
+       39.9527972
+      ],
+      [
+       -75.1419239,
+       39.9528177
+      ],
+      [
+       -75.1419237,
+       39.9528187
+      ],
+      [
+       -75.1419312,
+       39.9528197
+      ],
+      [
+       -75.1419316,
+       39.9528197
+      ],
+      [
+       -75.1419238,
+       39.9528553
+      ],
+      [
+       -75.1419236,
+       39.9528562
+      ],
+      [
+       -75.1419357,
+       39.9528578
+      ],
+      [
+       -75.141936,
+       39.9528579
+      ],
+      [
+       -75.1419297,
+       39.9528866
+      ],
+      [
+       -75.1418807,
+       39.9528802
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 303183 (115 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 8.63,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 115's front cornice, 28.3 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). twin with 113, two pedimented dormers for the pair."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 7.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 10.85,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 115's ridge, 35.6 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick",
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Dormers drawn 1.2 m wide (the 1 m rule); the HABS elevations draw them about 3-4 ft."
+       },
+       "h_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 20.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "1 dormer on the front (HABS sheet 3); the spacing centers one on the roof."
+       },
+       "shape": "rect",
+       "color": "trim",
+       "opening_color": "window",
+       "faces_deg": {
+        "value": 189.5,
+        "unit": "degrees",
+        "estimate": true,
+        "reason": "Only the front slope, toward the alley: square to its bearing (ALLEY_DEG); HABS draws no rear dormers."
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1418492,
+       39.9527832
+      ],
+      [
+       -75.1418602,
+       39.9527314
+      ],
+      [
+       -75.141911,
+       39.9527379
+      ],
+      [
+       -75.1419109,
+       39.9527381
+      ],
+      [
+       -75.1418807,
+       39.9528802
+      ],
+      [
+       -75.1418795,
+       39.9528856
+      ],
+      [
+       -75.1418277,
+       39.9528792
+      ],
+      [
+       -75.1418278,
+       39.9528784
+      ],
+      [
+       -75.1418349,
+       39.9528447
+      ],
+      [
+       -75.1418433,
+       39.9528458
+      ],
+      [
+       -75.1418503,
+       39.9528124
+      ],
+      [
+       -75.14185,
+       39.9528124
+      ],
+      [
+       -75.1418432,
+       39.9528116
+      ],
+      [
+       -75.1418434,
+       39.9528108
+      ],
+      [
+       -75.1418492,
+       39.9527832
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 303077 (113 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 8.63,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 113's front cornice, 28.3 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). twin with 115."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 7.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 10.85,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 113's ridge, 35.6 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick",
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Dormers drawn 1.2 m wide (the 1 m rule); the HABS elevations draw them about 3-4 ft."
+       },
+       "h_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 20.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "1 dormer on the front (HABS sheet 3); the spacing centers one on the roof."
+       },
+       "shape": "rect",
+       "color": "trim",
+       "opening_color": "window",
+       "faces_deg": {
+        "value": 189.5,
+        "unit": "degrees",
+        "estimate": true,
+        "reason": "Only the front slope, toward the alley: square to its bearing (ALLEY_DEG); HABS draws no rear dormers."
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1417914,
+       39.9528208
+      ],
+      [
+       -75.1417983,
+       39.952788
+      ],
+      [
+       -75.1417944,
+       39.9527874
+      ],
+      [
+       -75.1418076,
+       39.9527247
+      ],
+      [
+       -75.1418602,
+       39.9527314
+      ],
+      [
+       -75.1418492,
+       39.9527832
+      ],
+      [
+       -75.141849,
+       39.9527832
+      ],
+      [
+       -75.141836,
+       39.9527815
+      ],
+      [
+       -75.141826,
+       39.9528286
+      ],
+      [
+       -75.1417907,
+       39.9528242
+      ],
+      [
+       -75.1417914,
+       39.9528208
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 303776 (111 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 8.17,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 111's front cornice, 26.8 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). twin with 109, no dormers."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 7.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 111's ridge, 32.8 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1417095,
+       39.9528341
+      ],
+      [
+       -75.1417155,
+       39.9528338
+      ],
+      [
+       -75.1417138,
+       39.9528122
+      ],
+      [
+       -75.1417138,
+       39.9528121
+      ],
+      [
+       -75.1417101,
+       39.9527643
+      ],
+      [
+       -75.1417102,
+       39.9527643
+      ],
+      [
+       -75.1417477,
+       39.9527682
+      ],
+      [
+       -75.1417591,
+       39.9527215
+      ],
+      [
+       -75.1417594,
+       39.9527201
+      ],
+      [
+       -75.1417604,
+       39.9527202
+      ],
+      [
+       -75.1418077,
+       39.9527243
+      ],
+      [
+       -75.1418076,
+       39.9527247
+      ],
+      [
+       -75.1417944,
+       39.9527874
+      ],
+      [
+       -75.1417983,
+       39.952788
+      ],
+      [
+       -75.1417914,
+       39.9528208
+      ],
+      [
+       -75.1417888,
+       39.9528205
+      ],
+      [
+       -75.141788,
+       39.9528204
+      ],
+      [
+       -75.1417774,
+       39.9528575
+      ],
+      [
+       -75.1417765,
+       39.9528607
+      ],
+      [
+       -75.1417177,
+       39.9528634
+      ],
+      [
+       -75.1417155,
+       39.9528635
+      ],
+      [
+       -75.1417151,
+       39.9528589
+      ],
+      [
+       -75.1417095,
+       39.9528591
+      ],
+      [
+       -75.1417075,
+       39.9528342
+      ],
+      [
+       -75.1417095,
+       39.9528341
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 303285 (109 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 8.17,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 109's front cornice, 26.8 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). twin with 111."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 7.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 109's ridge, 32.8 ft; Scaled from the HABS PA-1103 street elevation, sheet 3 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1418333,
+       39.9526903
+      ],
+      [
+       -75.1418422,
+       39.9526414
+      ],
+      [
+       -75.1418428,
+       39.9526381
+      ],
+      [
+       -75.1418483,
+       39.9526386
+      ],
+      [
+       -75.1418557,
+       39.9525977
+      ],
+      [
+       -75.1418947,
+       39.9526019
+      ],
+      [
+       -75.1418876,
+       39.9526411
+      ],
+      [
+       -75.1419015,
+       39.9526428
+      ],
+      [
+       -75.1418904,
+       39.9526974
+      ],
+      [
+       -75.1418333,
+       39.9526903
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 310612 (108 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 6.16,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 108's front cornice, 20.2 ft; Scaled from the HABS PA-1103 street elevation, sheet 4 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). with 106, 2 1/2 stories (pent eave and dormers on the north front, which faces away)."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 8.53,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 108's ridge, 28.0 ft; Scaled from the HABS PA-1103 street elevation, sheet 4 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1418904,
+       39.9526974
+      ],
+      [
+       -75.1419015,
+       39.9526428
+      ],
+      [
+       -75.1419258,
+       39.9526458
+      ],
+      [
+       -75.1419454,
+       39.9525585
+      ],
+      [
+       -75.1419895,
+       39.9525642
+      ],
+      [
+       -75.1419584,
+       39.9527057
+      ],
+      [
+       -75.1418904,
+       39.9526974
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 309774 (110 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 6.16,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 110's front cornice, 20.2 ft; Scaled from the HABS PA-1103 street elevation, sheet 4 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). 110-114 2 1/2 stories (dormers on the north front)."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 8.84,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 110's ridge, 29.0 ft; Scaled from the HABS PA-1103 street elevation, sheet 4 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1419584,
+       39.9527057
+      ],
+      [
+       -75.1419895,
+       39.9525642
+      ],
+      [
+       -75.1420284,
+       39.9525693
+      ],
+      [
+       -75.1420102,
+       39.9526541
+      ],
+      [
+       -75.142039,
+       39.952658
+      ],
+      [
+       -75.1420266,
+       39.9527103
+      ],
+      [
+       -75.1420265,
+       39.9527109
+      ],
+      [
+       -75.1420257,
+       39.9527141
+      ],
+      [
+       -75.1419584,
+       39.9527057
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 311302 (112 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 6.16,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 112's front cornice, 20.2 ft; Scaled from the HABS PA-1103 street elevation, sheet 4 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). as 110."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 8.84,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 112's ridge, 29.0 ft; Scaled from the HABS PA-1103 street elevation, sheet 4 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1420451,
+       39.9527131
+      ],
+      [
+       -75.1420266,
+       39.9527103
+      ],
+      [
+       -75.142039,
+       39.952658
+      ],
+      [
+       -75.1420567,
+       39.9526605
+      ],
+      [
+       -75.1420726,
+       39.9525992
+      ],
+      [
+       -75.1421246,
+       39.9526072
+      ],
+      [
+       -75.1421102,
+       39.9526655
+      ],
+      [
+       -75.1420979,
+       39.9527151
+      ],
+      [
+       -75.1420968,
+       39.9527194
+      ],
+      [
+       -75.1420964,
+       39.9527211
+      ],
+      [
+       -75.1420451,
+       39.9527131
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 309638 (114 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 6.16,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 114's front cornice, 20.2 ft; Scaled from the HABS PA-1103 street elevation, sheet 4 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). as 110."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 8.84,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 114's ridge, 29.0 ft; Scaled from the HABS PA-1103 street elevation, sheet 4 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1420996,
+       39.9527154
+      ],
+      [
+       -75.1420979,
+       39.9527151
+      ],
+      [
+       -75.1421102,
+       39.9526655
+      ],
+      [
+       -75.1421376,
+       39.9526691
+      ],
+      [
+       -75.1421531,
+       39.9525981
+      ],
+      [
+       -75.1422035,
+       39.9526046
+      ],
+      [
+       -75.1422017,
+       39.9526127
+      ],
+      [
+       -75.1421772,
+       39.9527254
+      ],
+      [
+       -75.1420996,
+       39.9527154
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 309803 (116 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 8.05,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 116's front cornice, 26.4 ft; Scaled from the HABS PA-1103 street elevation, sheet 4 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). 3 stories (one dormer on the north front)."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 10.15,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 116's ridge, 33.3 ft; Scaled from the HABS PA-1103 street elevation, sheet 4 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1422249,
+       39.9527398
+      ],
+      [
+       -75.1421753,
+       39.9527343
+      ],
+      [
+       -75.1421772,
+       39.9527254
+      ],
+      [
+       -75.1422017,
+       39.9526127
+      ],
+      [
+       -75.142249,
+       39.9526185
+      ],
+      [
+       -75.1422417,
+       39.9526553
+      ],
+      [
+       -75.14224,
+       39.952664
+      ],
+      [
+       -75.1422249,
+       39.9527398
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 310054 (118 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 6.34,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 118's front cornice, 20.8 ft; Scaled from the HABS PA-1103 street elevation, sheet 4 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). 2 1/2 stories."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 8.9,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 118's ridge, 29.2 ft; Scaled from the HABS PA-1103 street elevation, sheet 4 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1422797,
+       39.9527459
+      ],
+      [
+       -75.1422249,
+       39.9527398
+      ],
+      [
+       -75.14224,
+       39.952664
+      ],
+      [
+       -75.1422448,
+       39.9526645
+      ],
+      [
+       -75.1422524,
+       39.9526245
+      ],
+      [
+       -75.1423044,
+       39.9526306
+      ],
+      [
+       -75.1422797,
+       39.9527459
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 491089 (120 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 6.19,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 120's front cornice, 20.3 ft; Scaled from the HABS PA-1103 street elevation, sheet 5 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). 2 1/2 stories with 122, the oldest houses (NHL); ridge not read on the sheet."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 9.58,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: 90th-percentile surface height inside L&I 491089 (the ridge isn't read on HABS sheet 5) (scripts/50_landmark_measure.py, output/landmarks/measure/elfreths_alley.json)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1423355,
+       39.9527521
+      ],
+      [
+       -75.1422797,
+       39.9527459
+      ],
+      [
+       -75.1423044,
+       39.9526306
+      ],
+      [
+       -75.1423389,
+       39.9526347
+      ],
+      [
+       -75.1423295,
+       39.9526785
+      ],
+      [
+       -75.1423496,
+       39.9526811
+      ],
+      [
+       -75.1423355,
+       39.9527521
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 308543 (122 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 6.19,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 122's front cornice, 20.3 ft; Scaled from the HABS PA-1103 street elevation, sheet 5 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). as 120."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 9.52,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: 90th-percentile surface height inside L&I 308543 (the ridge isn't read on HABS sheet 5) (scripts/50_landmark_measure.py, output/landmarks/measure/elfreths_alley.json)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1423905,
+       39.9527582
+      ],
+      [
+       -75.1423355,
+       39.9527521
+      ],
+      [
+       -75.1423496,
+       39.9526811
+      ],
+      [
+       -75.1423512,
+       39.9526728
+      ],
+      [
+       -75.1423903,
+       39.9526768
+      ],
+      [
+       -75.1423858,
+       39.9527025
+      ],
+      [
+       -75.1424002,
+       39.952704
+      ],
+      [
+       -75.1423905,
+       39.9527582
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 307641 (124 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 5.64,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 124's front cornice, 18.5 ft; Scaled from the HABS PA-1103 street elevation, sheet 5 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). the Elfreth's Alley Museum with 126 (the association), 2 1/2 stories."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 8.47,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 124's ridge, 27.8 ft; Scaled from the HABS PA-1103 street elevation, sheet 5 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.142452,
+       39.952765
+      ],
+      [
+       -75.1423905,
+       39.9527582
+      ],
+      [
+       -75.1424002,
+       39.952704
+      ],
+      [
+       -75.1424173,
+       39.9527058
+      ],
+      [
+       -75.1424244,
+       39.9526656
+      ],
+      [
+       -75.1424691,
+       39.9526704
+      ],
+      [
+       -75.142452,
+       39.952765
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 306562 (126 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 5.64,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 126's front cornice, 18.5 ft; Scaled from the HABS PA-1103 street elevation, sheet 5 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). the museum, with 124."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 8.47,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 126's ridge, 27.8 ft; Scaled from the HABS PA-1103 street elevation, sheet 5 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.142504,
+       39.9527707
+      ],
+      [
+       -75.142452,
+       39.952765
+      ],
+      [
+       -75.1424691,
+       39.9526704
+      ],
+      [
+       -75.1424755,
+       39.9526351
+      ],
+      [
+       -75.1425274,
+       39.9526418
+      ],
+      [
+       -75.142504,
+       39.9527707
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 308029 (128 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 6.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 128's front cornice, 19.7 ft; Scaled from the HABS PA-1103 street elevation, sheet 5 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). 2 1/2 stories."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 7.92,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 128's ridge, 26.0 ft; Scaled from the HABS PA-1103 street elevation, sheet 5 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.142504,
+       39.9527707
+      ],
+      [
+       -75.1425274,
+       39.9526418
+      ],
+      [
+       -75.1425682,
+       39.9526471
+      ],
+      [
+       -75.1425595,
+       39.9526947
+      ],
+      [
+       -75.142588,
+       39.9526978
+      ],
+      [
+       -75.1425727,
+       39.9527783
+      ],
+      [
+       -75.142504,
+       39.9527707
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 306684 (130 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 5.58,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 130's front cornice, 18.3 ft; Scaled from the HABS PA-1103 street elevation, sheet 5 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). with 132, 2 1/2 stories; its L&I outline's LiDAR heights (19-24 m) take in the taller rear building, so HABS only."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 8.17,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 130's ridge, 26.8 ft; Scaled from the HABS PA-1103 street elevation, sheet 5 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1426049,
+       39.9527861
+      ],
+      [
+       -75.142572,
+       39.952782
+      ],
+      [
+       -75.1425727,
+       39.9527783
+      ],
+      [
+       -75.142588,
+       39.9526978
+      ],
+      [
+       -75.1425918,
+       39.9526773
+      ],
+      [
+       -75.1426271,
+       39.9526817
+      ],
+      [
+       -75.1426049,
+       39.9527861
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 306811 (132 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 5.58,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 132's front cornice, 18.3 ft; Scaled from the HABS PA-1103 street elevation, sheet 5 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). as 130."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 8.17,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 132's ridge, 26.8 ft; Scaled from the HABS PA-1103 street elevation, sheet 5 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1426049,
+       39.9527861
+      ],
+      [
+       -75.1426271,
+       39.9526817
+      ],
+      [
+       -75.1426289,
+       39.952673
+      ],
+      [
+       -75.1426653,
+       39.9526775
+      ],
+      [
+       -75.1426605,
+       39.9526999
+      ],
+      [
+       -75.1426666,
+       39.9527007
+      ],
+      [
+       -75.1426487,
+       39.952785
+      ],
+      [
+       -75.1426473,
+       39.9527914
+      ],
+      [
+       -75.1426049,
+       39.9527861
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 306455 (134 ELFRETHS ALY)."
+    },
+    "eave_m": {
+     "value": 8.47,
+     "unit": "m",
+     "estimate": true,
+     "reason": "No. 134's front cornice, 27.8 ft; Scaled from the HABS PA-1103 street elevation, sheet 5 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes). 3 stories, narrow; low confidence on the sheet; LiDAR unusable (as 130)."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Two or three window bays across a 12-21 ft front (HABS elevations); our spacing."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor sills over the raised basements; our estimate."
+       },
+       "t1_m": {
+        "value": 2.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 5.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor sills, about 2.8 m a floor; our estimate."
+       },
+       "t1_m": {
+        "value": 7.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper-floor heads; our estimate."
+       },
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows drawn 1 m wide (the 1 m rule)."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White or cream window trim (research notes: photos), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house fronts and rears, 3 m or wider."
+     }
+    },
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 8.84,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No. 134's ridge, 29.0 ft; Scaled from the HABS PA-1103 street elevation, sheet 5 (1931; public domain, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley_(Houses),_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,272-_(sheet_1_of_19).tif and its siblings), against its 0-40 ft scale bar, about +-1 ft (research notes)."
+     },
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1422038,
+       39.9526017
+      ],
+      [
+       -75.1421443,
+       39.9525938
+      ],
+      [
+       -75.1421545,
+       39.9525484
+      ],
+      [
+       -75.142214,
+       39.9525563
+      ],
+      [
+       -75.1422038,
+       39.9526017
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 315291 (116 ELFRETHS ALY), a 26 m2 rear piece of 116."
+    },
+    "eave_m": {
+     "value": 8.84,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median surface height inside L&I 315291 (a 26 m2 rear piece of 116; HABS draws no elevation of it) (scripts/50_landmark_measure.py, output/landmarks/measure/elfreths_alley.json)."
+    },
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof_flat"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1419613,
+       39.9529275
+      ],
+      [
+       -75.1420112,
+       39.9529337
+      ],
+      [
+       -75.142002,
+       39.95298
+      ],
+      [
+       -75.1419405,
+       39.9529728
+      ],
+      [
+       -75.1419418,
+       39.9529662
+      ],
+      [
+       -75.1419497,
+       39.9529261
+      ],
+      [
+       -75.1419613,
+       39.9529275
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+     "note": "L&I footprint objectid 413473 (117R ELFRETHS ALY), the rear building behind 117."
+    },
+    "eave_m": {
+     "value": 11.97,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median surface height inside L&I 413473 (the rear building behind 117; HABS draws no elevation of it) (scripts/50_landmark_measure.py, output/landmarks/measure/elfreths_alley.json)."
+    },
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof_flat"
+    }
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): two or three window rows per house with trim; pent-eave bands on the 2 1/2-story north-side fronts; painted dormers"
+ },
+ "credits": [
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "Measured drawings: HABS PA-1103, Elfreth's Alley (Houses): 19 measured sheets, 1931 (Library of Congress, public domain), https://www.loc.gov/item/pa1211/",
+  "Reference photo: Alberto-g-rovi / Wikimedia Commons, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Elfreth%27s_Alley-2023_01.jpg"
+ ],
+ "review": {
+  "open_questions": [
+   "106, 136 and 138 have no L&I footprint of their own and aren't modeled (the base map keeps whatever covers them).",
+   "The south side's dormers and pent eaves are on its north fronts, which face away; its rear walls get plain window rows (their layout isn't documented).",
+   "No written brick, shutter or roof colors; the brick is sampled from a CC BY 3.0 photo, the roofs from the aerial, the trim our pick.",
+   "120 and 122's ridges and the rear pieces' heights are LiDAR readings; 130, 132 and 134 take HABS only (their L&I outlines catch a taller rear building)."
+  ]
+ }
+}

@@ -22,7 +22,7 @@ import sys
 
 import numpy as np
 from PIL import Image, ImageDraw
-from shapely.geometry import Polygon
+from shapely.geometry import LineString, Point, Polygon
 from shapely.ops import unary_union
 
 from pixelphilly.projection import IsoCamera, REPO_ROOT, area_dir, load_config
@@ -32,10 +32,12 @@ from pixelphilly.scenes import scene_paths
 MAX_SHIFT = 4
 
 
-def silhouettes(buildings, cam, facets=None):
+def silhouettes(buildings, cam, facets=None, tubes=None):
     """Screen-space polygons (global pixels) for every building prism, plus
-    each front-slope triangle (scene "roof_facets", pixelphilly.roofs),
-    which the renderer draws white in the mask like the prisms.
+    each front-slope triangle (scene "roof_facets", pixelphilly.roofs) and
+    each tube (cables, hangers, landmark spires and arch ribs), which the
+    renderer draws white in the mask like the prisms. A tube is its
+    projected centerline widened by its radius in screen pixels.
 
     A prism's outline is its footprint at its base (ground level, or z0 for
     a raised prism), its roof at full height, and every wall quad between
@@ -75,6 +77,11 @@ def silhouettes(buildings, cam, facets=None):
                 tris.append(g.buffer(0))
         if tris:
             out.append(unary_union(tris))
+    for t in tubes or ():
+        p = np.asarray(t["pts"], float)
+        sx, sy = cam.world_to_screen(p[:, 0], p[:, 1], p[:, 2])
+        line = LineString(list(zip(sx, sy))) if len(p) > 1 else Point(sx[0], sy[0])
+        out.append(line.buffer(t["r"] / cam.meters_per_pixel, cap_style=2))
     return out
 
 
@@ -178,7 +185,7 @@ def main():
     pairs = []
     for scene_rel in scene_paths(cfg):
         scene = json.loads((REPO_ROOT / scene_rel).read_text())
-        polys = silhouettes(scene["buildings"], cam, scene.get("roof_facets"))
+        polys = silhouettes(scene["buildings"], cam, scene.get("roof_facets"), scene.get("tubes"))
         pairs += [(scene, polys, f) for f in scene["frames"]]
     for scene, polys, f in pairs:
         size = scene["frame_px"]

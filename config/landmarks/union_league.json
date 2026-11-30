@@ -1,0 +1,1620 @@
+{
+ "slug": "union_league",
+ "name": "The Union League of Philadelphia",
+ "wikidata": "Q16238498",
+ "kit": "mansard",
+ "about": "The Union League's block between Broad and 15th, Sansom and Moravian: John Fraser's 1865 house on Broad, three stories of red brick with brownstone trim under a slate mansard with cast-iron cresting, its twin curved stairs facing east; and Horace Trumbauer's 1909-12 addition behind it, an Italian Renaissance palazzo of Indiana limestone on a granite base, five stories above ground under a slate mansard with round-arched dormers, 95 ft high. Plan sizes from the NRHP nomination; heights from the 2021 submission, the 1909 drawings and the LiDAR. The 2021 rooftop dining addition doesn't show in the 2022 LiDAR and isn't drawn.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.164373,
+    39.9500955
+   ],
+   [
+    -75.1643758,
+    39.9500821
+   ],
+   [
+    -75.1643536,
+    39.9500794
+   ],
+   [
+    -75.1643621,
+    39.9500383
+   ],
+   [
+    -75.1643749,
+    39.9500398
+   ],
+   [
+    -75.1643864,
+    39.9499839
+   ],
+   [
+    -75.1643702,
+    39.9499819
+   ],
+   [
+    -75.1643834,
+    39.9499175
+   ],
+   [
+    -75.1644014,
+    39.9499197
+   ],
+   [
+    -75.1644135,
+    39.949861
+   ],
+   [
+    -75.164406,
+    39.9498601
+   ],
+   [
+    -75.1644127,
+    39.9498278
+   ],
+   [
+    -75.164435,
+    39.9498305
+   ],
+   [
+    -75.1644373,
+    39.9498191
+   ],
+   [
+    -75.1646437,
+    39.9498443
+   ],
+   [
+    -75.1646349,
+    39.9498868
+   ],
+   [
+    -75.1646777,
+    39.949892
+   ],
+   [
+    -75.164687,
+    39.9498469
+   ],
+   [
+    -75.1648279,
+    39.9498641
+   ],
+   [
+    -75.1648295,
+    39.949856
+   ],
+   [
+    -75.1648399,
+    39.9498573
+   ],
+   [
+    -75.1657451,
+    39.9499679
+   ],
+   [
+    -75.1656846,
+    39.9502609
+   ],
+   [
+    -75.1647677,
+    39.9501489
+   ],
+   [
+    -75.164775,
+    39.9501132
+   ],
+   [
+    -75.1647874,
+    39.9501147
+   ],
+   [
+    -75.1647954,
+    39.950076
+   ],
+   [
+    -75.1647543,
+    39.950071
+   ],
+   [
+    -75.1647395,
+    39.950143
+   ],
+   [
+    -75.164621,
+    39.9501285
+   ],
+   [
+    -75.1646227,
+    39.9501203
+   ],
+   [
+    -75.1644814,
+    39.950103
+   ],
+   [
+    -75.1644802,
+    39.9501086
+   ],
+   [
+    -75.164373,
+    39.9500955
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 492179 (140 S BROAD ST, 'The Union League'), about 115.8 x 33.0 m: the whole block. OSM way 334239472 outlines the Fraser house.",
+  "replaces": {
+   "li_footprint_ids": [
+    492179
+   ],
+   "osm_ways": [
+    334239472,
+    334239473
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 14.25,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 492179 (scripts/50_landmark_measure.py, output/landmarks/measure/union_league.json)."
+  },
+  "annex_length_m": {
+   "value": 76.06,
+   "unit": "m",
+   "source": "https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/79002331.pdf",
+   "note": "NRHP nomination, Union League of Philadelphia (79002331, 1979), with the 1909 Trumbauer drawings: the middle building 100'2\" by 114'8 1/2\", the 15th Street building 100'2\" by 134'10\"."
+  },
+  "annex_width_m": {
+   "value": 30.531,
+   "unit": "m",
+   "source": "https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/79002331.pdf",
+   "note": "Published as 100 ft 2 in. NRHP nomination, Union League of Philadelphia (79002331, 1979), with the 1909 Trumbauer drawings."
+  },
+  "cornice_m": {
+   "value": 24.079,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Top of the main cornice about 77-79 ft; Scaled from the 1909 Trumbauer elevations reproduced in the NRHP nomination (public domain, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/79002331.pdf), set so the mansard top is the 2021 submission's written 95 ft; about +-5%."
+  },
+  "balustrade_m": {
+   "value": 24.994,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Top of the parapet balustrade about 82 ft; Scaled from the 1909 Trumbauer elevations reproduced in the NRHP nomination (public domain, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/79002331.pdf), set so the mansard top is the 2021 submission's written 95 ft; about +-5%."
+  },
+  "height_total_m": {
+   "value": 28.956,
+   "unit": "m",
+   "source": "https://www.phila.gov/media/20211209120634/140-S-Broad-St-supplement.pdf",
+   "note": "Published as 95 ft. Philadelphia Historical Commission submission, Chambers Architectural Associates, Dec. 8, 2021 (written dimensions only): '95'-0\" EXISTING HEIGHT', grade to the top of the mansard. The LiDAR's median: 28.5 m over the 15th Street building, 29.6 m over the middle building."
+  },
+  "fraser_cornice_m": {
+   "value": 12.802,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The Fraser house's main cornice about 41-42 ft, scaled from HABS photo PA-1626-1 (Jack E. Boucher, 1972, public domain) against the 100 ft frontage; about +-10%."
+  },
+  "fraser_top_m": {
+   "value": 18.3,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height along the Fraser house's length in a profile across L&I 492179 (the mansard's flat top; the 1972 photo gives at least 49-50 ft, 15 m) (scripts/50_landmark_measure.py, output/landmarks/measure/union_league.json)."
+  },
+  "link_m": {
+   "value": 14.7,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height between the Fraser house and the annex in the same profile (scripts/50_landmark_measure.py, output/landmarks/measure/union_league.json)."
+  },
+  "bay_m": {
+   "value": 5.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The annex's bays about 16.5 ft apart on 15th Street and Moravian; Scaled from the 1909 Trumbauer elevations reproduced in the NRHP nomination (public domain, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/79002331.pdf), set so the mansard top is the 2021 submission's written 95 ft; about +-5%."
+  }
+ },
+ "colors": {
+  "limestone": {
+   "rgb": [
+    159,
+    141,
+    119
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Union_League_of_Philadelphia,_Philadelphia_-_IMG_6646.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/union_league/2_wikimedia_commons.jpg",
+    "box": [
+     950,
+     950,
+     1066,
+     1152
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The annex's Indiana limestone on its Moravian Street side: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "limestone_shade": {
+   "rgb": [
+    128,
+    114,
+    96
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The limestone in shade, for the rusticated base and shadow lines (a drawing cue, our pick)."
+  },
+  "brick": {
+   "rgb": [
+    128,
+    75,
+    65
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:UnionLeauge.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/union_league/0_wikimedia_commons.jpg",
+    "box": [
+     560,
+     800,
+     700,
+     980
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The Fraser house's red brick on its south pavilion: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "brownstone": {
+   "rgb": [
+    150,
+    112,
+    92
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Brownstone quoins and window frames (NRHP); too thin to sample, our pick."
+  },
+  "slate": {
+   "rgb": [
+    74,
+    88,
+    104
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:UnionLeauge.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/union_league/0_wikimedia_commons.jpg",
+    "box": [
+     1113,
+     240,
+     1265,
+     329
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The Fraser house's slate mansard: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "window": {
+   "rgb": [
+    44,
+    44,
+    50
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark window openings; our pick."
+  },
+  "roof": {
+   "rgb": [
+    176,
+    174,
+    154
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:492179"
+   },
+   "note": "The flat roofs behind the mansards, seen from above: median of the lit pixels (darkest 25% dropped) inside li 492179 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/union_league.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1648187,
+       39.9501447
+      ],
+      [
+       -75.165699,
+       39.9502523
+      ],
+      [
+       -75.165755,
+       39.9499795
+      ],
+      [
+       -75.1648747,
+       39.9498719
+      ],
+      [
+       -75.1648187,
+       39.9501447
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The Trumbauer addition: annex_length_m by annex_width_m at the outline's west (15th Street) end."
+    },
+    "eave_m": "cornice_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 1.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The deep modillion cornice (1909 elevation); drawn as a slab for its shadow line."
+     },
+     "thick_m": {
+      "value": 1.2,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "limestone"
+    },
+    "parapet": {
+     "height_m": {
+      "value": 0.914,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The balustrade, cornice to top; Scaled from the 1909 Trumbauer elevations reproduced in the NRHP nomination (public domain, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/79002331.pdf), set so the mansard top is the 2021 submission's written 95 ft; about +-5%."
+     },
+     "color": "limestone"
+    },
+    "facade": {
+     "bay_m": "bay_m",
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 4.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The ground story's round-arched windows over the rusticated base; Scaled from the 1909 Trumbauer elevations reproduced in the NRHP nomination (public domain, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/79002331.pdf), set so the mansard top is the 2021 submission's written 95 ft; about +-5%."
+       },
+       "t1_m": {
+        "value": 7.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Windows about 6 ft wide; Scaled from the 1909 Trumbauer elevations reproduced in the NRHP nomination (public domain, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/79002331.pdf), set so the mansard top is the 2021 submission's written 95 ft; about +-5%."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 9.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The second floor's tall windows under cornice heads (floor at about 28 ft); Scaled from the 1909 Trumbauer elevations reproduced in the NRHP nomination (public domain, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/79002331.pdf), set so the mansard top is the 2021 submission's written 95 ft; about +-5%."
+       },
+       "t1_m": {
+        "value": 14.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 16.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Third-floor windows with balconettes (floor at about 51 ft); Scaled from the 1909 Trumbauer elevations reproduced in the NRHP nomination (public domain, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/79002331.pdf), set so the mansard top is the 2021 submission's written 95 ft; about +-5%."
+       },
+       "t1_m": {
+        "value": 18.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 19.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Fourth-floor square-headed windows (floor at about 62 ft); Scaled from the 1909 Trumbauer elevations reproduced in the NRHP nomination (public domain, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/79002331.pdf), set so the mansard top is the 2021 submission's written 95 ft; about +-5%."
+       },
+       "t1_m": {
+        "value": 21.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The granite base and banded rustication of the ground story (NRHP; 1909 elevation)."
+       },
+       "t1_m": {
+        "value": 8.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the belt course at the second floor, about 28 ft; Scaled from the 1909 Trumbauer elevations reproduced in the NRHP nomination (public domain, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/79002331.pdf), set so the mansard top is the 2021 submission's written 95 ft; about +-5%."
+       },
+       "color": "limestone_shade"
+      },
+      {
+       "t0_m": {
+        "value": 18.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The band course under the fourth floor; Scaled from the 1909 Trumbauer elevations reproduced in the NRHP nomination (public domain, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/79002331.pdf), set so the mansard top is the 2021 submission's written 95 ft; about +-5%."
+       },
+       "t1_m": {
+        "value": 19.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "color": "limestone_shade"
+      }
+     ],
+     "min_len_m": {
+      "value": 20.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The 15th Street front and the long sides."
+     }
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1648187,
+       39.9501447
+      ],
+      [
+       -75.165699,
+       39.9502523
+      ],
+      [
+       -75.165755,
+       39.9499795
+      ],
+      [
+       -75.1648747,
+       39.9498719
+      ],
+      [
+       -75.1648187,
+       39.9501447
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The annex's slate mansard over its whole plan."
+    },
+    "eave_m": "cornice_m",
+    "roof": {
+     "form": "hip_rect",
+     "ridge_m": "height_total_m",
+     "run_m": {
+      "value": 2.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The mansard's depth, cornice to flat top, about 8 ft in the 1909 elevations (a steep mansard)."
+     },
+     "color": "slate",
+     "top_color": "roof",
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The round-arched dormers about 8 ft wide; Scaled from the 1909 Trumbauer elevations reproduced in the NRHP nomination (public domain, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/79002331.pdf), set so the mansard top is the 2021 submission's written 95 ft; about +-5%."
+       },
+       "h_m": {
+        "value": 3.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope, most of the mansard's 5.5 m (the 5th floor lies inside it, research notes); Scaled from the 1909 Trumbauer elevations reproduced in the NRHP nomination (public domain, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/79002331.pdf), set so the mansard top is the 2021 submission's written 95 ft; about +-5%."
+       },
+       "pitch_m": {
+        "value": 5.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Five dormers across the 15th Street front (1909 elevation, research notes); 5.5 m is the spacing at which five fit between the hips there, and the long sides take the same spacing (their dormers match, research notes)."
+       },
+       "shape": "arch",
+       "color": "limestone",
+       "opening_color": "window"
+      }
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1657416,
+       39.9499675
+      ],
+      [
+       -75.165742,
+       39.9499675
+      ],
+      [
+       -75.1657423,
+       39.9499676
+      ],
+      [
+       -75.1657426,
+       39.9499677
+      ],
+      [
+       -75.1657429,
+       39.9499678
+      ],
+      [
+       -75.1657432,
+       39.949968
+      ],
+      [
+       -75.1657435,
+       39.9499682
+      ],
+      [
+       -75.1657437,
+       39.9499684
+      ],
+      [
+       -75.1657439,
+       39.9499686
+      ],
+      [
+       -75.1657441,
+       39.9499688
+      ],
+      [
+       -75.1657443,
+       39.949969
+      ],
+      [
+       -75.1657444,
+       39.9499693
+      ],
+      [
+       -75.1657445,
+       39.9499695
+      ],
+      [
+       -75.1657446,
+       39.9499698
+      ],
+      [
+       -75.1657446,
+       39.9499701
+      ],
+      [
+       -75.1657446,
+       39.9499703
+      ],
+      [
+       -75.1657445,
+       39.9499706
+      ],
+      [
+       -75.1657436,
+       39.9499754
+      ],
+      [
+       -75.1657435,
+       39.9499756
+      ],
+      [
+       -75.1657434,
+       39.9499759
+      ],
+      [
+       -75.1657433,
+       39.9499761
+      ],
+      [
+       -75.1657431,
+       39.9499763
+      ],
+      [
+       -75.1657429,
+       39.9499766
+      ],
+      [
+       -75.1657427,
+       39.9499768
+      ],
+      [
+       -75.1657424,
+       39.949977
+      ],
+      [
+       -75.1657422,
+       39.9499771
+      ],
+      [
+       -75.1657419,
+       39.9499773
+      ],
+      [
+       -75.1657416,
+       39.9499774
+      ],
+      [
+       -75.1657412,
+       39.9499775
+      ],
+      [
+       -75.1657409,
+       39.9499776
+      ],
+      [
+       -75.1657406,
+       39.9499776
+      ],
+      [
+       -75.1657402,
+       39.9499776
+      ],
+      [
+       -75.1657399,
+       39.9499776
+      ],
+      [
+       -75.1657395,
+       39.9499776
+      ],
+      [
+       -75.1648748,
+       39.9498719
+      ],
+      [
+       -75.1648747,
+       39.9498719
+      ],
+      [
+       -75.1648747,
+       39.949872
+      ],
+      [
+       -75.1648187,
+       39.9501446
+      ],
+      [
+       -75.1648187,
+       39.9501447
+      ],
+      [
+       -75.1648188,
+       39.9501447
+      ],
+      [
+       -75.1656832,
+       39.9502504
+      ],
+      [
+       -75.1656835,
+       39.9502504
+      ],
+      [
+       -75.1656839,
+       39.9502505
+      ],
+      [
+       -75.1656842,
+       39.9502506
+      ],
+      [
+       -75.1656845,
+       39.9502507
+      ],
+      [
+       -75.1656848,
+       39.9502509
+      ],
+      [
+       -75.165685,
+       39.9502511
+      ],
+      [
+       -75.1656853,
+       39.9502512
+      ],
+      [
+       -75.1656855,
+       39.9502515
+      ],
+      [
+       -75.1656857,
+       39.9502517
+      ],
+      [
+       -75.1656859,
+       39.9502519
+      ],
+      [
+       -75.165686,
+       39.9502522
+      ],
+      [
+       -75.1656861,
+       39.9502524
+      ],
+      [
+       -75.1656861,
+       39.9502527
+      ],
+      [
+       -75.1656862,
+       39.9502529
+      ],
+      [
+       -75.1656862,
+       39.9502532
+      ],
+      [
+       -75.1656861,
+       39.9502535
+      ],
+      [
+       -75.1656852,
+       39.9502582
+      ],
+      [
+       -75.1656851,
+       39.9502585
+      ],
+      [
+       -75.165685,
+       39.9502587
+      ],
+      [
+       -75.1656848,
+       39.950259
+      ],
+      [
+       -75.1656847,
+       39.9502592
+      ],
+      [
+       -75.1656845,
+       39.9502594
+      ],
+      [
+       -75.1656843,
+       39.9502596
+      ],
+      [
+       -75.165684,
+       39.9502598
+      ],
+      [
+       -75.1656837,
+       39.95026
+      ],
+      [
+       -75.1656835,
+       39.9502601
+      ],
+      [
+       -75.1656832,
+       39.9502603
+      ],
+      [
+       -75.1656828,
+       39.9502604
+      ],
+      [
+       -75.1656825,
+       39.9502604
+      ],
+      [
+       -75.1656822,
+       39.9502605
+      ],
+      [
+       -75.1656818,
+       39.9502605
+      ],
+      [
+       -75.1656815,
+       39.9502605
+      ],
+      [
+       -75.1656811,
+       39.9502605
+      ],
+      [
+       -75.1647712,
+       39.9501493
+      ],
+      [
+       -75.1647708,
+       39.9501493
+      ],
+      [
+       -75.1647705,
+       39.9501492
+      ],
+      [
+       -75.1647702,
+       39.9501491
+      ],
+      [
+       -75.1647699,
+       39.950149
+      ],
+      [
+       -75.1647696,
+       39.9501488
+      ],
+      [
+       -75.1647693,
+       39.9501486
+      ],
+      [
+       -75.1647691,
+       39.9501484
+      ],
+      [
+       -75.1647689,
+       39.9501482
+      ],
+      [
+       -75.1647687,
+       39.950148
+      ],
+      [
+       -75.1647685,
+       39.9501478
+      ],
+      [
+       -75.1647684,
+       39.9501475
+      ],
+      [
+       -75.1647683,
+       39.9501473
+      ],
+      [
+       -75.1647682,
+       39.950147
+      ],
+      [
+       -75.1647682,
+       39.9501468
+      ],
+      [
+       -75.1647682,
+       39.9501465
+      ],
+      [
+       -75.1647682,
+       39.9501462
+      ],
+      [
+       -75.1647745,
+       39.9501159
+      ],
+      [
+       -75.1647745,
+       39.9501156
+      ],
+      [
+       -75.1647746,
+       39.9501154
+      ],
+      [
+       -75.1647748,
+       39.9501151
+      ],
+      [
+       -75.1647749,
+       39.9501149
+      ],
+      [
+       -75.1647751,
+       39.9501147
+      ],
+      [
+       -75.1647753,
+       39.9501145
+      ],
+      [
+       -75.1647756,
+       39.9501143
+      ],
+      [
+       -75.1647759,
+       39.9501141
+      ],
+      [
+       -75.1647761,
+       39.950114
+      ],
+      [
+       -75.1647764,
+       39.9501138
+      ],
+      [
+       -75.1647768,
+       39.9501137
+      ],
+      [
+       -75.1647771,
+       39.9501137
+      ],
+      [
+       -75.1647774,
+       39.9501136
+      ],
+      [
+       -75.1647778,
+       39.9501136
+      ],
+      [
+       -75.1647781,
+       39.9501136
+      ],
+      [
+       -75.1647785,
+       39.9501136
+      ],
+      [
+       -75.1647873,
+       39.9501147
+      ],
+      [
+       -75.1647874,
+       39.9501147
+      ],
+      [
+       -75.1647874,
+       39.9501146
+      ],
+      [
+       -75.1647932,
+       39.9500865
+      ],
+      [
+       -75.1647933,
+       39.9500863
+      ],
+      [
+       -75.1647934,
+       39.950086
+      ],
+      [
+       -75.1647935,
+       39.9500858
+      ],
+      [
+       -75.1647937,
+       39.9500856
+      ],
+      [
+       -75.1647939,
+       39.9500853
+      ],
+      [
+       -75.1647941,
+       39.9500851
+      ],
+      [
+       -75.1647944,
+       39.9500849
+      ],
+      [
+       -75.1647946,
+       39.9500848
+      ],
+      [
+       -75.1647949,
+       39.9500846
+      ],
+      [
+       -75.1647952,
+       39.9500845
+      ],
+      [
+       -75.1647955,
+       39.9500844
+      ],
+      [
+       -75.1647959,
+       39.9500843
+      ],
+      [
+       -75.1647962,
+       39.9500843
+      ],
+      [
+       -75.1647965,
+       39.9500843
+      ],
+      [
+       -75.1647969,
+       39.9500843
+      ],
+      [
+       -75.1647971,
+       39.9500843
+      ],
+      [
+       -75.1647971,
+       39.9500843
+      ],
+      [
+       -75.1647973,
+       39.9500843
+      ],
+      [
+       -75.1647973,
+       39.9500842
+      ],
+      [
+       -75.1648164,
+       39.9499898
+      ],
+      [
+       -75.1648164,
+       39.9499898
+      ],
+      [
+       -75.1648239,
+       39.9499535
+      ],
+      [
+       -75.1648239,
+       39.9499535
+      ],
+      [
+       -75.1648441,
+       39.9498605
+      ],
+      [
+       -75.1648442,
+       39.9498603
+      ],
+      [
+       -75.1648443,
+       39.94986
+      ],
+      [
+       -75.1648444,
+       39.9498598
+      ],
+      [
+       -75.1648446,
+       39.9498595
+      ],
+      [
+       -75.1648448,
+       39.9498593
+      ],
+      [
+       -75.164845,
+       39.9498591
+      ],
+      [
+       -75.1648452,
+       39.9498589
+      ],
+      [
+       -75.1648455,
+       39.9498588
+      ],
+      [
+       -75.1648458,
+       39.9498586
+      ],
+      [
+       -75.1648461,
+       39.9498585
+      ],
+      [
+       -75.1648464,
+       39.9498584
+      ],
+      [
+       -75.1648467,
+       39.9498583
+      ],
+      [
+       -75.1648471,
+       39.9498583
+      ],
+      [
+       -75.1648474,
+       39.9498583
+      ],
+      [
+       -75.1648478,
+       39.9498583
+      ],
+      [
+       -75.1648481,
+       39.9498583
+      ],
+      [
+       -75.1657416,
+       39.9499675
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The rest of the L&I outline between the Fraser house and the annex."
+    },
+    "eave_m": "link_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1647973,
+       39.9500843
+      ],
+      [
+       -75.1647483,
+       39.9500784
+      ],
+      [
+       -75.1647354,
+       39.9501421
+      ],
+      [
+       -75.1646277,
+       39.9501293
+      ],
+      [
+       -75.1646299,
+       39.9501186
+      ],
+      [
+       -75.1644836,
+       39.9501012
+      ],
+      [
+       -75.1644821,
+       39.9501086
+      ],
+      [
+       -75.1643874,
+       39.9500974
+      ],
+      [
+       -75.164391,
+       39.9500796
+      ],
+      [
+       -75.1643614,
+       39.9500761
+      ],
+      [
+       -75.1643684,
+       39.9500417
+      ],
+      [
+       -75.1644008,
+       39.9500456
+      ],
+      [
+       -75.1644026,
+       39.9500368
+      ],
+      [
+       -75.1644143,
+       39.9499786
+      ],
+      [
+       -75.164391,
+       39.9499758
+      ],
+      [
+       -75.1643992,
+       39.9499348
+      ],
+      [
+       -75.1644223,
+       39.9499375
+      ],
+      [
+       -75.1644349,
+       39.9498751
+      ],
+      [
+       -75.1644375,
+       39.9498629
+      ],
+      [
+       -75.1644155,
+       39.9498601
+      ],
+      [
+       -75.1644206,
+       39.9498365
+      ],
+      [
+       -75.1644471,
+       39.9498399
+      ],
+      [
+       -75.1644503,
+       39.9498251
+      ],
+      [
+       -75.1646892,
+       39.9498554
+      ],
+      [
+       -75.1646929,
+       39.9498384
+      ],
+      [
+       -75.1648447,
+       39.9498577
+      ],
+      [
+       -75.1648239,
+       39.9499535
+      ],
+      [
+       -75.1648164,
+       39.9499898
+      ],
+      [
+       -75.1647973,
+       39.9500843
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/334239472",
+     "note": "OSM way 334239472, 'Union League of Philadelphia' (the Fraser house, 100 x 100 ft by HABS sheet 1), ODbL."
+    },
+    "eave_m": "fraser_cornice_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.6,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The projecting cornice (HABS 1984); drawn as a slab."
+     },
+     "thick_m": {
+      "value": 0.8,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "brownstone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Window bays about 15 ft apart (seven-bay Broad front, HABS)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 2.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor windows over the raised basement, scaled from HABS photo PA-1626-1."
+       },
+       "t1_m": {
+        "value": 5.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo."
+       },
+       "width_m": {
+        "value": 1.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Elongated two-over-two windows (NRHP)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 7.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Second-floor windows, same photo."
+       },
+       "t1_m": {
+        "value": 10.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo."
+       },
+       "width_m": {
+        "value": 1.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the first-floor windows (NRHP: elongated two-over-two)."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The granite base (NRHP)."
+       },
+       "t1_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The raised basement, same photo."
+       },
+       "color": "brownstone"
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.3,
+       "unit": "m",
+       "estimate": true,
+       "reason": "Brownstone architraves around the windows (NRHP), a drawing cue."
+      },
+      "color": "brownstone"
+     },
+     "min_len_m": {
+      "value": 12.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The house's walls."
+     }
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1647973,
+       39.9500843
+      ],
+      [
+       -75.1647483,
+       39.9500784
+      ],
+      [
+       -75.1647354,
+       39.9501421
+      ],
+      [
+       -75.1646277,
+       39.9501293
+      ],
+      [
+       -75.1646299,
+       39.9501186
+      ],
+      [
+       -75.1644836,
+       39.9501012
+      ],
+      [
+       -75.1644821,
+       39.9501086
+      ],
+      [
+       -75.1643874,
+       39.9500974
+      ],
+      [
+       -75.164391,
+       39.9500796
+      ],
+      [
+       -75.1643614,
+       39.9500761
+      ],
+      [
+       -75.1643684,
+       39.9500417
+      ],
+      [
+       -75.1644008,
+       39.9500456
+      ],
+      [
+       -75.1644026,
+       39.9500368
+      ],
+      [
+       -75.1644143,
+       39.9499786
+      ],
+      [
+       -75.164391,
+       39.9499758
+      ],
+      [
+       -75.1643992,
+       39.9499348
+      ],
+      [
+       -75.1644223,
+       39.9499375
+      ],
+      [
+       -75.1644349,
+       39.9498751
+      ],
+      [
+       -75.1644375,
+       39.9498629
+      ],
+      [
+       -75.1644155,
+       39.9498601
+      ],
+      [
+       -75.1644206,
+       39.9498365
+      ],
+      [
+       -75.1644471,
+       39.9498399
+      ],
+      [
+       -75.1644503,
+       39.9498251
+      ],
+      [
+       -75.1646892,
+       39.9498554
+      ],
+      [
+       -75.1646929,
+       39.9498384
+      ],
+      [
+       -75.1648447,
+       39.9498577
+      ],
+      [
+       -75.1648239,
+       39.9499535
+      ],
+      [
+       -75.1648164,
+       39.9499898
+      ],
+      [
+       -75.1647973,
+       39.9500843
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/334239472",
+     "note": "The Fraser house's slate mansard over its plan (OSM way 334239472)."
+    },
+    "eave_m": "fraser_cornice_m",
+    "roof": {
+     "form": "hip_rect",
+     "ridge_m": "fraser_top_m",
+     "run_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The mansard's depth, about 10 ft (HABS photo PA-1626-1)."
+     },
+     "color": "slate",
+     "top_color": "roof",
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Arched, hooded dormers (HABS form 1984: 'mansard roof with dormers'; the 1972 photo), about 6 ft wide scaled from HABS photo PA-1626-1."
+       },
+       "h_m": {
+        "value": 3.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope, about half the mansard's 6.3 m; same photo."
+       },
+       "pitch_m": {
+        "value": 5.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Two dormers each side of the tower's on the five-bay Broad front (1972 photo, research notes); the side slopes aren't documented and take the same spacing."
+       },
+       "shape": "arch",
+       "color": "brownstone",
+       "opening_color": "window"
+      }
+     }
+    }
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): the annex's four window rows over a rusticated base; the Fraser house's two rows with brownstone frames"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Data pages and photos: HABS PA-1626, Union League of Philadelphia: data pages and 2011 addendum (Library of Congress, public domain), https://www.loc.gov/item/pa0938/",
+  "Reference photos: Beyond My Ken / Wikimedia Commons, CC BY 2.5, https://commons.wikimedia.org/wiki/File:UnionLeauge.JPG; Daderot / Wikimedia Commons, public domain, https://commons.wikimedia.org/wiki/File:Union_League_of_Philadelphia,_Philadelphia_-_IMG_6646.JPG"
+ ],
+ "review": {
+  "open_questions": [
+   "The Fraser house's heights aren't published; its cornice is photo-scaled and its mansard top a LiDAR median.",
+   "The annex's arched dormers are painted on the mansard at the 15th Street spacing (five there); the long sides' count isn't documented. The rooftop service structure (about 34 m, with a stack to about 45 m) isn't drawn.",
+   "Whether the south (Moravian) tower of the Fraser house still stands: sources conflict."
+  ]
+ }
+}

@@ -1,0 +1,211 @@
+{
+  "buildings_downloaded": 856,
+  "buildings_in_scene": 2939,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 844,
+    "max_hgt": 11,
+    "default": 1
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 366,
+      "address": "35 S 4TH ST",
+      "approx_hgt_ft": 53,
+      "max_hgt_ft": 164.03998625
+    },
+    {
+      "objectid": 14984,
+      "address": "1 S CHRISTOPHER COLUMBUS BLVD",
+      "approx_hgt_ft": 1,
+      "max_hgt_ft": 11.26997158
+    },
+    {
+      "objectid": 18965,
+      "address": "1 S CHRISTOPHER COLUMBUS BLVD",
+      "approx_hgt_ft": 8,
+      "max_hgt_ft": 27.18012417
+    },
+    {
+      "objectid": 20451,
+      "address": "1 S CHRISTOPHER COLUMBUS BLVD",
+      "approx_hgt_ft": 13,
+      "max_hgt_ft": 59.48010792
+    },
+    {
+      "objectid": 303820,
+      "address": "226-30 N 2ND ST",
+      "approx_hgt_ft": 59,
+      "max_hgt_ft": 203.44991700000003
+    },
+    {
+      "objectid": 303896,
+      "address": "241 RACE ST",
+      "approx_hgt_ft": 14,
+      "max_hgt_ft": 59.419951919999995
+    },
+    {
+      "objectid": 304382,
+      "address": "205 N 3RD ST",
+      "approx_hgt_ft": 11,
+      "max_hgt_ft": 43.3199165
+    },
+    {
+      "objectid": 319632,
+      "address": "104-06 ARCH ST",
+      "approx_hgt_ft": 41,
+      "max_hgt_ft": 150.76985483
+    },
+    {
+      "objectid": 327070,
+      "address": "1 LOXLEY CT",
+      "approx_hgt_ft": 23,
+      "max_hgt_ft": 100.73005450000001
+    },
+    {
+      "objectid": 328434,
+      "address": "226 MARKET ST",
+      "approx_hgt_ft": 14,
+      "max_hgt_ft": 49.08008858
+    },
+    {
+      "objectid": 421436,
+      "address": "22-34 N 2ND ST",
+      "approx_hgt_ft": 55,
+      "max_hgt_ft": 182.5700355
+    },
+    {
+      "objectid": 493835,
+      "address": "1 DOCK ST",
+      "approx_hgt_ft": 50,
+      "max_hgt_ft": 368.63014825000005
+    },
+    {
+      "objectid": 544732,
+      "address": "14 S FRONT ST",
+      "approx_hgt_ft": 27,
+      "max_hgt_ft": 85.41996725
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": 544871,
+      "h": 106.07
+    },
+    {
+      "id": 495214,
+      "h": 105.16
+    },
+    {
+      "id": "119676-35",
+      "h": 85.54
+    },
+    {
+      "id": "119676-34",
+      "h": 83.01
+    },
+    {
+      "id": "119676-33",
+      "h": 79.28
+    },
+    {
+      "id": "119676-30",
+      "h": 73.52
+    },
+    {
+      "id": "119676-32",
+      "h": 71.07
+    },
+    {
+      "id": 314302,
+      "h": 71.02
+    },
+    {
+      "id": "119676-31",
+      "h": 70.99
+    },
+    {
+      "id": "119676-29",
+      "h": 70.96
+    }
+  ],
+  "trees_in_scene": 992,
+  "ground_texture_px": [
+    5888,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5888,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.298003793585197e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 645,
+  "lidar_fallback_single_height": 11,
+  "lidar_parts": 2690,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 14,
+  "lidar_structure_parts": 40,
+  "lidar_structure_area_m2": 2600.0,
+  "lidar_structures_dropped_photo": 3,
+  "lidar_structures_dropped_reviewed": [
+    "ben_franklin_pa_anchorage_stub"
+  ],
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 52411.2,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "christ_church": {
+      "kit": "church",
+      "prisms": 9,
+      "tubes": 0,
+      "facet_groups": 11,
+      "replaced_parts": 11,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 7,
+        "rms_m": 9.54,
+        "worst_m": -16.54
+      }
+    }
+  },
+  "facade_join": {
+    "unmatched": 18,
+    "point": 26,
+    "address": 34,
+    "parcel": 778
+  },
+  "facade_match_rate": 0.979,
+  "facade_styles": {
+    "mixed_storefront": 232,
+    "apartment_low": 191,
+    "row_typical": 123,
+    "row_modern": 89,
+    "other": 71,
+    "institutional": 50,
+    "row_postwar": 40,
+    "warehouse": 19,
+    "office_tower": 15,
+    "detached": 5,
+    "twin": 2,
+    "row_porch": 1
+  },
+  "facade_materials": {
+    "brick": 832,
+    "stone": 4,
+    "frame": 2
+  },
+  "facade_colour_source": {
+    "palette": 630,
+    "aerial": 104,
+    "osm_material": 103,
+    "osm": 1
+  },
+  "facade_osm_footprints": 104,
+  "facade_osm_items": 199,
+  "facade_street_fronts": 232,
+  "facade_unmatched": "plain walls (no facade)"
+}

@@ -1,0 +1,481 @@
+{
+ "slug": "30th_street_station",
+ "name": "30th Street Station",
+ "wikidata": "Q224214",
+ "kit": "colonnade_portico",
+ "about": "The Pennsylvania Railroad's station (1927-33) on the Schuylkill: a tall Main Concourse block running east-west across the building, a portico of ten 71 ft Corinthian columns at each end (west on 30th Street, east toward the river) under a flat entablature and plain attic, and two lower wings north and south with tall recessed window strips between flat piers; flat roofs throughout, Alabama limestone. The column height is from the PhillyHistory blog; the rest is scaled from the 1997 HAER photo and checked on the LiDAR (116 ft roof, SkyscraperPage).",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1823555,
+    39.9564187
+   ],
+   [
+    -75.1824348,
+    39.9560022
+   ],
+   [
+    -75.1824759,
+    39.9560067
+   ],
+   [
+    -75.1825491,
+    39.9560146
+   ],
+   [
+    -75.1826816,
+    39.9560289
+   ],
+   [
+    -75.1827247,
+    39.9558297
+   ],
+   [
+    -75.1827701,
+    39.9556198
+   ],
+   [
+    -75.1826428,
+    39.9556007
+   ],
+   [
+    -75.182565,
+    39.955589
+   ],
+   [
+    -75.1825233,
+    39.9555828
+   ],
+   [
+    -75.1826118,
+    39.9551222
+   ],
+   [
+    -75.1820089,
+    39.9550455
+   ],
+   [
+    -75.1814992,
+    39.9549807
+   ],
+   [
+    -75.1814014,
+    39.9554523
+   ],
+   [
+    -75.1813179,
+    39.9554428
+   ],
+   [
+    -75.1812608,
+    39.9554364
+   ],
+   [
+    -75.1811355,
+    39.9554222
+   ],
+   [
+    -75.1810896,
+    39.9556404
+   ],
+   [
+    -75.1810518,
+    39.9558199
+   ],
+   [
+    -75.1811798,
+    39.9558363
+   ],
+   [
+    -75.1812387,
+    39.955842
+   ],
+   [
+    -75.1813074,
+    39.9558501
+   ],
+   [
+    -75.1812262,
+    39.956243
+   ],
+   [
+    -75.1812167,
+    39.9562888
+   ],
+   [
+    -75.1823555,
+    39.9564187
+   ]
+  ],
+  "source": "https://www.openstreetmap.org/way/749651799",
+  "note": "OSM way 749651799, the station building (about 144 x 147 m); the L&I layer has no footprint for it. OSM way 32272623 (the station with its platforms) is left to the map.",
+  "replaces": {
+   "li_footprint_ids": [],
+   "osm_ways": [
+    749651799
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 11.17,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around OSM way 749651799 (scripts/50_landmark_measure.py, output/landmarks/measure/30th_street_station.json)."
+  },
+  "roof_top_m": {
+   "value": 35.38,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: 99th-percentile surface height inside OSM way 749651799: the concourse block's attic (SkyscraperPage: 116 ft, 35.4 m, 'unconfirmed') (scripts/50_landmark_measure.py, output/landmarks/measure/30th_street_station.json)."
+  },
+  "wing_roof_m": {
+   "value": 22.95,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height inside OSM way 749651799: the wings (scripts/50_landmark_measure.py, output/landmarks/measure/30th_street_station.json)."
+  },
+  "column_height_m": {
+   "value": 21.641,
+   "unit": "m",
+   "source": "https://blog.phillyhistory.org/index.php/wp-json/wp/v2/posts/104",
+   "note": "Published as 71 ft. PhillyHistory blog: 'ten Corinthian columns measuring 71 feet tall' (its '11 feet in diameter' is too thick for the order; see column_diameter_m)."
+  },
+  "column_diameter_m": {
+   "value": 2.438,
+   "unit": "m",
+   "estimate": true,
+   "reason": "About 8 ft at the lower shaft; Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns (52 px against 450 px)."
+  },
+  "column_count": {
+   "value": 10,
+   "unit": "columns per portico",
+   "source": "https://blog.phillyhistory.org/index.php/wp-json/wp/v2/posts/104",
+   "note": "PhillyHistory blog: 'ten Corinthian columns'."
+  },
+  "main_height_m": {
+   "value": 22.555,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The wings' parapet about 74 ft; Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns."
+  }
+ },
+ "colors": {
+  "limestone": {
+   "rgb": [
+    205,
+    198,
+    178
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Alabama limestone, warm cream in photos (research notes). The reference photo (https://commons.wikimedia.org/wiki/File:30th_Street_Station_Philly.JPG) has a strong blue cast (its lit entablature reads 166,178,191), so this cream is our pick."
+  },
+  "shade": {
+   "rgb": [
+    150,
+    146,
+    134
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The limestone in shade, for shadow lines (a drawing cue, our pick)."
+  },
+  "window": {
+   "rgb": [
+    84,
+    104,
+    114
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:30th_Street_Station_Philly.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/30th_street_station/1_wikimedia_commons.jpg",
+    "box": [
+     149,
+     832,
+     213,
+     1002
+    ],
+    "drop_dark": 0.0
+   },
+   "note": "A wing window strip (frames painted pale sage green today): median of the box (pixels x0, y0, x1, y1), darkest 0% dropped. Reference photo, a modeling reference only."
+  },
+  "roof": {
+   "rgb": [
+    189,
+    181,
+    151
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "osm:749651799"
+   },
+   "note": "The flat roofs seen from above: median of the lit pixels (darkest 25% dropped) inside osm 749651799 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/30th_street_station.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": "footprint",
+    "eave_m": "main_height_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.8,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The wings' cornice projection; drawn as a slab for its shadow line."
+     },
+     "thick_m": {
+      "value": 1.2,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "limestone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 6.401,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The wings' window strips at about 21 ft spacing; Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The tall recessed window strips from near the ground; Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns."
+       },
+       "t1_m": {
+        "value": 16.898,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to just under the cornice (about 62 ft); Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns."
+       },
+       "width_m": {
+        "value": 3.658,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 12 ft wide; Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 18.898,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The plain attic band over the cornice; Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns."
+       },
+       "t1_m": "main_height_m",
+       "color": "limestone"
+      }
+     ],
+     "min_len_m": {
+      "value": 20.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The long fronts."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1810465,
+       39.9558475
+      ],
+      [
+       -75.1827268,
+       39.9559748
+      ],
+      [
+       -75.1827791,
+       39.9555631
+      ],
+      [
+       -75.1810988,
+       39.9554358
+      ],
+      [
+       -75.1810465,
+       39.9558475
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The concourse block: the building's full east-west depth by about 150 ft (the 135 ft concourse inside, NOM, plus walls), centered."
+    },
+    "z0_m": "main_height_m",
+    "eave_m": "roof_top_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 7.62,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The concourse block's upper windows, 11 bays along each long side (research notes, photos)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper windows from just above the wings' roofs; Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns."
+       },
+       "t1_m": {
+        "value": 6.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up under the attic; Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns."
+       },
+       "width_m": {
+        "value": 3.658,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the wing strips; Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 30.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The long sides."
+     }
+    }
+   },
+   {
+    "type": "portico",
+    "block": {
+     "value": 1,
+     "unit": "index",
+     "source": "https://www.phila.gov/media/20190514132443/1-N-30th-St-interior-nomination.pdf",
+     "note": "The concourse block above."
+    },
+    "face_deg": {
+     "value": 95.6,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "The east portico at the concourse block's east end (Philadelphia Register interior nomination, 30th Street Station (2017-19))."
+    },
+    "width_m": {
+     "value": 33.934,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Six columns across the front at about 20.7 ft spacing; Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns."
+    },
+    "depth_m": {
+     "value": 12.598,
+     "unit": "m",
+     "estimate": true,
+     "reason": "With two freestanding columns on each open side, the portico is about two bays deep; Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns."
+    },
+    "columns": {
+     "value": 6,
+     "unit": "columns across the front",
+     "estimate": true,
+     "reason": "Six across between two wide corner piers; the other four of the ten stand on the open sides (research notes, Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns)."
+    },
+    "column_d_m": "column_diameter_m",
+    "z0_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The portico plaza, about at the street."
+    },
+    "column_top_m": "column_height_m",
+    "entablature_m": {
+     "value": 6.706,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The flat entablature, about 22 ft; Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns."
+    },
+    "color": "limestone",
+    "roof_color": "roof"
+   },
+   {
+    "type": "portico",
+    "block": {
+     "value": 1,
+     "unit": "index",
+     "source": "https://www.phila.gov/media/20190514132443/1-N-30th-St-interior-nomination.pdf",
+     "note": "The concourse block above."
+    },
+    "face_deg": {
+     "value": 275.6,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "The west portico at the concourse block's west end (Philadelphia Register interior nomination, 30th Street Station (2017-19))."
+    },
+    "width_m": {
+     "value": 33.934,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Six columns across the front at about 20.7 ft spacing; Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns."
+    },
+    "depth_m": {
+     "value": 12.598,
+     "unit": "m",
+     "estimate": true,
+     "reason": "With two freestanding columns on each open side, the portico is about two bays deep; Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns."
+    },
+    "columns": {
+     "value": 6,
+     "unit": "columns across the front",
+     "estimate": true,
+     "reason": "Six across between two wide corner piers; the other four of the ten stand on the open sides (research notes, Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns)."
+    },
+    "column_d_m": "column_diameter_m",
+    "z0_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The portico plaza, about at the street."
+    },
+    "column_top_m": "column_height_m",
+    "entablature_m": {
+     "value": 6.706,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The flat entablature, about 22 ft; Scaled from the 1997 HAER photo of the east front (https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif, public domain) against the 71 ft columns."
+    },
+    "color": "limestone",
+    "roof_color": "roof"
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): the wings' tall window strips and the concourse block's upper windows"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Reference photos: Smallbones / Wikimedia Commons, public domain, https://commons.wikimedia.org/wiki/File:30th_Street_Station_Philly.JPG; HAER, public domain, https://commons.wikimedia.org/wiki/File:View_west_of_Thirtieth_Street_Station-_load_dispatch_center_is_located_on_the_fourth_floor,_immediately_to_the_right_of_the_east_portico_of_the_station._-_Thirtieth_Street_HAER_PA,51-PHILA,712B-1.tif"
+ ],
+ "review": {
+  "open_questions": [
+   "Overall sizes rest on SkyscraperPage (secondary) and photo scaling; the NRHP nomination isn't digitized.",
+   "The concourse block's exact width, and how far each portico projects."
+  ]
+ }
+}

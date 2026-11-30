@@ -1,0 +1,1364 @@
+{
+ "slug": "cathedral_basilica",
+ "name": "Cathedral Basilica of Saints Peter and Paul",
+ "wikidata": "Q5052192",
+ "kit": "church",
+ "about": "The Cathedral Basilica of Saints Peter and Paul on Logan Square (LeBrun and Notman, 1846-64), 'the largest brownstone structure' in the city (Wikipedia): a cruciform church with a portico 'supported by 4 giant Corinthian columns' (NRHP) facing west onto 18th Street, clerestory windows high in the nave over windowless lean-to aisles, hipped transepts, a rounded apse and a copper dome on a drum at the crossing under a lantern, ball and cross, 209 ft high. Dimensions are secondary (waymarking, National Catholic Register) and the shapes are traced on the 2022 LiDAR; the portico's proportions are scaled from a HABS photograph.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1682895,
+    39.9577357
+   ],
+   [
+    -75.168151,
+    39.9577188
+   ],
+   [
+    -75.1681516,
+    39.957716
+   ],
+   [
+    -75.1681798,
+    39.9575784
+   ],
+   [
+    -75.1681879,
+    39.957579
+   ],
+   [
+    -75.168189,
+    39.9575748
+   ],
+   [
+    -75.1681583,
+    39.9575726
+   ],
+   [
+    -75.1681569,
+    39.9575725
+   ],
+   [
+    -75.1681625,
+    39.9575451
+   ],
+   [
+    -75.1681719,
+    39.9574995
+   ],
+   [
+    -75.1681572,
+    39.9574983
+   ],
+   [
+    -75.168145,
+    39.9574949
+   ],
+   [
+    -75.1681337,
+    39.957492
+   ],
+   [
+    -75.1681193,
+    39.9574858
+   ],
+   [
+    -75.1681032,
+    39.9574773
+   ],
+   [
+    -75.1680873,
+    39.9574654
+   ],
+   [
+    -75.1680772,
+    39.9574543
+   ],
+   [
+    -75.1680678,
+    39.9574416
+   ],
+   [
+    -75.1680593,
+    39.9574278
+   ],
+   [
+    -75.1680558,
+    39.957411
+   ],
+   [
+    -75.1680543,
+    39.9573951
+   ],
+   [
+    -75.1680558,
+    39.9573818
+   ],
+   [
+    -75.1680588,
+    39.957369
+   ],
+   [
+    -75.1680652,
+    39.9573563
+   ],
+   [
+    -75.1680734,
+    39.9573425
+   ],
+   [
+    -75.1680841,
+    39.957331
+   ],
+   [
+    -75.168095,
+    39.9573212
+   ],
+   [
+    -75.1681066,
+    39.9573145
+   ],
+   [
+    -75.1681188,
+    39.9573089
+   ],
+   [
+    -75.1680957,
+    39.957279
+   ],
+   [
+    -75.1681131,
+    39.9571891
+   ],
+   [
+    -75.168158,
+    39.9571937
+   ],
+   [
+    -75.1681708,
+    39.9571356
+   ],
+   [
+    -75.1682231,
+    39.9571413
+   ],
+   [
+    -75.1682533,
+    39.9570061
+   ],
+   [
+    -75.1682576,
+    39.9570067
+   ],
+   [
+    -75.1685912,
+    39.9570488
+   ],
+   [
+    -75.1685617,
+    39.9571891
+   ],
+   [
+    -75.1685483,
+    39.9571881
+   ],
+   [
+    -75.1685349,
+    39.9572461
+   ],
+   [
+    -75.1686073,
+    39.9572539
+   ],
+   [
+    -75.1686077,
+    39.9572539
+   ],
+   [
+    -75.1686271,
+    39.9572559
+   ],
+   [
+    -75.1686241,
+    39.957268
+   ],
+   [
+    -75.1687884,
+    39.9572893
+   ],
+   [
+    -75.1687894,
+    39.9572852
+   ],
+   [
+    -75.1687934,
+    39.957279
+   ],
+   [
+    -75.1687998,
+    39.9572721
+   ],
+   [
+    -75.1688071,
+    39.9572667
+   ],
+   [
+    -75.1688182,
+    39.9572613
+   ],
+   [
+    -75.1688323,
+    39.9572575
+   ],
+   [
+    -75.168847,
+    39.9572577
+   ],
+   [
+    -75.1688557,
+    39.957259
+   ],
+   [
+    -75.1688665,
+    39.9572618
+   ],
+   [
+    -75.1688792,
+    39.9572682
+   ],
+   [
+    -75.1688866,
+    39.9572757
+   ],
+   [
+    -75.168892,
+    39.9572837
+   ],
+   [
+    -75.1688946,
+    39.9572916
+   ],
+   [
+    -75.1688943,
+    39.9573055
+   ],
+   [
+    -75.1689359,
+    39.9573117
+   ],
+   [
+    -75.1689386,
+    39.9573024
+   ],
+   [
+    -75.1689801,
+    39.9573081
+   ],
+   [
+    -75.1689933,
+    39.9573196
+   ],
+   [
+    -75.1689942,
+    39.9573204
+   ],
+   [
+    -75.1690002,
+    39.9573281
+   ],
+   [
+    -75.1690002,
+    39.9573405
+   ],
+   [
+    -75.1689895,
+    39.9574006
+   ],
+   [
+    -75.1690277,
+    39.9574057
+   ],
+   [
+    -75.1689821,
+    39.9576
+   ],
+   [
+    -75.1689426,
+    39.9575959
+   ],
+   [
+    -75.1689318,
+    39.9576566
+   ],
+   [
+    -75.1689231,
+    39.9576689
+   ],
+   [
+    -75.1689124,
+    39.9576761
+   ],
+   [
+    -75.1689039,
+    39.957678
+   ],
+   [
+    -75.1688983,
+    39.9576792
+   ],
+   [
+    -75.1688869,
+    39.9576792
+   ],
+   [
+    -75.1688581,
+    39.9576751
+   ],
+   [
+    -75.1688601,
+    39.9576668
+   ],
+   [
+    -75.1687461,
+    39.957654
+   ],
+   [
+    -75.1687421,
+    39.9576725
+   ],
+   [
+    -75.1687461,
+    39.9576725
+   ],
+   [
+    -75.1687441,
+    39.9576812
+   ],
+   [
+    -75.1687535,
+    39.9576823
+   ],
+   [
+    -75.1687334,
+    39.9577671
+   ],
+   [
+    -75.168722,
+    39.957766
+   ],
+   [
+    -75.1687167,
+    39.9577913
+   ],
+   [
+    -75.1687166,
+    39.9577917
+   ],
+   [
+    -75.1682895,
+    39.9577357
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 489815 (4,638 m2): the cathedral with its 1957 north chapel and the three-story building south of it (OSM way 346450366).",
+  "replaces": {
+   "li_footprint_ids": [
+    489815
+   ],
+   "osm_ways": [
+    252221811,
+    349876632,
+    349876630,
+    349876631,
+    333931827,
+    346450366
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 9.57,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 489815 (scripts/50_landmark_measure.py, output/landmarks/measure/cathedral_basilica.json)."
+  },
+  "length_m": {
+   "value": 76.2,
+   "unit": "m",
+   "source": "https://www.ncregister.com/features/peter-and-paul-in-the-city-of-brotherly-love",
+   "note": "Published as 250 ft. National Catholic Register, Joseph Pronechen, June 23, 2002 (secondary): 'At 250 feet long, 136 feet wide'; waymarking: 'more than 250' in length'. The L&I footprint's long side is 83 m with the south building."
+  },
+  "width_m": {
+   "value": 41.453,
+   "unit": "m",
+   "source": "https://www.ncregister.com/features/peter-and-paul-in-the-city-of-brotherly-love",
+   "note": "Published as 136 ft. National Catholic Register, Joseph Pronechen, June 23, 2002 (secondary): across the transepts; the OSM transept part is 41.6 m long."
+  },
+  "pediment_apex_m": {
+   "value": 30.937,
+   "unit": "m",
+   "source": "https://www.waymarking.com/waymarks/wm2R23_Cathedral_Basilica_of_St_Peter_and_St_Paul__Philadelphia_PA",
+   "note": "Published as 101 ft 6 in. Waymarking.com listing (secondary, unsourced): '101'6\" in height from the pavement to the apex of the pediment'; NCR: 'a pediment that rises 101.5 feet above the ground'."
+  },
+  "nave_eave_m": {
+   "value": 26.53,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the mean of the two long edges of the nave's median height profile across its ridge over s -33..-6 m (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m)."
+  },
+  "nave_ridge_m": {
+   "value": 30.63,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the top of the nave's median height profile across its ridge over s -33..-6 m (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m)."
+  },
+  "transept_eave_m": {
+   "value": 26.5,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the mean of the two edges of the north transept arm's median height profile across its ridge over s -3..16.5 m (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m)."
+  },
+  "transept_ridge_m": {
+   "value": 29.1,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the top of the north transept arm's median height profile across its ridge over s -3..16.5 m (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m)."
+  },
+  "chapel_eave_m": {
+   "value": 11.52,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the mean of the two long edges of the north chapel (1957)'s median height profile across its ridge over s -21..19 m (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m)."
+  },
+  "chapel_ridge_m": {
+   "value": 14.33,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the top of the north chapel (1957)'s median height profile across its ridge over s -21..19 m (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m)."
+  },
+  "apse_d_m": {
+   "value": 19.25,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The rounded apse as wide as the nave, a half circle ending the LiDAR's nave at s 40 m."
+  },
+  "apse_top_m": {
+   "value": 29.9,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Where the apse's conical roof meets the nave, from the LiDAR's profile along the axis (29.9 m at s 30 m, falling to 26.8 m at s 38 m); our reading."
+  },
+  "portico_width_m": {
+   "value": 21.7,
+   "unit": "m",
+   "estimate": true,
+   "reason": "About 71 ft across the cornice; Scaled from HABS PA-1497-1 (Jack E. Boucher, 1973, public domain, https://commons.wikimedia.org/wiki/File:GENERAL_VIEW,_FRONT_ELEVATION_-_Cathedral_of_Saints_Peter_and_Paul,_Eighteenth_and_Race_Streets,_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,552-1.tif), a frontal view with verticals corrected, set so the pediment apex is the published 101.5 ft (25.58 px/ft; the portico then measures 71 ft, as the OSM part's 21.8 m); about +-5% (research notes)."
+  },
+  "portico_depth_m": {
+   "value": 6.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "From the front (s -39 m on the LiDAR) to the nave's west wall; the OSM portico part is 6.2 m deep."
+  },
+  "column_top_m": {
+   "value": 20.7,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Capital tops about 68 ft above the sidewalk; Scaled from HABS PA-1497-1 (Jack E. Boucher, 1973, public domain, https://commons.wikimedia.org/wiki/File:GENERAL_VIEW,_FRONT_ELEVATION_-_Cathedral_of_Saints_Peter_and_Paul,_Eighteenth_and_Race_Streets,_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,552-1.tif), a frontal view with verticals corrected, set so the pediment apex is the published 101.5 ft (25.58 px/ft; the portico then measures 71 ft, as the OSM part's 21.8 m); about +-5% (research notes)."
+  },
+  "podium_m": {
+   "value": 1.5,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The top of the steps about 5 ft above the sidewalk; Scaled from HABS PA-1497-1 (Jack E. Boucher, 1973, public domain, https://commons.wikimedia.org/wiki/File:GENERAL_VIEW,_FRONT_ELEVATION_-_Cathedral_of_Saints_Peter_and_Paul,_Eighteenth_and_Race_Streets,_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,552-1.tif), a frontal view with verticals corrected, set so the pediment apex is the published 101.5 ft (25.58 px/ft; the portico then measures 71 ft, as the OSM part's 21.8 m); about +-5% (research notes)."
+  },
+  "column_d_m": {
+   "value": 1.3,
+   "unit": "m",
+   "estimate": true,
+   "reason": "About 4.3 ft at the base, low confidence (waymarking says 6 ft); Scaled from HABS PA-1497-1 (Jack E. Boucher, 1973, public domain, https://commons.wikimedia.org/wiki/File:GENERAL_VIEW,_FRONT_ELEVATION_-_Cathedral_of_Saints_Peter_and_Paul,_Eighteenth_and_Race_Streets,_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,552-1.tif), a frontal view with verticals corrected, set so the pediment apex is the published 101.5 ft (25.58 px/ft; the portico then measures 71 ft, as the OSM part's 21.8 m); about +-5% (research notes)."
+  },
+  "entablature_m": {
+   "value": 4.8,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Capital tops (68 ft) to the base of the pediment (84 ft), about 16 ft; Scaled from HABS PA-1497-1 (Jack E. Boucher, 1973, public domain, https://commons.wikimedia.org/wiki/File:GENERAL_VIEW,_FRONT_ELEVATION_-_Cathedral_of_Saints_Peter_and_Paul,_Eighteenth_and_Race_Streets,_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,552-1.tif), a frontal view with verticals corrected, set so the pediment apex is the published 101.5 ft (25.58 px/ft; the portico then measures 71 ft, as the OSM part's 21.8 m); about +-5% (research notes)."
+  },
+  "pediment_slope": {
+   "value": 0.499,
+   "unit": "rise per run",
+   "estimate": true,
+   "reason": "About 26.5 degrees; Scaled from HABS PA-1497-1 (Jack E. Boucher, 1973, public domain, https://commons.wikimedia.org/wiki/File:GENERAL_VIEW,_FRONT_ELEVATION_-_Cathedral_of_Saints_Peter_and_Paul,_Eighteenth_and_Race_Streets,_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,552-1.tif), a frontal view with verticals corrected, set so the pediment apex is the published 101.5 ft (25.58 px/ft; the portico then measures 71 ft, as the OSM part's 21.8 m); about +-5% (research notes). At this slope the apex comes to about 30.9 m, the published 101.5 ft."
+  },
+  "dome_d_m": {
+   "value": 20.7,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The drum and dome about 20.7 m across: the OSM dome outline (way 333931827, 20.7 x 20.8 m); waymarking gives 71 ft (21.6 m) at the greatest diameter, the drum's cornice."
+  },
+  "drum_base_m": {
+   "value": 28.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The drum drawn from just under the nave ridge, where it clears the crossing's roofs (the LiDAR: about 30 m around the dome); its lower part is hidden in every photo."
+  },
+  "drum_top_m": {
+   "value": 39.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The drum cornice about 128 ft (39 m) above grade: the published 209 ft less 81 ft from the cornice to the cross; Scaled from HABS PA-1497-2 (Boucher 1973, public domain, https://commons.wikimedia.org/wiki/File:OBLIQUE_VIEW,_FRONT_ELEVATION_-_Cathedral_of_Saints_Peter_and_Paul,_Eighteenth_and_Race_Streets,_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,552-2.tif), the dome assembly, set so the drum cornice is the published 71 ft (the cross and ball then measure 10.4 and 6.0 ft against 11 ft and 6 ft 8 in); about +-10% (research notes). The LiDAR's dome profile springs at about 39 m."
+  },
+  "dome_crown_m": {
+   "value": 49.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The dome's crown: an ellipse fitted to the LiDAR's profile across the dome (43.3 m 9 m from its center, 46.2 m at 7 m, 47.9 m at 5 m) from a 39 m springing rises about 10 m. The photo scaling gives about 51.7 m; the LiDAR is used."
+  },
+  "lantern_d_m": {
+   "value": 4.5,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The bell-shaped lantern about a quarter of the dome's width at its widest, scaled from the CC BY 4.0 reference photo (https://commons.wikimedia.org/wiki/File:Cathedral_Basilica_of_Saints_Peter_and_Paul_2026.jpg)."
+  },
+  "ball_d_m": {
+   "value": 2.032,
+   "unit": "m",
+   "source": "https://www.waymarking.com/waymarks/wm2R23_Cathedral_Basilica_of_St_Peter_and_St_Paul__Philadelphia_PA",
+   "note": "Published as 6 ft 8 in. Waymarking.com listing (secondary, unsourced): 'the ball under the cross is 6'8\"'."
+  },
+  "cross_m": {
+   "value": 3.353,
+   "unit": "m",
+   "source": "https://www.waymarking.com/waymarks/wm2R23_Cathedral_Basilica_of_St_Peter_and_St_Paul__Philadelphia_PA",
+   "note": "Published as 11 ft. Waymarking.com listing (secondary, unsourced): 'the 11-foot gold cross'."
+  },
+  "height_total_m": {
+   "value": 63.703,
+   "unit": "m",
+   "source": "https://www.waymarking.com/waymarks/wm2R23_Cathedral_Basilica_of_St_Peter_and_St_Paul__Philadelphia_PA",
+   "note": "Published as 209 ft. Waymarking.com listing (secondary, unsourced): 'The total height of the Cathedral is 209' to the top of the 11-foot gold cross'; NCR agrees. The LiDAR's top is 63.32 m (207.7 ft)."
+  },
+  "lidar_top_m": {
+   "value": 63.32,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: highest surface return inside L&I 489815 (the cross) (scripts/50_landmark_measure.py, output/landmarks/measure/cathedral_basilica.json)."
+  },
+  "south_eave_m": {
+   "value": 15.79,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height inside OSM way 346450366 (the building south of the cathedral) (scripts/50_landmark_measure.py, output/landmarks/measure/cathedral_basilica.json)."
+  },
+  "south_ridge_m": {
+   "value": 17.79,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: 99th-percentile surface height inside OSM way 346450366 (its hipped roof's top) (scripts/50_landmark_measure.py, output/landmarks/measure/cathedral_basilica.json)."
+  }
+ },
+ "colors": {
+  "brownstone": {
+   "rgb": [
+    150,
+    106,
+    92
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Brownstone, 'now weather-worn and pinkish in color' (waymarking); reddish to pinkish brown in the 2024 Commons photo (research notes). No license-OK photo on file shows the walls lit, so this is our pick."
+  },
+  "copper": {
+   "rgb": [
+    63,
+    85,
+    73
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Cathedral_Basilica_of_Saints_Peter_and_Paul_2026.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/cathedral_basilica/0_wikimedia_commons.jpg",
+    "box": [
+     440,
+     440,
+     640,
+     545
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The dome's patinated copper ('A new dome roof was added in 1960. It is copper', NRHP), under an overcast sky: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "gold": {
+   "rgb": [
+    139,
+    118,
+    67
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Cathedral_Basilica_of_Saints_Peter_and_Paul_2026.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/cathedral_basilica/0_wikimedia_commons.jpg",
+    "box": [
+     510,
+     232,
+     546,
+     266
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The gilded ball under the cross: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "window": {
+   "rgb": [
+    60,
+    64,
+    59
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Cathedral_Basilica_of_Saints_Peter_and_Paul_2026.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/cathedral_basilica/0_wikimedia_commons.jpg",
+    "box": [
+     380,
+     580,
+     410,
+     660
+    ],
+    "drop_dark": 0.0
+   },
+   "note": "A dome dormer's glazing: median of the box (pixels x0, y0, x1, y1), darkest 0% dropped. Reference photo, a modeling reference only."
+  },
+  "roof": {
+   "rgb": [
+    158,
+    156,
+    137
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "osm:349876632"
+   },
+   "note": "The nave roof seen from above: median of the lit pixels (darkest 25% dropped) inside osm 349876632 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/cathedral_basilica.json)."
+  },
+  "south_wall": {
+   "rgb": [
+    140,
+    96,
+    80
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The building south of the cathedral; its material isn't documented (research notes), so a brown masonry pick."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1689347,
+       39.9573945
+      ],
+      [
+       -75.1682007,
+       39.9572999
+      ],
+      [
+       -75.1681635,
+       39.9574717
+      ],
+      [
+       -75.1688976,
+       39.9575663
+      ],
+      [
+       -75.1689347,
+       39.9573945
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -33..30.5 m by t -6.75..12.5 m in the L&I footprint's axes (dossier_lib lidar_axes_grid); our tracing. The nave from behind the portico to the apse's center."
+    },
+    "eave_m": "nave_eave_m",
+    "wall_color": "brownstone",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "nave_ridge_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "brownstone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 8.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "About four round-arched clerestory windows along the nave west of the transepts (2024 Commons photo, https://commons.wikimedia.org/wiki/File:CATHEDRAL_of_SS._PETER_AND_PAUL_(Philadelphia)_20240528.jpg, CC BY 4.0; research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 19.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The clerestory windows above the aisle roofs (17.4 m at the nave wall), set 'much higher' at the bishop's wish (Wikipedia); size our estimate."
+       },
+       "t1_m": {
+        "value": 24.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to about 2 m under the eave; our estimate."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 2.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Our estimate from the 2024 photo."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 20.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The nave's long walls."
+     }
+    }
+   },
+   {
+    "type": "portico",
+    "block": {
+     "value": 0,
+     "unit": "index",
+     "source": "https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/71000720.pdf",
+     "note": "The nave above."
+    },
+    "face_deg": {
+     "value": 279.5,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "West, the outward normal of the nave's front (the footprint's long axis), onto 18th Street."
+    },
+    "width_m": "portico_width_m",
+    "depth_m": "portico_depth_m",
+    "columns": {
+     "value": 4,
+     "unit": "columns",
+     "source": "https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/71000720.pdf",
+     "note": "NRHP nomination, Cathedral of Saints Peter and Paul (71000720, 1971): 'portico supported by 4 giant Corinthian columns'."
+    },
+    "column_d_m": "column_d_m",
+    "z0_m": "podium_m",
+    "column_top_m": "column_top_m",
+    "entablature_m": "entablature_m",
+    "pediment_slope": "pediment_slope",
+    "color": "brownstone",
+    "roof_color": "roof",
+    "tympanum_color": "brownstone"
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1686096,
+       39.9572495
+      ],
+      [
+       -75.1683842,
+       39.9572204
+      ],
+      [
+       -75.1683022,
+       39.9575996
+      ],
+      [
+       -75.1685276,
+       39.9576287
+      ],
+      [
+       -75.1686096,
+       39.9572495
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -3..16.5 m by t -18..24.5 m in the L&I footprint's axes (dossier_lib lidar_axes_grid); our tracing."
+    },
+    "eave_m": "transept_eave_m",
+    "wall_color": "brownstone",
+    "roof": {
+     "form": "hip_rect",
+     "ridge_m": "transept_ridge_m",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 19.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One great window per transept end."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 15.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The south transept's large round-arched window high in the wall (2024 Commons photo; HABS PA-1497-3); size our estimate."
+       },
+       "t1_m": {
+        "value": 24.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Our estimate from the same photos."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 4.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Our estimate from the same photos."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 15.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The transept ends and long sides."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1690027,
+       39.9573001
+      ],
+      [
+       -75.1682513,
+       39.9572033
+      ],
+      [
+       -75.1682296,
+       39.9573037
+      ],
+      [
+       -75.1689809,
+       39.9574005
+      ],
+      [
+       -75.1690027,
+       39.9573001
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -37..28 m by t -18..-6.75 m in the L&I footprint's axes (dossier_lib lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 15.1,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the outer edge of the south aisle's median height profile across its ridge over s -36..-4 m (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m)."
+    },
+    "wall_color": "brownstone",
+    "roof": {
+     "form": "shed",
+     "color": "roof",
+     "ridge_m": {
+      "value": 17.43,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the edge against the nave of the south aisle's median height profile across its ridge over s -36..-4 m (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m)."
+     },
+     "rise_deg": {
+      "value": 9.5,
+      "unit": "degrees",
+      "estimate": true,
+      "reason": "Up toward the nave, along the footprint's cross axis (scripts/dossiers/dossier_lib.py bearing_across)."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1689438,
+       39.9575723
+      ],
+      [
+       -75.1681924,
+       39.9574754
+      ],
+      [
+       -75.1681712,
+       39.9575736
+      ],
+      [
+       -75.1689226,
+       39.9576704
+      ],
+      [
+       -75.1689438,
+       39.9575723
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -37..28 m by t 12.5..23.5 m in the L&I footprint's axes (dossier_lib lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 15.06,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the outer edge of the north aisle's median height profile across its ridge over s -36..-4 m (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m)."
+    },
+    "wall_color": "brownstone",
+    "roof": {
+     "form": "shed",
+     "color": "roof",
+     "ridge_m": {
+      "value": 17.59,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the edge against the nave of the north aisle's median height profile across its ridge over s -36..-4 m (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m)."
+     },
+     "rise_deg": {
+      "value": 189.5,
+      "unit": "degrees",
+      "estimate": true,
+      "reason": "Up toward the nave, along the footprint's cross axis (scripts/dossiers/dossier_lib.py bearing_across)."
+     }
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1681821,
+      39.9573858
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The apse's center: the nave's axis at s 30.5 m, where its LiDAR roof starts to round off."
+    },
+    "z0_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The apse wall from the ground."
+    },
+    "base_d_m": "apse_d_m",
+    "top_d_m": "apse_d_m",
+    "top_m": "nave_eave_m",
+    "color": "brownstone"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1681821,
+      39.9573858
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "As the apse wall's."
+    },
+    "z0_m": "nave_eave_m",
+    "base_d_m": "apse_d_m",
+    "top_d_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The apse's half-cone roof rises to a point at the nave."
+    },
+    "top_m": "apse_top_m",
+    "color": "roof"
+   },
+   {
+    "type": "dome",
+    "center": {
+     "value": [
+      -75.168454,
+      39.9574197
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The dome's center: the LiDAR's peak at s 7 m, t 2.75 m (the OSM dome outline agrees within 1 m)."
+    },
+    "z0_m": "drum_base_m",
+    "drum_m": {
+     "value": 11.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "From drum_base_m to drum_top_m."
+    },
+    "drum_color": "copper",
+    "base_d_m": "dome_d_m",
+    "top_d_m": "lantern_d_m",
+    "height_m": {
+     "value": 10.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "From drum_top_m to dome_crown_m."
+    },
+    "color": "copper"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.168454,
+      39.9574197
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The dome's center."
+    },
+    "z0_m": "dome_crown_m",
+    "base_d_m": "lantern_d_m",
+    "top_d_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The lantern's bell narrowing toward its top, scaled from the reference photo."
+    },
+    "top_m": {
+     "value": 55.82,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The bell up to about 2.5 m under the ball, scaled from the reference photo."
+    },
+    "color": "copper",
+    "sides": {
+     "value": 16,
+     "unit": "count",
+     "estimate": true,
+     "reason": "Round, as the dome."
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.168454,
+      39.9574197
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The dome's center."
+    },
+    "z0_m": {
+     "value": 55.82,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The bell's top."
+    },
+    "base_d_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The bell's top."
+    },
+    "top_d_m": {
+     "value": 1.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The neck under the ball, at the 1 m drawing minimum."
+    },
+    "top_m": {
+     "value": 58.32,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The ball's bottom: the published top less the cross and the ball."
+    },
+    "color": "copper",
+    "sides": {
+     "value": 16,
+     "unit": "count",
+     "estimate": true,
+     "reason": "Round, as the dome."
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.168454,
+      39.9574197
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The dome's center."
+    },
+    "z0_m": {
+     "value": 58.32,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The ball's bottom."
+    },
+    "base_d_m": "ball_d_m",
+    "top_d_m": "ball_d_m",
+    "top_m": {
+     "value": 60.35,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The ball's top, under the 11 ft cross."
+    },
+    "color": "gold",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "estimate": true,
+     "reason": "The ball drawn as a short octagonal drum."
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.168454,
+      39.9574197
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The dome's center."
+    },
+    "z0_m": {
+     "value": 60.35,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The ball's top."
+    },
+    "base_d_m": {
+     "value": 0.6,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The cross drawn as a thin mast: its arms are under the 1 m drawing rule."
+    },
+    "top_d_m": {
+     "value": 0.6,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As its base."
+    },
+    "top_m": "height_total_m",
+    "color": "gold",
+    "sides": {
+     "value": 4,
+     "unit": "count",
+     "estimate": true,
+     "reason": "A thin four-sided mast stands in for the cross."
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1687366,
+       39.957651
+      ],
+      [
+       -75.1682743,
+       39.9575914
+      ],
+      [
+       -75.1682444,
+       39.9577297
+      ],
+      [
+       -75.1687067,
+       39.9577893
+      ],
+      [
+       -75.1687366,
+       39.957651
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -21..19 m by t 24..39.5 m in the L&I footprint's axes (dossier_lib lidar_axes_grid); our tracing. The 1957 chapel wing on the north side ('ENLARGED OCTOBER 20, 1957', research notes)."
+    },
+    "eave_m": "chapel_eave_m",
+    "wall_color": "brownstone",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "chapel_ridge_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "brownstone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1685426,
+       39.9571772
+      ],
+      [
+       -75.1685296,
+       39.9571754
+      ],
+      [
+       -75.1682265,
+       39.9571341
+      ],
+      [
+       -75.1682553,
+       39.9570102
+      ],
+      [
+       -75.1685713,
+       39.9570533
+      ],
+      [
+       -75.1685426,
+       39.9571772
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/346450366",
+     "note": "OSM way 346450366, a three-story hipped building south of the cathedral (possibly the rectory, unverified), ODbL."
+    },
+    "eave_m": "south_eave_m",
+    "wall_color": "south_wall",
+    "roof": {
+     "form": "hip_rect",
+     "ridge_m": "south_ridge_m",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1685487,
+       39.9571835
+      ],
+      [
+       -75.168537,
+       39.957233
+      ],
+      [
+       -75.1682509,
+       39.9572013
+      ],
+      [
+       -75.1682269,
+       39.9572915
+      ],
+      [
+       -75.1680981,
+       39.9572825
+      ],
+      [
+       -75.1681098,
+       39.9571925
+      ],
+      [
+       -75.1681606,
+       39.9571858
+      ],
+      [
+       -75.1681684,
+       39.957134
+      ],
+      [
+       -75.1685487,
+       39.9571835
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 3 and 8 m above the ground ring outside the traced parts (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers), 317.4 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 5.49,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 3 and 8 m above the ground ring outside the traced parts (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers), 317.4 m2; height is their median."
+    },
+    "wall_color": "brownstone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1682678,
+       39.9575888
+      ],
+      [
+       -75.1682444,
+       39.9577148
+      ],
+      [
+       -75.1681508,
+       39.9577103
+      ],
+      [
+       -75.1681801,
+       39.9575798
+      ],
+      [
+       -75.1682678,
+       39.9575888
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 8 and 14 m above the ground ring outside the traced parts (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers), 112.1 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 8.95,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 8 and 14 m above the ground ring outside the traced parts (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers), 112.1 m2; height is their median."
+    },
+    "wall_color": "brownstone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): clerestory windows along the nave and a great arched window in each transept end; the aisles are windowless"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Photographs measured: HABS PA-1497 (Jack E. Boucher, 1973, public domain), https://commons.wikimedia.org/wiki/File:GENERAL_VIEW,_FRONT_ELEVATION_-_Cathedral_of_Saints_Peter_and_Paul,_Eighteenth_and_Race_Streets,_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,552-1.tif and https://commons.wikimedia.org/wiki/File:OBLIQUE_VIEW,_FRONT_ELEVATION_-_Cathedral_of_Saints_Peter_and_Paul,_Eighteenth_and_Race_Streets,_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,552-2.tif",
+  "Reference photo: Kidfly182 / Wikimedia Commons, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Cathedral_Basilica_of_Saints_Peter_and_Paul_2026.jpg"
+ ],
+ "review": {
+  "open_questions": [
+   "No primary dimensions exist; overall sizes and the 101.5 ft and 209 ft heights are secondary (waymarking, NCR) and the shapes are traced on the LiDAR.",
+   "The drum's lower height, the lantern's shape and the dome's dormers (about eight) aren't documented; the dome is a smooth copper dome.",
+   "The brownstone's color is a pick: the only license-OK photo on file is the dome against an overcast sky. The 2024 Commons photo (CC BY 4.0, https://commons.wikimedia.org/wiki/File:CATHEDRAL_of_SS._PETER_AND_PAUL_(Philadelphia)_20240528.jpg) shows the walls and could be added as a reference.",
+   "The south building (OSM way 346450366) is inside the L&I footprint; whether it is the rectory is unverified.",
+   "The south-side bay count and window sizes aren't documented; the clerestory and transept windows are estimates."
+  ]
+ }
+}

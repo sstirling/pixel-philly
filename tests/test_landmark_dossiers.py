@@ -101,6 +101,20 @@ def test_colors_need_three_bytes_and_a_source():
     assert ld.check(d, _ENTRY)
 
 
+def test_parts_name_colors_that_exist_and_stand_in_for_the_kit_requirements():
+    # Phase 3: a dossier may describe its structure as a "parts" list
+    # (block, portico, peristyle, ...); its color names must exist, and the
+    # parts replace the kit's fixed required keys
+    d = _good(kit="colonnade_portico")
+    d["dims"] = {k: v for k, v in d["dims"].items()}
+    d["kit_params"] = {"parts": [{"type": "block", "outline": "footprint", "eave_m": "roof_height_m",
+                                  "wall_color": "wall", "roof": {"form": "flat"}}]}
+    entry = dict(_ENTRY, kit="colonnade_portico")
+    assert ld.check(d, entry) == []
+    d["kit_params"]["parts"][0]["wall_color"] = "marble"
+    assert any("marble" in e for e in ld.check(d, entry))
+
+
 def test_the_kit_must_match_the_index():
     assert ld.check(_good(kit="church"), _ENTRY)
 
@@ -134,7 +148,7 @@ def test_a_footprint_may_be_several_polygons():
 
 def _dossiers():
     return sorted(p for p in (REPO_ROOT / "config" / "landmarks").glob("*.json")
-                  if p.stem not in ("index", "selection"))
+                  if p.stem not in ("index", "selection", "batches"))
 
 
 def test_the_pilot_dossiers_exist():
@@ -211,9 +225,24 @@ def test_sampled_colors_reproduce_from_their_photo_or_the_measure_output(path):
             if f.exists():
                 got = ld.photo_rgb(f, c["photo"]["box"], c["photo"].get("drop_dark", 0.25))
                 assert max(abs(a - b) for a, b in zip(got, c["rgb"])) <= 1, (name, got)
-        if "aerial" in c and measure is not None:
+        if "aerial" in c and "ring" in c["aerial"]:
+            got = _aerial_ring_rgb(c["aerial"]["ring"])
+            if got is not None:  # None: the tiles aren't cached here
+                assert max(abs(a - b) for a, b in zip(got["rgb"], c["rgb"])) <= 1, (name, got)
+        elif "aerial" in c and measure is not None:
             got = ld.aerial_rgb_of(measure, c["aerial"]["outline"])
             assert got is not None and max(abs(a - b) for a, b in zip(got, c["rgb"])) <= 1, (name, got)
+
+
+def _aerial_ring_rgb(ring):
+    """scripts/50_landmark_measure.py's aerial_rgb over a traced ring
+    (dossier_lib.aerial_ring_color), loaded by path (its name starts with a
+    digit)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("measure50", REPO_ROOT / "scripts" / "50_landmark_measure.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.aerial_rgb(ring)
 
 
 def test_photo_rgb_reads_a_box(tmp_path):
@@ -280,3 +309,169 @@ def test_dome_stats_measure_the_roof_eave_crown_and_axis():
     assert abs((d["roof"]["bearing_deg"] % 180) - 70) < 1.0
     assert d["crown_m"] == pytest.approx(38.0, abs=0.2)
     assert d["eave_m"] == pytest.approx(30.0, abs=0.5)
+    # The roof's own outline (Nov. 27): the roof cells' concave hull, not the
+    # annex, and the same size as the roof
+    from shapely.geometry import Polygon as _P
+    ol = _P(d["outline_local"])
+    assert ol.is_valid and ol.area == pytest.approx(120 * 80, rel=0.03)
+    assert ol.centroid.distance(_P(poly).centroid) < 2.0
+
+
+@pytest.mark.parametrize("rot", [30.0, -30.0, 75.0, 110.0, 160.0])
+def test_bowl_profiles_point_along_the_reported_bearing(rot):
+    # long_pos must run toward the reported bearing (0-180) so kits can tell
+    # the ends apart: a field rotated rot degrees from east, with a 60 m stand
+    # only past the end the bearing points to
+    res, n = 0.5, 600
+    x = (np.arange(n) + 0.5) * res
+    X, Y = np.meshgrid(x, 300.0 - x)
+    t = np.radians(rot)
+    d = np.array([np.cos(t), np.sin(t)])
+    if not 0.0 <= np.degrees(np.arctan2(d[0], d[1])) % 360.0 < 180.0:
+        d = -d
+    u = (X - 150) * d[0] + (Y - 150) * d[1]
+    v = -(X - 150) * d[1] + (Y - 150) * d[0]
+    dsm = np.full((n, n), 5.0, np.float32)
+    out = (X >= 30) & (X <= 270) & (Y >= 30) & (Y <= 270)
+    dsm[out] = 25.0
+    dsm[(np.abs(u) <= 50) & (np.abs(v) <= 25)] = 4.0
+    dsm[out & (u > 60) & (u < 90) & (np.abs(v) < 20)] = 65.0
+    poly = [(30.0, 30.0), (270.0, 30.0), (270.0, 270.0), (30.0, 270.0)]
+    b = ld.bowl_stats({"dsm": dsm, "origin": (0.0, 300.0), "res": res}, poly, ground_m=5.0, field_max_m=2.0)
+    expect = np.degrees(np.arctan2(d[0], d[1])) % 180.0
+    assert abs(b["field"]["bearing_deg"] - expect) < 1.0
+    pos = [z for z in b["profiles"]["long_pos"]["p95_m"] if z is not None]
+    neg = [z for z in b["profiles"]["long_neg"]["p95_m"] if z is not None]
+    assert max(pos) == pytest.approx(60.0, abs=0.01) and max(neg) < 50.0
+
+
+def test_bowl_profiles_ignore_single_cell_spikes():
+    # LiDAR noise (birds, multipath) puts lone cells 100+ m up; the rake
+    # profile must not follow them into a 150 m stand (Citizens Bank Park)
+    grid, poly = _bowl_grid()
+    dsm = grid["dsm"].copy()
+    dsm[200, 300] = 160.0
+    dsm[150, 200] = 160.0
+    b = ld.bowl_stats({**grid, "dsm": dsm}, poly, ground_m=5.0, field_max_m=2.0)
+    vals = [z for p in b["profiles"].values() for z in p["p95_m"] if z is not None]
+    assert max(vals) < 41.0
+
+
+def test_bowl_stats_outline_the_field_and_tabulate_the_stands():
+    # The synthetic bowl: stands at 20 m all around, a 40 m canopy sector on
+    # the field's north-northwest side
+    grid, poly = _bowl_grid()
+    b = ld.bowl_stats(grid, poly, ground_m=5.0, field_max_m=2.0)
+    from shapely.geometry import Polygon
+    f = Polygon(b["field_outline_local"])
+    assert f.area == pytest.approx(100 * 50, rel=0.05), "the field's own shape, not a hull of the bowl"
+    st = b["stands"]
+    assert st["band_m"] == 4.0 and st["sectors"] == 24 and len(st["p90_m"][0]) == 24
+    # Band 4 (16-20 m out) reaches the canopy, which starts 15 m past the sideline
+    near = [h for h in st["p90_m"][4] if h is not None]
+    assert min(near) == pytest.approx(20.0, abs=0.01) and max(near) == pytest.approx(40.0, abs=0.01)
+    # The canopy is north-northwest of the field center (around 330 degrees,
+    # sectors 21-22), not on the opposite side (around 150 degrees, sector 9)
+    row = st["p90_m"][4]
+    assert row[21] == pytest.approx(40.0) and row[22] == pytest.approx(40.0) and row[9] == pytest.approx(20.0)
+
+
+def test_every_dossier_has_its_builder():
+    # Dossiers are written by scripts/dossiers/<slug>.py, which keep the
+    # sources and reasons in code; a hand-edited JSON would drift from them
+    have = {p.stem for p in (REPO_ROOT / "scripts" / "dossiers").glob("*.py")}
+    assert {p.stem for p in _dossiers()} <= have
+
+
+def _measure50():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("measure50", REPO_ROOT / "scripts" / "50_landmark_measure.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def test_bridge_ways_find_every_bridge_by_its_own_name():
+    """50_landmark_measure profiles each bridge's OSM ways. It used to match
+    only ways named "Tacony", so the batch 5 bridges got no profiles. Each
+    bridge now matches its own name, and the Tacony-Palmyra keeps the same six
+    ways its dossier was built from."""
+    if not (REPO_ROOT / "data" / "raw" / "landmarks_osm.json").exists():
+        pytest.skip("raw OSM snapshot not present")
+    m = _measure50()
+    idx = {e["slug"]: e for e in json.loads(m.INDEX.read_text())["entries"]}
+    rad = lambda s: m.RADIUS_M.get(s, m.DEFAULT_RADIUS_M)
+    tac = sorted(w["id"] for w in m.bridge_ways(idx["tacony_palmyra_bridge"], rad("tacony_palmyra_bridge"),
+                                                  "tacony_palmyra_bridge"))
+    assert tac == [43032037, 265732671, 265732672, 348786239, 490446589, 575990019]
+    batches = json.loads((REPO_ROOT / "config" / "landmarks" / "batches.json").read_text())["batches"]
+    for slug in batches["bridges"]:
+        ways = m.bridge_ways(idx[slug], rad(slug), slug)
+        assert ways, slug
+        pats = m.BRIDGE_NAMES[slug]
+        for w in ways:
+            t = w.get("tags", {})
+            assert any(p in t.get("name", "") + t.get("bridge:name", "") for p in pats), (slug, w["id"])
+
+
+def test_bridge_path_profile_follows_a_curved_way():
+    """The chord profile samples a straight line between a way's two ends, so
+    on a curved way (Girard Point's I-95 ramps) its middle bins read the river.
+    profile_path bins along the polyline itself: on an L-shaped deck every bin
+    reads the deck, and on a straight two-node way it matches the chord."""
+    m = _measure50()
+    res, n = 0.5, 400  # 200 m square, origin (0, 200), water at 0 m
+    dsm = np.zeros((n, n), np.float32)
+    x = (np.arange(n) + 0.5) * res
+    X, Y = np.meshgrid(x, 200.0 - x)
+    deck = ((np.abs(Y - 20) <= 4) & (X >= 20) & (X <= 180)) | ((np.abs(X - 180) <= 4) & (Y >= 20) & (Y <= 180))
+    dsm[deck] = 30.0
+    grid = {"dsm": dsm, "origin": (0.0, 200.0), "res": res}
+    pts = [(20.0, 20.0), (180.0, 20.0), (180.0, 180.0)]
+    path = m.profile_path(grid, pts)
+    assert path["length_m"] == 320.0
+    assert all(b["median_m"] == 30.0 for b in path["bins"]), path["bins"]
+    chord = m.profile(grid, pts[0], pts[-1])
+    assert any(b["median_m"] == 0.0 for b in chord["bins"])
+    straight = m.profile_path(grid, pts[:2])
+    assert straight["bins"] == m.profile(grid, pts[0], pts[1])["bins"]
+
+
+def test_bridge_path_profile_records_the_ground():
+    """profile_path given the classified-ground grid records each bin's
+    median ground (None over water, where the grid has no ground)."""
+    m = _measure50()
+    res, n = 0.5, 200
+    dsm = np.full((n, n), 25.0, np.float32)
+    ground = np.full((n, n), np.nan, np.float32)
+    ground[:, :40] = 12.0  # a bank along the first 20 m
+    g = {"dsm": dsm, "origin": (0.0, 100.0), "res": res}
+    gg = {"dsm": ground, "origin": (0.0, 100.0), "res": res}
+    out = m.profile_path(g, [(0.0, 50.0), (100.0, 50.0)], ground=gg)
+    assert out["bins"][0]["ground_m"] == 12.0 and out["bins"][5]["ground_m"] is None
+    assert "ground_m" not in m.profile_path(g, [(0.0, 50.0), (100.0, 50.0)])["bins"][0]
+
+
+def test_approach_decks_skip_bins_read_off_a_structure_overhead():
+    """dossier_lib.approach_decks: where a walk's bin heights drop more than
+    3 m from one bin to the next, the bins before were read off a deck
+    overhead (the LiDAR surface sees the top one: a ramp under the main
+    approach, a lower deck under the upper), so they're dropped and the deck
+    runs straight from its start to the first bin after the drop (Betsy
+    Ross's ramp RS, Girard Point's lower deck, Nov. 29)."""
+    import importlib.util
+    import sys
+
+    sys.path.insert(0, str(REPO_ROOT / "scripts" / "dossiers"))
+    spec = importlib.util.spec_from_file_location("dossier_lib", REPO_ROOT / "scripts" / "dossiers" / "dossier_lib.py")
+    dl = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(dl)
+    b = lambda s, med, g: {"s_m": s, "median_m": med, "max_m": med, "ground_m": g, "cells": 100}
+    walk = {"end": "s0", "parent": None, "class": 9, "segments": [1], "names": ["RAMP"], "stop": "at_grade",
+            "pts": [[-75.0, 40.0], [-75.001, 40.0]], "bin_m": 10.0,
+            "bins": [b(5, 21.9, None), b(15, 21.8, None), b(25, 21.7, None), b(35, 6.3, 6.1), b(45, 6.2, 6.1)]}
+    aps = dl.approach_decks("t", {"approaches": [walk]}, {"s0": {"width_m": 20.0, "lanes": 3, "top_navd88_m": 22.0}},
+                            0.972, "concrete")
+    k = aps[0]["knots"]["value"]
+    assert k[0] == [0.0, 22.0] and [x[0] for x in k[1:]] == [35.0, 45.0]
+    assert "overhead" in aps[0]["knots"]["note"]

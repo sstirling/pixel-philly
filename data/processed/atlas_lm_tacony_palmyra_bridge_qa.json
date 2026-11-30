@@ -1,0 +1,121 @@
+{
+  "buildings_downloaded": 51,
+  "buildings_in_scene": 330,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 41,
+    "max_hgt": 9,
+    "default": 1
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 39679,
+      "address": "5250 UNRUH AVE",
+      "approx_hgt_ft": 45,
+      "max_hgt_ft": 169.109884
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": "39679-23",
+      "h": 41.43
+    },
+    {
+      "id": "39679-22",
+      "h": 40.85
+    },
+    {
+      "id": "lm-tacony_palmyra_bridge-deck-29",
+      "h": 23.56
+    },
+    {
+      "id": "lm-tacony_palmyra_bridge-deck-30",
+      "h": 23.44
+    },
+    {
+      "id": "lm-tacony_palmyra_bridge-deck-26",
+      "h": 22.78
+    },
+    {
+      "id": "lm-tacony_palmyra_bridge-deck-24",
+      "h": 22.71
+    },
+    {
+      "id": "lm-tacony_palmyra_bridge-deck-31",
+      "h": 22.6
+    },
+    {
+      "id": "lm-tacony_palmyra_bridge-deck-35",
+      "h": 22.6
+    },
+    {
+      "id": "lm-tacony_palmyra_bridge-deck-34",
+      "h": 22.32
+    },
+    {
+      "id": "lm-tacony_palmyra_bridge-deck-33",
+      "h": 22.04
+    }
+  ],
+  "trees_in_scene": 162,
+  "ground_texture_px": [
+    7424,
+    7168
+  ],
+  "ground_texture_source_px": [
+    7424,
+    7168
+  ],
+  "uv_fit_max_residual_m": 1.0172772979386213e-05,
+  "ground_median_filter_px": 5,
+  "frames": 27,
+  "lidar_buildings_shaped": 21,
+  "lidar_fallback_single_height": 1,
+  "lidar_parts": 63,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 42,
+  "lidar_structure_parts": 160,
+  "lidar_structure_area_m2": 8403.9,
+  "lidar_structures_dropped_photo": 13,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 969.9,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "tacony_palmyra_bridge": {
+      "kit": "arch_bascule",
+      "prisms": 77,
+      "tubes": 150,
+      "facet_groups": 0,
+      "replaced_parts": 0,
+      "notes": [
+        "bascule drawn closed as deck; approach piers past the placed spans not modeled"
+      ]
+    }
+  },
+  "facade_join": {
+    "address": 2,
+    "parcel": 43,
+    "unmatched": 5,
+    "point": 1
+  },
+  "facade_match_rate": 0.902,
+  "facade_styles": {
+    "warehouse": 32,
+    "institutional": 8,
+    "other": 5,
+    "detached": 1
+  },
+  "facade_materials": {
+    "brick": 46
+  },
+  "facade_colour_source": {
+    "palette": 45,
+    "aerial": 1
+  },
+  "facade_osm_footprints": 0,
+  "facade_osm_items": 0,
+  "facade_street_fronts": 0,
+  "facade_unmatched": "plain walls (no facade)"
+}

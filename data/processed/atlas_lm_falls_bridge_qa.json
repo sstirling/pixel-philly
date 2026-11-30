@@ -1,0 +1,139 @@
+{
+  "buildings_downloaded": 800,
+  "buildings_in_scene": 1475,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 796,
+    "max_hgt": 3,
+    "default": 1
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 172138,
+      "address": "3647 HAYWOOD ST",
+      "approx_hgt_ft": 1,
+      "max_hgt_ft": 7.25015658
+    },
+    {
+      "objectid": 185189,
+      "address": "3601 CONSHOHOCKEN AVE",
+      "approx_hgt_ft": 9,
+      "max_hgt_ft": 56.870042919999996
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": 481399,
+      "h": 72.24
+    },
+    {
+      "id": "481135-39",
+      "h": 35.35
+    },
+    {
+      "id": "481135-38",
+      "h": 35.34
+    },
+    {
+      "id": "481135-37",
+      "h": 35.33
+    },
+    {
+      "id": "481135-33",
+      "h": 34.88
+    },
+    {
+      "id": "481135-36",
+      "h": 34.88
+    },
+    {
+      "id": "481135-34",
+      "h": 34.86
+    },
+    {
+      "id": "481135-35",
+      "h": 34.86
+    },
+    {
+      "id": "481135-32",
+      "h": 32.49
+    },
+    {
+      "id": "168138-2",
+      "h": 20.86
+    }
+  ],
+  "trees_in_scene": 578,
+  "ground_texture_px": [
+    5888,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5888,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.3684881617815e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 314,
+  "lidar_fallback_single_height": 2,
+  "lidar_parts": 852,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 26,
+  "lidar_structure_parts": 70,
+  "lidar_structure_area_m2": 2785.5,
+  "lidar_structures_dropped_photo": 15,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 57620.7,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "falls_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 67,
+      "tubes": 237,
+      "facet_groups": 0,
+      "replaced_parts": 0,
+      "notes": []
+    }
+  },
+  "facade_join": {
+    "unmatched": 50,
+    "address": 61,
+    "parcel": 689
+  },
+  "facade_match_rate": 0.938,
+  "facade_styles": {
+    "row_typical": 196,
+    "row_porch": 122,
+    "twin": 117,
+    "river_row": 81,
+    "apartment_low": 76,
+    "row_modern": 43,
+    "detached": 36,
+    "mixed_storefront": 31,
+    "row_postwar": 22,
+    "other": 21,
+    "institutional": 3,
+    "warehouse": 1,
+    "office_tower": 1
+  },
+  "facade_materials": {
+    "brick": 659,
+    "stone": 81,
+    "frame": 7,
+    "metal": 3
+  },
+  "facade_colour_source": {
+    "palette": 692,
+    "osm_material": 56,
+    "aerial": 2
+  },
+  "facade_osm_footprints": 56,
+  "facade_osm_items": 122,
+  "facade_street_fronts": 150,
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 69521,
+  "bridge_deck_shadow_kept_px": 8078
+}

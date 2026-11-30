@@ -771,28 +771,50 @@ def bridge_deck_ground(cfg, frame, ground):
     """With "bridge_structures": true, paint the photo deck out of the
     ground texture under each modeled bridge deck and approach
     (pixelphilly.bridges.deck_plan, paint_out_decks): river over water, the
-    surrounding ground over land. Returns QA."""
-    if not cfg.get("bridge_structures"):
+    surrounding ground over land. With "landmarks3d", the same under each
+    hand-modeled bridge's flat-topped deck (landmarks3d.bridge_deck_plan):
+    the raised deck projects elsewhere on screen, and the photo of it left on
+    the ground read as a road on the water (Falls, Girard Point, Betsy Ross,
+    Nov. 28). Returns QA."""
+    if not cfg.get("bridge_structures") and not cfg.get("landmarks3d"):
         return {}
+    from shapely.ops import unary_union
+
     from pixelphilly import bridges
 
     if cfg["name"] not in _DECK_GROUND:
-        st = bridges.suspension_structures_cached(cfg, frame)
-        _DECK_GROUND[cfg["name"]] = (bridges.deck_plan(st["buildings"], DECK_GROUND_MARGIN_M),
-                                     bridges.water_local(cfg, frame))
-    plan, water = _DECK_GROUND[cfg["name"]]
-    qa = paint_deck_ground(ground, plan, water)
+        plans = []
+        shade = None
+        if cfg.get("bridge_structures"):
+            st = bridges.suspension_structures_cached(cfg, frame)
+            plans.append(bridges.deck_plan(st["buildings"], DECK_GROUND_MARGIN_M))
+        if cfg.get("landmarks3d"):
+            from pixelphilly import landmarks3d
+
+            built = landmarks3d.built_for(cfg, frame)
+            lm_plan = landmarks3d.bridge_deck_plan(built, DECK_GROUND_MARGIN_M)
+            plans.append(lm_plan)
+            # The hand-modeled decks keep the photo's shadow in their margin
+            # (bridges.photo_shadow): (where it may be kept, the decks' own plan)
+            if not lm_plan.is_empty:
+                shade = (lm_plan, landmarks3d.bridge_deck_core(built))
+        plans = [g for g in plans if not g.is_empty]
+        _DECK_GROUND[cfg["name"]] = (unary_union(plans) if plans else None, bridges.water_local(cfg, frame), shade)
+    plan, water, shade = _DECK_GROUND[cfg["name"]]
+    qa = paint_deck_ground(ground, plan, water, shade)
     print(f"  bridge deck ground: {qa['bridge_deck_ground_px']:,} px painted out", flush=True)
     return qa
 
 
-def paint_deck_ground(ground, plan, water):
+def paint_deck_ground(ground, plan, water, shade=None):
     """Paint `plan` (local m) out of ground["ground"], one crop per plan
     piece (a bridge and its approaches), through ground["to_px_arr"]; water
-    (local m) decides river or land fill. {"bridge_deck_ground_px": n}."""
+    (local m) decides river or land fill. shade = (zone, core): inside zone
+    but outside core, the photo's dark shadow pixels are kept
+    (bridges.photo_shadow). {"bridge_deck_ground_px": n, "bridge_deck_shadow_kept_px": n}."""
     from pixelphilly import bridges
 
-    total = 0
+    total = kept = 0
     if plan is None or plan.is_empty:
         return {"bridge_deck_ground_px": 0}
     img = ground["ground"]
@@ -812,11 +834,23 @@ def paint_deck_ground(ground, plan, water):
         if arr is None:
             arr = np.asarray(img.convert("RGB")).copy()
         wet = _raster_local(water, to_px_arr, c0, r0, c1 - c0, r1 - r0)
-        arr[r0:r1, c0:c1] = bridges.paint_out_decks(arr[r0:r1, c0:c1], hole, wet)
-        total += int(hole.sum())
+        keep = None
+        if shade is not None:
+            zone = _raster_local(shade[0], to_px_arr, c0, r0, c1 - c0, r1 - r0)
+            core = _raster_local(shade[1], to_px_arr, c0, r0, c1 - c0, r1 - r0)
+            keep = bridges.photo_shadow(arr[r0:r1, c0:c1], hole & zone, wet, core)
+            kept += int(keep.sum())
+        arr[r0:r1, c0:c1] = bridges.paint_out_decks(arr[r0:r1, c0:c1], hole, wet, keep=keep,
+                                                           core=core if keep is not None else None)
+        total += int(hole.sum()) - (int(keep.sum()) if keep is not None else 0)
     if arr is not None and total:
         ground["ground"] = Image.fromarray(arr)
-    return {"bridge_deck_ground_px": total}
+    if kept:
+        print(f"  bridge deck ground: {kept:,} px of photo shadow kept in the margin", flush=True)
+    qa = {"bridge_deck_ground_px": total}
+    if shade is not None:
+        qa["bridge_deck_shadow_kept_px"] = kept
+    return qa
 
 
 def _raster_local(geom, to_px_arr, c0, r0, w, h):
@@ -1419,6 +1453,32 @@ def add_bridge_structures(cfg, frame, buildings, tubes, structures=None):
     tubes.extend(st["tubes"])
     return {"bridge_structures": qa}
 
+def add_landmarks(cfg, frame, buildings, tubes, qa):
+    """The hand-modeled landmarks (pixelphilly.landmarks3d; "landmarks3d":
+    [slugs]): remove the parts each model replaces from `buildings`, add its
+    prisms and tubes, and return its colored triangles for the scene's
+    roof_facets. Called after the bridge structures and before
+    add_front_slopes (the models carry no facade, so it leaves them alone).
+    Adds QA to `qa`. Without the flag: nothing, and an empty list."""
+    if not cfg.get("landmarks3d"):
+        return []
+    from pixelphilly import landmarks3d
+
+    facets, lm_qa = landmarks3d.add_landmarks(cfg, frame, buildings, tubes)
+    qa.update(lm_qa)
+    return facets
+
+
+def landmark_ground(cfg, frame, ground):
+    """Paint the landmarks' field markings into the ground texture
+    (pixelphilly.landmarks3d.paint_ground). QA; {} without the flag."""
+    if not cfg.get("landmarks3d"):
+        return {}
+    from pixelphilly import landmarks3d
+
+    return landmarks3d.paint_ground(cfg, frame, ground)
+
+
 def colored(buildings, ground, cfg, cache=None):
     """Attach wall colors from the ground mosaic. With a cache (tiled areas),
     each building is colored once, so it looks the same in every tile."""
@@ -1602,6 +1662,7 @@ def main_single(cfg, frame, cam, frames):
     lawn_qa = lawn_correct_ground(cfg, frame, ground, buildings)
     lawn_qa.update(bridge_shadow_ground(cfg, frame, ground))
     lawn_qa.update(bridge_deck_ground(cfg, frame, ground))
+    lawn_qa.update(landmark_ground(cfg, frame, ground))
     ground_path = PROCESSED / f"{name}_ground.jpg"
     ground["ground"].save(ground_path, quality=92)
     facade_qa = attach_facades(cfg, frame, buildings)
@@ -1612,7 +1673,9 @@ def main_single(cfg, frame, cam, frames):
     # Cables, hangers, truss and bracing of the modeled bridges
     tubes = []
     lidar_qa.update(add_bridge_structures(cfg, frame, buildings, tubes))
+    lm_facets = add_landmarks(cfg, frame, buildings, tubes, lidar_qa)
     buildings, facets, slope_qa = add_front_slopes(cfg, buildings)
+    facets += lm_facets
     lidar_qa.update(slope_qa)
     buildings = colored(buildings, ground, cfg)
     trees = woods_trees(cfg, frame, buildings, load_trees(cfg, frame))
@@ -1667,7 +1730,9 @@ def main_tiled(cfg, frame, cam, frames):
     # prisms go into the footprint index below with every other building
     tubes = []
     lidar_qa.update(add_bridge_structures(cfg, frame, buildings, tubes))
+    lm_facets = add_landmarks(cfg, frame, buildings, tubes, lidar_qa)
     buildings, facets, slope_qa = add_front_slopes(cfg, buildings)
+    facets += lm_facets
     lidar_qa.update(slope_qa)
     trees = woods_trees(cfg, frame, buildings, load_trees(cfg, frame))
     # Spatial indexes over footprints (by exterior bbox) and trees
@@ -1695,7 +1760,8 @@ def main_tiled(cfg, frame, cam, frames):
         ground = prepare_ground(cfg, frame, tile_range)
         for k, v in {**lawn_correct_ground(cfg, frame, ground, buildings),
                      **bridge_shadow_ground(cfg, frame, ground),
-                     **bridge_deck_ground(cfg, frame, ground)}.items():
+                     **bridge_deck_ground(cfg, frame, ground),
+                     **landmark_ground(cfg, frame, ground)}.items():
             lawn_qa[k] = lawn_qa.get(k, 0) + v  # summed over tiles (tiles overlap)
         tex_sizes.append(max(ground["ground"].size))
         residuals.append(ground["residual_m"])

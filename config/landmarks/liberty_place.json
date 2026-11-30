@@ -150,6 +150,12 @@
    "source": "https://skyscraperpage.com/b133",
    "note": "Plus four below ground."
   },
+  "floor_height_m": {
+   "value": 3.983,
+   "unit": "m floor to floor",
+   "source": "https://skyscraperpage.com/b133",
+   "note": "Derived: the 784 ft top floor (top_floor_m) over the 60 floors below it; an average, not a published typical floor height."
+  },
   "lidar_top_m": {
    "value": 254.52,
    "unit": "m above ground",
@@ -227,6 +233,16 @@
    "source": "https://www.openstreetmap.org/way/333012829",
    "method": "tag",
    "note": "building:colour=#44606D on every glass part (ODbL); darker than the photo, which includes reflected sky."
+  },
+  "mullion": {
+   "rgb": [
+    150,
+    160,
+    172
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Silver aluminum mullions (buildingsdb, https://buildingsdb.com/PA/philadelphia/one-liberty-place/); too thin to sample in the reference photo, so this light silver-gray is our pick, lighter than the glass so the grid shows."
   },
   "roof_top_view": {
    "rgb": [
@@ -575,7 +591,8 @@
      "source": "https://www.openstreetmap.org/way/332974959",
      "note": "OSM roof:height; roof:shape=gabled, roof:orientation=along"
     },
-    "roof": "gabled"
+    "roof": "gabled",
+    "roof_orientation": "along"
    },
    {
     "osm_way": "way/345594711",
@@ -618,7 +635,8 @@
      "source": "https://www.openstreetmap.org/way/345594711",
      "note": "OSM roof:height; roof:shape=gabled, roof:orientation=across"
     },
-    "roof": "gabled"
+    "roof": "gabled",
+    "roof_orientation": "across"
    },
    {
     "osm_way": "way/345594720",
@@ -661,7 +679,8 @@
      "source": "https://www.openstreetmap.org/way/345594720",
      "note": "OSM roof:height; roof:shape=gabled, roof:orientation=along"
     },
-    "roof": "gabled"
+    "roof": "gabled",
+    "roof_orientation": "along"
    },
    {
     "osm_way": "way/345594721",
@@ -704,7 +723,8 @@
      "source": "https://www.openstreetmap.org/way/345594721",
      "note": "OSM roof:height; roof:shape=gabled, roof:orientation=along"
     },
-    "roof": "gabled"
+    "roof": "gabled",
+    "roof_orientation": "along"
    },
    {
     "osm_way": "way/345594723",
@@ -747,7 +767,8 @@
      "source": "https://www.openstreetmap.org/way/345594723",
      "note": "OSM roof:height; roof:shape=gabled, roof:orientation=along"
     },
-    "roof": "gabled"
+    "roof": "gabled",
+    "roof_orientation": "along"
    },
    {
     "osm_way": "way/333012830",
@@ -849,6 +870,23 @@
    }
   ],
   "mast_m": "mast_height_m",
+  "mast_radius_m": {
+   "value": 0.6,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The 47 ft steel mast's thickness isn't published; about 1.2 m across reads as a thin spike in the photos and stays visible at 0.2 m/px."
+  },
+  "curtain_wall": {
+   "glass": "glass",
+   "mullion": "mullion",
+   "floor_m": "floor_height_m",
+   "module_m": {
+    "value": 1.6,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Mullion spacing scaled from the floor height in the Highsmith LoC aerial and the reference photo (about 1.5-1.7 m); no published figure. Drawn with the glass curtain-wall shader (render.js band 8)."
+   }
+  },
   "facade": "blue glass curtain wall with horizontal granite bands (buildingsdb, https://buildingsdb.com/PA/philadelphia/one-liberty-place/); window grid as detail paint, granite bands as stripes"
  },
  "credits": [
@@ -860,7 +898,8 @@
  ],
  "review": {
   "open_questions": [
-   "CTBUH pages returned 403; its figures are cited through Wikipedia. Setback heights rest on OSM tags, consistent with the LiDAR but not published."
+   "CTBUH pages returned 403; its figures are cited through Wikipedia. Setback heights rest on OSM tags, consistent with the LiDAR but not published.",
+   "OSM's shaft parts (333012829, 333012828) leave about 160 m2 of the tower outline covered only by the 9.65 m base part (333013556), where the 2022 LiDAR shows the shaft at about 176 m (landmark_fit, Nov. 26). The render still reads as one tower; check the edge in the Phase 2 drawing."
   ]
  }
 }

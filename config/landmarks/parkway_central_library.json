@@ -1,0 +1,715 @@
+{
+ "slug": "parkway_central_library",
+ "name": "Parkway Central Library",
+ "wikidata": "Q48977201",
+ "kit": "colonnade_portico",
+ "about": "The Free Library's central building on Logan Square (Trumbauer and Abele, opened 1927), twin of the former Family Court: Indiana limestone over a granite base, a rusticated ground story with arched windows, a two-story Corinthian order and a balustraded flat roof. HABS gives 300 x 200 x 100 ft and 70 columns; the heights of the order are photo-scaled estimates. The 2016-19 rooftop rebuild accounts for the LiDAR's high points.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1712372,
+    39.9599049
+   ],
+   [
+    -75.1712376,
+    39.959903
+   ],
+   [
+    -75.170878,
+    39.9598598
+   ],
+   [
+    -75.170687,
+    39.9598369
+   ],
+   [
+    -75.1706836,
+    39.9598365
+   ],
+   [
+    -75.1706825,
+    39.9598395
+   ],
+   [
+    -75.1706786,
+    39.9598493
+   ],
+   [
+    -75.1704513,
+    39.959822
+   ],
+   [
+    -75.1704536,
+    39.9598108
+   ],
+   [
+    -75.1704243,
+    39.9598073
+   ],
+   [
+    -75.1704261,
+    39.9597983
+   ],
+   [
+    -75.1704208,
+    39.9597977
+   ],
+   [
+    -75.1704223,
+    39.95979
+   ],
+   [
+    -75.1704958,
+    39.9594277
+   ],
+   [
+    -75.1705014,
+    39.9594003
+   ],
+   [
+    -75.1705314,
+    39.959252
+   ],
+   [
+    -75.1705391,
+    39.959253
+   ],
+   [
+    -75.1705404,
+    39.9592467
+   ],
+   [
+    -75.1705702,
+    39.9592502
+   ],
+   [
+    -75.1705727,
+    39.959238
+   ],
+   [
+    -75.170759,
+    39.9592604
+   ],
+   [
+    -75.1707578,
+    39.9592663
+   ],
+   [
+    -75.1707997,
+    39.9592713
+   ],
+   [
+    -75.1707976,
+    39.9592815
+   ],
+   [
+    -75.1713529,
+    39.9593482
+   ],
+   [
+    -75.1713545,
+    39.9593405
+   ],
+   [
+    -75.1713954,
+    39.9593454
+   ],
+   [
+    -75.1713967,
+    39.9593389
+   ],
+   [
+    -75.1715835,
+    39.9593613
+   ],
+   [
+    -75.1715821,
+    39.9593686
+   ],
+   [
+    -75.1716243,
+    39.9593737
+   ],
+   [
+    -75.1716227,
+    39.9593815
+   ],
+   [
+    -75.1716273,
+    39.9593821
+   ],
+   [
+    -75.1716137,
+    39.959449
+   ],
+   [
+    -75.1716085,
+    39.9594484
+   ],
+   [
+    -75.1715847,
+    39.9595657
+   ],
+   [
+    -75.1715218,
+    39.9598761
+   ],
+   [
+    -75.1715244,
+    39.9598761
+   ],
+   [
+    -75.1715125,
+    39.9599349
+   ],
+   [
+    -75.1715106,
+    39.9599446
+   ],
+   [
+    -75.1715038,
+    39.9599438
+   ],
+   [
+    -75.1715024,
+    39.9599508
+   ],
+   [
+    -75.1712344,
+    39.9599186
+   ],
+   [
+    -75.1712372,
+    39.9599049
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 487854 (1901 VINE ST; the layer's name, 'Central Library IT - 19th Street Annex', is a mislabel), rectangle about 98.3 x 65.7 m (HABS: 300 x 200 ft).",
+  "replaces": {
+   "li_footprint_ids": [
+    487854
+   ],
+   "osm_ways": []
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 9.33,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 487854 (scripts/50_landmark_measure.py, output/landmarks/measure/parkway_central_library.json)."
+  },
+  "roof_m": {
+   "value": 24.46,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height inside L&I 487854 (the flat roof) (scripts/50_landmark_measure.py, output/landmarks/measure/parkway_central_library.json)."
+  },
+  "length_m": {
+   "value": 91.44,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa4000/pa4067/data/pa4067data.pdf",
+   "note": "Published as 300 ft. HABS PA-6749, Free Library of Philadelphia, Central Library: data pages (Library of Congress, public domain): '300' x 200' x 100''."
+  },
+  "base_m": {
+   "value": 8.687,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Top of the rusticated base, about 28-29 ft; HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+  },
+  "column_height_m": {
+   "value": 10.363,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The Corinthian columns about 33-35 ft tall; HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+  },
+  "column_diameter_m": {
+   "value": 1.219,
+   "unit": "m",
+   "estimate": true,
+   "reason": "About 4 ft; HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+  },
+  "main_height_m": {
+   "value": 23.47,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Top of the cornice about 76-78 ft; HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+  },
+  "balustrade_m": {
+   "value": 24.994,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Top of the balustrade about 82 ft; HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+  },
+  "pediment_top_m": {
+   "value": 27.432,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The pavilion pediments' apex about 90 ft; HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+  },
+  "column_count": {
+   "value": 70,
+   "unit": "columns",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa4000/pa4067/data/pa4067data.pdf",
+   "note": "HABS PA-6749, Free Library of Philadelphia, Central Library: data pages (Library of Congress, public domain): 70 columns in all; 20 on the south front (12 in the center screen, 4 per pavilion)."
+  }
+ },
+ "colors": {
+  "limestone": {
+   "rgb": [
+    224,
+    220,
+    207
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Parkway_Central_Library_-_Philadelphia_PA_-_DSC06755.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/parkway_central_library/1_wikimedia_commons.jpg",
+    "box": [
+     426,
+     554,
+     458,
+     725
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "Pavilion wall, Indiana limestone, lit: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "column": {
+   "rgb": [
+    222,
+    219,
+    205
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Parkway_Central_Library_-_Philadelphia_PA_-_DSC06755.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/parkway_central_library/1_wikimedia_commons.jpg",
+    "box": [
+     970,
+     576,
+     985,
+     746
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "A column of the center screen: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "base": {
+   "rgb": [
+    214,
+    210,
+    197
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Parkway_Central_Library_-_Philadelphia_PA_-_DSC06755.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/parkway_central_library/1_wikimedia_commons.jpg",
+    "box": [
+     43,
+     789,
+     128,
+     896
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The rusticated base: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "window": {
+   "rgb": [
+    99,
+    92,
+    74
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Parkway_Central_Library_-_Philadelphia_PA_-_DSC06755.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/parkway_central_library/1_wikimedia_commons.jpg",
+    "box": [
+     352,
+     597,
+     405,
+     704
+    ],
+    "drop_dark": 0.0
+   },
+   "note": "A main-floor window in a pavilion: median of the box (pixels x0, y0, x1, y1), darkest 0% dropped. Reference photo, a modeling reference only."
+  },
+  "shade": {
+   "rgb": [
+    150,
+    146,
+    136
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The limestone in shade, for shadow lines under the cornice and beside the pilasters (a drawing cue, our pick)."
+  },
+  "roof": {
+   "rgb": [
+    171,
+    169,
+    141
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:487854"
+   },
+   "note": "The flat roof and terrace seen from above: median of the lit pixels (darkest 25% dropped) inside li 487854 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/parkway_central_library.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": "footprint",
+    "eave_m": "main_height_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.8,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The cornice's projection; drawn as a slab for its shadow line."
+     },
+     "thick_m": {
+      "value": 1.2,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness of the cornice slab."
+     },
+     "color": "limestone"
+    },
+    "parapet": {
+     "height_m": {
+      "value": 1.524,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The balustrade, cornice to its top (HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length)."
+     },
+     "color": "limestone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 4.445,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Column and window bays about 14.5-14.7 ft; HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The base's round-arched windows; HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+       },
+       "t1_m": {
+        "value": 6.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same source and scaling as the row's first value: HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same source and scaling as the row's first value: HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 9.687,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Small mezzanine windows above the base; HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+       },
+       "t1_m": {
+        "value": 10.887,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same source and scaling as the row's first value: HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+       },
+       "width_m": {
+        "value": 1.7,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same source and scaling as the row's first value: HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 12.087,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The six-light main-floor windows, about 5.7 x 18 ft; HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+       },
+       "t1_m": {
+        "value": 17.573,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same source and scaling as the row's first value: HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+       },
+       "width_m": {
+        "value": 1.727,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same source and scaling as the row's first value: HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The rusticated base."
+       },
+       "t1_m": "base_m",
+       "color": "base"
+      },
+      {
+       "t0_m": {
+        "value": 21.07,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The frieze under the cornice."
+       },
+       "t1_m": {
+        "value": 22.27,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same source and scaling as the row's first value: HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+       },
+       "color": "column"
+      },
+      {
+       "t0_m": {
+        "value": 20.47,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A shadow line under the architrave (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 21.07,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same source and scaling as the row's first value: HABS photos 573832 and 573834 (https://www.loc.gov/item/pa4067/, public domain), scaled against the footprint's 98 m length."
+       },
+       "color": "shade"
+      }
+     ],
+     "pilaster": {
+      "width_m": "column_diameter_m",
+      "color": "column"
+     },
+     "shadow_color": "shade",
+     "surround": {
+      "width_m": {
+       "value": 0.3,
+       "unit": "m",
+       "estimate": true,
+       "reason": "A light frame around each window, a drawing cue."
+      },
+      "color": "column"
+     }
+    }
+   },
+   {
+    "type": "portico",
+    "block": {
+     "value": 0,
+     "unit": "index",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa4000/pa4067/data/pa4067data.pdf",
+     "note": "The block above."
+    },
+    "face_deg": {
+     "value": 180.0,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "The south front on Vine Street (HABS); the part takes the outline's edge facing nearest south."
+    },
+    "width_m": {
+     "value": 45.854,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The center section between the pavilions, about 157 ft (footprint)."
+    },
+    "depth_m": {
+     "value": 2.5,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The screen stands in front of the recessed loggia; drawn this far out from the wall so its shadow shows."
+    },
+    "columns": {
+     "value": 12,
+     "unit": "columns",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa4000/pa4067/data/pa4067data.pdf",
+     "note": "HABS PA-6749, Free Library of Philadelphia, Central Library: data pages (Library of Congress, public domain): 12 freestanding columns in the center (photos)."
+    },
+    "column_d_m": "column_diameter_m",
+    "z0_m": "base_m",
+    "column_top_m": {
+     "value": 19.05,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The base plus the columns."
+    },
+    "entablature_m": {
+     "value": 4.42,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Column tops to the cornice."
+    },
+    "color": "column",
+    "roof_color": "roof"
+   },
+   {
+    "type": "portico",
+    "block": {
+     "value": 0,
+     "unit": "index",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa4000/pa4067/data/pa4067data.pdf",
+     "note": "The block above."
+    },
+    "face_deg": {
+     "value": 180.0,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "The south front on Vine Street (HABS), as above."
+    },
+    "offset_m": {
+     "value": -35.509,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The pavilion's center, half the center section plus half a pavilion (about 157 and 76 ft, footprint) from the front's middle."
+    },
+    "width_m": {
+     "value": 19.165,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The pavilion's width less its solid end piers."
+    },
+    "depth_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The pavilions' four freestanding columns, drawn this far out."
+    },
+    "columns": {
+     "value": 4,
+     "unit": "columns",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa4000/pa4067/data/pa4067data.pdf",
+     "note": "HABS PA-6749, Free Library of Philadelphia, Central Library: data pages (Library of Congress, public domain): four freestanding columns per pavilion."
+    },
+    "column_d_m": "column_diameter_m",
+    "z0_m": "base_m",
+    "column_top_m": {
+     "value": 19.05,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The base plus the columns."
+    },
+    "entablature_m": {
+     "value": 4.42,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Column tops to the cornice."
+    },
+    "pediment_slope": {
+     "value": 0.414,
+     "unit": "rise per run",
+     "estimate": true,
+     "reason": "The pediment from the cornice (about 77 ft) to its apex (about 90 ft) over half the pavilion."
+    },
+    "color": "column",
+    "roof_color": "roof",
+    "tympanum_color": "limestone"
+   },
+   {
+    "type": "portico",
+    "block": {
+     "value": 0,
+     "unit": "index",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa4000/pa4067/data/pa4067data.pdf",
+     "note": "The block above."
+    },
+    "face_deg": {
+     "value": 180.0,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "The south front on Vine Street (HABS), as above."
+    },
+    "offset_m": {
+     "value": 35.509,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The pavilion's center, half the center section plus half a pavilion (about 157 and 76 ft, footprint) from the front's middle."
+    },
+    "width_m": {
+     "value": 19.165,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The pavilion's width less its solid end piers."
+    },
+    "depth_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The pavilions' four freestanding columns, drawn this far out."
+    },
+    "columns": {
+     "value": 4,
+     "unit": "columns",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa4000/pa4067/data/pa4067data.pdf",
+     "note": "HABS PA-6749, Free Library of Philadelphia, Central Library: data pages (Library of Congress, public domain): four freestanding columns per pavilion."
+    },
+    "column_d_m": "column_diameter_m",
+    "z0_m": "base_m",
+    "column_top_m": {
+     "value": 19.05,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The base plus the columns."
+    },
+    "entablature_m": {
+     "value": 4.42,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Column tops to the cornice."
+    },
+    "pediment_slope": {
+     "value": 0.414,
+     "unit": "rise per run",
+     "estimate": true,
+     "reason": "The pediment from the cornice (about 77 ft) to its apex (about 90 ft) over half the pavilion."
+    },
+    "color": "column",
+    "roof_color": "roof",
+    "tympanum_color": "limestone"
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): arched base windows, mezzanine and main-floor windows between pilasters on the camera-facing fronts"
+ },
+ "credits": [
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Data pages and photos: HABS PA-6749, Free Library of Philadelphia, Central Library: data pages (Library of Congress, public domain), https://www.loc.gov/item/pa4067/",
+  "Reference photo: Daderot / Wikimedia Commons, public domain, https://commons.wikimedia.org/wiki/File:Parkway_Central_Library_-_Philadelphia_PA_-_DSC06755.JPG"
+ ],
+ "review": {
+  "open_questions": [
+   "No published height for the order or cornice; all are photo-scaled estimates.",
+   "The portico parts sit on the outline's longest south-facing edge; check that the pavilions land on the real pavilions."
+  ]
+ }
+}

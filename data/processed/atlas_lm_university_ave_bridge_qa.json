@@ -1,0 +1,138 @@
+{
+  "buildings_downloaded": 284,
+  "buildings_in_scene": 554,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 277,
+    "max_hgt": 6,
+    "default": 1
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 344697,
+      "address": "3401 GRAYS FERRY AVE",
+      "approx_hgt_ft": 11,
+      "max_hgt_ft": 56.460103499999995
+    },
+    {
+      "objectid": 422044,
+      "address": "3700 CURIE BLVD",
+      "approx_hgt_ft": 76,
+      "max_hgt_ft": 232.96303282
+    },
+    {
+      "objectid": 495425,
+      "address": "3600 CIVIC CENTER BLVD",
+      "approx_hgt_ft": 76,
+      "max_hgt_ft": 314.37012258
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": 36377,
+      "h": 124.66
+    },
+    {
+      "id": 421592,
+      "h": 89.92
+    },
+    {
+      "id": 326470,
+      "h": 82.91
+    },
+    {
+      "id": 328946,
+      "h": 82.3
+    },
+    {
+      "id": 41597,
+      "h": 76.81
+    },
+    {
+      "id": 36338,
+      "h": 69.8
+    },
+    {
+      "id": "328641-17",
+      "h": 35.0
+    },
+    {
+      "id": "494445-43",
+      "h": 33.2
+    },
+    {
+      "id": "494445-44",
+      "h": 33.2
+    },
+    {
+      "id": "494445-45",
+      "h": 33.19
+    }
+  ],
+  "trees_in_scene": 289,
+  "ground_texture_px": [
+    5888,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5888,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.299403852014118e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 55,
+  "lidar_fallback_single_height": 3,
+  "lidar_parts": 269,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 14,
+  "lidar_structure_parts": 24,
+  "lidar_structure_area_m2": 970.0,
+  "lidar_structures_dropped_photo": 9,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 30592.9,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "university_ave_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 32,
+      "tubes": 0,
+      "facet_groups": 3,
+      "replaced_parts": 0,
+      "notes": []
+    }
+  },
+  "facade_join": {
+    "point": 1,
+    "unmatched": 17,
+    "address": 31,
+    "parcel": 235
+  },
+  "facade_match_rate": 0.94,
+  "facade_styles": {
+    "row_typical": 125,
+    "institutional": 49,
+    "other": 47,
+    "warehouse": 23,
+    "row_modern": 13,
+    "mixed_storefront": 5,
+    "apartment_low": 3,
+    "row_porch": 1,
+    "row_postwar": 1
+  },
+  "facade_materials": {
+    "brick": 267
+  },
+  "facade_colour_source": {
+    "palette": 257,
+    "aerial": 10
+  },
+  "facade_osm_footprints": 0,
+  "facade_osm_items": 0,
+  "facade_street_fronts": 6,
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 94878,
+  "bridge_deck_shadow_kept_px": 10019
+}

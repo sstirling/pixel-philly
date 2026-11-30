@@ -1005,6 +1005,46 @@
    },
    "note": "Roof of #15 from above; tree crowns over the roofs can tint it: median of the lit pixels (darkest 25% dropped) inside osm 60945644 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/boathouse_row.json)."
   },
+  "trim": {
+   "rgb": [
+    236,
+    234,
+    226
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "White painted trim along the eaves, gables and window frames (https://commons.wikimedia.org/wiki/File:Boathouse_Row-wide.JPG); a few pixels wide in the photo, too thin to sample, so this white is our pick."
+  },
+  "timber": {
+   "rgb": [
+    72,
+    54,
+    44
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark half-timbering on the stucco upper stories (https://commons.wikimedia.org/wiki/File:Boathouse_Row-wide.JPG); too thin to sample, so this dark brown is our pick."
+  },
+  "window": {
+   "rgb": [
+    4,
+    4,
+    8
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Boathouse_Row-wide.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/boathouse_row/1_wikimedia_commons.jpg",
+    "box": [
+     1190,
+     885,
+     1225,
+     925
+    ],
+    "drop_dark": 0.0
+   },
+   "note": "Inside an open boat-bay arch: the dark of an opening: median of the box (pixels x0, y0, x1, y1), darkest 0% dropped. Reference photo, a modeling reference only."
+  },
   "outline_lights": {
    "rgb": [
     255,
@@ -2151,6 +2191,54 @@
     "roof_color": "roof_15"
    }
   ],
+  "paint": {
+   "note": "Per house on the walls and slopes the camera sees (Nov. 27): white trim along the eaves and gable rakes, white-framed windows on each story, dark half-timbering on half-timbered upper stories, and gabled dormers where the NHL nomination names them.",
+   "trim_m": {
+    "value": 0.6,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Drawn width of the eave and rake trim; the boards read about 0.3-0.5 m in the photo (https://commons.wikimedia.org/wiki/File:Boathouse_Row-wide.JPG), drawn at 0.6 m to survive at 0.2 m/px."
+   },
+   "window_m": {
+    "value": [
+     1.2,
+     1.7
+    ],
+    "unit": "m wide, m tall",
+    "estimate": true,
+    "reason": "Typical upper-story window, scaled in the photo (https://commons.wikimedia.org/wiki/File:Boathouse_Row-wide.JPG) against the about 3 m boat-bay arches."
+   },
+   "window_bay_m": {
+    "value": 3.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Typical window spacing along a wall, same photo."
+   },
+   "frame_m": {
+    "value": 0.3,
+    "unit": "m",
+    "estimate": true,
+    "reason": "White frame around each window, a drawing cue."
+   },
+   "timber_m": {
+    "value": [
+     0.45,
+     1.5
+    ],
+    "unit": "m wide, m apart",
+    "estimate": true,
+    "reason": "Half-timber posts on the stucco stories, same photo; drawn at 0.45 m."
+   },
+   "dormer_m": {
+    "value": [
+     2.4,
+     2.2
+    ],
+    "unit": "m wide, m tall",
+    "estimate": true,
+    "reason": "Gabled dormers on the roof slopes, same photo."
+   }
+  },
   "lights": "outline lights along eaves and gables at night only (Fairmount Park Conservancy: first lit 1979, LEDs 2005, relit March 7, 2024)"
  },
  "credits": [

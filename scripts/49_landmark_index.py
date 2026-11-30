@@ -170,6 +170,19 @@ def tile_crop(layer, x0, y0, w, h, bg=(204, 214, 227)):
     return out
 
 
+def ref_entry(slug, manifest, selection):
+    """Where a landmark's reference photos live: its photo-manifest entry, or
+    for an addition not in the manifest, the selection addition's own
+    "references" list (same records). None when neither has any."""
+    for lm in manifest["landmarks"]:
+        if lm["slug"] == slug:
+            return lm
+    for a in selection.get("additions", []):
+        if a["slug"] == slug and a.get("references"):
+            return a
+    return None
+
+
 def reference(lm):
     """First reviewed reference: the primary pick, else backup, else any."""
     refs = [r for r in (lm or {}).get("references", []) if r.get("reviewed")]
@@ -200,7 +213,7 @@ def write_page(entries, manifest):
                 im.save(OUT / name, quality=85)
                 cells.append(f'<figure><img src="{name}" alt="v18 {layer} layer around {html.escape(e["name"])}">'
                              f"<figcaption>v18 {'illustration' if layer == 'map' else 'photo layer'}</figcaption></figure>")
-        ref = reference(by_slug.get(e["slug"]))
+        ref = reference(ref_entry(e["slug"], manifest, json.loads(SELECTION.read_text())))
         if ref:
             with Image.open(REPO_ROOT / ref["local_path"]) as im:
                 im = im.convert("RGB")

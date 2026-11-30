@@ -1,0 +1,134 @@
+{
+  "buildings_downloaded": 1065,
+  "buildings_in_scene": 1275,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 1060,
+    "max_hgt": 5
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 5208,
+      "address": null,
+      "approx_hgt_ft": 7,
+      "max_hgt_ft": 44.50985717
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": 489965,
+      "h": 67.06
+    },
+    {
+      "id": "489494-24",
+      "h": 49.44
+    },
+    {
+      "id": "489494-22",
+      "h": 49.43
+    },
+    {
+      "id": "489494-23",
+      "h": 49.29
+    },
+    {
+      "id": "489494-15",
+      "h": 44.37
+    },
+    {
+      "id": "489494-18",
+      "h": 44.37
+    },
+    {
+      "id": "489494-17",
+      "h": 44.32
+    },
+    {
+      "id": "489494-19",
+      "h": 44.31
+    },
+    {
+      "id": "489494-20",
+      "h": 44.31
+    },
+    {
+      "id": "489494-14",
+      "h": 44.28
+    }
+  ],
+  "trees_in_scene": 1438,
+  "ground_texture_px": [
+    5888,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5888,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.379879478270035e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 55,
+  "lidar_fallback_single_height": 2,
+  "lidar_parts": 202,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 20,
+  "lidar_structure_parts": 34,
+  "lidar_structure_area_m2": 1308.0,
+  "lidar_structures_dropped_photo": 9,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 25695.8,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "fairmount_water_works": {
+      "kit": "colonnade_portico",
+      "prisms": 52,
+      "tubes": 0,
+      "facet_groups": 10,
+      "replaced_parts": 23,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 8,
+        "rms_m": 3.52,
+        "worst_m": -8.93
+      }
+    }
+  },
+  "facade_join": {
+    "unmatched": 47,
+    "point": 16,
+    "address": 4,
+    "parcel": 998
+  },
+  "facade_match_rate": 0.956,
+  "facade_styles": {
+    "row_typical": 684,
+    "row_porch": 151,
+    "apartment_low": 52,
+    "twin": 39,
+    "mixed_storefront": 29,
+    "row_postwar": 23,
+    "row_modern": 17,
+    "other": 11,
+    "institutional": 7,
+    "detached": 2,
+    "office_tower": 2,
+    "warehouse": 1
+  },
+  "facade_materials": {
+    "brick": 990,
+    "stone": 27,
+    "frame": 1
+  },
+  "facade_colour_source": {
+    "palette": 1011,
+    "aerial": 5,
+    "osm_material": 2
+  },
+  "facade_osm_footprints": 2,
+  "facade_osm_items": 15,
+  "facade_street_fronts": 180,
+  "facade_unmatched": "plain walls (no facade)"
+}

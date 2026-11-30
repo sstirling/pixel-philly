@@ -1,0 +1,341 @@
+{
+ "slug": "rodin_museum",
+ "name": "Rodin Museum",
+ "wikidata": "Q1321619",
+ "kit": "colonnade_portico",
+ "about": "Paul Cret and Jacques Gréber's museum (1929) on the Parkway: a limestone pavilion with a flat roof behind an attic and a raised central block lettered RODIN MUSEUM; its front, toward the Parkway, is a recessed loggia with two fluted Doric columns framing a bronze cast of the Gates of Hell, with a pedimented niche on each side. No published dimensions were found; sizes are scaled from a frontal photo against the Gates and checked on the LiDAR. The Meudon gateway in the garden isn't modeled.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1737336,
+    39.9619232
+   ],
+   [
+    -75.1737839,
+    39.9618855
+   ],
+   [
+    -75.1738792,
+    39.9618142
+   ],
+   [
+    -75.1739202,
+    39.9617836
+   ],
+   [
+    -75.1741449,
+    39.9619614
+   ],
+   [
+    -75.1740996,
+    39.9619952
+   ],
+   [
+    -75.1740085,
+    39.9620634
+   ],
+   [
+    -75.1739582,
+    39.962101
+   ],
+   [
+    -75.173958,
+    39.9621012
+   ],
+   [
+    -75.1737333,
+    39.9619234
+   ],
+   [
+    -75.1737336,
+    39.9619232
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 326070 (2151 BENJAMIN FRANKLIN PKWY), about 33.2 x 22.9 m.",
+  "replaces": {
+   "li_footprint_ids": [
+    326070
+   ],
+   "osm_ways": []
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 13.7,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 326070 (scripts/50_landmark_measure.py, output/landmarks/measure/rodin_museum.json)."
+  },
+  "attic_top_m": {
+   "value": 12.99,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: 99th-percentile surface height inside L&I 326070 (the raised central attic) (scripts/50_landmark_measure.py, output/landmarks/measure/rodin_museum.json)."
+  },
+  "main_height_m": {
+   "value": 9.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The cornice about 0.30 of the front's width (about 9 m); Scaled from the frontal photo (https://commons.wikimedia.org/wiki/File:Rodin_Musee_Philly.JPG, CC0) against the Gates of Hell, 636.9 x 401.3 cm (Philadelphia Museum of Art, https://philamuseum.org/collection/object/103360); about 12% scatter from the recessed gates."
+  },
+  "attic_m": {
+   "value": 12.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The attic's top about 0.40 of the front's width (about 12 m); Scaled from the frontal photo (https://commons.wikimedia.org/wiki/File:Rodin_Musee_Philly.JPG, CC0) against the Gates of Hell, 636.9 x 401.3 cm (Philadelphia Museum of Art, https://philamuseum.org/collection/object/103360); about 12% scatter from the recessed gates. The LiDAR's 90th percentile inside the outline agrees (12.22 m)."
+  },
+  "gates_m": {
+   "value": [
+    6.369,
+    4.013
+   ],
+   "unit": "m tall, m wide",
+   "source": "https://philamuseum.org/collection/object/103360",
+   "note": "The Gates of Hell (F1929-7-128), 636.9 x 401.3 x 84.8 cm, the height including the Three Shades (Philadelphia Museum of Art object record, read via a search result)."
+  },
+  "column_count": {
+   "value": 2,
+   "unit": "columns",
+   "source": "https://commons.wikimedia.org/wiki/File:Rodin_Musee_Philly.JPG",
+   "note": "Two fluted Doric columns in the loggia, counted in the reference photo."
+  }
+ },
+ "colors": {
+  "limestone": {
+   "rgb": [
+    212,
+    199,
+    173
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Rodin_Musee_Philly.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/rodin_museum/1_wikimedia_commons.jpg",
+    "box": [
+     384,
+     640,
+     490,
+     810
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The front wall, lit: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "column": {
+   "rgb": [
+    250,
+    241,
+    220
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Rodin_Musee_Philly.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/rodin_museum/1_wikimedia_commons.jpg",
+    "box": [
+     874,
+     512,
+     896,
+     810
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "A loggia column, lit: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "gates": {
+   "rgb": [
+    22,
+    22,
+    20
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Rodin_Musee_Philly.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/rodin_museum/1_wikimedia_commons.jpg",
+    "box": [
+     917,
+     597,
+     1045,
+     810
+    ],
+    "drop_dark": 0.0
+   },
+   "note": "The bronze Gates of Hell in the loggia: median of the box (pixels x0, y0, x1, y1), darkest 0% dropped. Reference photo, a modeling reference only."
+  },
+  "attic": {
+   "rgb": [
+    210,
+    201,
+    183
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Rodin_Musee_Philly.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/rodin_museum/1_wikimedia_commons.jpg",
+    "box": [
+     853,
+     309,
+     1151,
+     394
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The lettered central attic: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "roof": {
+   "rgb": [
+    195,
+    192,
+    177
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:326070"
+   },
+   "note": "The flat roof seen from above: median of the lit pixels (darkest 25% dropped) inside li 326070 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/rodin_museum.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": "footprint",
+    "eave_m": "main_height_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.6,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The cornice's projection; drawn as a slab for its shadow line."
+     },
+     "thick_m": {
+      "value": 0.8,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "limestone"
+    },
+    "parapet": {
+     "height_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The attic above the cornice, 9 to 12 m (see main_height_m and attic_m)."
+     },
+     "color": "attic"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 33.19,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One bay across the front: the loggia with the Gates at its center."
+     },
+     "window_color": "gates",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The loggia floor, up the entrance steps; Scaled from the frontal photo (https://commons.wikimedia.org/wiki/File:Rodin_Musee_Philly.JPG, CC0) against the Gates of Hell, 636.9 x 401.3 cm (Philadelphia Museum of Art, https://philamuseum.org/collection/object/103360); about 12% scatter from the recessed gates."
+       },
+       "t1_m": {
+        "value": 7.569,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The Gates' 636.9 cm height above the floor."
+       },
+       "width_m": {
+        "value": 4.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The Gates' 401.3 cm width."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 30.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Only the long front; the sides have niches, not the Gates."
+     }
+    }
+   },
+   {
+    "type": "portico",
+    "block": {
+     "value": 0,
+     "unit": "index",
+     "source": "https://commons.wikimedia.org/wiki/File:Rodin_Musee_Philly.JPG",
+     "note": "The block above."
+    },
+    "face_deg": {
+     "value": 225.7,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Toward the Parkway: the outline's long side facing southwest (the Parkway's bearing; not a published statement)."
+    },
+    "width_m": {
+     "value": 7.4,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The two columns flank the 4.0 m Gates with about a meter to spare each side; Scaled from the frontal photo (https://commons.wikimedia.org/wiki/File:Rodin_Musee_Philly.JPG, CC0) against the Gates of Hell, 636.9 x 401.3 cm (Philadelphia Museum of Art, https://philamuseum.org/collection/object/103360); about 12% scatter from the recessed gates."
+    },
+    "depth_m": {
+     "value": 1.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The columns stand in the recessed loggia, about at the wall's plane; drawn a meter out so they show."
+    },
+    "columns": "column_count",
+    "column_d_m": {
+     "value": 0.9,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The columns read about 0.8 m thick (Scaled from the frontal photo (https://commons.wikimedia.org/wiki/File:Rodin_Musee_Philly.JPG, CC0) against the Gates of Hell, 636.9 x 401.3 cm (Philadelphia Museum of Art, https://philamuseum.org/collection/object/103360); about 12% scatter from the recessed gates.); drawn at 0.9 m, the thinnest prism kept."
+    },
+    "z0_m": {
+     "value": 1.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The loggia floor; Scaled from the frontal photo (https://commons.wikimedia.org/wiki/File:Rodin_Musee_Philly.JPG, CC0) against the Gates of Hell, 636.9 x 401.3 cm (Philadelphia Museum of Art, https://philamuseum.org/collection/object/103360); about 12% scatter from the recessed gates."
+    },
+    "column_top_m": {
+     "value": 8.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Just under the entablature; Scaled from the frontal photo (https://commons.wikimedia.org/wiki/File:Rodin_Musee_Philly.JPG, CC0) against the Gates of Hell, 636.9 x 401.3 cm (Philadelphia Museum of Art, https://philamuseum.org/collection/object/103360); about 12% scatter from the recessed gates."
+    },
+    "entablature_m": {
+     "value": 1.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The entablature over the loggia."
+    },
+    "color": "column",
+    "roof_color": "limestone"
+   }
+  ],
+  "windows": "none on the walls (the museum is lit from above); the Gates of Hell painted dark in the loggia"
+ },
+ "credits": [
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Reference photo: Smallbones / Wikimedia Commons, CC0, https://commons.wikimedia.org/wiki/File:Rodin_Musee_Philly.JPG"
+ ],
+ "review": {
+  "open_questions": [
+   "No published dimensions; all sizes are photo-scaled estimates.",
+   "The raised central attic block (to the LiDAR's 13 m) is drawn as the whole attic."
+  ]
+ }
+}

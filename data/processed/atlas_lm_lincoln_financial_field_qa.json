@@ -1,0 +1,114 @@
+{
+  "buildings_downloaded": 25,
+  "buildings_in_scene": 225,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 25
+  },
+  "height_outliers_max_gt_ratio_x_approx": [],
+  "tallest_buildings_m": [
+    {
+      "id": "36543-183",
+      "h": 54.76
+    },
+    {
+      "id": "36543-184",
+      "h": 54.76
+    },
+    {
+      "id": "36543-178",
+      "h": 53.15
+    },
+    {
+      "id": "lm-lincoln_financial_field-concourse-29",
+      "h": 52.45
+    },
+    {
+      "id": "lm-lincoln_financial_field-concourse-86",
+      "h": 52.45
+    },
+    {
+      "id": "lm-lincoln_financial_field-concourse-76",
+      "h": 52.43
+    },
+    {
+      "id": "lm-lincoln_financial_field-concourse-97",
+      "h": 52.43
+    },
+    {
+      "id": "lm-lincoln_financial_field-concourse-20",
+      "h": 52.39
+    },
+    {
+      "id": "lm-lincoln_financial_field-concourse-87",
+      "h": 52.35
+    },
+    {
+      "id": "lm-lincoln_financial_field-concourse-98",
+      "h": 52.33
+    }
+  ],
+  "trees_in_scene": 153,
+  "ground_texture_px": [
+    5888,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5888,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.359533715252221e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 18,
+  "lidar_fallback_single_height": 0,
+  "lidar_parts": 222,
+  "lidar_terrace_parts": 39,
+  "lidar_stadiums": [
+    36543
+  ],
+  "lidar_structures": 7,
+  "lidar_structure_parts": 24,
+  "lidar_structure_area_m2": 991.4,
+  "lidar_structures_dropped_photo": 12,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 30444.5,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "lincoln_financial_field": {
+      "kit": "stadium_bowl",
+      "prisms": 134,
+      "tubes": 0,
+      "facet_groups": 8,
+      "replaced_parts": 162,
+      "notes": [
+        "video boards, light towers and scoreboards are not placed (positions not in the dossier)"
+      ],
+      "landmark_fit": {
+        "parts": 130,
+        "rms_m": 13.26,
+        "worst_m": 49.65
+      }
+    }
+  },
+  "facade_join": {
+    "parcel": 25
+  },
+  "facade_match_rate": 1.0,
+  "facade_styles": {
+    "other": 25
+  },
+  "facade_materials": {
+    "brick": 25
+  },
+  "facade_colour_source": {
+    "palette": 22,
+    "aerial": 3
+  },
+  "facade_osm_footprints": 0,
+  "facade_osm_items": 0,
+  "facade_street_fronts": 0,
+  "facade_unmatched": "plain walls (no facade)",
+  "landmark_field_px": 16136
+}

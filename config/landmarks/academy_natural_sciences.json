@@ -1,0 +1,2233 @@
+{
+ "slug": "academy_natural_sciences",
+ "name": "Academy of Natural Sciences of Drexel University",
+ "wikidata": "Q2822400",
+ "kit": "block_detail",
+ "about": "The Academy's building at the southwest corner of 19th and Race (Sanborn 1916; the 1909 history): the 1875-76 Main Building along Race (James H. Windrim), refaced in the Georgian manner about 1909; the 1892 wings along 19th Street; the 1908 lecture hall and library at 19th and Cherry (Wilson, Harris & Richards, PAB), under a pitched tile roof; a taller block of unknown date on the west; and a one-story infill in the old light court. Red brick with light terra cotta trim over a granite band (O&S). Heights from the 2022 LiDAR.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1710613,
+    39.9571906
+   ],
+   [
+    -75.1710563,
+    39.9572148
+   ],
+   [
+    -75.1710444,
+    39.9572134
+   ],
+   [
+    -75.1709275,
+    39.9571988
+   ],
+   [
+    -75.1709138,
+    39.9571971
+   ],
+   [
+    -75.1709177,
+    39.9571785
+   ],
+   [
+    -75.1709179,
+    39.9571774
+   ],
+   [
+    -75.1708608,
+    39.9571703
+   ],
+   [
+    -75.1708471,
+    39.9571686
+   ],
+   [
+    -75.1708565,
+    39.9571237
+   ],
+   [
+    -75.1708492,
+    39.9571228
+   ],
+   [
+    -75.1708707,
+    39.9570204
+   ],
+   [
+    -75.1708797,
+    39.9570215
+   ],
+   [
+    -75.1709199,
+    39.95683
+   ],
+   [
+    -75.1709155,
+    39.9568294
+   ],
+   [
+    -75.1709745,
+    39.9565483
+   ],
+   [
+    -75.1709689,
+    39.9565476
+   ],
+   [
+    -75.171004,
+    39.9563807
+   ],
+   [
+    -75.1710045,
+    39.9563783
+   ],
+   [
+    -75.1710045,
+    39.9563781
+   ],
+   [
+    -75.171008,
+    39.9563786
+   ],
+   [
+    -75.1713486,
+    39.9564209
+   ],
+   [
+    -75.1713484,
+    39.9564219
+   ],
+   [
+    -75.1713484,
+    39.9564221
+   ],
+   [
+    -75.1713308,
+    39.9565058
+   ],
+   [
+    -75.1713325,
+    39.956506
+   ],
+   [
+    -75.1713444,
+    39.9565075
+   ],
+   [
+    -75.17141,
+    39.9565156
+   ],
+   [
+    -75.1714098,
+    39.9565166
+   ],
+   [
+    -75.1714098,
+    39.9565168
+   ],
+   [
+    -75.1713943,
+    39.9565906
+   ],
+   [
+    -75.1713984,
+    39.9565911
+   ],
+   [
+    -75.1714103,
+    39.9565926
+   ],
+   [
+    -75.1715198,
+    39.9566062
+   ],
+   [
+    -75.1715317,
+    39.9566077
+   ],
+   [
+    -75.1715334,
+    39.9565996
+   ],
+   [
+    -75.1715334,
+    39.9565993
+   ],
+   [
+    -75.1716748,
+    39.9566172
+   ],
+   [
+    -75.1716867,
+    39.9566187
+   ],
+   [
+    -75.1716002,
+    39.9570382
+   ],
+   [
+    -75.171598,
+    39.9570488
+   ],
+   [
+    -75.1715472,
+    39.9570424
+   ],
+   [
+    -75.1715471,
+    39.9570426
+   ],
+   [
+    -75.1715366,
+    39.9570926
+   ],
+   [
+    -75.1715439,
+    39.9570935
+   ],
+   [
+    -75.1715183,
+    39.9572156
+   ],
+   [
+    -75.1715098,
+    39.9572145
+   ],
+   [
+    -75.1714986,
+    39.9572681
+   ],
+   [
+    -75.1714867,
+    39.9572666
+   ],
+   [
+    -75.1713731,
+    39.9572525
+   ],
+   [
+    -75.1713595,
+    39.9572508
+   ],
+   [
+    -75.171364,
+    39.9572292
+   ],
+   [
+    -75.1713642,
+    39.9572281
+   ],
+   [
+    -75.1710614,
+    39.9571905
+   ],
+   [
+    -75.1710613,
+    39.9571906
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 489100 (1900 RACE ST, 'Academy of Natural Sciences'), about 93 x 62 m; OSM way 336855435 is the same building. The research notes cite objectid 491961 for the same outline in another vintage.",
+  "replaces": {
+   "li_footprint_ids": [
+    489100
+   ],
+   "osm_ways": [
+    336855435
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 7.39,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 489100 (scripts/50_landmark_measure.py, output/landmarks/measure/academy_natural_sciences.json)."
+  },
+  "base_m": {
+   "value": 20.2,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The Race Street range (20.0 m median) and the 19th Street wings (20.2 m), near flat; LiDAR region in building axes (PASDA 7154, 2022; research notes research_batch2_academy_pafa.md, checked with a profile across L&I 489100 on data/processed/south_lidar_lidar_grid.npz). Sanborn gives 60-65 ft (18.3-19.8 m) to the walls."
+  },
+  "west_block_m": {
+   "value": 27.8,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The tall west block, about 20 by 48 m, 27.8 m median; LiDAR region in building axes (PASDA 7154, 2022; research notes research_batch2_academy_pafa.md, checked with a profile across L&I 489100 on data/processed/south_lidar_lidar_grid.npz). Its date and architect weren't found."
+  },
+  "west_peak_m": {
+   "value": 32.7,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Its highest part, about 8 by 7 m at its northwest end, 32.7 m; LiDAR region in building axes (PASDA 7154, 2022; research notes research_batch2_academy_pafa.md, checked with a profile across L&I 489100 on data/processed/south_lidar_lidar_grid.npz)."
+  },
+  "court_m": {
+   "value": 8.9,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The one-story infill in the old light court, 8.9 m median; LiDAR region in building axes (PASDA 7154, 2022; research notes research_batch2_academy_pafa.md, checked with a profile across L&I 489100 on data/processed/south_lidar_lidar_grid.npz)."
+  },
+  "cherry_eave_m": {
+   "value": 22.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The 1908 Cherry Street block's eaves, about 22 m; LiDAR region in building axes (PASDA 7154, 2022; research notes research_batch2_academy_pafa.md, checked with a profile across L&I 489100 on data/processed/south_lidar_lidar_grid.npz). Sanborn: '70'' (21.3 m) to the wall top."
+  },
+  "height_total_m": {
+   "value": 24.9,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The Cherry Street block's ridge, 24.9 m median (25.8 m max), running east-west; LiDAR region in building axes (PASDA 7154, 2022; research notes research_batch2_academy_pafa.md, checked with a profile across L&I 489100 on data/processed/south_lidar_lidar_grid.npz). The city footprint's max_hgt (34.1 m) is set by the west block and stray returns."
+  },
+  "bay_m": {
+   "value": 4.5,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Window axes about 4.5 m apart, scaled from the Race Street photo (https://commons.wikimedia.org/wiki/File:Academy_of_Natural_Sciences_of_Drexel_University_-_Entrance_(53574398338).jpg) against its ground-floor arched window; borrowed for the Cherry Street wall."
+  }
+ },
+ "colors": {
+  "brick": {
+   "rgb": [
+    151,
+    120,
+    104
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Academy_of_Natural_Sciences_of_Drexel_University_-_Entrance_(53574398338).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/academy_natural_sciences/0_wikimedia_commons.jpg",
+    "box": [
+     180,
+     100,
+     280,
+     200
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "Red brick beside the entrance bay on Race Street: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "trim": {
+   "rgb": [
+    190,
+    187,
+    181
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Academy_of_Natural_Sciences_of_Drexel_University_-_Entrance_(53574398338).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/academy_natural_sciences/0_wikimedia_commons.jpg",
+    "box": [
+     60,
+     20,
+     140,
+     240
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The light stone or terra cotta quoins: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "granite": {
+   "rgb": [
+    168,
+    164,
+    156
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The granite band at the base ('ornate terra cotta above a granite band', O&S); not sampled, our pick of a light gray."
+  },
+  "window": {
+   "rgb": [
+    52,
+    56,
+    62
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark window glass; our pick."
+  },
+  "roof_tile": {
+   "rgb": [
+    120,
+    84,
+    70
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The 1908 block's 'tile roof' (Sanborn 1916); today's roofing isn't documented (research notes), so a muted red-brown tile is our pick."
+  },
+  "roof": {
+   "rgb": [
+    163,
+    161,
+    145
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:489100"
+   },
+   "note": "The flat roofs seen from above: median of the lit pixels (darkest 25% dropped) inside li 489100 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/academy_natural_sciences.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1715366,
+       39.9570926
+      ],
+      [
+       -75.1715367,
+       39.9570926
+      ],
+      [
+       -75.1715416,
+       39.9570932
+      ],
+      [
+       -75.1715418,
+       39.9570933
+      ],
+      [
+       -75.171542,
+       39.9570933
+      ],
+      [
+       -75.1715422,
+       39.9570934
+      ],
+      [
+       -75.1715424,
+       39.9570935
+      ],
+      [
+       -75.1715426,
+       39.9570936
+      ],
+      [
+       -75.1715428,
+       39.9570937
+      ],
+      [
+       -75.171543,
+       39.9570938
+      ],
+      [
+       -75.1715431,
+       39.9570939
+      ],
+      [
+       -75.1715432,
+       39.9570941
+      ],
+      [
+       -75.1715433,
+       39.9570942
+      ],
+      [
+       -75.1715434,
+       39.9570944
+      ],
+      [
+       -75.1715435,
+       39.9570946
+      ],
+      [
+       -75.1715435,
+       39.9570948
+      ],
+      [
+       -75.1715436,
+       39.9570949
+      ],
+      [
+       -75.1715436,
+       39.9570951
+      ],
+      [
+       -75.1715435,
+       39.9570953
+      ],
+      [
+       -75.1715187,
+       39.9572138
+      ],
+      [
+       -75.1715186,
+       39.957214
+      ],
+      [
+       -75.1715186,
+       39.9572141
+      ],
+      [
+       -75.1715185,
+       39.9572143
+      ],
+      [
+       -75.1715184,
+       39.9572145
+      ],
+      [
+       -75.1715182,
+       39.9572146
+      ],
+      [
+       -75.1715181,
+       39.9572148
+      ],
+      [
+       -75.1715179,
+       39.9572149
+      ],
+      [
+       -75.1715177,
+       39.957215
+      ],
+      [
+       -75.1715175,
+       39.9572151
+      ],
+      [
+       -75.1715173,
+       39.9572152
+      ],
+      [
+       -75.1715171,
+       39.9572152
+      ],
+      [
+       -75.1715169,
+       39.9572153
+      ],
+      [
+       -75.1715167,
+       39.9572153
+      ],
+      [
+       -75.1715164,
+       39.9572153
+      ],
+      [
+       -75.1715162,
+       39.9572153
+      ],
+      [
+       -75.171516,
+       39.9572153
+      ],
+      [
+       -75.1715099,
+       39.9572145
+      ],
+      [
+       -75.1715098,
+       39.9572145
+      ],
+      [
+       -75.1715098,
+       39.9572145
+      ],
+      [
+       -75.171499,
+       39.9572663
+      ],
+      [
+       -75.1714989,
+       39.9572665
+      ],
+      [
+       -75.1714989,
+       39.9572667
+      ],
+      [
+       -75.1714988,
+       39.9572668
+      ],
+      [
+       -75.1714987,
+       39.957267
+      ],
+      [
+       -75.1714985,
+       39.9572671
+      ],
+      [
+       -75.1714984,
+       39.9572673
+      ],
+      [
+       -75.1714982,
+       39.9572674
+      ],
+      [
+       -75.171498,
+       39.9572675
+      ],
+      [
+       -75.1714978,
+       39.9572676
+      ],
+      [
+       -75.1714976,
+       39.9572677
+      ],
+      [
+       -75.1714974,
+       39.9572677
+      ],
+      [
+       -75.1714972,
+       39.9572678
+      ],
+      [
+       -75.171497,
+       39.9572678
+      ],
+      [
+       -75.1714967,
+       39.9572678
+      ],
+      [
+       -75.1714965,
+       39.9572678
+      ],
+      [
+       -75.1714963,
+       39.9572678
+      ],
+      [
+       -75.1714867,
+       39.9572666
+      ],
+      [
+       -75.1713731,
+       39.9572525
+      ],
+      [
+       -75.1713731,
+       39.9572525
+      ],
+      [
+       -75.1713618,
+       39.9572511
+      ],
+      [
+       -75.1713616,
+       39.9572511
+      ],
+      [
+       -75.1713614,
+       39.957251
+      ],
+      [
+       -75.1713612,
+       39.9572509
+      ],
+      [
+       -75.171361,
+       39.9572508
+      ],
+      [
+       -75.1713608,
+       39.9572507
+      ],
+      [
+       -75.1713606,
+       39.9572506
+      ],
+      [
+       -75.1713604,
+       39.9572505
+      ],
+      [
+       -75.1713603,
+       39.9572504
+      ],
+      [
+       -75.1713602,
+       39.9572502
+      ],
+      [
+       -75.1713601,
+       39.9572501
+      ],
+      [
+       -75.17136,
+       39.9572499
+      ],
+      [
+       -75.1713599,
+       39.9572497
+      ],
+      [
+       -75.1713599,
+       39.9572495
+      ],
+      [
+       -75.1713598,
+       39.9572494
+      ],
+      [
+       -75.1713598,
+       39.9572492
+      ],
+      [
+       -75.1713599,
+       39.957249
+      ],
+      [
+       -75.171364,
+       39.9572292
+      ],
+      [
+       -75.171364,
+       39.9572292
+      ],
+      [
+       -75.1713642,
+       39.9572281
+      ],
+      [
+       -75.1713642,
+       39.9572281
+      ],
+      [
+       -75.1713641,
+       39.9572281
+      ],
+      [
+       -75.1710615,
+       39.9571905
+      ],
+      [
+       -75.1710614,
+       39.9571905
+      ],
+      [
+       -75.1710614,
+       39.9571905
+      ],
+      [
+       -75.1710613,
+       39.9571906
+      ],
+      [
+       -75.1710613,
+       39.9571906
+      ],
+      [
+       -75.1710613,
+       39.9571906
+      ],
+      [
+       -75.1710567,
+       39.957213
+      ],
+      [
+       -75.1710566,
+       39.9572132
+      ],
+      [
+       -75.1710566,
+       39.9572134
+      ],
+      [
+       -75.1710565,
+       39.9572135
+      ],
+      [
+       -75.1710564,
+       39.9572137
+      ],
+      [
+       -75.1710562,
+       39.9572138
+      ],
+      [
+       -75.1710561,
+       39.957214
+      ],
+      [
+       -75.1710559,
+       39.9572141
+      ],
+      [
+       -75.1710557,
+       39.9572142
+      ],
+      [
+       -75.1710555,
+       39.9572143
+      ],
+      [
+       -75.1710553,
+       39.9572144
+      ],
+      [
+       -75.1710551,
+       39.9572144
+      ],
+      [
+       -75.1710549,
+       39.9572145
+      ],
+      [
+       -75.1710547,
+       39.9572145
+      ],
+      [
+       -75.1710545,
+       39.9572145
+      ],
+      [
+       -75.1710542,
+       39.9572145
+      ],
+      [
+       -75.171054,
+       39.9572145
+      ],
+      [
+       -75.1710444,
+       39.9572134
+      ],
+      [
+       -75.1710444,
+       39.9572134
+      ],
+      [
+       -75.1709275,
+       39.9571988
+      ],
+      [
+       -75.1709161,
+       39.9571974
+      ],
+      [
+       -75.1709159,
+       39.9571974
+      ],
+      [
+       -75.1709157,
+       39.9571973
+      ],
+      [
+       -75.1709155,
+       39.9571972
+      ],
+      [
+       -75.1709153,
+       39.9571971
+      ],
+      [
+       -75.1709151,
+       39.957197
+      ],
+      [
+       -75.1709149,
+       39.9571969
+      ],
+      [
+       -75.1709147,
+       39.9571968
+      ],
+      [
+       -75.1709146,
+       39.9571967
+      ],
+      [
+       -75.1709145,
+       39.9571965
+      ],
+      [
+       -75.1709144,
+       39.9571964
+      ],
+      [
+       -75.1709143,
+       39.9571962
+      ],
+      [
+       -75.1709142,
+       39.957196
+      ],
+      [
+       -75.1709142,
+       39.9571958
+      ],
+      [
+       -75.1709141,
+       39.9571957
+      ],
+      [
+       -75.1709141,
+       39.9571955
+      ],
+      [
+       -75.1709142,
+       39.9571953
+      ],
+      [
+       -75.1709177,
+       39.9571785
+      ],
+      [
+       -75.1709177,
+       39.9571785
+      ],
+      [
+       -75.1709179,
+       39.9571774
+      ],
+      [
+       -75.1709179,
+       39.9571774
+      ],
+      [
+       -75.1709178,
+       39.9571774
+      ],
+      [
+       -75.1708608,
+       39.9571703
+      ],
+      [
+       -75.1708494,
+       39.9571689
+      ],
+      [
+       -75.1708492,
+       39.9571689
+      ],
+      [
+       -75.170849,
+       39.9571688
+      ],
+      [
+       -75.1708488,
+       39.9571687
+      ],
+      [
+       -75.1708486,
+       39.9571686
+      ],
+      [
+       -75.1708484,
+       39.9571685
+      ],
+      [
+       -75.1708482,
+       39.9571684
+      ],
+      [
+       -75.170848,
+       39.9571683
+      ],
+      [
+       -75.1708479,
+       39.9571682
+      ],
+      [
+       -75.1708478,
+       39.957168
+      ],
+      [
+       -75.1708477,
+       39.9571679
+      ],
+      [
+       -75.1708476,
+       39.9571677
+      ],
+      [
+       -75.1708475,
+       39.9571675
+      ],
+      [
+       -75.1708475,
+       39.9571673
+      ],
+      [
+       -75.1708474,
+       39.9571672
+      ],
+      [
+       -75.1708474,
+       39.957167
+      ],
+      [
+       -75.1708475,
+       39.9571668
+      ],
+      [
+       -75.1708565,
+       39.9571237
+      ],
+      [
+       -75.1708565,
+       39.9571237
+      ],
+      [
+       -75.1708564,
+       39.9571237
+      ],
+      [
+       -75.1708515,
+       39.9571231
+      ],
+      [
+       -75.1708513,
+       39.957123
+      ],
+      [
+       -75.1708511,
+       39.957123
+      ],
+      [
+       -75.1708509,
+       39.9571229
+      ],
+      [
+       -75.1708507,
+       39.9571228
+      ],
+      [
+       -75.1708505,
+       39.9571227
+      ],
+      [
+       -75.1708503,
+       39.9571226
+      ],
+      [
+       -75.1708501,
+       39.9571225
+      ],
+      [
+       -75.17085,
+       39.9571224
+      ],
+      [
+       -75.1708499,
+       39.9571222
+      ],
+      [
+       -75.1708498,
+       39.9571221
+      ],
+      [
+       -75.1708497,
+       39.9571219
+      ],
+      [
+       -75.1708496,
+       39.9571217
+      ],
+      [
+       -75.1708496,
+       39.9571215
+      ],
+      [
+       -75.1708495,
+       39.9571214
+      ],
+      [
+       -75.1708496,
+       39.9571212
+      ],
+      [
+       -75.1708496,
+       39.957121
+      ],
+      [
+       -75.1708703,
+       39.9570222
+      ],
+      [
+       -75.1708704,
+       39.957022
+      ],
+      [
+       -75.1708704,
+       39.9570218
+      ],
+      [
+       -75.1708705,
+       39.9570217
+      ],
+      [
+       -75.1708706,
+       39.9570215
+      ],
+      [
+       -75.1708708,
+       39.9570214
+      ],
+      [
+       -75.1708709,
+       39.9570212
+      ],
+      [
+       -75.1708711,
+       39.9570211
+      ],
+      [
+       -75.1708713,
+       39.957021
+      ],
+      [
+       -75.1708715,
+       39.9570209
+      ],
+      [
+       -75.1708717,
+       39.9570208
+      ],
+      [
+       -75.1708719,
+       39.9570208
+      ],
+      [
+       -75.1708721,
+       39.9570207
+      ],
+      [
+       -75.1708723,
+       39.9570207
+      ],
+      [
+       -75.1708725,
+       39.9570207
+      ],
+      [
+       -75.1708728,
+       39.9570207
+      ],
+      [
+       -75.170873,
+       39.9570207
+      ],
+      [
+       -75.1708796,
+       39.9570215
+      ],
+      [
+       -75.1708797,
+       39.9570215
+      ],
+      [
+       -75.1708797,
+       39.9570215
+      ],
+      [
+       -75.1709199,
+       39.95683
+      ],
+      [
+       -75.1709199,
+       39.95683
+      ],
+      [
+       -75.1709198,
+       39.95683
+      ],
+      [
+       -75.1709178,
+       39.9568297
+      ],
+      [
+       -75.1709176,
+       39.9568297
+      ],
+      [
+       -75.1709173,
+       39.9568296
+      ],
+      [
+       -75.1709171,
+       39.9568295
+      ],
+      [
+       -75.1709169,
+       39.9568295
+      ],
+      [
+       -75.1709167,
+       39.9568294
+      ],
+      [
+       -75.1709166,
+       39.9568292
+      ],
+      [
+       -75.1709164,
+       39.9568291
+      ],
+      [
+       -75.1709163,
+       39.956829
+      ],
+      [
+       -75.1709161,
+       39.9568288
+      ],
+      [
+       -75.170916,
+       39.9568287
+      ],
+      [
+       -75.170916,
+       39.9568285
+      ],
+      [
+       -75.1709159,
+       39.9568283
+      ],
+      [
+       -75.1709159,
+       39.9568282
+      ],
+      [
+       -75.1709158,
+       39.956828
+      ],
+      [
+       -75.1709158,
+       39.9568278
+      ],
+      [
+       -75.1709159,
+       39.9568276
+      ],
+      [
+       -75.1709701,
+       39.9565693
+      ],
+      [
+       -75.1709701,
+       39.9565691
+      ],
+      [
+       -75.1709702,
+       39.9565689
+      ],
+      [
+       -75.1709703,
+       39.9565688
+      ],
+      [
+       -75.1709704,
+       39.9565686
+      ],
+      [
+       -75.1709706,
+       39.9565685
+      ],
+      [
+       -75.1709707,
+       39.9565683
+      ],
+      [
+       -75.1709709,
+       39.9565682
+      ],
+      [
+       -75.170971,
+       39.9565681
+      ],
+      [
+       -75.1709712,
+       39.956568
+      ],
+      [
+       -75.1709714,
+       39.9565679
+      ],
+      [
+       -75.1709717,
+       39.9565678
+      ],
+      [
+       -75.1709719,
+       39.9565678
+      ],
+      [
+       -75.1709721,
+       39.9565678
+      ],
+      [
+       -75.1709723,
+       39.9565677
+      ],
+      [
+       -75.1709726,
+       39.9565677
+      ],
+      [
+       -75.1709728,
+       39.9565678
+      ],
+      [
+       -75.1714038,
+       39.9566211
+      ],
+      [
+       -75.1714039,
+       39.9566211
+      ],
+      [
+       -75.1714039,
+       39.9566211
+      ],
+      [
+       -75.1714095,
+       39.9565943
+      ],
+      [
+       -75.1714095,
+       39.9565942
+      ],
+      [
+       -75.1714096,
+       39.956594
+      ],
+      [
+       -75.1714097,
+       39.9565938
+      ],
+      [
+       -75.1714098,
+       39.9565937
+      ],
+      [
+       -75.1714099,
+       39.9565935
+      ],
+      [
+       -75.17141,
+       39.9565934
+      ],
+      [
+       -75.1714102,
+       39.9565933
+      ],
+      [
+       -75.1714104,
+       39.9565931
+      ],
+      [
+       -75.1714106,
+       39.9565931
+      ],
+      [
+       -75.1714108,
+       39.956593
+      ],
+      [
+       -75.171411,
+       39.9565929
+      ],
+      [
+       -75.1714112,
+       39.9565929
+      ],
+      [
+       -75.1714115,
+       39.9565928
+      ],
+      [
+       -75.1714117,
+       39.9565928
+      ],
+      [
+       -75.1714119,
+       39.9565928
+      ],
+      [
+       -75.1714121,
+       39.9565928
+      ],
+      [
+       -75.1715198,
+       39.9566062
+      ],
+      [
+       -75.1715198,
+       39.9566062
+      ],
+      [
+       -75.1715316,
+       39.9566077
+      ],
+      [
+       -75.1715317,
+       39.9566077
+      ],
+      [
+       -75.1715317,
+       39.9566077
+      ],
+      [
+       -75.1715331,
+       39.9566011
+      ],
+      [
+       -75.1715331,
+       39.9566009
+      ],
+      [
+       -75.1715332,
+       39.9566008
+      ],
+      [
+       -75.1715333,
+       39.9566006
+      ],
+      [
+       -75.1715334,
+       39.9566004
+      ],
+      [
+       -75.1715335,
+       39.9566003
+      ],
+      [
+       -75.1715337,
+       39.9566002
+      ],
+      [
+       -75.1715339,
+       39.9566
+      ],
+      [
+       -75.171534,
+       39.9565999
+      ],
+      [
+       -75.1715342,
+       39.9565998
+      ],
+      [
+       -75.1715344,
+       39.9565997
+      ],
+      [
+       -75.1715346,
+       39.9565997
+      ],
+      [
+       -75.1715349,
+       39.9565996
+      ],
+      [
+       -75.1715351,
+       39.9565996
+      ],
+      [
+       -75.1715353,
+       39.9565996
+      ],
+      [
+       -75.1715355,
+       39.9565996
+      ],
+      [
+       -75.1715358,
+       39.9565996
+      ],
+      [
+       -75.1716748,
+       39.9566172
+      ],
+      [
+       -75.1716844,
+       39.9566184
+      ],
+      [
+       -75.1716846,
+       39.9566184
+      ],
+      [
+       -75.1716848,
+       39.9566185
+      ],
+      [
+       -75.171685,
+       39.9566186
+      ],
+      [
+       -75.1716853,
+       39.9566187
+      ],
+      [
+       -75.1716854,
+       39.9566188
+      ],
+      [
+       -75.1716856,
+       39.9566189
+      ],
+      [
+       -75.1716858,
+       39.956619
+      ],
+      [
+       -75.1716859,
+       39.9566191
+      ],
+      [
+       -75.171686,
+       39.9566193
+      ],
+      [
+       -75.1716861,
+       39.9566194
+      ],
+      [
+       -75.1716862,
+       39.9566196
+      ],
+      [
+       -75.1716863,
+       39.9566198
+      ],
+      [
+       -75.1716863,
+       39.95662
+      ],
+      [
+       -75.1716864,
+       39.9566201
+      ],
+      [
+       -75.1716864,
+       39.9566203
+      ],
+      [
+       -75.1716863,
+       39.9566205
+      ],
+      [
+       -75.1716795,
+       39.9566534
+      ],
+      [
+       -75.1716795,
+       39.9566536
+      ],
+      [
+       -75.1716794,
+       39.9566538
+      ],
+      [
+       -75.1716793,
+       39.9566539
+      ],
+      [
+       -75.1716792,
+       39.9566541
+      ],
+      [
+       -75.1716791,
+       39.9566542
+      ],
+      [
+       -75.1716789,
+       39.9566544
+      ],
+      [
+       -75.1716788,
+       39.9566545
+      ],
+      [
+       -75.1716786,
+       39.9566546
+      ],
+      [
+       -75.1716784,
+       39.9566547
+      ],
+      [
+       -75.1716782,
+       39.9566548
+      ],
+      [
+       -75.171678,
+       39.9566548
+      ],
+      [
+       -75.1716778,
+       39.9566549
+      ],
+      [
+       -75.1716775,
+       39.9566549
+      ],
+      [
+       -75.1716773,
+       39.9566549
+      ],
+      [
+       -75.1716771,
+       39.9566549
+      ],
+      [
+       -75.1716769,
+       39.9566549
+      ],
+      [
+       -75.1714503,
+       39.9566268
+      ],
+      [
+       -75.1714502,
+       39.9566268
+      ],
+      [
+       -75.1714502,
+       39.9566268
+      ],
+      [
+       -75.1713875,
+       39.9569287
+      ],
+      [
+       -75.1713875,
+       39.9569289
+      ],
+      [
+       -75.1713874,
+       39.9569291
+      ],
+      [
+       -75.1713873,
+       39.9569292
+      ],
+      [
+       -75.1713872,
+       39.9569294
+      ],
+      [
+       -75.1713871,
+       39.9569295
+      ],
+      [
+       -75.1713869,
+       39.9569297
+      ],
+      [
+       -75.1713868,
+       39.9569298
+      ],
+      [
+       -75.1713866,
+       39.9569299
+      ],
+      [
+       -75.1713864,
+       39.95693
+      ],
+      [
+       -75.1713862,
+       39.9569301
+      ],
+      [
+       -75.171386,
+       39.9569301
+      ],
+      [
+       -75.1713858,
+       39.9569302
+      ],
+      [
+       -75.1713855,
+       39.9569302
+      ],
+      [
+       -75.1713853,
+       39.9569302
+      ],
+      [
+       -75.1713851,
+       39.9569302
+      ],
+      [
+       -75.1713849,
+       39.9569302
+      ],
+      [
+       -75.171179,
+       39.9569048
+      ],
+      [
+       -75.1711789,
+       39.9569048
+      ],
+      [
+       -75.1711789,
+       39.9569048
+      ],
+      [
+       -75.1711566,
+       39.957012
+      ],
+      [
+       -75.1711566,
+       39.957012
+      ],
+      [
+       -75.1711567,
+       39.957012
+      ],
+      [
+       -75.1713626,
+       39.9570374
+      ],
+      [
+       -75.1713628,
+       39.9570375
+      ],
+      [
+       -75.171363,
+       39.9570375
+      ],
+      [
+       -75.1713633,
+       39.9570376
+      ],
+      [
+       -75.1713635,
+       39.9570377
+      ],
+      [
+       -75.1713636,
+       39.9570378
+      ],
+      [
+       -75.1713638,
+       39.9570379
+      ],
+      [
+       -75.171364,
+       39.957038
+      ],
+      [
+       -75.1713641,
+       39.9570381
+      ],
+      [
+       -75.1713643,
+       39.9570383
+      ],
+      [
+       -75.1713644,
+       39.9570384
+      ],
+      [
+       -75.1713644,
+       39.9570386
+      ],
+      [
+       -75.1713645,
+       39.9570388
+      ],
+      [
+       -75.1713646,
+       39.957039
+      ],
+      [
+       -75.1713646,
+       39.9570391
+      ],
+      [
+       -75.1713646,
+       39.9570393
+      ],
+      [
+       -75.1713645,
+       39.9570395
+      ],
+      [
+       -75.1713612,
+       39.9570556
+      ],
+      [
+       -75.1713612,
+       39.9570556
+      ],
+      [
+       -75.1713613,
+       39.9570556
+      ],
+      [
+       -75.1715374,
+       39.9570774
+      ],
+      [
+       -75.1715376,
+       39.9570774
+      ],
+      [
+       -75.1715379,
+       39.9570775
+      ],
+      [
+       -75.1715381,
+       39.9570775
+      ],
+      [
+       -75.1715383,
+       39.9570776
+      ],
+      [
+       -75.1715385,
+       39.9570777
+      ],
+      [
+       -75.1715386,
+       39.9570778
+      ],
+      [
+       -75.1715388,
+       39.957078
+      ],
+      [
+       -75.1715389,
+       39.9570781
+      ],
+      [
+       -75.1715391,
+       39.9570783
+      ],
+      [
+       -75.1715392,
+       39.9570784
+      ],
+      [
+       -75.1715393,
+       39.9570786
+      ],
+      [
+       -75.1715393,
+       39.9570787
+      ],
+      [
+       -75.1715394,
+       39.9570789
+      ],
+      [
+       -75.1715394,
+       39.9570791
+      ],
+      [
+       -75.1715394,
+       39.9570793
+      ],
+      [
+       -75.1715394,
+       39.9570795
+      ],
+      [
+       -75.1715366,
+       39.9570926
+      ],
+      [
+       -75.1715366,
+       39.9570926
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The L&I outline less the west block, the court infill and the Cherry Street block: the Race Street range and the 19th Street wings."
+    },
+    "eave_m": "base_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.6,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The cornice with balustraded parapet on the refaced fronts (photos); drawn as a slab."
+     },
+     "thick_m": {
+      "value": 0.8,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "trim"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1714502,
+       39.9566268
+      ],
+      [
+       -75.1713612,
+       39.9570556
+      ],
+      [
+       -75.1715926,
+       39.9570842
+      ],
+      [
+       -75.1716816,
+       39.9566555
+      ],
+      [
+       -75.1714502,
+       39.9566268
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The tall west block: x 0-20 m east of the west wall, y 24-72 m south of the Race wall (research notes, LiDAR)."
+    },
+    "eave_m": "west_block_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 30.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No windows: the west block's walls aren't documented (O&S describes the lightwell walls as mostly plain brick)."
+     },
+     "window_color": "window",
+     "rows": [],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The granite band at the base (O&S), carried round."
+       },
+       "t1_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 1.5 m, a drawing cue."
+       },
+       "color": "granite"
+      },
+      {
+       "t0_m": {
+        "value": 26.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A terra cotta cornice under the roof, as O&S describes on the lightwell walls; position a drawing cue."
+       },
+       "t1_m": "west_block_m",
+       "color": "trim"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The west and south walls."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1715205,
+       39.9569745
+      ],
+      [
+       -75.1715075,
+       39.957037
+      ],
+      [
+       -75.1716,
+       39.9570485
+      ],
+      [
+       -75.171613,
+       39.956986
+      ],
+      [
+       -75.1715205,
+       39.9569745
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The west block's highest part: x 0-8, y 28-35 (research notes, LiDAR)."
+    },
+    "eave_m": "west_peak_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1711789,
+       39.9569048
+      ],
+      [
+       -75.1711566,
+       39.957012
+      ],
+      [
+       -75.1713649,
+       39.9570377
+      ],
+      [
+       -75.1713872,
+       39.9569305
+      ],
+      [
+       -75.1711789,
+       39.9569048
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The court infill: x 20-38, y 26-38 (research notes, LiDAR)."
+    },
+    "eave_m": "court_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1709994,
+       39.956397
+      ],
+      [
+       -75.1709642,
+       39.9565667
+      ],
+      [
+       -75.1714039,
+       39.9566211
+      ],
+      [
+       -75.1714391,
+       39.9564514
+      ],
+      [
+       -75.1709994,
+       39.956397
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The 1908 lecture hall and library block: x 24-62, y 72-91 (research notes, LiDAR); the southwest notch west of it isn't in the footprint."
+    },
+    "eave_m": "cherry_eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "height_total_m",
+     "axis": "long",
+     "color": "roof_tile",
+     "gable_color": "brick"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.6,
+      "unit": "m",
+      "estimate": true,
+      "reason": "A cornice at the eaves, as on the refaced fronts (photos); drawn as a slab."
+     },
+     "thick_m": {
+      "value": 0.8,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "trim"
+    },
+    "facade": {
+     "bay_m": "bay_m",
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Round-arched ground-floor windows; the Race Street front's pattern (round-arched ground-floor windows under a two-story grid of tall windows, light trim; Commons photo by ajay_suresh, CC BY 2.0), borrowed: the Cherry Street wall isn't documented."
+       },
+       "t1_m": {
+        "value": 5.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo scaling."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 2.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo scaling."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 8.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The lower row of the two-story grid of tall windows; the Race Street front's pattern (round-arched ground-floor windows under a two-story grid of tall windows, light trim; Commons photo by ajay_suresh, CC BY 2.0), borrowed: the Cherry Street wall isn't documented."
+       },
+       "t1_m": {
+        "value": 11.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo scaling."
+       },
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo scaling."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 13.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The upper row of the grid; the Race Street front's pattern (round-arched ground-floor windows under a two-story grid of tall windows, light trim; Commons photo by ajay_suresh, CC BY 2.0), borrowed: the Cherry Street wall isn't documented."
+       },
+       "t1_m": {
+        "value": 17.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo scaling."
+       },
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo scaling."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 18.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The fourth floor's smaller windows (Sanborn: offices on the fourth floor); the Race Street front's pattern (round-arched ground-floor windows under a two-story grid of tall windows, light trim; Commons photo by ajay_suresh, CC BY 2.0), borrowed: the Cherry Street wall isn't documented."
+       },
+       "t1_m": {
+        "value": 20.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo scaling."
+       },
+       "width_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo scaling."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The granite band at the base (O&S)."
+       },
+       "t1_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 1.5 m, a drawing cue."
+       },
+       "color": "granite"
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The stone belt course over the ground floor (Race Street photo)."
+       },
+       "t1_m": {
+        "value": 7.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 0.8 m, a drawing cue."
+       },
+       "color": "trim"
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.3,
+       "unit": "m",
+       "estimate": true,
+       "reason": "Light terra cotta window surrounds (O&S; photo), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 15.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The Cherry Street wall."
+     }
+    }
+   }
+  ],
+  "windows": "detail paint on the Cherry Street block, borrowed from the Race Street front's pattern; the west block gets a base band and cornice only"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Sanborn 1916: https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Philadelphia,_Philadelphia_County,_Pennsylvania,_1916,_Volume_2,_Plate_0104.jpg",
+  "Facade description: O&S Associates, https://www.oandsassociates.com/projects/drexel-university-academy-of-natural-sciences",
+  "Architects: Philadelphia Architects and Buildings, https://www.philadelphiabuildings.org/pab/app/pj_display_citations_holdings.cfm/3303",
+  "Reference photo: ajay_suresh / Wikimedia Commons, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Academy_of_Natural_Sciences_of_Drexel_University_-_Entrance_(53574398338).jpg"
+ ],
+ "review": {
+  "open_questions": [
+   "The Cherry Street (south) and west facades: materials, bay counts and windows not found; the Cherry block borrows the Race front's pattern.",
+   "The tall west block's date, architect and materials.",
+   "Current roof materials (Sanborn's tile roofs; the LiDAR shows only the Cherry block pitched).",
+   "The research couldn't confirm the refacing's architect (Wilson, Harris & Richards per PAB; Wilson Brothers per the Inquirer)."
+  ]
+ }
+}

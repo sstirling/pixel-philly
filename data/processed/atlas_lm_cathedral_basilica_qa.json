@@ -1,0 +1,170 @@
+{
+  "buildings_downloaded": 486,
+  "buildings_in_scene": 1453,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 474,
+    "max_hgt": 12
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 454,
+      "address": "1800 BENJAMIN FRANKLIN PKWY",
+      "approx_hgt_ft": 104,
+      "max_hgt_ft": 380.1101385
+    },
+    {
+      "objectid": 298174,
+      "address": "1815-25 ARCH ST",
+      "approx_hgt_ft": 59,
+      "max_hgt_ft": 434.02001592
+    },
+    {
+      "objectid": 300413,
+      "address": "1419A-27 ARCH ST",
+      "approx_hgt_ft": 31,
+      "max_hgt_ft": 128.58005442
+    },
+    {
+      "objectid": 400612,
+      "address": "1435 VINE ST",
+      "approx_hgt_ft": 14,
+      "max_hgt_ft": 106.79991883
+    },
+    {
+      "objectid": 413962,
+      "address": "1601 VINE ST",
+      "approx_hgt_ft": 33,
+      "max_hgt_ft": 118.70628054
+    },
+    {
+      "objectid": 424798,
+      "address": "1919-43 MARKET ST",
+      "approx_hgt_ft": 69,
+      "max_hgt_ft": 317.959929
+    },
+    {
+      "objectid": 427431,
+      "address": "400 N BROAD ST",
+      "approx_hgt_ft": 103,
+      "max_hgt_ft": 336.10015408
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": "9600-14",
+      "h": 345.33
+    },
+    {
+      "id": "9600-12",
+      "h": 341.98
+    },
+    {
+      "id": "9600-13",
+      "h": 341.7
+    },
+    {
+      "id": "9600-11",
+      "h": 303.39
+    },
+    {
+      "id": "916-22",
+      "h": 296.63
+    },
+    {
+      "id": "9600-9",
+      "h": 294.37
+    },
+    {
+      "id": "916-18",
+      "h": 290.26
+    },
+    {
+      "id": "916-17",
+      "h": 290.21
+    },
+    {
+      "id": "916-19",
+      "h": 290.21
+    },
+    {
+      "id": "916-20",
+      "h": 290.21
+    }
+  ],
+  "trees_in_scene": 1411,
+  "ground_texture_px": [
+    6400,
+    5120
+  ],
+  "ground_texture_source_px": [
+    6400,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.910648885000967e-06,
+  "ground_median_filter_px": 5,
+  "frames": 13,
+  "lidar_buildings_shaped": 181,
+  "lidar_fallback_single_height": 11,
+  "lidar_parts": 1125,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 18,
+  "lidar_structure_parts": 39,
+  "lidar_structure_area_m2": 2261.0,
+  "lidar_structures_dropped_photo": 16,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 36514.0,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "cathedral_basilica": {
+      "kit": "church",
+      "prisms": 14,
+      "tubes": 0,
+      "facet_groups": 21,
+      "replaced_parts": 30,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 9,
+        "rms_m": 7.21,
+        "worst_m": -20.19
+      }
+    }
+  },
+  "facade_join": {
+    "address": 11,
+    "point": 4,
+    "unmatched": 11,
+    "parcel": 460
+  },
+  "facade_match_rate": 0.977,
+  "facade_styles": {
+    "row_typical": 134,
+    "apartment_low": 87,
+    "other": 66,
+    "office_tower": 54,
+    "institutional": 42,
+    "mixed_storefront": 35,
+    "row_postwar": 34,
+    "row_modern": 12,
+    "warehouse": 8,
+    "river_row": 2,
+    "twin": 1
+  },
+  "facade_materials": {
+    "brick": 456,
+    "glass": 17,
+    "metal": 2
+  },
+  "facade_colour_source": {
+    "palette": 376,
+    "aerial": 91,
+    "osm_material": 3,
+    "osm": 5
+  },
+  "facade_osm_footprints": 8,
+  "facade_osm_items": 89,
+  "facade_street_fronts": 35,
+  "facade_unmatched": "plain walls (no facade)"
+}

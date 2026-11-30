@@ -144,23 +144,63 @@
  "colors": {
   "steel": {
    "rgb": [
-    112,
     120,
-    118
+    158,
+    155
    ],
-   "estimate": true,
-   "method": "none",
-   "reason": "No source read gives the paint color (repainted Dec. 2018-Dec. 2019, E.C. Limited) and neither manifest photo shows this bridge (they show Pennsauken Creek and the Betsy Ross/Delair bridges). A neutral steel gray until a correct reference photo is picked."
+   "source": "https://commons.wikimedia.org/wiki/File:Tacony-Palmyra_Bridge_from_Philadelphia_(1),_Aug_2022.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/tacony_palmyra_bridge/4_wikimedia_commons.jpg",
+    "box": [
+     330,
+     247,
+     375,
+     262
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "Sunlit gusset plate on the Pennsylvania-side truss: the pale green paint after the 2018-19 repaint: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Photo: Mr. Matté, Aug. 2022, CC BY-SA 4.0, used under a one-time exception Stephen approved Nov. 26, 2026, as a color reference only (no license-OK color photo of this bridge exists); the image is not shown, redistributed or fed to the drawing model."
+  },
+  "steel_shade": {
+   "rgb": [
+    43,
+    56,
+    68
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Tacony-Palmyra_Bridge_from_Philadelphia_(1),_Aug_2022.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/tacony_palmyra_bridge/4_wikimedia_commons.jpg",
+    "box": [
+     380,
+     453,
+     447,
+     507
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "Steel bracket under the deck, in shade: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Photo: Mr. Matté, Aug. 2022, CC BY-SA 4.0, used under a one-time exception Stephen approved Nov. 26, 2026, as a color reference only (no license-OK color photo of this bridge exists); the image is not shown, redistributed or fed to the drawing model."
   },
   "stone_piers": {
    "rgb": [
-    150,
-    145,
-    135
+    184,
+    170,
+    154
    ],
-   "estimate": true,
-   "method": "none",
-   "reason": "NJDOT says stone piers and abutments; tone is our pick pending a photo."
+   "source": "https://commons.wikimedia.org/wiki/File:Tacony-Palmyra_Bridge_from_Philadelphia_(1),_Aug_2022.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/tacony_palmyra_bridge/4_wikimedia_commons.jpg",
+    "box": [
+     620,
+     560,
+     670,
+     680
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "Sunlit stone pier face (NJDOT: stone piers and abutments): median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Photo: Mr. Matté, Aug. 2022, CC BY-SA 4.0, used under a one-time exception Stephen approved Nov. 26, 2026, as a color reference only (no license-OK color photo of this bridge exists); the image is not shown, redistributed or fed to the drawing model."
   }
  },
  "kit_params": {
@@ -739,18 +779,137 @@
    "span_m": "truss_span_m",
    "type": "continuous half-through (pony) truss"
   },
-  "approaches": "deck-girder viaducts on piers (reuse src/pixelphilly/bridges.py deck and pier code)"
+  "approaches": "deck-girder viaducts on piers (reuse src/pixelphilly/bridges.py deck and pier code)",
+  "deck_axis": {
+   "value": [
+    [
+     -75.0453343,
+     40.015026
+    ],
+    [
+     -75.0410173,
+     40.0095729
+    ]
+   ],
+   "unit": "lon, lat",
+   "source": "https://www.openstreetmap.org/way/575990019",
+   "note": "The two farthest-apart nodes of the OSM bridge outline: the axis the deck profile is measured along (s = 0 at the first, the Pennsylvania end)."
+  },
+  "deck_thickness_m": {
+   "value": 2.5,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Deck slab plus floor beams; not published. About the 54 ft bascule clearance subtracted from the LiDAR deck surface at high tide, rounded down."
+  },
+  "arch_s_m": {
+   "value": [
+    222.5,
+    389.8
+   ],
+   "unit": "m along deck_axis",
+   "source": "https://www.openstreetmap.org/way/43032037",
+   "note": "The OSM arch way's ends projected onto the deck axis."
+  },
+  "truss_s_m": {
+   "value": [
+    10.4,
+    81.1,
+    151.8,
+    222.5
+   ],
+   "unit": "m along deck_axis",
+   "estimate": true,
+   "reason": "The three 232 ft truss spans are placed on the Pennsylvania side of the arch, end to end from its pier: the Aug. 2022 color reference shows truss spans between the Pennsylvania shore and the arch. Their exact positions aren't published."
+  },
+  "bascule_s_m": {
+   "value": [
+    389.8,
+    465.2
+   ],
+   "unit": "m along deck_axis",
+   "estimate": true,
+   "reason": "The 247.5 ft bascule is placed next to the arch on the New Jersey side, where the reference photo shows tall stone piers; not confirmed. Closed, it is drawn as deck."
+  },
+  "pier_s_m": {
+   "value": [
+    10.4,
+    81.1,
+    151.8,
+    222.5,
+    389.8,
+    465.2
+   ],
+   "unit": "m along deck_axis",
+   "estimate": true,
+   "reason": "Piers at the arch ends, the truss-span ends and the bascule's far end, from the span placements above. The approach piers beyond aren't placed."
+  },
+  "pier_size_m": {
+   "value": [
+    6.0,
+    15.0
+   ],
+   "unit": "m (along, across the deck)",
+   "estimate": true,
+   "reason": "Not published; about the deck width (38 ft) plus 3.5 m, and 6 m along the deck, sized to the stone piers in the reference photo."
+  },
+  "rib_radius_m": {
+   "value": 0.9,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Arch rib half-depth for the tube; not published. About 1.8 m deep, as the ribs read in the reference photo."
+  },
+  "hanger_spacing_m": {
+   "value": 8.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Not published; about the panel spacing visible in the reference photo."
+  },
+  "strut_clearance_m": {
+   "value": 7.0,
+   "unit": "m above the deck",
+   "estimate": true,
+   "reason": "Lateral bracing between the ribs only where they are this high over the deck, leaving road clearance (14.5 ft overhead clearance, Wikipedia infobox)."
+  },
+  "truss_above_m": {
+   "value": 3.0,
+   "unit": "m above the deck",
+   "estimate": true,
+   "reason": "Half-through truss: the top chord stands about this far above the deck in the reference photo; not published."
+  },
+  "paint": {
+   "note": "The arch rib as a truss (upper and lower chords with a zigzag web), from the 1930 photo (Nov. 27).",
+   "rib_crown_depth_m": {
+    "value": 6.5,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Upper to lower chord at the crown in the 1930 photo (https://commons.wikimedia.org/wiki/File:Tacony-Palmyra_Bridge_-_DPLA_-_c7122f1c83915090bb07f837af53c41f.jpg): about 55 px against the 36 m deck-to-crown rise (285 px), about 0.126 m/px."
+   },
+   "rib_spring_inset_m": {
+    "value": 34.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "The lower chord springs from the piers this far inside the upper chord's ends: about 120 px at about 0.28 m/px along the span (the 170 m span is about 605 px) in the same photo; the rib deepens toward its ends."
+   },
+   "pier_arches": "The tall piers' arched openings are on the faces across the deck, nearly edge-on to the map camera (bearing 54), so they aren't painted."
+  },
+  "truss_below_m": {
+   "value": 4.0,
+   "unit": "m below the deck",
+   "estimate": true,
+   "reason": "The bottom chord hangs about this far below the deck in the reference photo; not published."
+  }
  },
  "credits": [
   "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
   "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154), lower_northeast grid",
-  "Designer: Ralph Modjeski (Modjeski & Masters), consulting architect Paul P. Cret (https://www.poles.org/DB/M_names/Modjeski_R/Tac_Palmyra_plaque.html)"
+  "Designer: Ralph Modjeski (Modjeski & Masters), consulting architect Paul P. Cret (https://www.poles.org/DB/M_names/Modjeski_R/Tac_Palmyra_plaque.html)",
+  "Reference photo (shape): Philip B. Wallace, 1930, public domain, via DPLA and Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Tacony-Palmyra_Bridge_-_DPLA_-_c7122f1c83915090bb07f837af53c41f.jpg",
+  "Reference photo (colors only): Mr. Matté, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tacony-Palmyra_Bridge_from_Philadelphia_(1),_Aug_2022.jpg (one-time license exception, Nov. 26, 2026)"
  ],
  "review": {
   "open_questions": [
    "Arch span: 558 ft (Wikipedia, uncited) vs. 523 ft (PhillyRoads); OSM and the LiDAR favor about 551-558 ft.",
    "Bascule length (247.5 vs. 260 ft) and position along the bridge.",
-   "No reference photo of this bridge in the manifest; pick one (CC0/PD/CC BY) for colors.",
    "HAER: no record found, but the LoC search blocked automated queries; check by hand."
   ]
  }

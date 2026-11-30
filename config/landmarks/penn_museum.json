@@ -1,0 +1,3030 @@
+{
+ "slug": "penn_museum",
+ "name": "Penn Museum",
+ "wikidata": "Q1285902",
+ "kit": "block_detail",
+ "about": "The University of Pennsylvania Museum of Archaeology and Anthropology on South Street: the first courtyard building (1896-99; Wilson Eyre Jr., Cope & Stewardson, Frank Miles Day), 'red brick and white marble walls topped by terracotta roof tiles' (Expedition), with arcaded top-story loggias and patterned brick; the Harrison Rotunda (1915), its Guastavino dome 90 ft across inside a tall drum under a low conical roof and a glass lantern; and the Coxe (1926), Sharpe (1929), Academic (1971, five stories) and Mainwaring (about 2002) wings. The wings are LiDAR rectangles traced on the LiDAR under hipped tile roofs, the south range a nave with lean-to aisles; the pieces between them are LiDAR height tiers with flat tops.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1916347,
+    39.9499413
+   ],
+   [
+    -75.1916372,
+    39.9499392
+   ],
+   [
+    -75.1916667,
+    39.9499149
+   ],
+   [
+    -75.191675,
+    39.9499209
+   ],
+   [
+    -75.1916833,
+    39.9499268
+   ],
+   [
+    -75.191722,
+    39.9498949
+   ],
+   [
+    -75.1917137,
+    39.9498889
+   ],
+   [
+    -75.1917121,
+    39.9498878
+   ],
+   [
+    -75.1917939,
+    39.9498202
+   ],
+   [
+    -75.1917946,
+    39.9498196
+   ],
+   [
+    -75.1918213,
+    39.9498387
+   ],
+   [
+    -75.1918219,
+    39.9498391
+   ],
+   [
+    -75.1918416,
+    39.9498228
+   ],
+   [
+    -75.1918411,
+    39.9498224
+   ],
+   [
+    -75.1918139,
+    39.9498029
+   ],
+   [
+    -75.1918177,
+    39.9497997
+   ],
+   [
+    -75.1918983,
+    39.9497331
+   ],
+   [
+    -75.1917671,
+    39.9496391
+   ],
+   [
+    -75.1917255,
+    39.9496734
+   ],
+   [
+    -75.1917538,
+    39.9496937
+   ],
+   [
+    -75.191717,
+    39.9497241
+   ],
+   [
+    -75.1915279,
+    39.9495886
+   ],
+   [
+    -75.1915715,
+    39.9495526
+   ],
+   [
+    -75.1916043,
+    39.9495761
+   ],
+   [
+    -75.1916382,
+    39.949548
+   ],
+   [
+    -75.1915085,
+    39.9494551
+   ],
+   [
+    -75.1914936,
+    39.9494673
+   ],
+   [
+    -75.1914871,
+    39.9494627
+   ],
+   [
+    -75.1914175,
+    39.9495202
+   ],
+   [
+    -75.1914292,
+    39.9495286
+   ],
+   [
+    -75.1914043,
+    39.9495492
+   ],
+   [
+    -75.1913911,
+    39.9495398
+   ],
+   [
+    -75.1912719,
+    39.9496384
+   ],
+   [
+    -75.1912843,
+    39.9496473
+   ],
+   [
+    -75.1912566,
+    39.9496702
+   ],
+   [
+    -75.1912448,
+    39.9496618
+   ],
+   [
+    -75.1912043,
+    39.9496953
+   ],
+   [
+    -75.1911858,
+    39.9496821
+   ],
+   [
+    -75.1911596,
+    39.949698
+   ],
+   [
+    -75.191108,
+    39.9496999
+   ],
+   [
+    -75.1910657,
+    39.9496697
+   ],
+   [
+    -75.1910657,
+    39.9496305
+   ],
+   [
+    -75.1910805,
+    39.9496183
+   ],
+   [
+    -75.1910569,
+    39.9496014
+   ],
+   [
+    -75.1911719,
+    39.9495063
+   ],
+   [
+    -75.1911869,
+    39.9495171
+   ],
+   [
+    -75.1913614,
+    39.9493728
+   ],
+   [
+    -75.1913334,
+    39.9493527
+   ],
+   [
+    -75.1913399,
+    39.9493473
+   ],
+   [
+    -75.1911915,
+    39.949241
+   ],
+   [
+    -75.1911662,
+    39.949262
+   ],
+   [
+    -75.1909807,
+    39.949129
+   ],
+   [
+    -75.1910039,
+    39.9491099
+   ],
+   [
+    -75.1908044,
+    39.948967
+   ],
+   [
+    -75.1907209,
+    39.949036
+   ],
+   [
+    -75.1907313,
+    39.9490434
+   ],
+   [
+    -75.190698,
+    39.949071
+   ],
+   [
+    -75.1906907,
+    39.9490657
+   ],
+   [
+    -75.1905849,
+    39.9491531
+   ],
+   [
+    -75.1905894,
+    39.9491564
+   ],
+   [
+    -75.1905894,
+    39.9491564
+   ],
+   [
+    -75.1905569,
+    39.9491833
+   ],
+   [
+    -75.1905517,
+    39.9491796
+   ],
+   [
+    -75.1904707,
+    39.9492466
+   ],
+   [
+    -75.1904371,
+    39.9492225
+   ],
+   [
+    -75.1904248,
+    39.9492327
+   ],
+   [
+    -75.1903431,
+    39.9491743
+   ],
+   [
+    -75.1903431,
+    39.9491742
+   ],
+   [
+    -75.190351,
+    39.9491677
+   ],
+   [
+    -75.1903549,
+    39.9491645
+   ],
+   [
+    -75.1903174,
+    39.9491376
+   ],
+   [
+    -75.1903173,
+    39.9491376
+   ],
+   [
+    -75.1906575,
+    39.9488563
+   ],
+   [
+    -75.1906633,
+    39.9488605
+   ],
+   [
+    -75.1906755,
+    39.9488692
+   ],
+   [
+    -75.1908415,
+    39.948732
+   ],
+   [
+    -75.1910329,
+    39.9485737
+   ],
+   [
+    -75.1910671,
+    39.9485454
+   ],
+   [
+    -75.1910657,
+    39.9485366
+   ],
+   [
+    -75.1911466,
+    39.9484697
+   ],
+   [
+    -75.1911909,
+    39.9485015
+   ],
+   [
+    -75.1912521,
+    39.9485453
+   ],
+   [
+    -75.1912539,
+    39.948558
+   ],
+   [
+    -75.1912547,
+    39.9485639
+   ],
+   [
+    -75.1915012,
+    39.9487405
+   ],
+   [
+    -75.1914971,
+    39.9487439
+   ],
+   [
+    -75.191593,
+    39.9488126
+   ],
+   [
+    -75.1915971,
+    39.9488101
+   ],
+   [
+    -75.191601,
+    39.9488077
+   ],
+   [
+    -75.1916066,
+    39.9488118
+   ],
+   [
+    -75.1916613,
+    39.9488509
+   ],
+   [
+    -75.1916634,
+    39.9488493
+   ],
+   [
+    -75.1916867,
+    39.94883
+   ],
+   [
+    -75.1917876,
+    39.9489022
+   ],
+   [
+    -75.1917645,
+    39.9489213
+   ],
+   [
+    -75.1917642,
+    39.9489215
+   ],
+   [
+    -75.1919124,
+    39.9490277
+   ],
+   [
+    -75.1920487,
+    39.9491253
+   ],
+   [
+    -75.1920501,
+    39.94915
+   ],
+   [
+    -75.1921225,
+    39.9491613
+   ],
+   [
+    -75.192182,
+    39.9491867
+   ],
+   [
+    -75.1922174,
+    39.9491574
+   ],
+   [
+    -75.1922217,
+    39.9491539
+   ],
+   [
+    -75.1922764,
+    39.9491931
+   ],
+   [
+    -75.192273,
+    39.9491959
+   ],
+   [
+    -75.19223,
+    39.9492315
+   ],
+   [
+    -75.1922466,
+    39.9492607
+   ],
+   [
+    -75.1922499,
+    39.9492833
+   ],
+   [
+    -75.192251,
+    39.9492908
+   ],
+   [
+    -75.1922499,
+    39.9493186
+   ],
+   [
+    -75.1922386,
+    39.9493458
+   ],
+   [
+    -75.1922195,
+    39.9493745
+   ],
+   [
+    -75.1921806,
+    39.9494066
+   ],
+   [
+    -75.1921537,
+    39.9494189
+   ],
+   [
+    -75.1921528,
+    39.9494193
+   ],
+   [
+    -75.1921319,
+    39.9494265
+   ],
+   [
+    -75.1920948,
+    39.9494337
+   ],
+   [
+    -75.1920564,
+    39.949436
+   ],
+   [
+    -75.1920549,
+    39.9494361
+   ],
+   [
+    -75.1920386,
+    39.9494496
+   ],
+   [
+    -75.1920393,
+    39.9494502
+   ],
+   [
+    -75.1920513,
+    39.9494588
+   ],
+   [
+    -75.1920022,
+    39.9494994
+   ],
+   [
+    -75.1919902,
+    39.9494908
+   ],
+   [
+    -75.1919899,
+    39.9494906
+   ],
+   [
+    -75.1919493,
+    39.9495241
+   ],
+   [
+    -75.1919303,
+    39.9495105
+   ],
+   [
+    -75.1919257,
+    39.9495143
+   ],
+   [
+    -75.1918928,
+    39.9495415
+   ],
+   [
+    -75.1920026,
+    39.9496201
+   ],
+   [
+    -75.1920203,
+    39.9496328
+   ],
+   [
+    -75.1920338,
+    39.9496216
+   ],
+   [
+    -75.192192,
+    39.9497349
+   ],
+   [
+    -75.1921868,
+    39.9497392
+   ],
+   [
+    -75.1920458,
+    39.9498558
+   ],
+   [
+    -75.1920176,
+    39.9498356
+   ],
+   [
+    -75.1918597,
+    39.9499662
+   ],
+   [
+    -75.191838,
+    39.9499841
+   ],
+   [
+    -75.1918579,
+    39.9499984
+   ],
+   [
+    -75.1918547,
+    39.950001
+   ],
+   [
+    -75.1917504,
+    39.9500873
+   ],
+   [
+    -75.1917269,
+    39.9500763
+   ],
+   [
+    -75.1917095,
+    39.9500866
+   ],
+   [
+    -75.1916552,
+    39.9500876
+   ],
+   [
+    -75.1916117,
+    39.9500564
+   ],
+   [
+    -75.1916088,
+    39.9500156
+   ],
+   [
+    -75.1916243,
+    39.9500028
+   ],
+   [
+    -75.1916057,
+    39.9499896
+   ],
+   [
+    -75.1916505,
+    39.9499526
+   ],
+   [
+    -75.1916347,
+    39.9499413
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 106418 (3220-60 SOUTH ST, 'Penn Museum'), about 162 x 111 m along its axes.",
+  "replaces": {
+   "li_footprint_ids": [
+    106418
+   ],
+   "osm_ways": []
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 11.88,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 106418 (the site slopes) (scripts/50_landmark_measure.py, output/landmarks/measure/penn_museum.json)."
+  },
+  "rotunda_d_m": {
+   "value": 32.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The drum's outer diameter: the LiDAR roof ends about 15.5-16 m from the circle fitted to the footprint's curve (research notes: about 29.3 m from the footprint, 32.6 m in the 1912 section)."
+  },
+  "rotunda_eave_m": {
+   "value": 29.7,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The conical roof's eave, extrapolated from the LiDAR's rings around the rotunda's center (31.4 m at 12-14 m out, 33.4 m at 8-10 m, 35.2 m at 4-6 m)."
+  },
+  "rotunda_roof_d_m": {
+   "value": 33.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The roof over the drum's cornice, about 111 ft in the 1912 section (research notes; MJ 1912 Fig. 31)."
+  },
+  "lantern_d_m": {
+   "value": 8.23,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The lantern about 27 ft wide, scaled from the 1912 section (https://www.penn.museum/sites/journal/970, Fig. 31) against the rotunda's 90 ft (research notes)."
+  },
+  "lantern_base_m": {
+   "value": 35.6,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Where the roof meets the lantern, on the same LiDAR slope at 4.1 m out."
+  },
+  "height_total_m": {
+   "value": 38.3,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The lantern's top: the 90th-percentile LiDAR height within 2 m of the rotunda's center (the 1912 section: about 115 ft above the main floor)."
+  },
+  "rotunda_interior_m": {
+   "value": 27.432,
+   "unit": "m",
+   "source": "https://almanac.upenn.edu/archive/volumes/v62/n13/harrison-rotunda.html",
+   "note": "Published as 90 ft. Penn Almanac, the rotunda's centennial: 'The floor was also 90 feet in diameter'."
+  }
+ },
+ "colors": {
+  "brick": {
+   "rgb": [
+    150,
+    74,
+    58
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark red to brown patterned brick (HABS PA-1646 photos, research notes); no license-OK color photo is on file, so this is our pick."
+  },
+  "marble": {
+   "rgb": [
+    222,
+    218,
+    208
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "White marble trim and the drum's bands (research notes), our pick."
+  },
+  "window": {
+   "rgb": [
+    50,
+    44,
+    44
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark openings and loggia shadows, our pick."
+  },
+  "lantern": {
+   "rgb": [
+    168,
+    186,
+    194
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The 'glass lantern' over the dome (ALM, research notes), our pick."
+  },
+  "roof": {
+   "rgb": [
+    122,
+    111,
+    85
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:106418"
+   },
+   "note": "The terracotta tile roofs seen from above: median of the lit pixels (darkest 25% dropped) inside li 106418 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/penn_museum.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.192186,
+       39.9497076
+      ],
+      [
+       -75.1909579,
+       39.9488543
+      ],
+      [
+       -75.1908247,
+       39.9489686
+      ],
+      [
+       -75.1920528,
+       39.9498219
+      ],
+      [
+       -75.192186,
+       39.9497076
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -85..56 m by t -7..10 m in the L&I footprint's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 14.66,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the two long edges of the north range's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 12.06,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 14.06,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 14.06,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 14.66,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    },
+    "roof": {
+     "form": "hip_rect",
+     "color": "roof",
+     "ridge_m": {
+      "value": 18.04,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the north range's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges); the top sits 0.4 m from the rectangle's middle."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1920354,
+       39.9498098
+      ],
+      [
+       -75.1919308,
+       39.9497372
+      ],
+      [
+       -75.1916173,
+       39.9500061
+      ],
+      [
+       -75.1917218,
+       39.9500788
+      ],
+      [
+       -75.1920354,
+       39.9498098
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -83..-71 m by t 10..50 m in the L&I footprint's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 10.82,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the two long edges of the northwest wing's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 8.22,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 10.22,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 10.22,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 10.82,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    },
+    "roof": {
+     "form": "hip_rect",
+     "color": "roof",
+     "ridge_m": {
+      "value": 12.84,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the northwest wing's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges); the top sits 0.9 m from the rectangle's middle."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1914779,
+       39.9494225
+      ],
+      [
+       -75.1913734,
+       39.9493499
+      ],
+      [
+       -75.1910599,
+       39.9496188
+      ],
+      [
+       -75.1911644,
+       39.9496915
+      ],
+      [
+       -75.1914779,
+       39.9494225
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -19..-7 m by t 10..50 m in the L&I footprint's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 10.75,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the two long edges of the north middle wing's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 8.15,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 10.15,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 10.15,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 10.75,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    },
+    "roof": {
+     "form": "hip_rect",
+     "color": "roof",
+     "ridge_m": {
+      "value": 12.76,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the north middle wing's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges); the top sits 0.1 m from the rectangle's middle."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.190816,
+       39.9489625
+      ],
+      [
+       -75.1906679,
+       39.9488597
+      ],
+      [
+       -75.1903308,
+       39.9491488
+      ],
+      [
+       -75.1904789,
+       39.9492517
+      ],
+      [
+       -75.190816,
+       39.9489625
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s 57..74 m by t 10..53 m in the L&I footprint's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 15.27,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the two long edges of the northeast wing's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 12.67,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 14.67,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 14.67,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 15.27,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    },
+    "roof": {
+     "form": "hip_rect",
+     "color": "roof",
+     "ridge_m": {
+      "value": 18.48,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the northeast wing's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges); the top sits 0.9 m from the rectangle's middle."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.191923,
+       39.9495005
+      ],
+      [
+       -75.1917924,
+       39.9494097
+      ],
+      [
+       -75.1915885,
+       39.9495845
+      ],
+      [
+       -75.1917192,
+       39.9496753
+      ],
+      [
+       -75.191923,
+       39.9495005
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -53..-38 m by t -9..17 m in the L&I footprint's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 17.02,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the two long edges of the rotunda wing's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 14.42,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 16.42,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 16.42,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 17.02,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    },
+    "roof": {
+     "form": "hip_rect",
+     "color": "roof",
+     "ridge_m": {
+      "value": 19.74,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the rotunda wing's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges); the top sits 0.4 m from the rectangle's middle."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1920423,
+       39.9494252
+      ],
+      [
+       -75.1918855,
+       39.9493162
+      ],
+      [
+       -75.1917836,
+       39.9494037
+      ],
+      [
+       -75.1919404,
+       39.9495126
+      ],
+      [
+       -75.1920423,
+       39.9494252
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -55..-37 m by t -22..-9 m in the L&I footprint's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 19.86,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the two long edges of the rotunda link's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 17.26,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 19.26,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 19.26,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 19.86,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    },
+    "roof": {
+     "form": "hip_rect",
+     "color": "roof",
+     "ridge_m": {
+      "value": 23.25,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the rotunda link's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges); the top sits 0.9 m from the rectangle's middle."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1919979,
+       39.9491387
+      ],
+      [
+       -75.1916234,
+       39.9488785
+      ],
+      [
+       -75.1915058,
+       39.9489794
+      ],
+      [
+       -75.1918803,
+       39.9492396
+      ],
+      [
+       -75.1919979,
+       39.9491387
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -31..12 m by t -43..-28 m in the L&I footprint's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 21.8,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the two long edges of the south range nave's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 19.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 21.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 21.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 21.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    },
+    "roof": {
+     "form": "hip_rect",
+     "color": "roof",
+     "ridge_m": {
+      "value": 24.8,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the south range nave's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges); the top sits 0.1 m from the rectangle's middle."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1918803,
+       39.9492396
+      ],
+      [
+       -75.1915058,
+       39.9489794
+      ],
+      [
+       -75.1914627,
+       39.9490163
+      ],
+      [
+       -75.1918372,
+       39.9492766
+      ],
+      [
+       -75.1918803,
+       39.9492396
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -31..12 m by t -28..-22.5 m in the L&I footprint's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 14.6,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the outer edge of the south range north aisle's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 12.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 14.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 14.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 14.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    },
+    "roof": {
+     "form": "shed",
+     "color": "roof",
+     "ridge_m": {
+      "value": 16.04,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the edge against the nave of the south range north aisle's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+     },
+     "rise_deg": {
+      "value": 222.0,
+      "unit": "degrees",
+      "estimate": true,
+      "reason": "Toward the nave, along the footprint's cross axis (scripts/dossiers/dossier_lib.py bearing_across)."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.192041,
+       39.9491017
+      ],
+      [
+       -75.1916665,
+       39.9488415
+      ],
+      [
+       -75.1916234,
+       39.9488785
+      ],
+      [
+       -75.1919979,
+       39.9491387
+      ],
+      [
+       -75.192041,
+       39.9491017
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -31..12 m by t -48.5..-43 m in the L&I footprint's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 14.68,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the outer edge of the south range south aisle's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 12.08,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 14.08,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 14.08,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 14.68,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    },
+    "roof": {
+     "form": "shed",
+     "color": "roof",
+     "ridge_m": {
+      "value": 16.15,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the edge against the nave of the south range south aisle's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+     },
+     "rise_deg": {
+      "value": 42.0,
+      "unit": "degrees",
+      "estimate": true,
+      "reason": "Toward the nave, along the footprint's cross axis (scripts/dossiers/dossier_lib.py bearing_across)."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1916626,
+       39.9488449
+      ],
+      [
+       -75.1914361,
+       39.9486875
+      ],
+      [
+       -75.1912433,
+       39.9488529
+      ],
+      [
+       -75.1914697,
+       39.9490103
+      ],
+      [
+       -75.1916626,
+       39.9488449
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s 12..38 m by t -48..-23.4 m in the L&I footprint's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": {
+     "value": 17.32,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the two long edges of the south range middle's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 14.72,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 16.72,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 16.72,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 17.32,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    },
+    "roof": {
+     "form": "hip_rect",
+     "color": "roof",
+     "ridge_m": {
+      "value": 22.28,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the south range middle's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges); the top sits 0.4 m from the rectangle's middle."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1913901,
+       39.9489668
+      ],
+      [
+       -75.1913842,
+       39.9489983
+      ],
+      [
+       -75.1913199,
+       39.9490524
+      ],
+      [
+       -75.1913023,
+       39.9490569
+      ],
+      [
+       -75.1913014,
+       39.9490332
+      ],
+      [
+       -75.1912793,
+       39.9490191
+      ],
+      [
+       -75.1912497,
+       39.9490524
+      ],
+      [
+       -75.1912029,
+       39.9490209
+      ],
+      [
+       -75.191236,
+       39.9490139
+      ],
+      [
+       -75.1912418,
+       39.9489873
+      ],
+      [
+       -75.1911853,
+       39.9489849
+      ],
+      [
+       -75.1911829,
+       39.9489506
+      ],
+      [
+       -75.1911209,
+       39.9489308
+      ],
+      [
+       -75.1911441,
+       39.9489218
+      ],
+      [
+       -75.191197,
+       39.9489308
+      ],
+      [
+       -75.1912129,
+       39.9489627
+      ],
+      [
+       -75.191273,
+       39.9489128
+      ],
+      [
+       -75.1913081,
+       39.9489083
+      ],
+      [
+       -75.1913901,
+       39.9489668
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 6 and 14 m above the ground ring (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers, the rotunda's 34 m square left out), 182.3 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 8.74,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 6 and 14 m above the ground ring (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers, the rotunda's 34 m square left out), 182.3 m2; height is their median."
+    },
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 6.14,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 8.14,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 8.14,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 8.74,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.191829,
+       39.949336
+      ],
+      [
+       -75.1917764,
+       39.9493765
+      ],
+      [
+       -75.1917491,
+       39.9493056
+      ],
+      [
+       -75.1916907,
+       39.9493034
+      ],
+      [
+       -75.1916666,
+       39.9493162
+      ],
+      [
+       -75.191665,
+       39.949336
+      ],
+      [
+       -75.1916301,
+       39.949309
+      ],
+      [
+       -75.1916535,
+       39.9492865
+      ],
+      [
+       -75.1917588,
+       39.9492774
+      ],
+      [
+       -75.1918056,
+       39.9492999
+      ],
+      [
+       -75.191829,
+       39.949336
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 6 and 14 m above the ground ring (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers, the rotunda's 34 m square left out), 70.9 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 9.19,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 6 and 14 m above the ground ring (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers, the rotunda's 34 m square left out), 70.9 m2; height is their median."
+    },
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 6.59,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 8.59,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 8.59,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 9.19,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1917531,
+       39.9496962
+      ],
+      [
+       -75.1917122,
+       39.9497232
+      ],
+      [
+       -75.1915307,
+       39.9495837
+      ],
+      [
+       -75.1915658,
+       39.9495567
+      ],
+      [
+       -75.1915892,
+       39.9495612
+      ],
+      [
+       -75.1915741,
+       39.9496045
+      ],
+      [
+       -75.1916185,
+       39.9496107
+      ],
+      [
+       -75.1916712,
+       39.9496467
+      ],
+      [
+       -75.1916679,
+       39.9496631
+      ],
+      [
+       -75.1917297,
+       39.9496737
+      ],
+      [
+       -75.1917531,
+       39.9496962
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 6 and 14 m above the ground ring (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers, the rotunda's 34 m square left out), 76.4 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 10.72,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 6 and 14 m above the ground ring (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers, the rotunda's 34 m square left out), 76.4 m2; height is their median."
+    },
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 8.12,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 10.12,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 10.12,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 10.72,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1915364,
+       39.9490703
+      ],
+      [
+       -75.1915247,
+       39.9492189
+      ],
+      [
+       -75.191513,
+       39.949237
+      ],
+      [
+       -75.1914838,
+       39.9492143
+      ],
+      [
+       -75.1915013,
+       39.9490523
+      ],
+      [
+       -75.1915364,
+       39.9490703
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 6 and 14 m above the ground ring (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers, the rotunda's 34 m square left out), 61.3 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 13.11,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 6 and 14 m above the ground ring (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers, the rotunda's 34 m square left out), 61.3 m2; height is their median."
+    },
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 10.51,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 12.51,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 12.51,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 13.11,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1914251,
+       39.9486921
+      ],
+      [
+       -75.19139,
+       39.9487191
+      ],
+      [
+       -75.1911702,
+       39.9485541
+      ],
+      [
+       -75.1911441,
+       39.9485483
+      ],
+      [
+       -75.1908108,
+       39.9488273
+      ],
+      [
+       -75.1907757,
+       39.9488138
+      ],
+      [
+       -75.1907757,
+       39.9487823
+      ],
+      [
+       -75.1911383,
+       39.948476
+      ],
+      [
+       -75.1911909,
+       39.9484985
+      ],
+      [
+       -75.191349,
+       39.9486291
+      ],
+      [
+       -75.1913455,
+       39.9486454
+      ],
+      [
+       -75.1914016,
+       39.9486651
+      ],
+      [
+       -75.1914251,
+       39.9486921
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 14 and 18 m above the ground ring (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers, the rotunda's 34 m square left out), 415.3 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 15.33,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 14 and 18 m above the ground ring (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers, the rotunda's 34 m square left out), 415.3 m2; height is their median."
+    },
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 12.73,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 14.73,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 14.73,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 15.33,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.19139,
+       39.9487236
+      ],
+      [
+       -75.1911504,
+       39.9485619
+      ],
+      [
+       -75.1908106,
+       39.9488493
+      ],
+      [
+       -75.1908615,
+       39.9488852
+      ],
+      [
+       -75.190884,
+       39.9488799
+      ],
+      [
+       -75.1911503,
+       39.9486561
+      ],
+      [
+       -75.1913198,
+       39.9487642
+      ],
+      [
+       -75.1912788,
+       39.9487957
+      ],
+      [
+       -75.1912347,
+       39.9487567
+      ],
+      [
+       -75.191216,
+       39.9487577
+      ],
+      [
+       -75.1912271,
+       39.9488014
+      ],
+      [
+       -75.1912613,
+       39.9488272
+      ],
+      [
+       -75.1912496,
+       39.9488452
+      ],
+      [
+       -75.1911935,
+       39.9488272
+      ],
+      [
+       -75.1909541,
+       39.948853
+      ],
+      [
+       -75.1908401,
+       39.9489489
+      ],
+      [
+       -75.1908197,
+       39.9489394
+      ],
+      [
+       -75.1907991,
+       39.9489489
+      ],
+      [
+       -75.1907582,
+       39.9489174
+      ],
+      [
+       -75.1907615,
+       39.9488992
+      ],
+      [
+       -75.1907348,
+       39.9489039
+      ],
+      [
+       -75.1906879,
+       39.9488679
+      ],
+      [
+       -75.1907523,
+       39.9488138
+      ],
+      [
+       -75.1907417,
+       39.9488474
+      ],
+      [
+       -75.1908317,
+       39.9489024
+      ],
+      [
+       -75.1908327,
+       39.9488799
+      ],
+      [
+       -75.1907757,
+       39.9488409
+      ],
+      [
+       -75.19115,
+       39.9485436
+      ],
+      [
+       -75.1913314,
+       39.9486651
+      ],
+      [
+       -75.19139,
+       39.9487236
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 18 and 22 m above the ground ring (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers, the rotunda's 34 m square left out), 574.5 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 20.27,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 18 and 22 m above the ground ring (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers, the rotunda's 34 m square left out), 574.5 m2; height is their median."
+    },
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 17.67,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 19.67,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 19.67,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 20.27,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1913841,
+       39.9487191
+      ],
+      [
+       -75.1912554,
+       39.9488272
+      ],
+      [
+       -75.1912262,
+       39.9488047
+      ],
+      [
+       -75.1912145,
+       39.9487507
+      ],
+      [
+       -75.191286,
+       39.9487871
+      ],
+      [
+       -75.1913135,
+       39.9487634
+      ],
+      [
+       -75.1911538,
+       39.9486591
+      ],
+      [
+       -75.1908869,
+       39.9488813
+      ],
+      [
+       -75.1908635,
+       39.9488904
+      ],
+      [
+       -75.1908049,
+       39.9488498
+      ],
+      [
+       -75.1911442,
+       39.9485616
+      ],
+      [
+       -75.1913841,
+       39.9487191
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 22 and 28 m above the ground ring (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers, the rotunda's 34 m square left out), 510.6 m2; height is their median."
+    },
+    "eave_m": {
+     "value": 23.42,
+     "unit": "m",
+     "estimate": true,
+     "reason": "LiDAR height tier: the footprint's 0.5 m cells between 22 and 28 m above the ground ring (PASDA 7154; scripts/dossiers/dossier_lib.py lidar_tiers, the rotunda's 34 m square left out), 510.6 m2; height is their median."
+    },
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Round-arched lower-story windows between brick piers (HABS PA-1646 photos, research notes); spacing is our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower-story round-arched windows (research notes); sizes are our estimates."
+       },
+       "t1_m": {
+        "value": 4.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 20.82,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcaded loggias under the eaves of the long wings (research notes), a dark band about 2 m deep (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 22.82,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the eave's shadow."
+       },
+       "color": "window"
+      },
+      {
+       "t0_m": {
+        "value": 22.82,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The broad tile eaves (research notes), a light-terracotta line (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 23.42,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "roof"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 10 m or longer."
+     }
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.19208,
+      39.9493
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The rotunda's center: a circle fitted to the footprint's curved run (research notes)."
+    },
+    "z0_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The drum from the ground."
+    },
+    "base_d_m": "rotunda_d_m",
+    "top_d_m": "rotunda_d_m",
+    "top_m": "rotunda_eave_m",
+    "color": "brick"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.19208,
+      39.9493
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "As the drum's."
+    },
+    "z0_m": "rotunda_eave_m",
+    "base_d_m": "rotunda_roof_d_m",
+    "top_d_m": "lantern_d_m",
+    "top_m": "lantern_base_m",
+    "color": "roof"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.19208,
+      39.9493
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "As the drum's."
+    },
+    "z0_m": "lantern_base_m",
+    "base_d_m": "lantern_d_m",
+    "top_d_m": {
+     "value": 4.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The lantern's small cupola on top (1912 elevation, research notes)."
+    },
+    "top_m": "height_total_m",
+    "color": "lantern"
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): lower-story arched windows, the loggia band and the tile eave on each tier's walls"
+ },
+ "credits": [
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Sources: Penn Almanac (https://almanac.upenn.edu/archive/volumes/v62/n13/harrison-rotunda.html); Expedition, 'Architectural Archaeology' (https://www.penn.museum/sites/expedition/architectural-archaeology/); the Museum Journal's 1912 drawings (public domain, https://www.penn.museum/sites/journal/970)"
+ ],
+ "review": {
+  "open_questions": [
+   "No license-OK reference photo is on file; a CC0 photo of the Warden Garden front exists (research notes) for Stephen's pick.",
+   "No exterior heights are published; the wings' rectangles are traced on the LiDAR and their roofs are all hipped (the 1912 drawings show gables on the entrance pavilion); the pieces between them are flat-topped tiers.",
+   "The rotunda's drum windows (triple arched clerestories) and its roof material aren't documented well enough to paint."
+  ]
+ }
+}

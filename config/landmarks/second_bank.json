@@ -1,0 +1,457 @@
+{
+ "slug": "second_bank",
+ "name": "Second Bank of the United States",
+ "wikidata": "Q2263849",
+ "kit": "colonnade_portico",
+ "about": "William Strickland's Greek Revival bank (1818-24), modeled on the Parthenon: a marble cella under a gable roof with an eight-column Doric portico and pediment at each end, north on Chestnut Street and south toward the park. Sizes come from the HABS measured drawings and the NHL nomination; heights are checked against the 2022 LiDAR.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1481908,
+    39.9487834
+   ],
+   [
+    -75.1482844,
+    39.9483329
+   ],
+   [
+    -75.1482985,
+    39.9483347
+   ],
+   [
+    -75.1486074,
+    39.9483727
+   ],
+   [
+    -75.1485138,
+    39.9488232
+   ],
+   [
+    -75.1481908,
+    39.9487834
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 413477 (the cella, both porticos and their steps); OSM way 261314260 matches it.",
+  "replaces": {
+   "li_footprint_ids": [
+    413477
+   ],
+   "osm_ways": [
+    261314260
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 8.94,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 413477 (scripts/50_landmark_measure.py, output/landmarks/measure/second_bank.json)."
+  },
+  "roof_peak_m": {
+   "value": 17.33,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: 99th-percentile surface height inside L&I 413477 (the ridge and pediment apexes); HABS's 47 ft 4 in from the portico floor plus the 9 ft floor gives about 56 ft (17.1 m) (scripts/50_landmark_measure.py, output/landmarks/measure/second_bank.json)."
+  },
+  "cella_length_m": {
+   "value": 42.494,
+   "unit": "m",
+   "source": "https://www.loc.gov/item/pa0875/",
+   "note": "Published as 139 ft 5 in. HABS PA-137, Second Bank of the United States, measured drawings (Library of Congress, public domain): the main block between the porticos."
+  },
+  "cella_width_m": {
+   "value": 26.568,
+   "unit": "m",
+   "source": "https://www.loc.gov/item/pa0875/",
+   "note": "Published as 87 ft 2 in. HABS PA-137, Second Bank of the United States, measured drawings (Library of Congress, public domain): across the column line. The NHL nomination gives 86 x 140 ft."
+  },
+  "floor_m": {
+   "value": 2.743,
+   "unit": "m",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/87001293_text",
+   "note": "Published as 9 ft. National Historic Landmark nomination, Second Bank of the United States: the main floor is 9 ft above the ground."
+  },
+  "column_count": {
+   "value": 8,
+   "unit": "columns per portico",
+   "source": "https://www.loc.gov/item/pa0875/",
+   "note": "HABS PA-137, Second Bank of the United States, measured drawings (Library of Congress, public domain): eight fluted Doric columns north and south."
+  },
+  "column_height_m": {
+   "value": 8.211,
+   "unit": "m",
+   "source": "https://www.loc.gov/item/pa0875/",
+   "note": "Published as 26 ft 11.25 in. HABS PA-137, Second Bank of the United States, measured drawings (Library of Congress, public domain)."
+  },
+  "column_diameter_m": {
+   "value": 1.372,
+   "unit": "m",
+   "source": "https://www.loc.gov/item/pa0875/",
+   "note": "Published as 4 ft 6 in. HABS PA-137, Second Bank of the United States, measured drawings (Library of Congress, public domain): at the base."
+  },
+  "entablature_m": {
+   "value": 2.819,
+   "unit": "m",
+   "source": "https://www.loc.gov/item/pa0875/",
+   "note": "Published as 9 ft 3 in. HABS PA-137, Second Bank of the United States, measured drawings (Library of Congress, public domain): about 9 ft 3 in deep."
+  },
+  "cornice_height_m": {
+   "value": 13.78,
+   "unit": "m above ground",
+   "source": "https://www.loc.gov/item/pa0875/",
+   "note": "HABS PA-137, Second Bank of the United States, measured drawings (Library of Congress, public domain): 36 ft 2 1/2 in from the portico floor to the top of the cornice, plus the 9 ft floor (NHL)."
+  },
+  "main_height_m": {
+   "value": 13.78,
+   "unit": "m above ground",
+   "source": "https://www.loc.gov/item/pa0875/",
+   "note": "HABS PA-137, Second Bank of the United States, measured drawings (Library of Congress, public domain): 36 ft 2 1/2 in from the portico floor to the top of the cornice, plus the 9 ft floor (NHL)."
+  }
+ },
+ "colors": {
+  "marble": {
+   "rgb": [
+    146,
+    143,
+    142
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:2nd_National_Bank_-_Philadelphia_(2642005969).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/second_bank/1_wikimedia_commons.jpg",
+    "box": [
+     820,
+     380,
+     1100,
+     450
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The south pediment's marble, lit; 'Pennsylvania blue marble', a light blue-gray (NHL): median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "marble_shade": {
+   "rgb": [
+    83,
+    75,
+    70
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:2nd_National_Bank_-_Philadelphia_(2642005969).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/second_bank/1_wikimedia_commons.jpg",
+    "box": [
+     890,
+     780,
+     945,
+     1000
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The cella wall behind the columns, in shade: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "base": {
+   "rgb": [
+    89,
+    88,
+    92
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:2nd_National_Bank_-_Philadelphia_(2642005969).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/second_bank/1_wikimedia_commons.jpg",
+    "box": [
+     600,
+     1250,
+     1300,
+     1300
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The terrace wall and steps, darker marble: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "window": {
+   "rgb": [
+    4,
+    4,
+    7
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:2nd_National_Bank_-_Philadelphia_(2642005969).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/second_bank/1_wikimedia_commons.jpg",
+    "box": [
+     1835,
+     860,
+     1860,
+     990
+    ],
+    "drop_dark": 0.0
+   },
+   "note": "A west-side window: median of the box (pixels x0, y0, x1, y1), darkest 0% dropped. Reference photo, a modeling reference only."
+  },
+  "roof": {
+   "rgb": [
+    167,
+    159,
+    137
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:413477"
+   },
+   "note": "The roof seen from above (copper, per HABS): median of the lit pixels (darkest 25% dropped) inside li 413477 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/second_bank.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1485134,
+       39.9487869
+      ],
+      [
+       -75.1485922,
+       39.9484073
+      ],
+      [
+       -75.1482848,
+       39.9483692
+      ],
+      [
+       -75.148206,
+       39.9487488
+      ],
+      [
+       -75.1485134,
+       39.9487869
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The HABS cella (139 ft 5 in by 87 ft 2 in) centered in the L&I outline's rectangle along its long axis; the outline itself includes both porticos and steps."
+    },
+    "eave_m": "cornice_height_m",
+    "wall_color": "marble",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "roof_peak_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "marble"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.6,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Estimate scaled from the HABS PA-137 drawings (https://www.loc.gov/item/pa0875/) against their foot scale bars and written dimensions (their metric bars are off by 25-33%). The cornice's projection past the wall; drawn as a slab for its shadow line."
+     },
+     "thick_m": {
+      "value": 1.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness of the cornice slab (the cornice proper is part of the 9 ft 3 in entablature)."
+     },
+     "color": "marble"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 3.505,
+      "unit": "m",
+      "source": "https://www.loc.gov/item/pa0875/",
+      "note": "Published as 11 ft 6 in. HABS PA-137, Second Bank of the United States, measured drawings (Library of Congress, public domain): the side windows about 11 ft 6 in center to center (scaled; see the notes)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.643,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Estimate scaled from the HABS PA-137 drawings (https://www.loc.gov/item/pa0875/) against their foot scale bars and written dimensions (their metric bars are off by 25-33%). Main-floor windows, sills about 3 ft above the floor."
+       },
+       "t1_m": {
+        "value": 6.202,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The main-floor windows are 4 ft 6 in by 8 ft 4 3/4 in (HABS)."
+       },
+       "width_m": {
+        "value": 1.372,
+        "unit": "m",
+        "source": "https://www.loc.gov/item/pa0875/",
+        "note": "Published as 4 ft 6 in. HABS PA-137, Second Bank of the United States, measured drawings (Library of Congress, public domain): main-floor window width."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 7.76,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Estimate scaled from the HABS PA-137 drawings (https://www.loc.gov/item/pa0875/) against their foot scale bars and written dimensions (their metric bars are off by 25-33%). The upper row, about square openings just under the entablature."
+       },
+       "t1_m": {
+        "value": 9.36,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Estimate scaled from the HABS PA-137 drawings (https://www.loc.gov/item/pa0875/) against their foot scale bars and written dimensions (their metric bars are off by 25-33%)."
+       },
+       "width_m": {
+        "value": 1.372,
+        "unit": "m",
+        "source": "https://www.loc.gov/item/pa0875/",
+        "note": "Published as 4 ft 6 in. HABS PA-137, Second Bank of the United States, measured drawings (Library of Congress, public domain): the upper windows, drawn as wide as the main-floor ones."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The basement story under the main floor."
+       },
+       "t1_m": "floor_m",
+       "color": "base"
+      },
+      {
+       "t0_m": {
+        "value": 10.96,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The entablature band, from its foot to the cornice."
+       },
+       "t1_m": "cornice_height_m",
+       "color": "marble"
+      },
+      {
+       "t0_m": {
+        "value": 10.36,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A shadow line under the architrave (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 10.96,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The same shadow line."
+       },
+       "color": "marble_shade"
+      }
+     ],
+     "min_len_m": {
+      "value": 20.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Only the long west wall gets windows; the porticos' end walls are behind the columns."
+     }
+    }
+   },
+   {
+    "type": "portico",
+    "block": {
+     "value": 0,
+     "unit": "index",
+     "source": "https://www.loc.gov/item/pa0875/",
+     "note": "The cella above."
+    },
+    "face_deg": {
+     "value": 9.1,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Outward normal of the cella's end wall (the outline's long axis): the north portico."
+    },
+    "width_m": "cella_width_m",
+    "depth_m": {
+     "value": 4.572,
+     "unit": "m",
+     "estimate": true,
+     "reason": "HABS PA-137, Second Bank of the United States, measured drawings (Library of Congress, public domain): the column faces stand about 10 ft 6 in out from the wall; depth to the columns' outer face."
+    },
+    "columns": "column_count",
+    "column_d_m": "column_diameter_m",
+    "z0_m": "floor_m",
+    "column_top_m": {
+     "value": 10.954,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The floor (9 ft) plus the 26 ft 11 1/4 in columns (HABS)."
+    },
+    "entablature_m": "entablature_m",
+    "pediment_slope": {
+     "value": 0.249,
+     "unit": "rise per run",
+     "estimate": true,
+     "reason": "Estimate scaled from the HABS PA-137 drawings (https://www.loc.gov/item/pa0875/) against their foot scale bars and written dimensions (their metric bars are off by 25-33%). The pediment slope, about 14 degrees."
+    },
+    "color": "marble",
+    "roof_color": "roof",
+    "tympanum_color": "marble"
+   },
+   {
+    "type": "portico",
+    "block": {
+     "value": 0,
+     "unit": "index",
+     "source": "https://www.loc.gov/item/pa0875/",
+     "note": "The cella above."
+    },
+    "face_deg": {
+     "value": 189.1,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Outward normal of the cella's end wall (the outline's long axis): the south portico."
+    },
+    "width_m": "cella_width_m",
+    "depth_m": {
+     "value": 4.572,
+     "unit": "m",
+     "estimate": true,
+     "reason": "HABS PA-137, Second Bank of the United States, measured drawings (Library of Congress, public domain): the column faces stand about 10 ft 6 in out from the wall; depth to the columns' outer face."
+    },
+    "columns": "column_count",
+    "column_d_m": "column_diameter_m",
+    "z0_m": "floor_m",
+    "column_top_m": {
+     "value": 10.954,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The floor (9 ft) plus the 26 ft 11 1/4 in columns (HABS)."
+    },
+    "entablature_m": "entablature_m",
+    "pediment_slope": {
+     "value": 0.249,
+     "unit": "rise per run",
+     "estimate": true,
+     "reason": "Estimate scaled from the HABS PA-137 drawings (https://www.loc.gov/item/pa0875/) against their foot scale bars and written dimensions (their metric bars are off by 25-33%). The pediment slope, about 14 degrees."
+    },
+    "color": "marble",
+    "roof_color": "roof",
+    "tympanum_color": "marble"
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): two rows on the long west side; the porticos' walls behind the columns are left plain"
+ },
+ "credits": [
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "Measured drawings: HABS PA-137, Second Bank of the United States, measured drawings (Library of Congress, public domain), https://www.loc.gov/item/pa0875/",
+  "Reference photo: Reading Tom from Reading, UK / Wikimedia Commons, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2nd_National_Bank_-_Philadelphia_(2642005969).jpg"
+ ],
+ "review": {
+  "open_questions": [
+   "Current roof color beyond 'copper' (the aerial reads tan).",
+   "Whether the middle section of the side walls projects (HABS drawings unclear)."
+  ]
+ }
+}

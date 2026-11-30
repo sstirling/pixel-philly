@@ -1,0 +1,126 @@
+{
+  "buildings_downloaded": 3453,
+  "buildings_in_scene": 5797,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 3453
+  },
+  "height_outliers_max_gt_ratio_x_approx": [],
+  "tallest_buildings_m": [
+    {
+      "id": 489965,
+      "h": 67.06
+    },
+    {
+      "id": 492813,
+      "h": 48.16
+    },
+    {
+      "id": "490169-24",
+      "h": 29.21
+    },
+    {
+      "id": "490169-23",
+      "h": 28.77
+    },
+    {
+      "id": "490814-16",
+      "h": 28.2
+    },
+    {
+      "id": 488109,
+      "h": 27.13
+    },
+    {
+      "id": "489623-17",
+      "h": 25.0
+    },
+    {
+      "id": 488327,
+      "h": 24.99
+    },
+    {
+      "id": "lm-eastern_state-parapet-48",
+      "h": 24.37
+    },
+    {
+      "id": 491226,
+      "h": 24.08
+    }
+  ],
+  "trees_in_scene": 1976,
+  "ground_texture_px": [
+    5888,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5888,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.3016784936442436e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 2024,
+  "lidar_fallback_single_height": 4,
+  "lidar_parts": 4384,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 18,
+  "lidar_structure_parts": 32,
+  "lidar_structure_area_m2": 1101.3,
+  "lidar_structures_dropped_photo": 0,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 0.0,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "eastern_state": {
+      "kit": "walled_complex",
+      "prisms": 80,
+      "tubes": 0,
+      "facet_groups": 24,
+      "replaced_parts": 128,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 15,
+        "rms_m": 1.16,
+        "worst_m": 3.04
+      }
+    }
+  },
+  "facade_join": {
+    "address": 34,
+    "unmatched": 34,
+    "point": 27,
+    "parcel": 3358
+  },
+  "facade_match_rate": 0.99,
+  "facade_styles": {
+    "row_typical": 2105,
+    "apartment_low": 326,
+    "row_modern": 278,
+    "row_porch": 219,
+    "row_postwar": 194,
+    "twin": 138,
+    "mixed_storefront": 75,
+    "other": 54,
+    "institutional": 19,
+    "detached": 8,
+    "office_tower": 2,
+    "warehouse": 1
+  },
+  "facade_materials": {
+    "brick": 3385,
+    "stone": 33,
+    "frame": 1
+  },
+  "facade_colour_source": {
+    "palette": 3407,
+    "aerial": 9,
+    "osm_material": 3
+  },
+  "facade_osm_footprints": 3,
+  "facade_osm_items": 3,
+  "facade_street_fronts": 293,
+  "facade_unmatched": "plain walls (no facade)"
+}

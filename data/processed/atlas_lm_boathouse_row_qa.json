@@ -1,0 +1,131 @@
+{
+  "buildings_downloaded": 1004,
+  "buildings_in_scene": 1154,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 1002,
+    "max_hgt": 2
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 287246,
+      "address": "631 N SHEDWICK ST",
+      "approx_hgt_ft": 1,
+      "max_hgt_ft": 22.37994617
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": 489456,
+      "h": 27.13
+    },
+    {
+      "id": 10756,
+      "h": 23.16
+    },
+    {
+      "id": 36343,
+      "h": 21.64
+    },
+    {
+      "id": "489477-2",
+      "h": 17.0
+    },
+    {
+      "id": 295687,
+      "h": 16.76
+    },
+    {
+      "id": 281405,
+      "h": 16.15
+    },
+    {
+      "id": "10596-18",
+      "h": 15.9
+    },
+    {
+      "id": "7525-4",
+      "h": 15.88
+    },
+    {
+      "id": 41207,
+      "h": 15.85
+    },
+    {
+      "id": 277896,
+      "h": 15.85
+    }
+  ],
+  "trees_in_scene": 1113,
+  "ground_texture_px": [
+    5888,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5888,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.298674722439731e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 101,
+  "lidar_fallback_single_height": 2,
+  "lidar_parts": 292,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 11,
+  "lidar_structure_parts": 28,
+  "lidar_structure_area_m2": 787.9,
+  "lidar_structures_dropped_photo": 12,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 20768.4,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "boathouse_row": {
+      "kit": "gabled_row",
+      "prisms": 24,
+      "tubes": 0,
+      "facet_groups": 15,
+      "replaced_parts": 93,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 12,
+        "rms_m": 6.2,
+        "worst_m": -10.2
+      }
+    }
+  },
+  "facade_join": {
+    "unmatched": 37,
+    "point": 15,
+    "address": 4,
+    "parcel": 948
+  },
+  "facade_match_rate": 0.963,
+  "facade_styles": {
+    "row_typical": 519,
+    "row_porch": 192,
+    "row_postwar": 102,
+    "apartment_low": 64,
+    "row_modern": 51,
+    "mixed_storefront": 17,
+    "twin": 9,
+    "other": 8,
+    "institutional": 2,
+    "warehouse": 2,
+    "detached": 1
+  },
+  "facade_materials": {
+    "brick": 966,
+    "stone": 1
+  },
+  "facade_colour_source": {
+    "palette": 964,
+    "aerial": 3
+  },
+  "facade_osm_footprints": 0,
+  "facade_osm_items": 5,
+  "facade_street_fronts": 203,
+  "facade_unmatched": "plain walls (no facade)"
+}

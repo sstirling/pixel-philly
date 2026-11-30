@@ -1,0 +1,1710 @@
+{
+ "slug": "psfs",
+ "name": "PSFS Building (Loews Philadelphia Hotel)",
+ "wikidata": "Q1548457",
+ "kit": "tower_stages",
+ "about": "George Howe and William Lescaze's Philadelphia Saving Fund Society building (1930-32), the Loews Philadelphia Hotel since 2000, at the southwest corner of 12th and Market: a base of polished dark gray granite; the office wing toward Market, limestone piers with matte buff brick spandrels and windows in groups; the spine of black and gray glazed brick behind it, 491 ft (NHL); and on the office wing's roof the PSFS sign, letters about 27 ft tall facing east and west. The 1948 TV tower on the spine isn't drawn (too thin to keep).",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1603022,
+    39.9518717
+   ],
+   [
+    -75.1602864,
+    39.9518697
+   ],
+   [
+    -75.1600418,
+    39.9518391
+   ],
+   [
+    -75.160039,
+    39.9518387
+   ],
+   [
+    -75.1601177,
+    39.9514666
+   ],
+   [
+    -75.1600588,
+    39.9514592
+   ],
+   [
+    -75.1600813,
+    39.9513527
+   ],
+   [
+    -75.1600891,
+    39.9513537
+   ],
+   [
+    -75.1600953,
+    39.9513241
+   ],
+   [
+    -75.1600954,
+    39.9513236
+   ],
+   [
+    -75.1600746,
+    39.9513209
+   ],
+   [
+    -75.1600678,
+    39.9513201
+   ],
+   [
+    -75.16011,
+    39.9511205
+   ],
+   [
+    -75.1601271,
+    39.9510398
+   ],
+   [
+    -75.1601283,
+    39.95104
+   ],
+   [
+    -75.1601399,
+    39.9510414
+   ],
+   [
+    -75.160143,
+    39.9510418
+   ],
+   [
+    -75.1601449,
+    39.951042
+   ],
+   [
+    -75.1601468,
+    39.9510331
+   ],
+   [
+    -75.1601599,
+    39.9509713
+   ],
+   [
+    -75.1601618,
+    39.9509621
+   ],
+   [
+    -75.1601619,
+    39.9509619
+   ],
+   [
+    -75.1601778,
+    39.9509639
+   ],
+   [
+    -75.1602021,
+    39.9509669
+   ],
+   [
+    -75.1606264,
+    39.95102
+   ],
+   [
+    -75.1606275,
+    39.9510202
+   ],
+   [
+    -75.1606273,
+    39.9510211
+   ],
+   [
+    -75.16057,
+    39.9512923
+   ],
+   [
+    -75.1605667,
+    39.951308
+   ],
+   [
+    -75.160565,
+    39.9513162
+   ],
+   [
+    -75.1605624,
+    39.9513284
+   ],
+   [
+    -75.1605447,
+    39.9514122
+   ],
+   [
+    -75.1605768,
+    39.9514162
+   ],
+   [
+    -75.160563,
+    39.9514815
+   ],
+   [
+    -75.1605627,
+    39.9514829
+   ],
+   [
+    -75.1604872,
+    39.9518767
+   ],
+   [
+    -75.1604263,
+    39.9518691
+   ],
+   [
+    -75.1604115,
+    39.9518672
+   ],
+   [
+    -75.1604145,
+    39.951853
+   ],
+   [
+    -75.1603334,
+    39.9518429
+   ],
+   [
+    -75.1603175,
+    39.9518409
+   ],
+   [
+    -75.1603162,
+    39.9518467
+   ],
+   [
+    -75.1603126,
+    39.9518638
+   ],
+   [
+    -75.1603107,
+    39.9518727
+   ],
+   [
+    -75.1603022,
+    39.9518717
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 491477 (1200 MARKET ST, 'Loews Philadelphia Hotel'); OSM way 42784724 outlines the same building, its parts listed below.",
+  "replaces": {
+   "li_footprint_ids": [
+    491477
+   ],
+   "osm_ways": [
+    42784724,
+    336594395,
+    338481671,
+    338329002,
+    336594398,
+    338426266,
+    336594399,
+    333012751,
+    336594397,
+    338426267,
+    338329003
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 13.22,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 491477 (scripts/50_landmark_measure.py, output/landmarks/measure/psfs.json)."
+  },
+  "height_total_m": {
+   "value": 149.657,
+   "unit": "m",
+   "source": "https://npgallery.nps.gov/GetAsset/08bfe106-f049-4339-be2a-f54f118f8d1a",
+   "note": "Published as 491 ft. NHL nomination: 'The PSFS Building, with its 36 stories, is 491 feet high'. The LiDAR puts the spine's roof at 150 m (492 ft), so the figure is to the spine, not the sign (research notes)."
+  },
+  "base_m": {
+   "value": 21.0,
+   "unit": "m",
+   "source": "https://www.openstreetmap.org/way/336594395",
+   "note": "OSM height=21 on way 336594395, the granite base under the office wing; the LiDAR's median inside it is 138.15 m (ODbL)."
+  },
+  "wing_m": {
+   "value": 139.0,
+   "unit": "m",
+   "source": "https://www.openstreetmap.org/way/338481671",
+   "note": "OSM height=139 on way 338481671, the office wing's roof; the LiDAR's median inside it is 139.05 m (ODbL)."
+  },
+  "sign_base_m": {
+   "value": 139.0,
+   "unit": "m",
+   "source": "https://www.openstreetmap.org/way/338329002",
+   "note": "OSM min_height=139 on way 338329002, the sign's foot on the office wing's roof; the LiDAR's median inside it is 147.27 m (ODbL)."
+  },
+  "sign_top_m": {
+   "value": 147.27,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height inside OSM way 338329002 (the sign; research notes: 145-147 m) (scripts/50_landmark_measure.py, output/landmarks/measure/psfs.json)."
+  },
+  "spine_m": {
+   "value": 150.0,
+   "unit": "m",
+   "source": "https://www.openstreetmap.org/way/336594398",
+   "note": "OSM height=150 on way 336594398, the spine; the LiDAR's median inside it is 149.69 m (ODbL)."
+  },
+  "west_low_m": {
+   "value": 128.0,
+   "unit": "m",
+   "source": "https://www.openstreetmap.org/way/338426266",
+   "note": "OSM height=128 on way 338426266, the light-colored lower part at the spine's west end; the LiDAR's median inside it is 136.68 m (ODbL)."
+  },
+  "west_high_m": {
+   "value": 136.68,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height inside OSM way 336594399 (above min_height 128) (scripts/50_landmark_measure.py, output/landmarks/measure/psfs.json)."
+  },
+  "west_high_z0_m": {
+   "value": 128.0,
+   "unit": "m",
+   "source": "https://www.openstreetmap.org/way/336594399",
+   "note": "OSM min_height=128 on way 336594399, the dark upper part at the spine's west end; the LiDAR's median inside it is 136.68 m (ODbL)."
+  },
+  "south_m": {
+   "value": 28.0,
+   "unit": "m",
+   "source": "https://www.openstreetmap.org/way/333012751",
+   "note": "OSM height=28 on way 333012751, the south block (hotel); the LiDAR's median inside it is 27.55 m (ODbL)."
+  },
+  "strip_m": {
+   "value": 20.0,
+   "unit": "m",
+   "source": "https://www.openstreetmap.org/way/336594397",
+   "note": "OSM height=20 on way 336594397, the base along 12th Street; the LiDAR's median inside it is 22.5 m (ODbL)."
+  },
+  "west_block_m": {
+   "value": 33.0,
+   "unit": "m",
+   "source": "https://www.openstreetmap.org/way/338426267",
+   "note": "OSM height=33 on way 338426267, the block beside the office wing at the party line; the LiDAR's median inside it is 36.75 m (ODbL)."
+  },
+  "notch_m": {
+   "value": 28.0,
+   "unit": "m",
+   "source": "https://www.openstreetmap.org/way/338329003",
+   "note": "OSM height=28 on way 338329003, a small dark part by the spine; the LiDAR's median inside it is 136.69 m (ODbL)."
+  },
+  "letter_m": {
+   "value": 8.23,
+   "unit": "m",
+   "source": "https://whyy.org/articles/psfs-sign-to-flip-from-neon-to-led/",
+   "note": "Published as 27 ft. WHYY gives 26 ft ('the 26-foot high letters'); Wikipedia 27 ft; scaled from HABS photo PA-1533-13, about 26.6 ft (research notes)."
+  },
+  "floor_height_m": {
+   "value": 3.688,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The office wing from the base (21 m, OSM) to its roof (139 m) over about 32 floors: the NHL nomination's 36 stories less about four in the base and banking hall (its 'twenty-seven floors of office space' sit within them). Drawn one window row per floor; the count is ours."
+  }
+ },
+ "colors": {
+  "granite": {
+   "rgb": [
+    74,
+    82,
+    89
+   ],
+   "source": "https://www.openstreetmap.org/way/336594395",
+   "method": "osm",
+   "note": "OSM building:colour=#4A5259 on way 336594395, the base (polished dark gray granite, NHL) (ODbL)."
+  },
+  "limestone": {
+   "rgb": [
+    195,
+    199,
+    176
+   ],
+   "source": "https://www.openstreetmap.org/way/338481671",
+   "method": "osm",
+   "note": "OSM building:colour=#C3C7B0 on way 338481671, the office wing (limestone piers, buff brick spandrels) (ODbL)."
+  },
+  "spine": {
+   "rgb": [
+    52,
+    56,
+    62
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The spine's 'black and gray glazed brick' (NHL); OSM's building:colour=#697A82 on way 336594398 drew a light blue-gray slab, lighter than the spine in the HABS color photo (https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg), so this near-black is our pick."
+  },
+  "sign_panel": {
+   "rgb": [
+    6,
+    105,
+    162
+   ],
+   "source": "https://www.openstreetmap.org/way/338329002",
+   "method": "osm",
+   "note": "OSM building:colour=#0669A2 on way 338329002, the sign (blue in the 1985 HABS color photo; its color today isn't confirmed) (ODbL)."
+  },
+  "letters": {
+   "rgb": [
+    240,
+    238,
+    230
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "White letters on the panel by day (Wikipedia; WHYY), our pick."
+  },
+  "window": {
+   "rgb": [
+    52,
+    60,
+    70
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark gray-blue glass in the office wing's window groups (HABS color photo https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg), our pick."
+  },
+  "roof": {
+   "rgb": [
+    187,
+    180,
+    157
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:491477"
+   },
+   "note": "The roofs seen from above: median of the lit pixels (darkest 25% dropped) inside li 491477 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/psfs.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.160574,
+       39.9511203
+      ],
+      [
+       -75.1605203,
+       39.9513735
+      ],
+      [
+       -75.1604973,
+       39.9513706
+      ],
+      [
+       -75.1604913,
+       39.9513989
+      ],
+      [
+       -75.160138,
+       39.9513549
+      ],
+      [
+       -75.1601454,
+       39.9513204
+      ],
+      [
+       -75.1601101,
+       39.951316
+      ],
+      [
+       -75.1601411,
+       39.9511699
+      ],
+      [
+       -75.1601672,
+       39.9510467
+      ],
+      [
+       -75.1602654,
+       39.9510589
+      ],
+      [
+       -75.1602607,
+       39.9510812
+      ],
+      [
+       -75.160574,
+       39.9511203
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/333012751",
+     "note": "OSM way 333012751, the south block (ODbL)."
+    },
+    "eave_m": "south_m",
+    "wall_color": "granite",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1602654,
+       39.9510589
+      ],
+      [
+       -75.1601672,
+       39.9510467
+      ],
+      [
+       -75.1601823,
+       39.9509747
+      ],
+      [
+       -75.1606414,
+       39.9510316
+      ],
+      [
+       -75.160559,
+       39.951407
+      ],
+      [
+       -75.1604913,
+       39.9513989
+      ],
+      [
+       -75.1604973,
+       39.9513706
+      ],
+      [
+       -75.1605203,
+       39.9513735
+      ],
+      [
+       -75.160574,
+       39.9511203
+      ],
+      [
+       -75.1602607,
+       39.9510812
+      ],
+      [
+       -75.1602654,
+       39.9510589
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/336594397",
+     "note": "OSM way 336594397, the base along 12th Street (ODbL)."
+    },
+    "eave_m": "strip_m",
+    "wall_color": "granite",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1603895,
+       39.9514879
+      ],
+      [
+       -75.1605385,
+       39.9515064
+      ],
+      [
+       -75.1604639,
+       39.9518524
+      ],
+      [
+       -75.1603168,
+       39.9518334
+      ],
+      [
+       -75.1603895,
+       39.9514879
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/338426267",
+     "note": "OSM way 338426267, beside the office wing (ODbL)."
+    },
+    "eave_m": "west_block_m",
+    "wall_color": "granite",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1600755,
+       39.9518101
+      ],
+      [
+       -75.1600562,
+       39.9518079
+      ],
+      [
+       -75.1601258,
+       39.9514555
+      ],
+      [
+       -75.1601463,
+       39.9514578
+      ],
+      [
+       -75.1601055,
+       39.9516514
+      ],
+      [
+       -75.1600755,
+       39.9518101
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/338329003",
+     "note": "OSM way 338329003, by the spine (ODbL)."
+    },
+    "eave_m": "notch_m",
+    "wall_color": "spine",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1601463,
+       39.9514578
+      ],
+      [
+       -75.1602401,
+       39.9514694
+      ],
+      [
+       -75.1602491,
+       39.9514705
+      ],
+      [
+       -75.1603798,
+       39.9514866
+      ],
+      [
+       -75.1603895,
+       39.9514879
+      ],
+      [
+       -75.1603168,
+       39.9518334
+      ],
+      [
+       -75.1603159,
+       39.9518377
+      ],
+      [
+       -75.1603155,
+       39.9518397
+      ],
+      [
+       -75.1601867,
+       39.9518238
+      ],
+      [
+       -75.1600755,
+       39.9518101
+      ],
+      [
+       -75.1600562,
+       39.9518079
+      ],
+      [
+       -75.1600512,
+       39.9518072
+      ],
+      [
+       -75.1600464,
+       39.9518061
+      ],
+      [
+       -75.1600428,
+       39.9518051
+      ],
+      [
+       -75.1600395,
+       39.9518039
+      ],
+      [
+       -75.1600328,
+       39.9518012
+      ],
+      [
+       -75.1600266,
+       39.9517982
+      ],
+      [
+       -75.1600209,
+       39.9517933
+      ],
+      [
+       -75.1600176,
+       39.9517901
+      ],
+      [
+       -75.1600148,
+       39.9517866
+      ],
+      [
+       -75.160012,
+       39.9517826
+      ],
+      [
+       -75.1600115,
+       39.9517779
+      ],
+      [
+       -75.1600774,
+       39.9514495
+      ],
+      [
+       -75.1601258,
+       39.9514555
+      ],
+      [
+       -75.1601463,
+       39.9514578
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/336594395",
+     "note": "OSM way 336594395, the base under the office wing (ODbL)."
+    },
+    "eave_m": "base_m",
+    "wall_color": "granite",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1603895,
+       39.9514879
+      ],
+      [
+       -75.1603168,
+       39.9518334
+      ],
+      [
+       -75.1603159,
+       39.9518377
+      ],
+      [
+       -75.1603155,
+       39.9518397
+      ],
+      [
+       -75.1601867,
+       39.9518238
+      ],
+      [
+       -75.16022,
+       39.9516656
+      ],
+      [
+       -75.1601055,
+       39.9516514
+      ],
+      [
+       -75.1601463,
+       39.9514578
+      ],
+      [
+       -75.1602401,
+       39.9514694
+      ],
+      [
+       -75.1602491,
+       39.9514705
+      ],
+      [
+       -75.1603798,
+       39.9514866
+      ],
+      [
+       -75.1603895,
+       39.9514879
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/338481671",
+     "note": "OSM way 338481671, the office wing (ODbL)."
+    },
+    "z0_m": "base_m",
+    "eave_m": "wing_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 6.417,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Six bays between seven limestone piers on each long face (HABS photos, research notes), over the wing's 38.5 m."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.1,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 2.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 4.787,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 6.588,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 8.475,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 10.275,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 12.162,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 13.963,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 15.85,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 17.65,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 19.538,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 21.337,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 23.225,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 25.025,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 26.913,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 28.712,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 30.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 32.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 34.288,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 36.087,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 37.975,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 39.775,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 41.663,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 43.462,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 45.35,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 47.15,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 49.038,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 50.837,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 52.725,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 54.525,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 56.413,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 58.212,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 60.1,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 61.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 63.788,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 65.588,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 67.475,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 69.275,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 71.162,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 72.963,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 74.85,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 76.65,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 78.537,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 80.338,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 82.225,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 84.025,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 85.912,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 87.713,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 89.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 91.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 93.287,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 95.088,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 96.975,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 98.775,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 100.662,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 102.463,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 104.35,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 106.15,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 108.037,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 109.838,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 111.725,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A floor's window group, the floor height above the last (research notes: windows in sets of four)."
+       },
+       "t1_m": {
+        "value": 113.525,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glass band, about half the floor (buff brick spandrels between)."
+       },
+       "width_m": {
+        "value": 5.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A group of four windows filling the bay between piers."
+       }
+      }
+     ],
+     "pilaster": {
+      "width_m": {
+       "value": 1.0,
+       "unit": "m",
+       "estimate": true,
+       "reason": "The limestone piers, about 3 ft (a drawing cue at the smallest kept width)."
+      },
+      "color": "limestone"
+     },
+     "min_len_m": {
+      "value": 20.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The long east and west faces and the Market front."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1602401,
+       39.9514694
+      ],
+      [
+       -75.1602491,
+       39.9514705
+      ],
+      [
+       -75.1602795,
+       39.9517646
+      ],
+      [
+       -75.160274,
+       39.9518095
+      ],
+      [
+       -75.1602401,
+       39.9514694
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The east half of OSM way 338329002 (the sign's east panel and its end); its letters face east, away from the camera."
+    },
+    "z0_m": "sign_base_m",
+    "eave_m": "sign_top_m",
+    "wall_color": "sign_panel",
+    "roof": {
+     "form": "flat",
+     "color": "sign_panel"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1602862,
+       39.951829
+      ],
+      [
+       -75.1603074,
+       39.9518318
+      ],
+      [
+       -75.1603798,
+       39.9514866
+      ],
+      [
+       -75.1603895,
+       39.9514879
+      ],
+      [
+       -75.1603168,
+       39.9518334
+      ],
+      [
+       -75.1603159,
+       39.9518377
+      ],
+      [
+       -75.1602763,
+       39.9518326
+      ],
+      [
+       -75.160274,
+       39.9518095
+      ],
+      [
+       -75.1602795,
+       39.9517646
+      ],
+      [
+       -75.1602862,
+       39.951829
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The west half of OSM way 338329002: the sign's west panel, whose letters face the camera."
+    },
+    "z0_m": "sign_base_m",
+    "eave_m": "sign_top_m",
+    "wall_color": "sign_panel",
+    "roof": {
+     "form": "flat",
+     "color": "sign_panel"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 40.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No windows: the sign panel is one field."
+     },
+     "window_color": "letters",
+     "rows": [],
+     "text": [
+      {
+       "text": "PSFS",
+       "t0_m": {
+        "value": 0.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The letters fill the panel (research notes: panel about 27.6 ft, letters 26.6 ft, HABS photo PA-1533-13)."
+       },
+       "t1_m": "letter_m",
+       "letter_w_m": {
+        "value": 5.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The 'P' about 17 ft wide, HABS photo PA-1533-13 (research notes)."
+       },
+       "pitch_m": {
+        "value": 10.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Letter centers about 36 ft (11 m) apart in the same photo, drawn at 10 m so the four letters fit the sign's 36 m (LiDAR)."
+       },
+       "color": "letters"
+      }
+     ],
+     "min_len_m": {
+      "value": 20.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The sign's two long faces, east and west."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1603798,
+       39.9514866
+      ],
+      [
+       -75.1603895,
+       39.9514879
+      ],
+      [
+       -75.1605385,
+       39.9515064
+      ],
+      [
+       -75.160545,
+       39.9514712
+      ],
+      [
+       -75.160559,
+       39.951407
+      ],
+      [
+       -75.1604913,
+       39.9513989
+      ],
+      [
+       -75.160138,
+       39.9513549
+      ],
+      [
+       -75.1600982,
+       39.9513503
+      ],
+      [
+       -75.1600774,
+       39.9514495
+      ],
+      [
+       -75.1601258,
+       39.9514555
+      ],
+      [
+       -75.1601463,
+       39.9514578
+      ],
+      [
+       -75.1602401,
+       39.9514694
+      ],
+      [
+       -75.1602491,
+       39.9514705
+      ],
+      [
+       -75.1603798,
+       39.9514866
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/336594398",
+     "note": "OSM way 336594398, the spine (ODbL)."
+    },
+    "eave_m": "spine_m",
+    "wall_color": "spine",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1601867,
+       39.9518238
+      ],
+      [
+       -75.16022,
+       39.9516656
+      ],
+      [
+       -75.1601055,
+       39.9516514
+      ],
+      [
+       -75.1600755,
+       39.9518101
+      ],
+      [
+       -75.1601867,
+       39.9518238
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/338426266",
+     "note": "OSM way 338426266, the spine's west end, lower part (ODbL)."
+    },
+    "eave_m": "west_low_m",
+    "wall_color": "limestone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1600755,
+       39.9518101
+      ],
+      [
+       -75.1601055,
+       39.9516514
+      ],
+      [
+       -75.16022,
+       39.9516656
+      ],
+      [
+       -75.1601867,
+       39.9518238
+      ],
+      [
+       -75.1600755,
+       39.9518101
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/336594399",
+     "note": "OSM way 336594399, the spine's west end, upper part (ODbL)."
+    },
+    "z0_m": "west_high_z0_m",
+    "eave_m": "west_high_m",
+    "wall_color": "spine",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): the office wing's window groups between limestone piers, one row per floor; the PSFS letters on the sign"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Reference photo: Jack E. Boucher, HABS, public domain, https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+ ],
+ "review": {
+  "open_questions": [
+   "The spine's south face, which the camera sees, has no documented window pattern; drawn plain.",
+   "The sign panel's color today (blue in 1985, dark in recent photos); the letters' exact layout.",
+   "1234 Market (86 m) stands against the west side and hides most of the office wing's west face below that height."
+  ]
+ }
+}

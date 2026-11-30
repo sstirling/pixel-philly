@@ -1,0 +1,879 @@
+{
+ "slug": "baptist_temple",
+ "name": "Baptist Temple (Temple University)",
+ "wikidata": "Q131404802",
+ "kit": "church",
+ "about": "The Baptist Temple (Thomas P. Lonsdale, 1889-91), Russell Conwell's church and now Temple University's Performing Arts Center: 'a building of hewn stone' (Burdette) 107 by 150 ft on Broad Street at Berks. Its west front stands between two square towers under egg-shaped copper domes, with the stained-glass half-rose window over a five-arch arcade and a stone gable above; behind it the hall is a basilica section, a nave gable with lean-to aisles and a cross gable. Massing traced on the LiDAR; front openings scaled from a HABS photo.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.156568,
+    39.9812676
+   ],
+   [
+    -75.1567146,
+    39.9812876
+   ],
+   [
+    -75.1570891,
+    39.9813355
+   ],
+   [
+    -75.1570673,
+    39.9814363
+   ],
+   [
+    -75.1570752,
+    39.9814397
+   ],
+   [
+    -75.1570763,
+    39.9814402
+   ],
+   [
+    -75.1570785,
+    39.9814468
+   ],
+   [
+    -75.1570623,
+    39.9815219
+   ],
+   [
+    -75.1570582,
+    39.9815256
+   ],
+   [
+    -75.1570576,
+    39.9815262
+   ],
+   [
+    -75.1570575,
+    39.9815262
+   ],
+   [
+    -75.1570561,
+    39.9815266
+   ],
+   [
+    -75.1570427,
+    39.9815303
+   ],
+   [
+    -75.157023,
+    39.9816215
+   ],
+   [
+    -75.1570222,
+    39.9816254
+   ],
+   [
+    -75.1570222,
+    39.9816254
+   ],
+   [
+    -75.1569236,
+    39.9816128
+   ],
+   [
+    -75.1565008,
+    39.9815588
+   ],
+   [
+    -75.1565638,
+    39.9812673
+   ],
+   [
+    -75.156568,
+    39.9812678
+   ],
+   [
+    -75.156568,
+    39.9812676
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 329708 (the Temple), about 47.9 x 32.8 m; OSM way 181926832 outlines the same building.",
+  "replaces": {
+   "li_footprint_ids": [
+    329708
+   ],
+   "osm_ways": [
+    181926832
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 28.75,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 329708 (scripts/50_landmark_measure.py, output/landmarks/measure/baptist_temple.json)."
+  },
+  "length_m": {
+   "value": 45.72,
+   "unit": "m",
+   "source": "https://archive.org/download/cu31924029452897/cu31924029452897_djvu.txt",
+   "note": "Published as 150 ft. Robert J. Burdette, The Modern Temple and Templars (1894), public domain, p. 206: 'The clear dimensions are 107 by 150 feet.'"
+  },
+  "width_m": {
+   "value": 32.614,
+   "unit": "m",
+   "source": "https://archive.org/download/cu31924029452897/cu31924029452897_djvu.txt",
+   "note": "Published as 107 ft. Robert J. Burdette, The Modern Temple and Templars (1894), public domain, p. 206 (the 107 ft along Broad). The L&I outline: 32.8 m."
+  },
+  "nave_eave_m": {
+   "value": 17.45,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the mean of the two long edges of the nave's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+  },
+  "nave_ridge_m": {
+   "value": 24.32,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the top of the nave's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+  },
+  "n_aisle_low_m": {
+   "value": 11.49,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the outer (north) edge of the north aisle's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+  },
+  "n_aisle_high_m": {
+   "value": 12.99,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the inner edge, at the clerestory step of the north aisle's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+  },
+  "s_aisle_low_m": {
+   "value": 11.07,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the outer (south) edge of the south aisle's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+  },
+  "s_aisle_high_m": {
+   "value": 13.13,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the inner edge, at the clerestory step of the south aisle's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+  },
+  "cross_eave_m": {
+   "value": 20.76,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the mean of the two edges of the cross gable's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+  },
+  "cross_ridge_m": {
+   "value": 22.63,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the top of the cross gable's median height profile across its ridge, above the ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+  },
+  "n_tower_top_m": {
+   "value": 20.38,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the north tower's wall top on the LiDAR grid (PASDA 7154, scripts/dossiers/dossier_lib.py lidar_axes_grid): the median of its cells more than 3.6 m from the dome's center; above the ground ring."
+  },
+  "s_tower_top_m": {
+   "value": 19.35,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the south tower's wall top on the LiDAR grid (PASDA 7154, scripts/dossiers/dossier_lib.py lidar_axes_grid): the median of its cells more than 3.6 m from the dome's center; above the ground ring."
+  },
+  "n_dome_top_m": {
+   "value": 24.74,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the north tower's dome top on the LiDAR grid (PASDA 7154, scripts/dossiers/dossier_lib.py lidar_axes_grid): the median of its cells within 0.6 m of its highest; above the ground ring."
+  },
+  "s_dome_top_m": {
+   "value": 24.74,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the south tower's dome top on the LiDAR grid (PASDA 7154, scripts/dossiers/dossier_lib.py lidar_axes_grid): the median of its cells within 0.6 m of its highest; above the ground ring."
+  },
+  "height_total_m": {
+   "value": 24.74,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the taller tower's dome top on the LiDAR grid (PASDA 7154, scripts/dossiers/dossier_lib.py lidar_axes_grid): the LiDAR's own datum. Burdette p. 206: 'From the sidewalk to the top of the dome is 90 feet' (27.4 m); the difference is probably the datum (the ground ring's median against Broad Street's sidewalk) plus the finial; see review; above the ground ring."
+  },
+  "dome_d_m": {
+   "value": 6.4,
+   "unit": "m",
+   "estimate": true,
+   "reason": "About 21 ft: 19.5 ft at the facade's scale in HABS photo PA-6662-2, larger since the domes stand back from the facade (research notes, 20-23 ft); the LiDAR cells within 1.5 m of the top span about 5 m."
+  },
+  "rose_d_m": {
+   "value": 8.8,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The half-rose window's tracery about 29 ft across, scaled from HABS photo PA-6662-2 (Joseph Elliott, 2000, public domain; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3817/photos/213258pu.tif), a near-frontal view set to Burdette's 107 ft width and checked against his 60 ft balcony (research notes); facade-plane elements only, about +-3%."
+  },
+  "rose_spring_m": {
+   "value": 9.8,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Its spring line about 32 ft above the sidewalk, scaled from HABS photo PA-6662-2 (Joseph Elliott, 2000, public domain; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3817/photos/213258pu.tif), a near-frontal view set to Burdette's 107 ft width and checked against his 60 ft balcony (research notes); facade-plane elements only, about +-3%."
+  },
+  "rose_crown_m": {
+   "value": 14.4,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Its crown about 47 ft, scaled from HABS photo PA-6662-2 (Joseph Elliott, 2000, public domain; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3817/photos/213258pu.tif), a near-frontal view set to Burdette's 107 ft width and checked against his 60 ft balcony (research notes); facade-plane elements only, about +-3%."
+  },
+  "archivolt_w_m": {
+   "value": 1.35,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The stone archivolt ring: about 38 ft across outside, so (38 - 29) / 2 ft each side, scaled from HABS photo PA-6662-2 (Joseph Elliott, 2000, public domain; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3817/photos/213258pu.tif), a near-frontal view set to Burdette's 107 ft width and checked against his 60 ft balcony (research notes); facade-plane elements only, about +-3%."
+  },
+  "string_course_m": {
+   "value": 8.2,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The ground story's string course, the top of the arcade zone, about 27 ft, scaled from HABS photo PA-6662-2 (Joseph Elliott, 2000, public domain; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3817/photos/213258pu.tif), a near-frontal view set to Burdette's 107 ft width and checked against his 60 ft balcony (research notes); facade-plane elements only, about +-3%."
+  }
+ },
+ "colors": {
+  "stone": {
+   "rgb": [
+    178,
+    168,
+    148
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Rock-faced 'Chester County stone' (WHYY), light gray with a warm buff cast in HABS color photo PA-6662-16 (https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa3800/pa3817/color/215087cv.jpg; research notes); our pick."
+  },
+  "trim": {
+   "rgb": [
+    206,
+    198,
+    180
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The smooth-dressed trim, lighter than the ashlar (same photo); our pick."
+  },
+  "copper": {
+   "rgb": [
+    104,
+    150,
+    132
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The domes' blue-green verdigris in the 2000 color photo (research notes); a 2017 photo may show them darker, unconfirmed. Our pick."
+  },
+  "glass": {
+   "rgb": [
+    62,
+    54,
+    66
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The stained-glass half-rose window and arcade openings in daylight, dark; our pick."
+  },
+  "window": {
+   "rgb": [
+    48,
+    46,
+    50
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark openings; our pick."
+  },
+  "roof": {
+   "rgb": [
+    153,
+    148,
+    124
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:329708"
+   },
+   "note": "The hall's roofs seen from above: median of the lit pixels (darkest 25% dropped) inside li 329708 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/baptist_temple.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1565231,
+       39.981476
+      ],
+      [
+       -75.1570491,
+       39.9815445
+      ],
+      [
+       -75.1570832,
+       39.9813884
+      ],
+      [
+       -75.1565573,
+       39.9813198
+      ],
+      [
+       -75.1565231,
+       39.981476
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -22.5..23.0 m by t -7.0..10.5 m in the L&I footprint's axes (s toward Broad Street, t toward the south; scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": "nave_eave_m",
+    "wall_color": "stone",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "nave_ridge_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "stone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 3.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The five-arch arcade across the 17.5 m between the towers (HABS photo PA-6662-2: window, door, window, door, window)."
+     },
+     "window_color": "glass",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arcade's openings over the steps: doors about 7.3 ft wide to 19.5 ft, windows 4.7 ft from 8.4 to 18.3 ft, drawn alike, scaled from HABS photo PA-6662-2 (Joseph Elliott, 2000, public domain; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3817/photos/213258pu.tif), a near-frontal view set to Burdette's 107 ft width and checked against his 60 ft balcony (research notes); facade-plane elements only, about +-3%."
+       },
+       "t1_m": {
+        "value": 5.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Between the doors' and the windows' widths, same scaling."
+       },
+       "shape": "arch"
+      }
+     ],
+     "min_len_m": {
+      "value": 15.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The front and the long walls (the arcade on the long walls falls behind the aisles)."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1570491,
+       39.9815445
+      ],
+      [
+       -75.1570525,
+       39.9815449
+      ],
+      [
+       -75.1570867,
+       39.9813888
+      ],
+      [
+       -75.1570832,
+       39.9813884
+      ],
+      [
+       -75.1570491,
+       39.9815445
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A 0.3 m slab on the front between the towers, carrying the half-rose window (a facade that paints only the 17.5 m front)."
+    },
+    "z0_m": "string_course_m",
+    "eave_m": "nave_eave_m",
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 17.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One window centered on the front."
+     },
+     "window_color": "glass",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "rose_spring_m above the slab's base at string_course_m."
+       },
+       "t1_m": {
+        "value": 6.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "rose_crown_m above the slab's base."
+       },
+       "width_m": "rose_d_m",
+       "shape": "arch"
+      }
+     ],
+     "surround": {
+      "width_m": "archivolt_w_m",
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 15.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The front only."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1565067,
+       39.9815509
+      ],
+      [
+       -75.1569402,
+       39.9816074
+      ],
+      [
+       -75.1569566,
+       39.9815324
+      ],
+      [
+       -75.1565231,
+       39.981476
+      ],
+      [
+       -75.1565067,
+       39.9815509
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -22.5..15.0 m by t -15.4..-7.0 m in the L&I footprint's axes (s toward Broad Street, t toward the south; scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing."
+    },
+    "eave_m": "n_aisle_low_m",
+    "wall_color": "stone",
+    "roof": {
+     "form": "shed",
+     "ridge_m": "n_aisle_high_m",
+     "color": "roof",
+     "rise_deg": {
+      "value": 189.6,
+      "unit": "degrees",
+      "estimate": true,
+      "reason": "Toward the nave (south), the footprint's cross axis (dossier_lib.bearing_across)."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1565573,
+       39.9813198
+      ],
+      [
+       -75.1569908,
+       39.9813763
+      ],
+      [
+       -75.1570023,
+       39.9813237
+      ],
+      [
+       -75.1565688,
+       39.9812672
+      ],
+      [
+       -75.1565573,
+       39.9813198
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -22.5..15.0 m by t 10.5..16.4 m in the L&I footprint's axes (s toward Broad Street, t toward the south; scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. Its south wall abuts the old College Hall, so it gets no paint."
+    },
+    "eave_m": "s_aisle_low_m",
+    "wall_color": "stone",
+    "roof": {
+     "form": "shed",
+     "ridge_m": "s_aisle_high_m",
+     "color": "roof",
+     "rise_deg": {
+      "value": 9.6,
+      "unit": "degrees",
+      "estimate": true,
+      "reason": "Toward the nave (north), the footprint's cross axis."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1568651,
+       39.9815976
+      ],
+      [
+       -75.1569229,
+       39.9816051
+      ],
+      [
+       -75.1569849,
+       39.9813214
+      ],
+      [
+       -75.1569271,
+       39.9813139
+      ],
+      [
+       -75.1568651,
+       39.9815976
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s 8.5..13.5 m by t -15.4..16.4 m in the L&I footprint's axes (s toward Broad Street, t toward the south; scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The cross gable behind the towers (HABS photos 1 and 4 show its gables on the north and south)."
+    },
+    "eave_m": "cross_eave_m",
+    "wall_color": "stone",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "cross_ridge_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "stone"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1569402,
+       39.9816074
+      ],
+      [
+       -75.1570327,
+       39.9816194
+      ],
+      [
+       -75.1570479,
+       39.9815498
+      ],
+      [
+       -75.1569554,
+       39.9815378
+      ],
+      [
+       -75.1569402,
+       39.9816074
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s 15.0..23.0 m by t -15.4..-7.6 m in the L&I footprint's axes (s toward Broad Street, t toward the south; scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The north tower (about 25 ft across the front, research notes)."
+    },
+    "eave_m": "n_tower_top_m",
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 7.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One axis per tower face."
+     },
+     "window_color": "glass",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 0.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The tower's round-arched doorway, its archivolt crown about 22 ft, scaled from HABS photo PA-6662-2 (Joseph Elliott, 2000, public domain; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3817/photos/213258pu.tif), a near-frontal view set to Burdette's 107 ft width and checked against his 60 ft balcony (research notes); facade-plane elements only, about +-3%."
+       },
+       "t1_m": {
+        "value": 6.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "shape": "arch"
+      },
+      {
+       "t0_m": {
+        "value": 10.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The paired round-arched upper windows, sills about 34 ft, crowns about 44.5 ft, drawn as one opening (each 2.8 ft wide), scaled from HABS photo PA-6662-2 (Joseph Elliott, 2000, public domain; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3817/photos/213258pu.tif), a near-frontal view set to Burdette's 107 ft width and checked against his 60 ft balcony (research notes); facade-plane elements only, about +-3%."
+       },
+       "t1_m": {
+        "value": 13.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 2.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The pair with its mullion, same scaling."
+       },
+       "shape": "arch"
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 8.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The ground story's string course, a light band (a drawing cue), same scaling."
+       },
+       "t1_m": {
+        "value": 9.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A 1 m band."
+       },
+       "color": "trim"
+      }
+     ],
+     "min_len_m": {
+      "value": 6.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The towers' faces."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1569878,
+       39.9813897
+      ],
+      [
+       -75.1570803,
+       39.9814018
+      ],
+      [
+       -75.1570948,
+       39.9813358
+      ],
+      [
+       -75.1570023,
+       39.9813237
+      ],
+      [
+       -75.1569878,
+       39.9813897
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s 15.0..23.0 m by t 9.0..16.4 m in the L&I footprint's axes (s toward Broad Street, t toward the south; scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The south tower (about 25 ft across the front, research notes)."
+    },
+    "eave_m": "s_tower_top_m",
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "stone"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 7.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One axis per tower face."
+     },
+     "window_color": "glass",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 0.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The tower's round-arched doorway, its archivolt crown about 22 ft, scaled from HABS photo PA-6662-2 (Joseph Elliott, 2000, public domain; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3817/photos/213258pu.tif), a near-frontal view set to Burdette's 107 ft width and checked against his 60 ft balcony (research notes); facade-plane elements only, about +-3%."
+       },
+       "t1_m": {
+        "value": 6.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "shape": "arch"
+      },
+      {
+       "t0_m": {
+        "value": 10.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The paired round-arched upper windows, sills about 34 ft, crowns about 44.5 ft, drawn as one opening (each 2.8 ft wide), scaled from HABS photo PA-6662-2 (Joseph Elliott, 2000, public domain; https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3817/photos/213258pu.tif), a near-frontal view set to Burdette's 107 ft width and checked against his 60 ft balcony (research notes); facade-plane elements only, about +-3%."
+       },
+       "t1_m": {
+        "value": 13.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 2.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The pair with its mullion, same scaling."
+       },
+       "shape": "arch"
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 8.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The ground story's string course, a light band (a drawing cue), same scaling."
+       },
+       "t1_m": {
+        "value": 9.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A 1 m band."
+       },
+       "color": "trim"
+      }
+     ],
+     "min_len_m": {
+      "value": 6.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The towers' faces."
+     }
+    }
+   },
+   {
+    "type": "dome",
+    "center": {
+     "value": [
+      -75.1569886,
+      39.9815757
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The north dome's center: the mean of the LiDAR cells within 0.6 m of its top."
+    },
+    "z0_m": "n_tower_top_m",
+    "base_d_m": "dome_d_m",
+    "top_d_m": {
+     "value": 0.6,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The dome's small top (a finial ring), drawn flat."
+    },
+    "height_m": {
+     "value": 4.35,
+     "unit": "m",
+     "estimate": true,
+     "reason": "n_dome_top_m less n_tower_top_m: the egg-shaped dome rises from inside the tower's parapet."
+    },
+    "color": "copper"
+   },
+   {
+    "type": "dome",
+    "center": {
+     "value": [
+      -75.1570376,
+      39.9813547
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The south dome's center: the mean of the LiDAR cells within 0.6 m of its top."
+    },
+    "z0_m": "s_tower_top_m",
+    "base_d_m": "dome_d_m",
+    "top_d_m": {
+     "value": 0.6,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The dome's small top (a finial ring), drawn flat."
+    },
+    "height_m": {
+     "value": 5.4,
+     "unit": "m",
+     "estimate": true,
+     "reason": "s_dome_top_m less s_tower_top_m: the egg-shaped dome rises from inside the tower's parapet."
+    },
+    "color": "copper"
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): the five-arch arcade, the half-rose window with its archivolt, the towers' arched doors and paired upper windows"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Dimensions: Robert J. Burdette, The Modern Temple and Templars (1894), public domain, https://archive.org/download/cu31924029452897/cu31924029452897_djvu.txt",
+  "Photos for scaling and color: HABS PA-6662, Baptist Temple (Joseph Elliott, 2000; Library of Congress, public domain), https://www.loc.gov/item/pa3817/?fo=json"
+ ],
+ "review": {
+  "open_questions": [
+   "The dome tops measure about 25 m above the LiDAR's ground ring, against Burdette's 90 ft (27.4 m) from the sidewalk; the ground ring may sit above Broad Street's sidewalk, and the domes may carry finials the LiDAR misses.",
+   "No plan or roof plan is published: the nave, aisles, cross gable and towers are LiDAR tracings. Two raised features on the ridge toward the rear (about 2 m above it, LiDAR) aren't identified or drawn.",
+   "The stone and dome colors are picks from the 2000 HABS color photo; the domes may be darker since the 2008-10 renovation.",
+   "Reference photo picks: the two CC0 Commons photos (2016, 2017) carry an 'All rights reserved' line in their file data; HABS PA-6662-4 (from the southwest) and -16 (color) are public domain alternatives for Stephen's pick."
+  ]
+ }
+}

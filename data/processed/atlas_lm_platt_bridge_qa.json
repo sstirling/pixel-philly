@@ -1,0 +1,119 @@
+{
+  "buildings_downloaded": 71,
+  "buildings_in_scene": 572,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 54,
+    "default": 1,
+    "max_hgt": 16
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 12898,
+      "address": "3144 W PASSYUNK AVE",
+      "approx_hgt_ft": 1,
+      "max_hgt_ft": 3.60995133
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": "lm-platt_bridge-deck-37",
+      "h": 43.34
+    },
+    {
+      "id": "lm-platt_bridge-deck-36",
+      "h": 43.31
+    },
+    {
+      "id": "lm-platt_bridge-deck-42",
+      "h": 43.22
+    },
+    {
+      "id": "lm-platt_bridge-deck-43",
+      "h": 43.21
+    },
+    {
+      "id": "lm-platt_bridge-deck-41",
+      "h": 43.2
+    },
+    {
+      "id": "lm-platt_bridge-deck-44",
+      "h": 43.17
+    },
+    {
+      "id": "lm-platt_bridge-deck-48",
+      "h": 43.17
+    },
+    {
+      "id": "lm-platt_bridge-deck-40",
+      "h": 43.14
+    },
+    {
+      "id": "lm-platt_bridge-deck-45",
+      "h": 43.1
+    },
+    {
+      "id": "lm-platt_bridge-deck-38",
+      "h": 43.06
+    }
+  ],
+  "trees_in_scene": 1,
+  "ground_texture_px": [
+    7424,
+    7168
+  ],
+  "ground_texture_source_px": [
+    7424,
+    7168
+  ],
+  "uv_fit_max_residual_m": 1.0167657642242273e-05,
+  "ground_median_filter_px": 5,
+  "frames": 27,
+  "lidar_buildings_shaped": 30,
+  "lidar_fallback_single_height": 15,
+  "lidar_parts": 79,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 27,
+  "lidar_structure_parts": 56,
+  "lidar_structure_area_m2": 5068.2,
+  "lidar_structures_dropped_photo": 20,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 0.0,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "platt_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 396,
+      "tubes": 154,
+      "facet_groups": 4,
+      "replaced_parts": 0,
+      "notes": []
+    }
+  },
+  "facade_join": {
+    "unmatched": 29,
+    "address": 2,
+    "parcel": 40
+  },
+  "facade_match_rate": 0.592,
+  "facade_styles": {
+    "other": 32,
+    "warehouse": 10
+  },
+  "facade_materials": {
+    "brick": 32,
+    "metal": 10
+  },
+  "facade_colour_source": {
+    "palette": 38,
+    "aerial": 4
+  },
+  "facade_osm_footprints": 0,
+  "facade_osm_items": 0,
+  "facade_street_fronts": 0,
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 1084583,
+  "bridge_deck_shadow_kept_px": 65853
+}

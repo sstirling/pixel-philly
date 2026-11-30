@@ -35,3 +35,22 @@ def test_real_offset_still_fails():
     expected = rowhouses()
     rendered = np.roll(expected, 4, axis=1)  # a 4 px misregistration
     assert align.tolerant_iou(rendered, expected) < 0.9
+
+
+def test_tubes_are_projected_as_lines_as_wide_as_the_tube():
+    # A level 100 m tube of radius 1 m at 20 m: its silhouette is the
+    # projected centerline widened by the radius in screen pixels (the
+    # renderer draws tubes white in the mask, so 09 must expect them)
+    import pytest
+    from shapely.geometry import Point
+
+    from pixelphilly.projection import IsoCamera
+
+    cam = IsoCamera(view_bearing_deg=54, elevation_deg=45, meters_per_pixel=0.2)
+    tube = {"id": "t", "pts": [[0.0, 0.0, 20.0], [100.0, 0.0, 20.0]], "r": 1.0, "color": [1, 2, 3]}
+    (sil,) = align.silhouettes([], cam, None, [tube])
+    x, y = cam.world_to_screen(np.array([0.0, 100.0]), np.array([0.0, 0.0]), 20.0)
+    length = float(np.hypot(x[1] - x[0], y[1] - y[0]))
+    assert sil.area == pytest.approx(length * 2 * 1.0 / 0.2, rel=0.05)
+    assert sil.contains(Point((x[0] + x[1]) / 2, (y[0] + y[1]) / 2))
+    assert align.silhouettes([], cam, None, None) == []

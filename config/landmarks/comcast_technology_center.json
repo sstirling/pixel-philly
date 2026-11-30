@@ -1,0 +1,511 @@
+{
+ "slug": "comcast_technology_center",
+ "name": "Comcast Technology Center",
+ "wikidata": "Q16958963",
+ "kit": "tower_stages",
+ "about": "Foster + Partners' 60-story tower (2018) at 18th and Arch, 1,121 ft to the top of its glass blades: a 'shoe-box-shaped' podium about 70 ft high running the block from 18th to 19th (Saffron), and rising from its middle a stepped glass tower, two wings either side of a central spine with glass elevators on the 19th Street (west) face. The spine reaches the main roof at 911 ft; the cooling-tower enclosure (995 ft) and the illuminated glass blades (1,121 ft) stand at its west end. Heights of the top tiers from SkyscraperPage (citing the 2014 Civic Design Review filing) and Saffron; the wings' from the LiDAR.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1697713,
+    39.9547237
+   ],
+   [
+    -75.1710736,
+    39.9548858
+   ],
+   [
+    -75.1709938,
+    39.9552654
+   ],
+   [
+    -75.1708044,
+    39.9552398
+   ],
+   [
+    -75.1707849,
+    39.955337
+   ],
+   [
+    -75.1699423,
+    39.9552326
+   ],
+   [
+    -75.1699532,
+    39.9551535
+   ],
+   [
+    -75.1697046,
+    39.955122
+   ],
+   [
+    -75.1697713,
+    39.9547237
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 418347 (1800 ARCH ST): the podium and tower. OSM way 317178904 outlines the same building.",
+  "replaces": {
+   "li_footprint_ids": [
+    418347
+   ],
+   "osm_ways": [
+    317178904,
+    749649288,
+    781052212,
+    781052211,
+    686345701,
+    749649285,
+    749649286,
+    749649287
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 8.88,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 418347 (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_technology_center.json)."
+  },
+  "height_total_m": {
+   "value": 341.681,
+   "unit": "m",
+   "source": "https://www.inquirer.com/real-estate/inga-saffron/a/technology-center-height-philadelphia-skyscraper-review-inga-saffron-20190109.html",
+   "note": "Published as 1121 ft. Saffron, Inquirer, Jan. 9, 2019; Enclos (https://enclos.com/project/comcast-technology-center-1800-arch-st/) and Thornton Tomasetti agree. The LiDAR's top: 344.9 m (L&I 418347)."
+  },
+  "main_roof_m": {
+   "value": 277.673,
+   "unit": "m",
+   "source": "https://skyscraperpage.com/b101397",
+   "note": "Published as 911 ft. SkyscraperPage (secondary), citing the City's Civic Design Review application of Feb. 27, 2014: 'main roof deck'. Saffron's '210-foot mast' over 1,121 ft gives the same. LiDAR median 278.3 m inside OSM way 749649288."
+  },
+  "cooling_m": {
+   "value": 303.276,
+   "unit": "m",
+   "source": "https://skyscraperpage.com/b101397",
+   "note": "Published as 995 ft. SkyscraperPage (secondary), citing the 2014 CDR filing: 'cooling tower roof'. The glass blades extend '126 feet' above it (Foster + Partners in Architect, https://www.architectmagazine.com/?p=270331)."
+  },
+  "podium_m": {
+   "value": 21.336,
+   "unit": "m",
+   "source": "https://www.inquirer.com/real-estate/inga-saffron/a/technology-center-height-philadelphia-skyscraper-review-inga-saffron-20190109.html",
+   "note": "Published as 70 ft. Saffron: a '70-foot-high' podium (the CDR filing, via SkyscraperPage, gives 71 ft). LiDAR median 20.5 m on its east part (OSM way 686345701)."
+  },
+  "north_wing_m": {
+   "value": 201.27,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height inside OSM way 781052212 (the north wing's roof; no source gives it) (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_technology_center.json)."
+  },
+  "south_wing_m": {
+   "value": 200.25,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height inside OSM way 781052211 (the south wing's roof) (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_technology_center.json)."
+  },
+  "floor_height_m": {
+   "value": 4.42,
+   "unit": "m",
+   "source": "https://enclos.com/project/comcast-technology-center-1800-arch-st/",
+   "note": "Published as 14 ft 6 in. Enclos: 'The typical unit module is 5' wide by 14'6\" tall', one floor."
+  },
+  "module_m": {
+   "value": 1.524,
+   "unit": "m",
+   "source": "https://enclos.com/project/comcast-technology-center-1800-arch-st/",
+   "note": "Published as 5 ft. Enclos: the unit module's width."
+  }
+ },
+ "colors": {
+  "glass": {
+   "rgb": [
+    180,
+    188,
+    192
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Comcast_Technology_Center_a.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/comcast_technology_center/1_wikimedia_commons.jpg",
+    "box": [
+     560,
+     1300,
+     850,
+     1750
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The tower's glass on its lit face, sky reflection included: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "mullion": {
+   "rgb": [
+    176,
+    180,
+    186
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The 'thin metal bands' and stainless chevron panels (Saffron; Enclos); a light steel gray, our pick."
+  },
+  "podium": {
+   "rgb": [
+    150,
+    150,
+    148
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The 'virtually opaque' podium with 'corrugated bands' (Saffron); not in the reference photo, our pick of a mid gray."
+  },
+  "roof": {
+   "rgb": [
+    143,
+    139,
+    136
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:418347"
+   },
+   "note": "The roofs seen from above: median of the lit pixels (darkest 25% dropped) inside li 418347 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_technology_center.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": "footprint",
+    "eave_m": "podium_m",
+    "wall_color": "podium",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 30.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No windows: the podium is 'virtually opaque, with only narrow slits for windows above the ground floor' (Saffron)."
+     },
+     "window_color": "glass",
+     "rows": [],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 6.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "One of the podium's 'corrugated bands … like racing stripes' (Saffron); spacing and width are our picks (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 7.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 1 m, the smallest mark the drawings keep."
+       },
+       "color": "mullion"
+      },
+      {
+       "t0_m": {
+        "value": 11.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "One of the podium's 'corrugated bands … like racing stripes' (Saffron); spacing and width are our picks (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 12.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 1 m, the smallest mark the drawings keep."
+       },
+       "color": "mullion"
+      },
+      {
+       "t0_m": {
+        "value": 16.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "One of the podium's 'corrugated bands … like racing stripes' (Saffron); spacing and width are our picks (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 17.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 1 m, the smallest mark the drawings keep."
+       },
+       "color": "mullion"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Every wall the camera sees."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1707396,
+       39.9552756
+      ],
+      [
+       -75.1707648,
+       39.9551628
+      ],
+      [
+       -75.1707712,
+       39.9551362
+      ],
+      [
+       -75.1700344,
+       39.9550392
+      ],
+      [
+       -75.1700032,
+       39.9551791
+      ],
+      [
+       -75.1707396,
+       39.9552756
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/781052212",
+     "note": "OSM way 781052212, the north wing (43 levels) (ODbL)."
+    },
+    "eave_m": "north_wing_m",
+    "wall_color": "glass",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "curtain": {
+     "glass_color": "glass",
+     "mullion_color": "mullion",
+     "floor_m": "floor_height_m",
+     "module_m": "module_m"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1700699,
+       39.9548807
+      ],
+      [
+       -75.1700955,
+       39.9547662
+      ],
+      [
+       -75.1700988,
+       39.9547512
+      ],
+      [
+       -75.1708487,
+       39.9548498
+      ],
+      [
+       -75.170825,
+       39.954956
+      ],
+      [
+       -75.1708205,
+       39.9549795
+      ],
+      [
+       -75.1700699,
+       39.9548807
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/781052211",
+     "note": "OSM way 781052211, the south wing (43 levels) (ODbL)."
+    },
+    "eave_m": "south_wing_m",
+    "wall_color": "glass",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "curtain": {
+     "glass_color": "glass",
+     "mullion_color": "mullion",
+     "floor_m": "floor_height_m",
+     "module_m": "module_m"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1709625,
+       39.9551888
+      ],
+      [
+       -75.1709743,
+       39.9551357
+      ],
+      [
+       -75.1709354,
+       39.9551309
+      ],
+      [
+       -75.1709509,
+       39.9550571
+      ],
+      [
+       -75.1709908,
+       39.955062
+      ],
+      [
+       -75.1710091,
+       39.9549802
+      ],
+      [
+       -75.170825,
+       39.954956
+      ],
+      [
+       -75.1708205,
+       39.9549795
+      ],
+      [
+       -75.1700699,
+       39.9548807
+      ],
+      [
+       -75.1700344,
+       39.9550392
+      ],
+      [
+       -75.1707712,
+       39.9551362
+      ],
+      [
+       -75.1707648,
+       39.9551628
+      ],
+      [
+       -75.1709625,
+       39.9551888
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/749649288",
+     "note": "OSM way 749649288, the central spine (60 levels) (ODbL)."
+    },
+    "eave_m": "main_roof_m",
+    "wall_color": "glass",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "curtain": {
+     "glass_color": "glass",
+     "mullion_color": "mullion",
+     "floor_m": "floor_height_m",
+     "module_m": "module_m"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1708687,
+       39.9549743
+      ],
+      [
+       -75.1706837,
+       39.9549743
+      ],
+      [
+       -75.1706837,
+       39.9551171
+      ],
+      [
+       -75.1708687,
+       39.9551171
+      ],
+      [
+       -75.1708687,
+       39.9549743
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR cells more than 290 m above the ground within 40 m of OSM way 749649288 (PASDA 7154, 0.5 m grid; scripts/dossiers/dossier_lib.py lidar_blob): 249.2 m2 centered at [-75.1707762, 39.9550457]; drawn as a square of that area, aligned north."
+    },
+    "z0_m": "main_roof_m",
+    "eave_m": "cooling_m",
+    "wall_color": "mullion",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1708904,
+       39.9550079
+      ],
+      [
+       -75.1708034,
+       39.9550079
+      ],
+      [
+       -75.1708034,
+       39.9550751
+      ],
+      [
+       -75.1708904,
+       39.9550751
+      ],
+      [
+       -75.1708904,
+       39.9550079
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "LiDAR cells more than 320 m above the ground within 40 m of OSM way 749649288 (PASDA 7154, 0.5 m grid; scripts/dossiers/dossier_lib.py lidar_blob): 55.2 m2 centered at [-75.1708469, 39.9550415]; drawn as a square of that area, aligned north."
+    },
+    "z0_m": "cooling_m",
+    "eave_m": "height_total_m",
+    "wall_color": "glass",
+    "roof": {
+     "form": "flat",
+     "color": "glass"
+    }
+   }
+  ],
+  "windows": "the glass curtain-wall shader (curtain) at the published 5 ft by 14 ft 6 in module"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Reference photo: Wobbanight / Wikimedia Commons, CC0, https://commons.wikimedia.org/wiki/File:Comcast_Technology_Center_a.jpg"
+ ],
+ "review": {
+  "open_questions": [
+   "The zigzag 'corset' of stainless chevron panels isn't drawn: no source says which faces carry it or how many floors each leg spans.",
+   "The glass elevators on the west face and the tower's step heights aren't published; the wings' heights are LiDAR medians.",
+   "The top tiers are LiDAR-placed squares; the blades are thin glass fins, drawn as one box."
+  ]
+ }
+}

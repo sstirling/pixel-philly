@@ -1,0 +1,182 @@
+{
+  "buildings_downloaded": 399,
+  "buildings_in_scene": 1181,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 397,
+    "default": 2
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 7378,
+      "address": "5300-02 OVERBROOK AVE",
+      "approx_hgt_ft": 20,
+      "max_hgt_ft": 60.960019
+    },
+    {
+      "objectid": 201408,
+      "address": "2412 N 52ND ST",
+      "approx_hgt_ft": 17,
+      "max_hgt_ft": 52.80990367
+    },
+    {
+      "objectid": 217454,
+      "address": "2400 N 57TH ST",
+      "approx_hgt_ft": 13,
+      "max_hgt_ft": 41.51999242
+    },
+    {
+      "objectid": 217550,
+      "address": "2412 N 53RD ST",
+      "approx_hgt_ft": 13,
+      "max_hgt_ft": 62.82012666999999
+    },
+    {
+      "objectid": 217582,
+      "address": "5311 WOODBINE AVE",
+      "approx_hgt_ft": 18,
+      "max_hgt_ft": 72.93001958
+    },
+    {
+      "objectid": 220733,
+      "address": "2406 N 54TH ST",
+      "approx_hgt_ft": 10,
+      "max_hgt_ft": 62.03003358
+    },
+    {
+      "objectid": 225984,
+      "address": "5429 WYNNEFIELD AVE",
+      "approx_hgt_ft": 11,
+      "max_hgt_ft": 39.330164
+    },
+    {
+      "objectid": 230022,
+      "address": "2433-37 N 56TH ST",
+      "approx_hgt_ft": 10,
+      "max_hgt_ft": 88.97991967
+    },
+    {
+      "objectid": 484615,
+      "address": "2447 N 56TH ST",
+      "approx_hgt_ft": 11,
+      "max_hgt_ft": 42.46984008
+    },
+    {
+      "objectid": 485803,
+      "address": "5848 CITY AVE",
+      "approx_hgt_ft": 1,
+      "max_hgt_ft": 6.07005333
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": "lm-barbelin_hall-block-16",
+      "h": 37.19
+    },
+    {
+      "id": "lm-barbelin_hall-block-17",
+      "h": 37.19
+    },
+    {
+      "id": "lm-barbelin_hall-block-18",
+      "h": 37.19
+    },
+    {
+      "id": "lm-barbelin_hall-block-19",
+      "h": 37.19
+    },
+    {
+      "id": "lm-barbelin_hall-block-20",
+      "h": 37.19
+    },
+    {
+      "id": "lm-barbelin_hall-block-21",
+      "h": 37.19
+    },
+    {
+      "id": "lm-barbelin_hall-block-22",
+      "h": 37.19
+    },
+    {
+      "id": "lm-barbelin_hall-block-23",
+      "h": 37.19
+    },
+    {
+      "id": "lm-barbelin_hall-block-24",
+      "h": 37.19
+    },
+    {
+      "id": "lm-barbelin_hall-block-25",
+      "h": 37.19
+    }
+  ],
+  "trees_in_scene": 205,
+  "ground_texture_px": [
+    5888,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5888,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.35876129539593e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 149,
+  "lidar_fallback_single_height": 0,
+  "lidar_parts": 801,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 50,
+  "lidar_structure_parts": 153,
+  "lidar_structure_area_m2": 10407.5,
+  "lidar_structures_dropped_photo": 5,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 0.0,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "barbelin_hall": {
+      "kit": "steeple_block",
+      "prisms": 32,
+      "tubes": 0,
+      "facet_groups": 24,
+      "replaced_parts": 55,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 10,
+        "rms_m": 5.59,
+        "worst_m": -13.02
+      }
+    }
+  },
+  "facade_join": {
+    "point": 2,
+    "parcel": 375,
+    "unmatched": 19,
+    "address": 3
+  },
+  "facade_match_rate": 0.952,
+  "facade_styles": {
+    "twin": 204,
+    "detached": 93,
+    "row_porch": 45,
+    "institutional": 13,
+    "other": 8,
+    "row_postwar": 8,
+    "mixed_storefront": 5,
+    "apartment_low": 4
+  },
+  "facade_materials": {
+    "brick": 236,
+    "stone": 144
+  },
+  "facade_colour_source": {
+    "palette": 377,
+    "aerial": 3
+  },
+  "facade_osm_footprints": 0,
+  "facade_osm_items": 0,
+  "facade_street_fronts": 43,
+  "facade_unmatched": "plain walls (no facade)"
+}

@@ -1,0 +1,133 @@
+{
+  "buildings_downloaded": 282,
+  "buildings_in_scene": 730,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 276,
+    "max_hgt": 6
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 2903,
+      "address": "129 S 30TH ST",
+      "approx_hgt_ft": 136,
+      "max_hgt_ft": 470.11990549999996
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": 2875,
+      "h": 218.24
+    },
+    {
+      "id": "399247-23",
+      "h": 133.03
+    },
+    {
+      "id": "491836-10",
+      "h": 130.46
+    },
+    {
+      "id": "425513-12",
+      "h": 130.19
+    },
+    {
+      "id": "425513-13",
+      "h": 128.98
+    },
+    {
+      "id": "399247-22",
+      "h": 126.93
+    },
+    {
+      "id": "425513-11",
+      "h": 125.41
+    },
+    {
+      "id": "399247-20",
+      "h": 120.82
+    },
+    {
+      "id": "399247-21",
+      "h": 120.82
+    },
+    {
+      "id": "425513-10",
+      "h": 119.94
+    }
+  ],
+  "trees_in_scene": 461,
+  "ground_texture_px": [
+    5888,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5888,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.393461080364597e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 41,
+  "lidar_fallback_single_height": 6,
+  "lidar_parts": 479,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 20,
+  "lidar_structure_parts": 54,
+  "lidar_structure_area_m2": 3119.8,
+  "lidar_structures_dropped_photo": 6,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 32155.6,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "30th_street_station": {
+      "kit": "colonnade_portico",
+      "prisms": 17,
+      "tubes": 0,
+      "facet_groups": 2,
+      "replaced_parts": 61,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 5,
+        "rms_m": 17.35,
+        "worst_m": 27.87
+      }
+    }
+  },
+  "facade_join": {
+    "unmatched": 29,
+    "address": 31,
+    "point": 26,
+    "parcel": 196
+  },
+  "facade_match_rate": 0.897,
+  "facade_styles": {
+    "other": 44,
+    "row_postwar": 44,
+    "apartment_low": 44,
+    "row_modern": 38,
+    "row_typical": 36,
+    "institutional": 29,
+    "office_tower": 15,
+    "mixed_storefront": 2,
+    "detached": 1
+  },
+  "facade_materials": {
+    "brick": 247,
+    "glass": 4,
+    "stone": 1,
+    "frame": 1
+  },
+  "facade_colour_source": {
+    "palette": 206,
+    "aerial": 43,
+    "osm": 2,
+    "osm_material": 2
+  },
+  "facade_osm_footprints": 4,
+  "facade_osm_items": 22,
+  "facade_street_fronts": 2,
+  "facade_unmatched": "plain walls (no facade)"
+}

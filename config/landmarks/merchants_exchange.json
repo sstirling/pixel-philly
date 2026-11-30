@@ -1,0 +1,1010 @@
+{
+ "slug": "merchants_exchange",
+ "name": "Merchants' Exchange Building",
+ "wikidata": "Q3642743",
+ "kit": "colonnade_portico",
+ "about": "Strickland's exchange (1832-34): a block of blue-gray Pennsylvania marble with a half-round east end, 72 ft across, ringed at the second floor by eight Corinthian columns; a hipped metal roof; a recessed west portico on Third Street under a pediment; and the round lantern modeled on the Choragic Monument of Lysicrates. Plan sizes from the 1954 HABS drawings and the NHL nomination; the lantern's sizes are estimates scaled from a HABS photo of today's lantern (the drawings show the 1901 replacement).",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1457867,
+    39.9473844
+   ],
+   [
+    -75.1457841,
+    39.947384
+   ],
+   [
+    -75.1457841,
+    39.9473836
+   ],
+   [
+    -75.1457932,
+    39.9473431
+   ],
+   [
+    -75.1457691,
+    39.9473399
+   ],
+   [
+    -75.1457483,
+    39.9473331
+   ],
+   [
+    -75.1457302,
+    39.9473228
+   ],
+   [
+    -75.1457101,
+    39.9473099
+   ],
+   [
+    -75.145694,
+    39.9472884
+   ],
+   [
+    -75.1456846,
+    39.9472673
+   ],
+   [
+    -75.1456817,
+    39.947242
+   ],
+   [
+    -75.1456883,
+    39.9472124
+   ],
+   [
+    -75.1457061,
+    39.9471891
+   ],
+   [
+    -75.1457208,
+    39.9471742
+   ],
+   [
+    -75.1457483,
+    39.9471609
+   ],
+   [
+    -75.1457718,
+    39.9471537
+   ],
+   [
+    -75.1458017,
+    39.9471479
+   ],
+   [
+    -75.1458047,
+    39.9471474
+   ],
+   [
+    -75.1458302,
+    39.9471507
+   ],
+   [
+    -75.1458359,
+    39.9471515
+   ],
+   [
+    -75.1458449,
+    39.9471111
+   ],
+   [
+    -75.146254,
+    39.9471653
+   ],
+   [
+    -75.1462599,
+    39.9471661
+   ],
+   [
+    -75.1462588,
+    39.9471708
+   ],
+   [
+    -75.146199,
+    39.9474389
+   ],
+   [
+    -75.1457867,
+    39.9473844
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 101351 (131-33 S 3RD ST), about 48.3 x 30.7 m: the block with its half-round east end (HABS: 155 ft 6 1/2 in east-west).",
+  "replaces": {
+   "li_footprint_ids": [
+    101351
+   ],
+   "osm_ways": []
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 5.02,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 101351 (scripts/50_landmark_measure.py, output/landmarks/measure/merchants_exchange.json)."
+  },
+  "roof_m": {
+   "value": 17.55,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: 90th-percentile surface height inside L&I 101351: the hipped roof (scripts/50_landmark_measure.py, output/landmarks/measure/merchants_exchange.json)."
+  },
+  "lantern_top_m": {
+   "value": 29.57,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: 99th-percentile surface height inside L&I 101351: the lantern (HABS photo scaling gives about 96 ft, 29.3 m, to the finial) (scripts/50_landmark_measure.py, output/landmarks/measure/merchants_exchange.json)."
+  },
+  "half_round_m": {
+   "value": 21.946,
+   "unit": "m",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/01001047_text",
+   "note": "Published as 72 ft. National Historic Landmark nomination, Merchants' Exchange: the semicircular east end, 72 ft in diameter."
+  },
+  "roof_radius_m": {
+   "value": 11.22,
+   "unit": "m",
+   "source": "https://www.loc.gov/item/pa1045/",
+   "note": "Published as 36 ft 9.75 in. HABS PA-1028, Merchants' Exchange, measured drawings of 1954 (Library of Congress, public domain): the half-round end's radius at the roof edge."
+  },
+  "floor2_m": {
+   "value": 4.369,
+   "unit": "m",
+   "source": "https://www.loc.gov/item/pa1045/",
+   "note": "Published as 14 ft 4 in. HABS PA-1028, Merchants' Exchange, measured drawings of 1954 (Library of Congress, public domain): the colonnade stands at the second floor, 14 ft 4 in above west grade."
+  },
+  "column_count": {
+   "value": 8,
+   "unit": "columns",
+   "source": "https://www.loc.gov/item/pa1045/",
+   "note": "HABS PA-1028, Merchants' Exchange, measured drawings of 1954 (Library of Congress, public domain): eight fluted Corinthian columns on the curve, plus two pilasters."
+  },
+  "column_height_m": {
+   "value": 8.23,
+   "unit": "m",
+   "estimate": true,
+   "reason": "About 27 ft, scaled off the HABS drawings (https://www.loc.gov/item/pa1045/) against their written dimensions."
+  },
+  "main_height_m": {
+   "value": 14.326,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Top of the cornice about 47 ft above grade, scaled off the HABS drawings."
+  }
+ },
+ "colors": {
+  "marble": {
+   "rgb": [
+    176,
+    180,
+    182
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Blue-gray Pennsylvania (King of Prussia) marble, the capitals white Carrara (NHL). The reference photo (https://commons.wikimedia.org/wiki/File:Merchants_Exchange_Building_from_Walnut_Street_(210adeec-1dd8-b71b-0b6c-161525b487b0).jpg) shows only faces in shade (a column reads 108,120,132), so this lit blue-gray is our pick."
+  },
+  "marble_shade": {
+   "rgb": [
+    88,
+    101,
+    112
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Merchants_Exchange_Building_from_Walnut_Street_(210adeec-1dd8-b71b-0b6c-161525b487b0).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/merchants_exchange/1_wikimedia_commons.jpg",
+    "box": [
+     783,
+     546,
+     856,
+     728
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The curved wall behind the columns, in shade: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "glass": {
+   "rgb": [
+    48,
+    56,
+    64
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The windows drawn dark; in the reference photo (https://commons.wikimedia.org/wiki/File:Merchants_Exchange_Building_from_Walnut_Street_(210adeec-1dd8-b71b-0b6c-161525b487b0).jpg) they mirror the sky (89,135,177), which would read as blue walls."
+  },
+  "lantern": {
+   "rgb": [
+    123,
+    135,
+    144
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Merchants_Exchange_Building_from_Walnut_Street_(210adeec-1dd8-b71b-0b6c-161525b487b0).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/merchants_exchange/1_wikimedia_commons.jpg",
+    "box": [
+     783,
+     182,
+     856,
+     346
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The lantern's marble: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "roof": {
+   "rgb": [
+    210,
+    208,
+    187
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:101351"
+   },
+   "note": "The roof seen from above (lead-coated copper, tin-coated sheet metal since 1959, NHL): median of the lit pixels (darkest 25% dropped) inside li 101351 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/merchants_exchange.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1457841,
+       39.9473836
+      ],
+      [
+       -75.1457882,
+       39.9473653
+      ],
+      [
+       -75.1457987,
+       39.9473665
+      ],
+      [
+       -75.1458139,
+       39.9473671
+      ],
+      [
+       -75.1458291,
+       39.9473665
+      ],
+      [
+       -75.1458441,
+       39.9473648
+      ],
+      [
+       -75.1458588,
+       39.9473619
+      ],
+      [
+       -75.1458732,
+       39.947358
+      ],
+      [
+       -75.1458869,
+       39.947353
+      ],
+      [
+       -75.1458999,
+       39.9473469
+      ],
+      [
+       -75.1459122,
+       39.9473399
+      ],
+      [
+       -75.1459234,
+       39.9473321
+      ],
+      [
+       -75.1459336,
+       39.9473234
+      ],
+      [
+       -75.1459427,
+       39.9473139
+      ],
+      [
+       -75.1459505,
+       39.9473039
+      ],
+      [
+       -75.145957,
+       39.9472933
+      ],
+      [
+       -75.1459621,
+       39.9472822
+      ],
+      [
+       -75.1459658,
+       39.9472708
+      ],
+      [
+       -75.145968,
+       39.9472592
+      ],
+      [
+       -75.1459688,
+       39.9472475
+      ],
+      [
+       -75.145968,
+       39.9472358
+      ],
+      [
+       -75.1459658,
+       39.9472242
+      ],
+      [
+       -75.1459621,
+       39.9472128
+      ],
+      [
+       -75.145957,
+       39.9472017
+      ],
+      [
+       -75.1459505,
+       39.9471911
+      ],
+      [
+       -75.1459427,
+       39.947181
+      ],
+      [
+       -75.1459336,
+       39.9471716
+      ],
+      [
+       -75.1459234,
+       39.9471629
+      ],
+      [
+       -75.1459122,
+       39.947155
+      ],
+      [
+       -75.1458999,
+       39.9471481
+      ],
+      [
+       -75.1458869,
+       39.947142
+      ],
+      [
+       -75.1458732,
+       39.947137
+      ],
+      [
+       -75.1458588,
+       39.947133
+      ],
+      [
+       -75.1458441,
+       39.9471302
+      ],
+      [
+       -75.1458407,
+       39.9471298
+      ],
+      [
+       -75.1458449,
+       39.9471111
+      ],
+      [
+       -75.146254,
+       39.9471653
+      ],
+      [
+       -75.1462599,
+       39.9471661
+      ],
+      [
+       -75.1462588,
+       39.9471708
+      ],
+      [
+       -75.146199,
+       39.9474389
+      ],
+      [
+       -75.1457867,
+       39.9473844
+      ],
+      [
+       -75.1457841,
+       39.947384
+      ],
+      [
+       -75.1457841,
+       39.9473836
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The L&I outline with its half-round end pulled in to the curved wall behind the colonnade (radius about 31.9 ft: the 33.5 ft column ring less a column and a gap)."
+    },
+    "eave_m": "main_height_m",
+    "wall_color": "marble",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.7,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The cornice's projection (HABS: 119 ft 1 in at the cornice against 114 ft 1/2 in at the walls)."
+     },
+     "thick_m": {
+      "value": 1.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "marble"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 4.94,
+      "unit": "m",
+      "source": "https://www.loc.gov/item/pa1045/",
+      "note": "Published as 16 ft 2.5 in. HABS PA-1028, Merchants' Exchange, measured drawings of 1954 (Library of Congress, public domain): the south front's five bays."
+     },
+     "window_color": "glass",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 5.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three-part second-floor windows about 14 ft wide and 11 1/4 ft tall, scaled off the HABS south elevation."
+       },
+       "t1_m": {
+        "value": 8.629,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same source and scaling as the row's first value (the HABS drawings, https://www.loc.gov/item/pa1045/)."
+       },
+       "width_m": {
+        "value": 4.267,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same source and scaling as the row's first value (the HABS drawings, https://www.loc.gov/item/pa1045/)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 9.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Third-floor windows about 8 ft tall, the same elevation."
+       },
+       "t1_m": {
+        "value": 12.038,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same source and scaling as the row's first value (the HABS drawings, https://www.loc.gov/item/pa1045/)."
+       },
+       "width_m": {
+        "value": 4.267,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same source and scaling as the row's first value (the HABS drawings, https://www.loc.gov/item/pa1045/)."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 25.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The long fronts."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1457691,
+       39.9473399
+      ],
+      [
+       -75.1457483,
+       39.9473331
+      ],
+      [
+       -75.1457302,
+       39.9473228
+      ],
+      [
+       -75.1457101,
+       39.9473099
+      ],
+      [
+       -75.145694,
+       39.9472884
+      ],
+      [
+       -75.1456846,
+       39.9472673
+      ],
+      [
+       -75.1456817,
+       39.947242
+      ],
+      [
+       -75.1456883,
+       39.9472124
+      ],
+      [
+       -75.1457061,
+       39.9471891
+      ],
+      [
+       -75.1457208,
+       39.9471742
+      ],
+      [
+       -75.1457483,
+       39.9471609
+      ],
+      [
+       -75.1457718,
+       39.9471537
+      ],
+      [
+       -75.1458017,
+       39.9471479
+      ],
+      [
+       -75.1458047,
+       39.9471474
+      ],
+      [
+       -75.1458302,
+       39.9471507
+      ],
+      [
+       -75.1458359,
+       39.9471515
+      ],
+      [
+       -75.1458407,
+       39.9471298
+      ],
+      [
+       -75.1458441,
+       39.9471302
+      ],
+      [
+       -75.1458588,
+       39.947133
+      ],
+      [
+       -75.1458732,
+       39.947137
+      ],
+      [
+       -75.1458869,
+       39.947142
+      ],
+      [
+       -75.1458999,
+       39.9471481
+      ],
+      [
+       -75.1459122,
+       39.947155
+      ],
+      [
+       -75.1459234,
+       39.9471629
+      ],
+      [
+       -75.1459336,
+       39.9471716
+      ],
+      [
+       -75.1459427,
+       39.947181
+      ],
+      [
+       -75.1459505,
+       39.9471911
+      ],
+      [
+       -75.145957,
+       39.9472017
+      ],
+      [
+       -75.1459621,
+       39.9472128
+      ],
+      [
+       -75.1459658,
+       39.9472242
+      ],
+      [
+       -75.145968,
+       39.9472358
+      ],
+      [
+       -75.1459688,
+       39.9472475
+      ],
+      [
+       -75.145968,
+       39.9472592
+      ],
+      [
+       -75.1459658,
+       39.9472708
+      ],
+      [
+       -75.1459621,
+       39.9472822
+      ],
+      [
+       -75.145957,
+       39.9472933
+      ],
+      [
+       -75.1459505,
+       39.9473039
+      ],
+      [
+       -75.1459427,
+       39.9473139
+      ],
+      [
+       -75.1459336,
+       39.9473234
+      ],
+      [
+       -75.1459234,
+       39.9473321
+      ],
+      [
+       -75.1459122,
+       39.9473399
+      ],
+      [
+       -75.1458999,
+       39.9473469
+      ],
+      [
+       -75.1458869,
+       39.947353
+      ],
+      [
+       -75.1458732,
+       39.947358
+      ],
+      [
+       -75.1458588,
+       39.9473619
+      ],
+      [
+       -75.1458441,
+       39.9473648
+      ],
+      [
+       -75.1458291,
+       39.9473665
+      ],
+      [
+       -75.1458139,
+       39.9473671
+      ],
+      [
+       -75.1457987,
+       39.9473665
+      ],
+      [
+       -75.1457882,
+       39.9473653
+      ],
+      [
+       -75.1457932,
+       39.9473431
+      ],
+      [
+       -75.1457691,
+       39.9473399
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The colonnade's entablature: the ring between the curved wall and the roof edge on the half-round end."
+    },
+    "z0_m": {
+     "value": 12.598,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The column tops: the second floor plus the columns."
+    },
+    "eave_m": "main_height_m",
+    "wall_color": "marble",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1457835,
+       39.9473843
+      ],
+      [
+       -75.1461992,
+       39.9474394
+      ],
+      [
+       -75.14626,
+       39.9471658
+      ],
+      [
+       -75.1458443,
+       39.9471107
+      ],
+      [
+       -75.1457835,
+       39.9473843
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The rectangle from the west front to the half-round's chord (the roof radius, 36 ft 9 3/4 in, HABS, in from the east extreme), the outline's full width."
+    },
+    "eave_m": "main_height_m",
+    "roof": {
+     "form": "hip_rect",
+     "ridge_m": "roof_m",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1458139,
+      39.9472475
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The half-round end's center, as the lantern's."
+    },
+    "z0_m": "main_height_m",
+    "base_d_m": {
+     "value": 22.441,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The half-round's roof edge, twice the 36 ft 9 3/4 in radius (HABS)."
+    },
+    "top_d_m": {
+     "value": 7.315,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Up to the lantern's base, about 24 ft across; Scaled from HABS photo 19 (https://www.loc.gov/item/pa1045/, public domain) against the colonnade's roughly 73 ft cornice diameter; about +-15%. The 1954 drawings show the 1901 replacement lantern, not today's 1960s rebuild of the original."
+    },
+    "top_m": {
+     "value": 17.069,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The lantern's base, about 56 ft above grade; Scaled from HABS photo 19 (https://www.loc.gov/item/pa1045/, public domain) against the colonnade's roughly 73 ft cornice diameter; about +-15%. The 1954 drawings show the 1901 replacement lantern, not today's 1960s rebuild of the original."
+    },
+    "color": "roof"
+   },
+   {
+    "type": "arc",
+    "center": {
+     "value": [
+      -75.1458139,
+      39.9472475
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The half-round end's center: the roof radius (36 ft 9 3/4 in, HABS) in from the outline's east extreme on its long axis."
+    },
+    "radius_m": {
+     "value": 10.211,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The column ring's radius, about 33.5 ft (scaled off the HABS plan)."
+    },
+    "from_deg": {
+     "value": 19.7,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "The colonnade sweeps the east half-round, inside its two end pilasters."
+    },
+    "to_deg": {
+     "value": 179.7,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Same source and scaling as the row's first value (the HABS drawings, https://www.loc.gov/item/pa1045/)."
+    },
+    "columns": "column_count",
+    "column_d_m": {
+     "value": 0.95,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Plinths 3 ft 11 in square (HABS); the shafts drawn about 3 ft 1 in."
+    },
+    "z0_m": "floor2_m",
+    "column_top_m": {
+     "value": 12.598,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The second floor plus the columns."
+    },
+    "color": "marble"
+   },
+   {
+    "type": "portico",
+    "block": {
+     "value": 0,
+     "unit": "index",
+     "source": "https://www.loc.gov/item/pa1045/",
+     "note": "The block above."
+    },
+    "face_deg": {
+     "value": 279.7,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "The west front on Third Street."
+    },
+    "width_m": {
+     "value": 18.593,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The pediment's span, about 61 ft, scaled off the HABS west elevation."
+    },
+    "depth_m": {
+     "value": 1.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The four columns are set into a recess 10 ft 4 5/8 in deep (HABS); drawn just proud of the wall so they show."
+    },
+    "columns": {
+     "value": 4,
+     "unit": "columns",
+     "source": "https://www.loc.gov/item/pa1045/",
+     "note": "HABS PA-1028, Merchants' Exchange, measured drawings of 1954 (Library of Congress, public domain): four columns between end pilasters on the west front."
+    },
+    "column_d_m": {
+     "value": 0.9,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Shafts 2 ft 8 in across (HABS); drawn at 0.9 m, the thinnest prism kept."
+    },
+    "z0_m": "floor2_m",
+    "column_top_m": {
+     "value": 12.598,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the east colonnade."
+    },
+    "entablature_m": {
+     "value": 1.727,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Column tops to the cornice."
+    },
+    "pediment_slope": {
+     "value": 0.325,
+     "unit": "rise per run",
+     "estimate": true,
+     "reason": "About 18 degrees, scaled off the HABS west elevation."
+    },
+    "color": "marble",
+    "roof_color": "roof",
+    "tympanum_color": "marble"
+   },
+   {
+    "type": "lantern",
+    "center": {
+     "value": [
+      -75.1458139,
+      39.9472475
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The lantern stands over the half-round end's center (HABS photo 19)."
+    },
+    "z0_m": {
+     "value": 17.069,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Its base about 56 ft above grade; Scaled from HABS photo 19 (https://www.loc.gov/item/pa1045/, public domain) against the colonnade's roughly 73 ft cornice diameter; about +-15%. The 1954 drawings show the 1901 replacement lantern, not today's 1960s rebuild of the original."
+    },
+    "base_d_m": {
+     "value": 7.315,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Base about 24 ft across; Scaled from HABS photo 19 (https://www.loc.gov/item/pa1045/, public domain) against the colonnade's roughly 73 ft cornice diameter; about +-15%. The 1954 drawings show the 1901 replacement lantern, not today's 1960s rebuild of the original."
+    },
+    "base_h_m": {
+     "value": 2.5,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The base drum; Scaled from HABS photo 19 (https://www.loc.gov/item/pa1045/, public domain) against the colonnade's roughly 73 ft cornice diameter; about +-15%. The 1954 drawings show the 1901 replacement lantern, not today's 1960s rebuild of the original."
+    },
+    "ring_d_m": {
+     "value": 4.572,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Column ring about 15 ft across; Scaled from HABS photo 19 (https://www.loc.gov/item/pa1045/, public domain) against the colonnade's roughly 73 ft cornice diameter; about +-15%. The 1954 drawings show the 1901 replacement lantern, not today's 1960s rebuild of the original."
+    },
+    "columns": {
+     "value": 6,
+     "unit": "columns",
+     "estimate": true,
+     "reason": "Count not published; six read in the photo (Scaled from HABS photo 19 (https://www.loc.gov/item/pa1045/, public domain) against the colonnade's roughly 73 ft cornice diameter; about +-15%. The 1954 drawings show the 1901 replacement lantern, not today's 1960s rebuild of the original.)."
+    },
+    "column_d_m": {
+     "value": 0.9,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Drawn at 0.9 m, the thinnest prism kept (the real columns are thinner)."
+    },
+    "column_h_m": {
+     "value": 4.3,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Column height; Scaled from HABS photo 19 (https://www.loc.gov/item/pa1045/, public domain) against the colonnade's roughly 73 ft cornice diameter; about +-15%. The 1954 drawings show the 1901 replacement lantern, not today's 1960s rebuild of the original."
+    },
+    "cornice_d_m": {
+     "value": 6.096,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Cornice about 20 ft across; Scaled from HABS photo 19 (https://www.loc.gov/item/pa1045/, public domain) against the colonnade's roughly 73 ft cornice diameter; about +-15%. The 1954 drawings show the 1901 replacement lantern, not today's 1960s rebuild of the original."
+    },
+    "cornice_h_m": {
+     "value": 1.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The cornice band; Scaled from HABS photo 19 (https://www.loc.gov/item/pa1045/, public domain) against the colonnade's roughly 73 ft cornice diameter; about +-15%. The 1954 drawings show the 1901 replacement lantern, not today's 1960s rebuild of the original."
+    },
+    "dome_h_m": {
+     "value": 2.5,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The low dome and finial base; Scaled from HABS photo 19 (https://www.loc.gov/item/pa1045/, public domain) against the colonnade's roughly 73 ft cornice diameter; about +-15%. The 1954 drawings show the 1901 replacement lantern, not today's 1960s rebuild of the original."
+    },
+    "color": "lantern",
+    "roof_color": "roof"
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): three-part windows on the second and third floors of the long fronts"
+ },
+ "credits": [
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Measured drawings: HABS PA-1028, Merchants' Exchange, measured drawings of 1954 (Library of Congress, public domain), https://www.loc.gov/item/pa1045/",
+  "Reference photo: NPS photo / Wikimedia Commons, public domain, https://commons.wikimedia.org/wiki/File:Merchants_Exchange_Building_from_Walnut_Street_(210adeec-1dd8-b71b-0b6c-161525b487b0).jpg"
+ ],
+ "review": {
+  "open_questions": [
+   "Lantern: only 'a forty-five foot circular lantern' is published (NHL); sizes are photo estimates.",
+   "The colonnade's column height and diameter aren't published."
+  ]
+ }
+}

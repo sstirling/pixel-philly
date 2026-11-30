@@ -1,5 +1,482 @@
 # Changelog
 
+## 2026-11-28: v19 landmarks, roads on the water under three modeled bridges
+
+- **Problem (Stephen):** the Falls, Girard Point and Betsy Ross drawings had roads drawn on the water. The cause: the ground texture still carried the 2024 aerial's flat photo of each deck. The model's deck stands 10–60 m higher and projects elsewhere on screen, so the photo deck read as a second road on the river: the white ribbon beside Girard Point and the roadway under Betsy Ross.
+- **Why the decks can't keep the aerial:** a deck top with no flat color samples that same ground texture at its own plan position, so painting the photo out would have turned the decks river-colored.
+- **Kit:** `bridge_spans` decks take `top_color`, a flat road, and `lanes`: solid edges inset half a line, whole dashes between lanes, and `median` for a divided road's solid center line. The line sizes, MUTCD dash rhythm, asphalt and paint colors are the v18 bridges' (`dossier_lib.road_colors`, `road_lanes`).
+- **Scene:** `landmarks3d.bridge_deck_plan` gives the flat-topped decks' plan (upper and lower), grown 5 m. `scripts/05_build_scene.py` `bridge_deck_ground` now paints the photo deck out under it, as it already did for the Ben Franklin and Walt Whitman: river fill over water, land fill over land. Landmark spots without such decks are unchanged (0 px painted).
+- **Dossiers:**
+  - Falls: two lanes on the 26 ft roadway (HAER).
+  - Girard Point: three upper-deck lanes, roadway an estimate from v18's 3.6 m lane.
+  - Betsy Ross: six lanes on the 90 ft roadway, divided by a median.
+- **Re-rendered:** the three spots pass alignment (09). Before/after: `output/landmarks/review_bridges/deck_fix_renders.jpg`. Painted out: 77,660 px (Falls), 522,736 (Girard Point), 722,230 (Betsy Ross).
+- **Left as is:** the aerial's photographed shadows of the real bridges stay on the water, as everywhere in v18.
+- **Redrawn (Stephen's go, Nov. 28):** Falls, Girard Point and Betsy Ross: 66 frames, about $0.73 (estimate), run `qwen_joint_light8_lm_deckfix`, log `output/landmarks/draw_bridges_deckfix.log`. The doubled roads are gone (`output/landmarks/review_bridges/deck_fix_drawings.jpg`).
+
+  | Bridge | Seam | Flat share | Invented color | Max shift | Invented water blobs |
+  |---|---|---|---|---|---|
+  | Falls | 1.087 | 0.620 | 0.27% | 0 px | 0 |
+  | Girard Point | 1.060 | 0.734 | 1.05% | 1 px | 5 |
+  | Betsy Ross | 1.110 | 0.814 | 0.09% | 485 px | 0 |
+
+  Betsy Ross's 485 px is the open-water frames again. Girard Point's invented color rose from 0.82%.
+- **The other four (Stephen):**
+  - Platt: four lanes on the 48 ft roadway, center barrier.
+  - University Avenue: four lanes on the 54 ft roadway (HAER).
+  - Strawberry Mansion: two lanes, an estimate, on the 32.2 ft roadway.
+  - Connecting Railway: v18's ballast gray, no lanes (`dossier_lib.ballast_color`).
+  - All four re-rendered and pass alignment. Before/after: `deck_fix_renders_2.jpg`. Not redrawn.
+- **Height-scaled margin:** Platt's first re-render left a strip of photo railing on the water. Platt's path is centered on its OSM outline (0.19 m), so the aerial is the shifted one: it isn't a true orthophoto, and a deck 40 m up leans off its place (relief displacement). `bridge_deck_plan` now grows each deck box by the larger of 5 m and 0.25 × its height (`BRIDGE_PHOTO_RELIEF`, empirical, from Platt). Test: `test_bridge_deck_plan_grows_with_deck_height`.
+  - The four were rebuilt with it.
+  - The three redrawn spots were built with the 5 m margin before this change, and their drawings show no leftover photo deck. They pick up the larger margin on their next rebuild.
+- **Flag:** thin pale lines on the water west of Platt, in the original render too, look like photographed overhead wires. They were left alone.
+- **The other four redrawn (Stephen's go, Nov. 28):** 73 frames, about $0.80 (estimate), run `qwen_joint_light8_lm_deckfix`, log `output/landmarks/draw_bridges_deckfix2.log`. Sheet: `deck_fix_drawings_2.jpg`.
+
+  | Bridge | Seam | Flat share | Invented color | Max shift | Invented water blobs |
+  |---|---|---|---|---|---|
+  | Platt | 0.962 | 0.696 | 0.36% | 1 px | 12 |
+  | University Avenue | 0.913 | 0.644 | 0.07% | 1 px | 1 |
+  | Strawberry Mansion | 0.977 | 0.689 | 0.33% | 1 px | 0 |
+  | Connecting Railway | 0.912 | 0.642 | 0.04% | 1 px | 4 |
+
+  - **Strawberry Mansion and University Avenue:** cleaner.
+  - **Platt:** most of its truss is lost in the drawing. Much of the white truss in the first drawing came from the photo deck. The model's thin, pale chords (the 2010 photo's pale blue) barely survive over the dark deck.
+  - **Connecting Railway:** reads as a plain brown slab. Its tracks and catenary came from the photo deck, which is now painted out.
+
+#### Platt's truss and the Connecting Railway's tracks (Nov. 29)
+
+- **Platt:** truss chords drawn 1.8 m thick (were 1.2 m) and webs 1.1 m (were 0.7 m). The truss color is now a medium blue, `[58, 104, 158]`, our pick from the research's description of the 2011-14 repaint. The only post-repaint view is a CC BY-SA aerial, used for color only. The 2010 public-domain photo's pale tone (`[146, 150, 137]`) is retired.
+- **Connecting Railway:** new `deck.tracks` in `kit_bridge_spans`. Each track is a dark tie bed (2.6 m) with two rails at standard gauge (1.435 m, [Wikipedia](https://en.wikipedia.org/wiki/Standard-gauge_railway)), drawn 0.3 m wide so they survive. Five tracks (HAER) at 4.0 m centers (estimate). Colors `rail_steel` and `ties` are estimates.
+- **Tests:** `test_bridge_spans_tracks_draw_rails_on_tie_beds`; `test_bridges_batch_defining_features` now checks Platt's member sizes and blue, and the Connecting Railway's five tracks (ten rails per deck box). Full suite: 1,175 passed, 92 skipped.
+- **Renders:** both pass 09 (`output/landmarks/spots_fix3.log`).
+- **Redrawn (Stephen's go, Nov. 29):** 44 frames, about $0.48 (estimate), run `qwen_joint_light8_lm_detail`, log `output/landmarks/draw_bridges_detail.log`. Sheet: `output/landmarks/review_bridges/detail_fix_drawings.jpg`.
+
+  | Bridge | Seam | Flat share | Invented color | Max shift | Invented water blobs |
+  |---|---|---|---|---|---|
+  | Platt | 0.931 | 0.696 | 0.35% | 1 px | 13 |
+  | Connecting Railway | 0.948 | 0.640 | 0.03% | 2 px | 4 |
+
+  - **Platt:** fixed. Blue truss lines run along both deck edges, with struts across.
+  - **Connecting Railway:** worse. The drawing model read the long parallel rails on a gray deck as lane lines and drew a highway, with a yellow center line. Rails along the deck look like road paint to it. The approach tracks north of the bridge, drawn from the photo, came out as tracks because their ties cross the line. Possible fix: draw the ties as crosswise slats instead of a band.
+- **Connecting Railway, second try (Stephen: "make it look more like a railroad," Nov. 29):**
+  - **Ties:** crosswise slats, 2.6 m across, 0.5 m along, every 1.5 m (`tracks.tie_along_m`, `tie_spacing_m`; both stylized from the real 0.23 m ties about 0.5 m apart). Test: `test_bridge_spans_tracks_crosswise_ties`. Full suite: 1,176 passed, 92 skipped.
+  - **Colors:** the deck's ballast is now measured from the 2024 aerial's own track bed just east of the bridge (`aerial_ring_color`, `BED_RING`): `[171, 161, 133]`, a tan, replacing v18's PATCO gray. The ties are that bed's darkest tenth, `[102, 93, 77]`. The rails are a dark steel gray, `[78, 76, 74]` (estimate).
+  - **Render:** passes 09 (`output/landmarks/spots_fix4.log`).
+  - **Redrawn:** 17 frames, about $0.19 (estimate), run `qwen_joint_light8_lm_rail`, log `output/landmarks/draw_bridges_rail.log`. Seam 0.960, flat share 0.637, invented color 0.03%, max shift 2 px, 4 invented water blobs repaired. Sheet: `output/landmarks/review_bridges/rail_fix_drawings.jpg`.
+  - **Result:** it reads as a railroad: brown track beds with rails, matching the tracks the drawing makes from the photo past the bridge's far end. No lane lines.
+- **Connecting Railway, meeting its surroundings (Stephen: it "doesn't connect to the surrounding environment well," Nov. 29).** Close-ups of the drawing found four causes:
+  1. **Tracks jogged at the zoo end.** The evenly spaced five tracks met the photo's tracks about 14 m off, because the real tracks curve apart there for the zoo junction. OSM's ways on the bridge show today's four main tracks (`railway:track_ref` 1-4), not the 1915 five, plus crossovers.
+  2. **Bars across the deck.** On the banks the deck's height over the falling ground changes from box to box (heights on land count from the local ground), and each 5 m box's sandstone face drew as a dark bar.
+  3. **Paint-out at grade.** The photo deck was painted out, plus a 5 m margin, even where the deck sits at grade on its own photo, smearing the photo's tracks past both ends.
+  4. **A pale strip on the river** along the west side, the painted-out photo deck. Not changed.
+- **Fixes:**
+  - **`deck.tracks.lines`:** each track along its own lon/lat centerline, clipped to the deck (`_Path.project` gives s). The Connecting Railway's four main tracks and the two crossovers longer than 20 m come from OSM (ODbL). Each main track is carried to the zoo end along the City's surface-track line it meets (Railroad Lines, fcode 1700, `data/raw/north_lidar_rail.geojson`), where OSM's bridge ways stop 7-39 m short. New dim `tracks_today` (4, OSM). Rails now come in pieces of at most 2 m along each line.
+  - **`deck.parapet`:** a low wall along each deck edge; for the Connecting Railway, 0.6 m wide and 0.9 m high (estimates; LiDAR parapet tops 0.8-1.0 m over the ballast) in sandstone.
+  - **Deck boxes:** 2 m long instead of 5 m (steps 0.2-0.4 m), with ballast-colored sides, so steps don't draw as dark bars.
+  - **`landmarks3d.BRIDGE_PAINT_MIN_H_M` = 3.0:** deck boxes lower than 3 m over their ground aren't painted out (all seven bridges; the other six pick it up on their next rebuild).
+  - **Tests:** `test_bridge_spans_tracks_follow_their_own_lines`, `test_bridge_spans_deck_parapet`, `test_bridge_deck_plan_skips_decks_at_grade`; the defining-feature test now checks six track lines and the parapet. Full suite: 1,179 passed, 92 skipped.
+  - **Render:** passes 09 (`output/landmarks/spots_fix6.log`). Sheet: `output/landmarks/review_bridges/rail_connect_renders.jpg`. The tracks curve into the photo's tracks at the zoo end; the step lines are down to 1-2 px.
+  - **Flag:** at the zoo end, track 1's outer rail sits about 0.5 m past the OSM outline's edge for a few meters, where the tracks fan wider than the outline.
+  - **Redrawn (Stephen's go, Nov. 29):** 17 frames, about $0.19 (estimate), run `qwen_joint_light8_lm_connect`, log `output/landmarks/draw_bridges_connect.log`. Seam 0.978, flat share 0.637, invented color 0.03%, max shift 1 px, 4 invented water blobs repaired. Sheet: `output/landmarks/review_bridges/rail_connect_drawings.jpg`.
+  - **Better:** at the zoo end the tracks run into the approach tracks; the parapet edges the deck.
+  - **Worse:** the bare ballast between four tracks (about 4 m) reads as pavement, most ties are lost, and the drawing put three cars on the deck. Faint step lines remain over the expressway. The pale strip on the river is unchanged.
+- **Connecting Railway, track beds and no seams (Stephen: "try the darker track beds. and make sure there are no seams," Nov. 29):**
+  - **Track beds:** `tracks.bed_width_m`, `bed_height_m`, `bed_color`: a 3.6 m ballast bed under each track (ties plus 0.5 m shoulders, estimate) in `track_bed` `[128, 116, 96]` (estimate, between the aerial track bed's median and darkest tenth). Ties darkened to `[86, 77, 64]` (estimate) so they show on it.
+  - **`deck.smooth_top`:** the deck's top is one continuous surface of triangles, straight between the 2 m box edges; the boxes stop under it, side strips close the gap, and the beds, ties, rails and parapet lie on it as triangles, split at the box edges. No step faces remain. The first render with it showed light breaks across every track where the height curve bends inside a box (the beds sampled the curve, the surface was straight between edges); everything now samples the same surface.
+  - **Bluff end flush:** the ground is pinned to the top of rail at the deck's east end (the LiDAR ground is 0.55 m under it there), so the deck meets the photo's tracks at grade.
+  - **Tests:** `test_bridge_spans_smooth_top_has_no_steps`, `test_bridge_spans_smooth_top_thin_parts_stay_on_the_surface_at_a_bend`; the test helper `_bridge` now calls `P.finish()` as `build_one` does. Full suite: 1,181 passed, 92 skipped.
+  - **Render:** passes 09 (`output/landmarks/spots_fix8.log`).
+  - **Redrawn (Stephen's go, Nov. 29):** 17 frames, about $0.19 (estimate), run `qwen_joint_light8_lm_beds`, log `output/landmarks/draw_bridges_beds.log`. Seam 0.995 (best of the Connecting Railway's drawings), flat share 0.636, invented color 0.04%, max shift 1 px, 4 invented water blobs repaired. Sheet: `output/landmarks/review_bridges/rail_beds_drawings.jpg`.
+  - **Better:** no lines across the deck; the tracks run continuously and meet the approach tracks at both ends.
+  - **Worse:** the drawing filled the 4.4 m light strip between tracks 3 and 4 (where the fifth track was) with a line of about a dozen cars, and dropped most ties.
+- **Connecting Railway, the fifth track's strip filled (Stephen's go, Nov. 29):** `tracks.bed_lines`, beds without rails or ties; the removed fifth track's bed runs midway between tracks 3 and 4 (position estimated). Test: `test_bridge_spans_bed_lines_are_beds_without_rails`. Full suite: 1,182 passed, 92 skipped. Render passes 09 (`output/landmarks/spots_fix9.log`).
+  - **Redrawn:** 17 frames, about $0.19 (estimate), run `qwen_joint_light8_lm_fill`, log `output/landmarks/draw_bridges_fill.log`. Seam 1.005, flat share 0.637, invented color 0.04%, max shift 2 px, 4 invented water blobs repaired. Sheet: `output/landmarks/review_bridges/rail_fill_drawings.jpg`.
+  - **Result:** no seams, and the tracks connect, but the drawing still lined the rail-less band with cars and added a yellow lane line beside it over the expressway. Any long strip without rails reads to it as a road lane. Only the five evenly spaced tracks (run `_rail`) drew without cars.
+- **Connecting Railway, a stylized fifth track (Stephen's go, Nov. 29):** new `tracks.extra_lines`, tracks drawn with rails and ties like `lines` but kept in their own estimate value, apart from the sourced OSM lines. The fifth-track strip moves from `bed_lines` to `extra_lines`, so the map shows five tracks (the 1915 layout per HAER) where the bridge carries four today; the dossier labels it a stylization and its position (midway between tracks 3 and 4) an estimate. Today's four tracks keep their OSM positions, so both ends still meet the approach tracks. Test first: `test_bridge_spans_extra_lines_are_full_tracks`; the defining-feature test now checks for one estimate-labeled extra line and no bed_lines. Full suite: 1,183 passed, 92 skipped. Render passes 09 (`output/landmarks/spots_fix10.log`).
+  - **Redrawn:** 17 frames, about $0.19 (estimate; the run's own tally was about $0.22), run `qwen_joint_light8_lm__fifth`, log `output/landmarks/draw_bridges_fifth.log`. Seam 0.991 (the best of the Connecting Railway's drawings), flat share 0.635, invented color 0.03%, max shift 1 px, 4 invented water blobs repaired. Sheet: `output/landmarks/review_bridges/rail_fifth_drawings.jpg`.
+  - **Result:** no cars or lane lines on the deck; five tracks with ties run the full length and meet the approach tracks at both ends. Still open: the pale water strip along the bridge's west side.
+- **Pale water strip west of the Connecting Railway (Nov. 29, no GPU):** the strip was the paint-out margin. The real bridge's shadow in the aerial starts at the deck's northwest edge; the hole (deck plus 5 m) filled its first meters with lit river, leaving a flat pale band between the modeled deck and the rest of the shadow, which the drawing drew as a separate pale channel.
+  - **Fix:** new `bridges.photo_shadow` keeps, inside a hand-modeled bridge's margin but outside the deck's own plan (new `landmarks3d.bridge_deck_core`), photo pixels darker than `SHADOW_RATIO` (0.62) x the surrounding water or land. Only broad dark areas count (opening `PHOTO_SHADOW_OPEN_PX` = 3 px, about 1.6 m at zoom 19) joined to the shadow beyond the hole. A first version without those two rules kept Girard Point's leaning photo truss members, which would have drawn as ghost lines. `bridges.paint_out_decks` takes `keep` and `core`: the margin fills from the kept shadow too, so lit pier tops inside it fill dark (they first showed as pale slivers); the ground under the deck fills from lit surroundings as before. `scripts/05_build_scene.py` applies it to the landmark bridges only; the v18 suspension bridges are unchanged.
+  - **Tests first:** `test_photo_shadow_keeps_the_deck_shadow_in_the_margin_only`, `test_photo_shadow_drops_thin_lines_and_dark_spots_off_the_shadow`, `test_paint_out_leaves_kept_pixels`, `test_paint_out_fills_gaps_in_a_kept_shadow_dark`, `test_bridge_deck_core_is_the_painted_decks_without_margin`. Full suite: 1,188 passed, 92 skipped.
+  - **Kept shadow per bridge** (share of the margin): Connecting Railway 44%, Betsy Ross 39%, University Avenue 24%, Falls 22%, Girard Point 13%, Strawberry Mansion 6%, Platt 5%. All seven renders rebuilt and pass 09 (`output/landmarks/spots_fix13.log`). Not redrawn; the other six pick it up on their next drawing.
+  - **Redrawn (Stephen's go, Nov. 29):** 17 frames, about $0.19 (estimate; the run's own tally was about $0.22), run `qwen_joint_light8_lm__shadow`, log `output/landmarks/draw_bridges_shadow.log`. Seam 0.965, flat share 0.637, invented color 0.04%, max shift 1 px, 4 invented water blobs repaired. Sheet: `output/landmarks/review_bridges/rail_shadow_drawings.jpg`.
+  - **Result:** the pale strip is gone and the shadow meets the deck, but the drawing turned the deck into a highway again: two lanes of cars and a yellow center line over the river and the expressway. The model, five tracks and seed (0) are the same as run `__fifth`, which drew no cars; only the ground beside the deck changed. With dark shadow right against it, the deck reads to the drawing as a road.
+- **Connecting Railway, overhead catenary (Stephen's go, Nov. 29):** new `deck.catenary` {`s_m` (positions) or `spacing_m`, `height_m`, `beam_heights_m`, `inset_m`, `pole_r_m`, `beam_r_m`, `color`}: a portal at each position, a column at each deck edge and cross beams over all the tracks. Tests first: `test_bridge_spans_catenary_portals_span_the_deck`, `test_bridge_spans_catenary_at_measured_positions`; the defining-feature test checks for five portals. Full suite: 1,190 passed, 92 skipped. Render passes 09 (`output/landmarks/spots_fix14.log`).
+  - **Sources:**
+    - HAER PA-37: the bridge is "little altered" since 1915 other than the overhead catenary.
+    - Positions and heights from the City LiDAR DSM: the maxima over the deck's full width peak at 48.3-49.4 m NAVD88 at five points, 34-96 m apart (rail 25.2 m). So the columns are about 23.8 m tall, close to the PRR's standard 70 ft columns (B. F. Oler, *Railway Signaling*, 1931). The 1931 article's 260 ft average span doesn't fit this bridge, so the measured positions are used.
+    - Two cross beams at 9 and 15 m over the deck are estimates: they sit just over the LiDAR's wire returns at 6-8 m and 13-16 m over the rail.
+    - Weathered-steel color is an estimate from photos (Davidt8, 2010, public domain; Elliott, HAER, 1999).
+    - Wires aren't drawn: lines along the deck read as lane lines.
+  - **Redrawn:** 17 frames, about $0.19 (estimate; the run's own tally was about $0.22), run `qwen_joint_light8_lm__catenary`, log `output/landmarks/draw_bridges_catenary.log`. Seam 0.975, flat share 0.635, invented color 0.03%, max shift 1 px, 4 invented water blobs repaired. Sheet: `output/landmarks/review_bridges/rail_catenary_drawings.jpg`.
+  - **Result:** no cars and no lane lines; the five portals draw as dark crossbars, the five tracks run the full length and meet the approach tracks, and the shadow meets the deck with no pale strip. Today's Connecting Railway drawings: 136 frames, about $1.51 (estimate).
+- **Bridge approaches carried to grade (Stephen, Nov. 29; plan approved; drawn Nov. 30):** in the newest drawings the roads on either side of Betsy Ross, Girard Point, Platt, University Avenue and Strawberry Mansion didn't meet the bridges.
+  - **Causes:**
+    - Betsy Ross, Girard Point and Platt stopped 450 m from the index point (the review spot's size), 28-41 m up, beside the photo road, which shows a raised road where the camera saw it.
+    - University Avenue and Strawberry Mansion end at grade, but their 9-10 m deck boxes stepped like stairs there.
+  - **Measurement:** new `scripts/50_landmark_measure.py --approaches`.
+    - From each end of the deck in the dossier, it walks the City street centerlines outward (`Street_Centerline`, `raw/<area>_streets.geojson`, joined by `fnode_`/`tnode_`): every centerline crossing the deck's end, through connected segments within 45 degrees, splitting where the road splits, each segment in one walk only.
+    - It profiles each walk on the LiDAR and cuts it at the first bin within 1 m of the ground, where the LiDAR ends (3 empty bins), or at a 2 km cap.
+    - Girard Point's and Platt's walks also use the neighboring region's centerlines and grid (`APPROACH_EXTRA_AREAS`).
+    - The measurement plan said OSM; the City centerlines are used instead because the regions' OSM files hold only bridge-tagged ways and no node links.
+  - **Kit:**
+    - The deck block of `kit_bridge_spans` moved into `_bridge_deck`; all eight bridges' built geometry hashed identical before and after.
+    - New `kit_params.approaches`: extra decks, each with its own path, knots, ground, width, lanes, smooth top and piers (`approach_pier`). They're "deck" parts, so their photo is painted out down to 3 m over the ground.
+    - With `smooth_top`, lane lines now lie on the surface, split at box edges.
+  - **Dossiers:**
+    - New `dossier_lib.approach_decks` turns the walks into approach decks: centerline paths; LiDAR knots starting at the deck they continue; the bins' ground. Widths and lanes are labeled estimates by centerline class (ramps about 8 m, one lane; expressway mainline about 15 m, three 12 ft lanes, FHWA). Piers every 50 m, as the v18 approaches.
+    - Where a walk's heights drop more than 3 m between bins, the bins before were read off a deck overhead and are skipped (Betsy Ross's ramp RS under the main approach; Girard Point's lower deck).
+    - New `dossier_lib.with_approaches` joins the approach corridors to each footprint.
+    - **Betsy Ross:** 7 walked approaches on the Philadelphia side. On the New Jersey side there are no City centerlines, so the deck follows OSM chain 11595932 at its LiDAR heights to the grid's end (870 m), then runs straight on its measured 3.0% grade for 440 m down to the last measured ground (an estimate).
+    - **Girard Point:** 20 approach decks. The ramps reach grade; the I-95 mainline is still raised at the 2 km cap (a Phase 4 question, in the dossier's open questions).
+    - **Platt:** 4 approach decks, all to grade.
+    - All five main decks have `smooth_top`. The main decks keep their ends; the approaches join there.
+  - **Tests first:**
+    - `tests/test_landmark_measure_approaches.py` (6);
+    - `test_bridge_spans_smooth_top_lanes_lie_on_the_surface`, `test_bridge_spans_approaches_are_extra_decks_down_to_grade`, `test_bridge_deck_plan_covers_approach_decks_until_grade`, `test_bridges_approaches_reach_grade`, `test_approach_decks_skip_bins_read_off_a_structure_overhead`.
+    - Full suite: 1,201 passed, 92 skipped.
+  - **Renders:** all five pass 09 (`output/landmarks/spots_approaches.log`). End crops, newest drawing beside today's render: `output/landmarks/review_bridges/approach_ends_renders.jpg`.
+  - **Drawn (Stephen's go, Nov. 30):** `52_landmark_pilot.py ... --no-base --tag _approach --go`, run `qwen_joint_light8_lm__approach`. 110 frames (Betsy Ross 27, Girard Point 27, Platt 27, University Avenue 12, Strawberry Mansion 17), about $1.21 of GPU time (estimate). All five pass 09. Log: `output/landmarks/draw_bridges_approach.log`.
+  - **Water repaint fix (CPU only):** at the Betsy Ross New Jersey end the drawing showed a tan mudflat band beside the new approach deck, out over the river. `landmarks3d.landmark_zones` protected a model's facets (roofs, domes, smooth deck tops) from the water repaint with one convex hull of every facet point. Betsy Ross's smooth-topped decks bend along their approaches, so the hull covered a wedge of river, and the repaint left the model's raw tan water there. The zone is now the union of the facet triangles' own outlines. Test first: `test_landmark_zones_follow_bent_facets_not_their_hull`. Full suite: 1,202 passed, 92 skipped. `10_repaint_water.py` was rerun on the five drawings (log `output/landmarks/repaint_approach_zones.log`); no redraw needed. Other landmarks' existing drawings were not repainted again; the tighter zone applies from their next repaint.
+  - **Result:** old drawing, new drawing and today's render at both ends of each bridge: `output/landmarks/review_bridges/approach_drawings.jpg`.
+    - Betsy Ross, Girard Point, Platt: the decks continue down their approaches. The cut-off deck ends and the at-grade photo roads beside them are gone.
+    - University Avenue, Strawberry Mansion: the stair-stepped slabs at the ends are gone; each deck slopes into its street.
+    - Quality, previous drawing to new: seam Betsy 1.110 to 1.157, Girard 1.060 to 0.997, Platt 0.931 to 0.950, University 0.913 to 0.937, Strawberry 0.977 to 0.994; invented color Girard 1.06% to 0.77%, others flat; invented water blobs Girard 5 to 1, Platt 13 to 12, others unchanged. Flat share and shift are unchanged (Betsy's 485 px shift reading predates this work).
+    - Still open: beside Platt's south approach the model drew the deck's shadow on land as a blue strip.
+- **Tests:** `test_bridge_spans_flat_deck_top_with_lane_lines`, `test_bridge_spans_divided_road_has_a_solid_median_line`, `test_bridge_deck_plan_covers_flat_topped_decks_only`. 1,174 pass, 92 skipped (inertia deselected).
+
+## 2026-11-28: v19 landmarks, batch "bridges" built and drawn
+
+- **Measurement fix:** `scripts/50_landmark_measure.py` profiled only OSM ways named "Tacony", so the seven batch 5 bridges got no LiDAR profiles. `bridge_ways` now matches each bridge's own name (`BRIDGE_NAMES`), with a search radius per bridge. The Tacony-Palmyra's six profiles come out identical. Test: `test_bridge_ways_find_every_bridge_by_its_own_name`.
+- **LiDAR grids:** sampling 21 points along each outline showed north_lidar's grid has no cells on the Falls Bridge and south_lidar covers only 11 of 21 on the Connecting Railway Bridge. `LIDAR_AREA` now measures them on upper_north_lidar and north_lidar, which cover all 21. The index's owning regions for these two (north_lidar, south_lidar) need checking in Phase 4.
+- **Profiles:** all seven bridges now have them (`output/landmarks/measure/*_bridge.json`, log `output/landmarks/measure_batch5.log`).
+- **Curved ways:** the profile sampled the straight chord between a way's two ends, so on Girard Point's curved I-95 ways the middle bins read the river (97 of 253 on one way). Each profile now also has a `path` profile along the way's own nodes, with the median classified ground per bin (`ground_m`). The chord bins are unchanged, and Tacony's still match. Tests: `test_bridge_path_profile_follows_a_curved_way`, `test_bridge_path_profile_records_the_ground`.
+- **Platt's approaches:** tagged only "Penrose Avenue," so `BRIDGE_NAMES` includes that name too.
+- **Research:** three passes, notes `research_batch5_*.md` in the session notes. HAER data pages for Strawberry Mansion (PA-92), Falls (PA-35), University Avenue (PA-503) and the Connecting Railway (PA-37); DRPA, PennDOT and the NOAA Coast Pilot for the others. Every height was checked against the LiDAR. Betsy Ross's truss top reads 66.5 m NAVD88 against a published 215 ft above mean high water.
+- **New kit `bridge_spans`** (`src/pixelphilly/landmarks3d.py`): a deck on a centerline path (curves allowed), piers, towers and spans by type: `truss` (top and bottom chords relative to the deck, warren, warren_v or pratt, lateral struts), `deck_arch` and `solid_arch`. Heights over water count from `datum_navd88_m`; over land they count from `ground_knots`, so decks meet their banks. Registered in `BRIDGE_KITS`, `KIT_REQUIRED` and `selection.json`; the seven bridges' kit changed from `bridge_tbd`. Eight kit tests, plus one test of each bridge's defining feature.
+- **Dossiers** (written by forked helpers; `scripts/dossiers/<slug>.py`):
+  - **Betsy Ross:** a three-span Warren-with-verticals through truss, haunched at the river piers.
+  - **Girard Point:** a double-deck cantilever truss, blue.
+  - **Platt:** a three-span cantilever through truss with a hump and two-column approach bents.
+  - **University Avenue:** a bascule drawn closed, with its east towers and lantern columns.
+  - **Strawberry Mansion:** four deck arches on three ribs, with Warren deck-truss approaches.
+  - **Falls:** three 180 ft Pratt through trusses.
+  - **Connecting Railway:** nine stone arches.
+  - **Datum:** mean high water (0.972 m) on the tidal rivers; the LiDAR pool surface (3.4–3.6 m) above Fairmount Dam.
+- **Approaches:** Betsy Ross, Girard Point and Platt reach grade about 1 km out. Their models run 450 m each way, to the edge of their 900 m spots, and end in the air there; Phase 4 has to carry them down to grade.
+- **Dossier helper:** `dossier_lib.path_ground_knots` (river bins take the datum, and `ends` pins the ground to the deck where a bridge meets its roads at grade).
+- **Spots:** seven, 900 m for the three long bridges, 600 m for Strawberry Mansion and the Connecting Railway, 500 m for the others. All pass alignment (09) and the QA scan (18).
+- **Camera:** the Connecting Railway, Girard Point and Platt run nearly along the camera's line of sight, so their sides are foreshortened; the Connecting Railway's arches barely show.
+- **Review:** `output/landmarks/review_bridges/bridges_sheet.jpg`, `bridges_closeups.jpg`, and `bridges_photo_candidates.jpg` (two public-domain, CC0 or CC BY candidates per bridge, for Stephen's pick).
+- **Reference photos:** Stephen picked the A candidates, Nov. 28.
+  - **Already in the photo manifest:** Betsy Ross (SnowFire, CC BY 4.0) and Girard Point (michaelwm25, CC BY 3.0) became primary, and the former primaries became backups. Platt's (Davidt8, public domain) was already primary.
+  - **Added bridges** (University Avenue: Jet Lowe/HAER; Connecting Railway: Joseph Elliott; both public domain. Strawberry Mansion and Falls: Ii2nmd, CC0): these aren't in the photo manifest, so a `selection.json` addition can now carry its own `references` list, read by `scripts/49_landmark_index.py` (`ref_entry`). Test: `test_additions_can_carry_their_own_reference_photos`. Photos saved under `data/landmarks/refs/<slug>/`.
+- **Drawing:** Stephen's go, Nov. 28: 139 frames, about $1.53 (estimate). Log `output/landmarks/draw_bridges.log`.
+- **Drawing results** (seam, flat share, invented color, max shift, invented water blobs repaired):
+  - Betsy Ross: 1.143, 0.807, 0.09%, 485 px, 0.
+  - Girard Point: 1.059, 0.729, 0.82%, 1 px, 3.
+  - Platt: 0.978, 0.691, 0.35%, 1 px, 11.
+  - University Avenue: 0.935, 0.643, 0.07%, 1 px, 1.
+  - Strawberry Mansion: 0.974, 0.686, 0.38%, 1 px, 0.
+  - Falls: 1.079, 0.619, 0.25%, 1 px, 0.
+  - Connecting Railway: 0.936, 0.640, 0.03%, 2 px, 4.
+- **Betsy Ross's 485 px shift:** this comes from the measure, not the drawing. The six frames over 3 px are all at least 93.9% flat: open river with nothing for the shift estimate to lock onto (frame_03_01 checked by eye). Every frame with structure shifts 1 px or less.
+- **Girard Point's invented color:** at 0.82%, the highest of Phase 3 (batch 4's worst was 0.28%).
+- **Flat shares (0.62–0.81):** high because these spots are mostly water.
+- **Sheet:** `output/landmarks/review_bridges/bridges_drawn.jpg`: close-ups of the render and drawing, with the reference photo.
+- **Checks:** 1,169 tests pass, 92 skipped (inertia deselected).
+
+## 2026-11-28: v19 landmarks, batch "sheds_walls_rows" built and drawn
+
+- **The four:** the Reading Terminal (headhouse and train shed), the Pennsylvania Convention Center, Eastern State Penitentiary and Elfreth's Alley.
+- **Research:** two passes; notes `research_batch4_*.md` in the session notes. Key sources: Joseph Wilson's 1895 ASCE paper for the train shed (span 259 ft 8 in pin to pin, springing 20 ft 6 in, ventilator ridge 122 ft 9 in); HABS PA-1729 and the NHL for Eastern State (30 ft walls, 200 ft front building); HABS PA-1103's 1931 measured elevations for Elfreth's Alley. The Convention Center's roofs are documented only by the LiDAR.
+- **Index fix:** the Convention Center's point moved onto its 1993 halls (OSM 42784639), off the train shed, which is the Reading Terminal's (`coord_override`). The two dossiers replace no common footprint.
+- **Models:**
+  - **Reading Terminal:** the shed as a 16-strip barrel vault from a 17.49 m eave to a 32.9 m crown (LiDAR, above the street like Wilson's figures), its glazed monitor to 37.93 m, the Arch Street bridge, and the headhouse (267 by 100 ft 6 in) with a copper cornice. No rib bands: the arches sit inside the roof and the aerial shows none.
+  - **Convention Center:** seven 1993 vaults about 36.1 m wide (the published 120 ft grid) and two in the 2011 expansion, the Arch Street gable band, the 35.97 m Broad Street block and the Terrace Ballroom vault to 44.93 m.
+  - **Eastern State:** the 30 ft wall (`wall` part) on a square fitted to the LiDAR (196.75 by 197.25 m against the written "approximately 670 ft"), corner towers, the castellated front building with its central tower (24.57 m), the hub and eight cellblocks traced along their rays. Each cellblock's roof color is sampled from the aerial inside its own outline.
+  - **Elfreth's Alley:** 29 houses on their own L&I footprints, eaves and ridges scaled from HABS, dormers only on the alley-facing slopes.
+- **Toolkit:** roof form `barrel` (flat strips on a circular arc, painted ribs, arched end walls); `wall` part; `roof.paint.dormer.faces_deg`; `dossier_lib.aerial_ring_color` (the aerial inside any traced ring, recomputed by the dossier tests from the cached tiles).
+- **Spots:** four 500 m spots, all pass alignment (09) and the QA scan (18).
+- **Review:** `output/landmarks/review_sheds_walls_rows/sheds_walls_rows_sheet.jpg`.
+- **Reference photo:** Stephen picked Carol M. Highsmith's 1990s photo of the Market Street front (public domain, Library of Congress LCCN 2011633558, via Wikimedia Commons) as the Reading Terminal's primary reference, replacing the HABS market-interior shot on the review sheet. Saved as `data/landmarks/refs/reading_terminal/3_wikimedia_commons.jpg` (3,840 px Commons rendering of the TIFF).
+- **Drawing:** Stephen's go, Nov. 28: 52 frames, about $0.57 (estimate). Log `output/landmarks/draw_sheds_walls_rows.log`. Results (seam, flat share, invented color, max shift, invented water blobs): Reading Terminal 1.076, 0.485, 0.28%, 0 px, 2 (repaired); Convention Center 1.122, 0.503, 0.10%, 1 px, 0; Eastern State 1.168, 0.416, 0.01%, 0 px, 0; Elfreth's Alley 1.166, 0.548, 0.02%, 0 px, 0. The Reading Terminal's 0.28% invented color is the highest of Phase 3 so far (batch 2's worst was 0.25%). The drawing greened Eastern State's yards, which the render shows as dirt and gravel from the aerial. Sheet: `output/landmarks/review_sheds_walls_rows/sheds_walls_rows_drawn.jpg`.
+- **Checks:** 1,122 tests pass, 78 skipped (inertia deselected).
+
+## 2026-11-28: v19 landmarks, batch "steeples_churches" built and drawn
+
+- **The ten:** Independence Hall, Carpenters' Hall, Christ Church, the Cathedral Basilica, College Hall, the Fisher Fine Arts Library, Barbelin Hall, Gloria Dei, the Baptist Temple and Old St. Joseph's.
+- **Research:** five parallel passes; notes `research_batch3_*.md` in the session notes. Measured drawings with written dimensions: Independence Hall (HABS PA-1430, every steeple level), Christ Church (HABS PA-1071) and Gloria Dei (HABS PA-120). The rest rely on secondary figures, public-domain photos and the LiDAR, each labeled.
+- **Dossiers:** written by four forked sessions from the notes, then checked here. Each model reaches its recorded top within 0.3 m (Independence Hall 51.03 m, the HABS spire tip; Christ Church 196 ft; the Cathedral 209 ft).
+  - Christ Church's written stages total about 205 ft against the published 196 ft: the written chain reaches 180.5 ft at the finial, and above it the ball, vane and mitre are a rod the published figure likely stops partway up.
+  - College Hall is modeled as it stands, without its lost towers.
+  - Barbelin Hall uses SJU's 150 ft for its pinnacle tips (the LiDAR misses thin tips) and the LiDAR for its body.
+- **Index fix:** Old St. Joseph's point moved to the church (OSM 338216569, L&I 326497), off a house 35 m south across Willings Alley (`coord_override`). Its spot keeps the first bounding box, since the raw data had been fetched for it; the church sits well inside.
+- **Spots:** ten 500 m spots fetched, built and rendered; all pass alignment (09) and the QA scan (18). Spot heights were set from real neighbors: the 2022 LiDAR holds crane-like artifacts (about 150-187 m over 14 m buildings) near Independence Hall, College Hall and the Cathedral.
+- **Toolkit:**
+  - Spires: `cone` takes `sides` and `face_deg`; a frustum to a point is a clean spire. Octagonal stages are blocks on `dossier_lib.ngon_at` outlines. Facade paint draws `clock` dials.
+  - A gable with `run_m` stops at a flat deck, its ends trapezoids (Independence Hall).
+  - **Bug fixed:** parapets were drawn as zero-depth slabs, which the box builder dropped, so none had ever appeared (the Union League's balustrade, Franklin, the Parkway library, Rodin). They are now thin walls on the eave. The drawn spots pick this up at their next build; they were not redrawn.
+  - `dossier_lib.ground_of`: the LiDAR helpers take the ground of the outline they're given, not always the one at the index point (the Comcast Technology Center's cooling-tower box moved about 0.15 m).
+- **Review:** `output/landmarks/review_steeples_churches/` (`steeples_churches_sheet_1.jpg` and `_2.jpg`).
+- **Fixes after Stephen's review ("Fix Barbelin and Gloria Dei, then draw the batch"):**
+  - **Barbelin Hall:** the tower read as a plain block. It now has a 9.8 m schist shaft with four corner buttresses (11.3 m overall), a limestone string course, the belfry stage to the LiDAR's 33.2 m deck, a parapet with merlons to the 122 ft crown, octagonal corner pinnacles to SJU's 150 ft and smaller pinnacles mid-face, all from the public-domain Wallace photo (sizes estimated at the 1 m drawing rule).
+  - **Gloria Dei:** the roof came from a patch of the north vestry's roof in deep shade and drew near-black; it is now the aerial's color from above. The brick is sampled over the whole sunlit tower face. It stays gray-brown, because the Flemish bond's black glazed headers make it read that way; my review note that today's photos show darker red-brown brick was wrong.
+- **Drawing:** run `qwen_joint_light8_lm` (`52_landmark_pilot.py --batch steeples_churches --no-base --go`), 121 frames, about $1.33 (estimate).
+  - Quality: seams 0.89-1.18, invented color 0.13% or less, registration shift 1 px at most. The water repair found and fixed 12 invented-water blobs (College Hall 1, Fisher 4, Barbelin 4, the Cathedral 3).
+  - Every steeple, dome and tower survived the drawing, including Barbelin's crenellated crown and pinnacles. The drawing added three small boxes on the Baptist Temple's roof (research notes mention unidentified raised features on its ridge, not modeled). Old St. Joseph's stays mostly hidden behind its courtyard neighbors, and trees partly cover Gloria Dei.
+  - Review: `output/landmarks/review_steeples_churches/` (`steeples_churches_drawn_1.jpg` and `_2.jpg`: render, drawing, reference).
+- **Checks:** 1,090 tests pass, 70 skipped (inertia deselected).
+
+## 2026-11-28: v19 landmarks, the classical batch's weak spots fixed; batch "towers_blocks" drawn
+
+Stephen: "Fix the three weak spots then move on."
+
+**Fixes (renders, then redraws on that go)**
+- **Franklin Institute:**
+  - The hall block over the Memorial had landed on the west side, over the Mandell Center's round theater, because of a sign slip in the builder (`rect_in` shifts along +u; the east front lay along -v). It now stands behind the east portico.
+  - The camera sees the 1990 and 2014 additions. New research (`research_franklin_additions.md`): the Karabots Pavilion's galleries are windowless and clad in the original's limestone. Their walls now get coursing lines and a base instead of a blank face, which the drawing had filled with a window grid. The Shimmer Wall isn't drawn: no dimensions or position were found.
+- **Merchants' Exchange:** one distance-field hip over the curved outline shaded in patches, and the drawing copied them. It is now an exact hipped roof over the rectangle west of the half-round plus a cone over the half-round, rising to the lantern.
+- **Founder's Hall (Girard College):** the model drew a 2.5 m roof rise because it mixed HABS's cornice (above the steps' base) with the LiDAR ridge (above a ground ring about 3 m higher). The LiDAR's own profile rises 5.6 m, about 13°, as the HABS drawing shows. The ridge is now the cornice plus that rise, about 108 ft, with ridge and pediment shadow lines.
+- **Redraws:** run `qwen_joint_light8_lm_fix` (all three, 36 frames) and `_fix2` (Girard after the pitch fix, 12 frames). Modal's own estimates total about $0.64.
+  - Franklin: the window grid is gone and the hall block is in place.
+  - Merchants: a clean hip and cone.
+  - Girard: the paint-only fix changed nothing; with the corrected pitch the gable, ridge and south pediment read, and the rooftop boxes are gone.
+  - Quality is unchanged: seams 0.98-1.07, invented color 0.12% or less, registration shift 0 px.
+  - Review: `output/landmarks/review_classical/` (`51_landmark_review.py --batch classical --tag fix`) and `classical_fix_compare.jpg`.
+
+**Batch "towers_blocks" (renders only, for Stephen's review)**
+- **The ten:** PSFS, the Comcast Center, the Comcast Technology Center, the Divine Lorraine, the Union League, the Academy of Natural Sciences, PAFA, Wanamaker's, the Penn Museum and Lit Brothers.
+- **Research:** five parallel passes; the notes are `research_batch2_*.md` in the session notes. Every URL in the builders was checked against the notes or the manifest; two I had typed from memory (PSFS's NHL nomination and a Penn Museum page) were wrong and were replaced.
+- **How the shapes were set:**
+  - **Towers:** OSM building:parts, whose heights match the published figures and the LiDAR. The Comcast Technology Center's cooling-tower box and glass blades were placed from the LiDAR cells above 290 m and 320 m.
+  - **Divine Lorraine:** the light court and its two giant arches, scaled from a HABS photo; the wing penthouses from a LiDAR profile; the 2000 rooftop sign.
+  - **Union League:** the Trumbauer annex from the NRHP plan sizes and the 2021 submission's 95 ft; the Fraser house from a HABS photo and the LiDAR. The 2021 rooftop dining addition doesn't show in the 2022 LiDAR, so it isn't drawn.
+  - **Penn Museum:** no published heights, so its wings are LiDAR height tiers. The Harrison Rotunda's drum, roof and lantern come from the LiDAR rings around its center.
+  - **PAFA, the Academy, Wanamaker's and Lit Brothers:** written in parallel by two forked sessions from the same notes, with every URL checked afterward.
+- **Index fixes:** PAFA's point moved to the 1876 Furness building, off the Hamilton Building; the Union League's moved to the League, off the Stock Exchange (`coord_override`).
+- **Spots:** ten 500 m spots, fetched, built and rendered; all pass alignment (09) and the QA scan (18). `53_landmark_spot.py --top` keeps taller neighbors inside the frames.
+- **First-render fixes:**
+  - PSFS's sign outline is a U, so both panels were lettered. Now only the west panel carries the letters.
+  - PSFS's spine took OSM's light blue-gray. It is now near-black, as the NHL nomination's black glazed brick.
+  - Mansards' flat tops took the slate color. They now take the roof's (`top_color`).
+- **Review:** `output/landmarks/review_towers_blocks/` (`index.html`, `towers_blocks_sheet_1.jpg` and `_2.jpg`). Each row shows the v18 map, the render and the reference photo.
+- **Checks:** 1,017 tests pass, 50 skipped (inertia deselected).
+
+**Batch "towers_blocks" drawn**
+- Stephen: "the roofs don't look great yet on a few of the more classic style ones, but if that gets fixed in drawing you can move ahead."
+- **First drawings:** run `qwen_joint_light8_lm` (`52_landmark_pilot.py --batch towers_blocks --no-base --go`), 135 frames, about $1.48 (Modal's estimate). The towers, the Divine Lorraine, Wanamaker's and the Academy's hipped brick wing came through. The drawing didn't fix two roofs: the Union League's mansard drew as a thin slate band, and the Penn Museum's wings as flat slabs.
+- **Roof fixes:**
+  - **Union League:** painted round-arched dormers on both mansards (`roof.paint.dormer`), at the spacing that fits the documented five across the 15th Street front.
+  - **Penn Museum:** the LiDAR tiers had cut each low tile roof into flat stripes. Ten wings are now rectangles traced on the LiDAR in the footprint's axes, with hipped roofs whose eaves and ridges come from each wing's height profile. The south range is a nave (21.8 m eave, 24.8 m ridge) with lean-to aisles (`shed`, 14.6 to 16.1 m). The pieces between the wings stay as tiers.
+- **Redraw:** run `qwen_joint_light8_lm_roof`, both spots, 26 frames, about $0.29 (estimate). The dormers and the hipped wings read in the drawings.
+- **Quality across the batch:** seams 0.93-1.08, invented color 0.25% or less, registration shift 1 px at most.
+- **Review:** `output/landmarks/review_towers_blocks/` (`51_landmark_review.py --batch towers_blocks --tag roof`) and `roof_fix_compare.jpg`.
+- **Checks:** 1,021 tests pass, 50 skipped (inertia deselected).
+
+**Toolkit**
+- `roof.paint.dormer` (`landmark_parts.dormer_shapes`): painted dormers, frame and opening, spaced along each camera slope between the hips.
+- Roof form `shed`: a lean-to plane rising toward a compass bearing, closed by vertical walls.
+- `dossier_lib.lidar_axes_grid`, `lidar_wing` and `bearing_across`: trace wings as rectangles in a footprint's own axes and read each one's eaves and ridge off the LiDAR; `lidar_tiers` takes a list of rings to leave out.
+- `landmark_parts.hip_rect`: an exact hipped roof over a rectangle; with a short run, a mansard with a flat top.
+- `landmark_parts.paint_roof`: ridge, eave and rake (pediment shadow) lines on the slopes and gable ends the camera sees.
+- New parts: `roof` (a roof with no walls) and `cone` (a frustum). Blocks take `roof.paint` and `curtain` (the glass curtain-wall shader, as One Liberty's).
+- `dossier_lib.lidar_blob` and `square_at`: where a tower's top tiers stand, from the LiDAR cells above a height.
+- `51_landmark_review.py --batch <b> --tag <t>` shows a later round of drawings next to the first.
+- Facade `text`: block letters from a 3 x 5 font, for signs whose letters are big enough (PSFS).
+- `dossier_lib.lidar_tiers`: a footprint split into LiDAR height tiers, for buildings with no published heights.
+- A parts list needs no kit code, so dossiers can carry the index's kit names `block_detail` and `mansard`.
+
+## 2026-11-27: v19 landmarks, Phase 3 begun (toolkit and batch "classical", renders only)
+
+Stephen approved the Phase 3 plan (`docs/landmarks_phase3_plan.md`, a copy of the approved plan) for the 39 structures after the pilot.
+
+**Toolkit (3a)**
+- **The split:** `src/pixelphilly/landmark_parts.py` now holds the generic geometry and paint, moved out of `landmarks3d.py`. All eight pilot scenes rebuild byte-identical, before and after.
+- **Classical parts, tested on synthetic shapes:** `colonnade` (corner columns shared on a peristyle), `arc_colonnade`, `pediment`, `cornice_slab`, `paint_facade` (window rows, bands, pilasters, surrounds) and `tholos`.
+- **Parts lists:** `kit_params.parts` describes a structure part by part (block, portico, peristyle, arc, dome, lantern), built by `landmarks3d.build_parts`.
+  - The validator checks that color names exist and lets a parts list stand in for the kit's fixed keys.
+- **Plan helpers in `scripts/dossiers/dossier_lib.py`:** `rect_in`, `inset`, `axes_m` and `bearing_of`.
+- **Scripts:**
+  - `scripts/53_landmark_spot.py` writes a spot config; a test shows it reproduces all eight pilot spots.
+  - `config/landmarks/batches.json` lists the batches; `52_landmark_pilot.py --batch` and `51_landmark_review.py --batch` read it.
+  - The driver tells you which spot configs are missing.
+- **Tests:** the generic kit tests now run on every dossier.
+
+**Batch "classical" (3b): eight dossiers built from parts lists**
+- **The eight:** 30th Street Station, Franklin Institute, Founder's Hall (Girard College), Parkway Central Library, Rodin Museum, Second Bank, Merchants' Exchange and the Fairmount Water Works.
+- **Research:** four parallel research passes. The notes are in the session notes (`research_batch1_*.md`); the sources are listed in `docs/landmarks.md`.
+- **Pipeline:** the LiDAR measurement, the spot configs and fetched raw layers, then build, render and alignment. All eight pass 09 and run the QA scan (18).
+- **Index fix:** Girard College's index point is corrected to Founder's Hall (`coord_override`).
+- **Review:** the review sheet is in `output/landmarks/review_classical/`.
+- **Drawn, on Stephen's go:** 96 frames, about $1.06 (estimate), run `qwen_joint_light8_lm`; composites `classical_drawings_1.jpg` and `_2.jpg`.
+  - **Quality:** in line with the pilot's (seam 0.89-1.09, invented color 0.2% or less, registration shift 1 px or less).
+  - **Kept:** the Second Bank's portico and windows, the library's screen and pavilions, 30th Street's porticos and window strips, Founder's Hall's peristyle, the Merchants' Exchange lantern and the Water Works' pavilions.
+  - **Weak spots:**
+    - the Franklin Institute's plain addition walls drew with a generic window grid;
+    - Founder's Hall's very low gable roof drew as a flat white roof with rooftop boxes;
+    - the Merchants' Exchange roof drew patchy.
+- **Fixes along the way:**
+  - The library's south front is set from the research, not derived from the outline's axis.
+  - Merchants' Exchange's marble and glass are labeled picks: its photo shows only shaded faces.
+  - The peristyle no longer counts corner columns twice (Founder's Hall: 34, as HABS gives).
+- **Checks:**
+  - 956 tests pass, 14 skipped, with inertia deselected;
+  - `atlas_cityhall_fac` without the flag stays byte-identical.
+
+## 2026-11-27: v19 landmarks, paint redraw and the last three pilots painted
+
+- **Paint redraw (GPU, Stephen approved):** the five painted spots (City Hall, One Liberty, the Linc, Citizens Bank Park, the arena), model variant only, as run `qwen_joint_light8_lm_paint`: 66 frames, about $0.73 (estimate). Each was built, passed alignment (09), was drawn and collected, then repaired (10).
+  - The drawings follow the paint, and the quality measures are no worse than the pilot drawings'.
+  - The arena's vault draws with some light and dark patches from its roof facets.
+- **Review sheet:** `51_landmark_review.py --paint` shows the render the paint drawing was made from, the paint drawing, and each drawing's quality measures.
+- **Art Museum (`paint_museum`):** the wing walls the camera sees get a plinth, two window rows, pilasters, a frieze and a projecting cornice slab. Proportions come from the frontal photo (estimates). There is a new `window` color.
+- **Boathouse Row (`paint_boathouse`):** eave and rake trim, framed windows, half-timbering and NHL-named dormers. There are new `trim`, `timber` (estimates) and `window` colors.
+- **Tacony-Palmyra:** the arch rib is a truss (lower chord and web, estimates from the 1930 photo). The pier arches aren't painted: they're edge-on to the camera.
+- **Checks:**
+  - 889 tests pass, 14 skipped, with inertia deselected;
+  - all three spots pass 09 and run 18;
+  - `atlas_cityhall_fac` without the flag is still byte-identical.
+
+## 2026-11-27: v19 landmarks, second detail pass (renders only; nothing drawn)
+
+Stephen's review of the first paint pass:
+- One Liberty is acceptable, and the arena is good. Both are unchanged.
+- The stadium exteriors are better, but the seats "still look more like abstract art."
+- City Hall is better, but the clock tower needs more detail, and the whole building could use more.
+
+- **Stadium stands (`stand_layout`, `fit_decks`):** rows are offsets of a rounded convex base instead of the jagged LiDAR field outline, which made them wobble in plan.
+  - **Profiles and decks:** each side of the bowl climbs one median profile, fit to flat decks and vertical fronts. The sides blend near the corners.
+  - **Seats and aisles:** seats are one color with a thin row line every 3 m, instead of 50/50 stripes. Light aisles mark a section every 12 m (estimate).
+  - **Fronts:** deck fronts are vertical, and the Linc's tall fronts show the suite level.
+  - **New colors, from the reference photos:**
+    - the Linc: `aisle` and `suite_level`;
+    - Citizens Bank Park: `deck_front` and `aisle`.
+  - `stand_rays` is replaced by `stand_layout`.
+- **City Hall tower (`build_tower`, `build_penn`, `paint_tower`; dossier `kit_params.tower_detail`):**
+  - three stepped marble stages under projecting cornices, with balconies;
+  - the stages' windows, piers, medallions and paired columns;
+  - the light metal clock story with chamfered corners, columns, dial hands and hood;
+  - the four eagles and four 24 ft corner groups;
+  - the dome with louvered panels and round windows, the collar and pedestal;
+  - Penn as a figure built from the Turner booklet's sizes.
+
+  The sources are the Turner booklet, the HABS PA-1530 data pages and HABS photos 22 and 8, with photo-scaled sizes labeled as estimates. The new `tower_metal` color comes from the Commons Broad Street photo (CC BY 4.0).
+- **City Hall main block:**
+  - geometry: projecting cornice and string-course slabs, and pavilion columns on the camera-facing fronts;
+  - paint: window surrounds, wing pilasters, mansard trim, porthole dormers and courtyard windows;
+  - **Roof streaks fixed:** `roof_field(fill=)` and `split_flat` give a clean light flat top inside the slate mansard. The old light streaks were long tilted triangles spanning the flat roof.
+- **Research corrections, recorded in the dossier:**
+  - the figure groups are early settlers and Lenape figures (HABS), not the booklet's "four quarters of the earth";
+  - the dome octagon is 56 ft in the booklet and 50 ft in HABS (we keep 56 ft);
+  - the dials read dark by day, with bronze hands.
+- **Checks:**
+  - 886 tests pass, 14 skipped, with inertia deselected;
+  - City Hall, the Linc and Citizens Bank Park pass alignment (09) and run the QA scan (18);
+  - `atlas_cityhall_fac` without the flag rebuilds byte-identical;
+  - City Hall's scene is 2.4 MB.
+
+## 2026-11-27: v19 landmarks, bespoke paint (renders only; nothing drawn)
+
+Stephen's review of the pilot drawings:
+- City Hall's shape is OK, but it needs its ornate architecture painted on.
+- One Liberty's shape is good, but it should be a glass building.
+- The stadiums don't look great.
+
+The drawing model draws only what the render shows, so each landmark now paints its own detail into the render. The method is in `docs/landmarks.md`, "Painted detail."
+
+- **Paint layer (`landmarks3d.py`):** wall and slope planes, rectangle, arch and gable shapes, bays, and camera-facing culling. Painted shapes are layered so they don't z-fight. `render.js` is unchanged.
+- **City Hall:** granite base, window openings per bay (arched on the wings, with mezzanines on the curtains), entrance arches, cornice and shadow lines, and dormers on the mansard. The pavilions are rebuilt as marble to the booklet's attic line with a steep mansard and dormer above. The tower gets arched openings.
+  - New sourced dims from the Turner booklet: story heights, pavilion third story and attics, arch size.
+  - Sizes from HABS photo 22 are labeled estimates. HABS has no measured drawings of City Hall.
+- **One Liberty:** a glass curtain wall on the shaft (the existing shader, with the measured glass color, a derived floor height, an estimated module and a labeled mullion color), and floor lines on the crown.
+- **Stadiums:**
+  - The stands are one raked surface with seat-row stripes, rows parallel to the field.
+  - Deck fronts are fascia-colored and the Linc's canopies are the top of the rake.
+  - The back of the stands and the concourse blocks get the exterior pattern: X-braced panels at the Linc, brick bays with paired windows at Citizens Bank Park.
+- **Arena:** the roof is vaulted on its measured LiDAR outline (new `dome_stats` `outline_local` and dims `roof_outline`), replacing the rectangular barrel, with a light brow band.
+- **Tools:**
+  - `51_landmark_review.py --paint` builds a renders-only before/after sheet (`output/landmarks/paint_review/`).
+  - `52_landmark_pilot.py --tag` names a second round of drawings. The plan for the five changed spots is 66 frames, about $0.73 of GPU time (estimate), not started.
+- **Not done:** the Art Museum's stone color and west colonnade (next).
+- **Checks:**
+  - Tests: 874 pass (inertia excluded).
+  - All five spots pass `09_check_alignment.py`, and `18_qa_scan.py` runs on each.
+  - A spot without the flag rebuilds byte-identical.
+
+## 2026-11-26: v19 landmarks, Phase 2 pilot drawings (results)
+
+Stephen started the pilot (`scripts/52_landmark_pilot.py --go`). There were 16 drawings, each of the eight spots without and with its model, at 0.2 m/px with the map's settings. GPU time was about $2.96 (the runs' own estimates; the plan said about $3). All builds passed alignment, and every drawing was collected and water-repaired. Review sheet: `output/landmarks/pilot_review/index.html`; measures in `measures.json`.
+
+- **Better with the model:**
+  - City Hall: tower, clock dial, dome and pavilions; the baseline's invented courtyard water is gone.
+  - One Liberty: gabled crown and spire, which the baseline lacked.
+  - The Linc: a football field instead of the baseline's soccer field, plus the bowl and canopies. The drawing still adds some windows on its outer walls.
+  - Boathouse Row: peaked houses instead of boxy brick blocks.
+  - The Tacony-Palmyra: the arch, absent from the baseline.
+- **Not better:**
+  - Citizens Bank Park: the flat blue-topped tiers draw as rooftops on brick buildings, and the baseline's LiDAR stands look more like a ballpark.
+  - The arena: the model's rectangular barrel draws as a hangar; the baseline's oval dome is closer to the building's oval plan.
+  - The Art Museum: the pitched tile roofs come through, but the drawing makes the walls brown brick with window grids, and the portico doesn't read.
+- **Quality measures, with the model vs. without:** border seam, flat share, invented color and registration shift are within a few hundredths at every spot. Seams are lower with the model at City Hall, One Liberty, the arena and the Art Museum, and higher at the Linc, Citizens Bank Park and the Tacony-Palmyra. Invented-water blobs left after the repair: City Hall 3 vs. 2, the Linc 2 vs. 0, the arena 0 vs. 1. The Tacony-Palmyra's "max shift" (486 and 507 px) is the shift estimator failing on frames that are almost all water, in both versions, not a misregistration.
+
+## 2026-11-26: v19 landmarks, Phase 2 tooling (drawing runs not started)
+
+Stephen reviewed the Phase 1 renders ("those look good"). The drawing runs are his to start (GPU); everything up to them is ready and tested.
+
+- **`PP_LANDMARKS3D=off`:** turns every landmark hook off (`landmarks3d.active_slugs`). It's for same-spot, same-scale baseline drawings without a second config. Tested; `10_repaint_water.py` handles it.
+- **New `scripts/52_landmark_pilot.py`:** draws each pilot spot without and with its model. The steps are build, render, alignment gate, drawing, collect and water repair, with the map's settings. All spots move through each phase together; the driver is resumable and never launches a drawing twice. Without `--go` it prints the plan and the estimate: 234 frames, about $2.57 of GPU time.
+- **New `scripts/51_landmark_review.py`:** the Phase 2 review sheet (`output/landmarks/pilot_review/`). Per landmark: v18, the model render, baseline and model drawings on the same ground, the reference photo, the landmark QA and the scale test's quality measures.
+- **Dossier builders** moved into `scripts/dossiers/` (see the Phase 1 entry).
+- **Tests:** 862 pass, excluding `tests/test_inertia.py`.
+
+## 2026-11-26: v19 landmarks, Phase 1 (the framework and the pilot kits)
+
+The eight pilot landmarks now build as hand-made 3D models from their dossiers, with no window grids, behind a config flag. Nothing changes without the flag: `atlas_cityhall_fac` rebuilds byte-identical (scene, QA, ground texture). No drawing run yet; that's Phase 2.
+
+- **New `src/pixelphilly/landmarks3d.py`:**
+  - **Loading:** a dossier is loaded and checked (refused if it fails the schema).
+  - **Primitives:** `roof_field` gives a pitched roof over any outline, holes included: mansards, hips and ridges from one height-from-edge rule. The others are `rect`, `ngon`, `pyramid`, `gable`, `dome`, `disc` (painted details) and `parabola`.
+  - **Kits:** seven, listed in `docs/landmarks.md`.
+  - **`replace()`:** removes the listed L&I footprints' parts and anything at least half inside the model.
+  - **Ground decal:** `paint_field` draws the NFL field lines.
+  - **Repaint protection:** `landmark_zones`.
+  - **QA:** `landmark_fit`.
+- **Pipeline (all gated on `"landmarks3d"`):**
+  - `05_build_scene.py`: `add_landmarks` after the bridge structures, `landmark_ground` beside the bridge-deck paint, in both the single and tiled paths.
+  - `09_check_alignment.py`: tubes are now projected (centerline widened by the radius). The renderer already drew them in the mask, so bridge cables were counted as render-only pixels until now.
+  - `10_repaint_water.py`: unions the landmark zones with the bridge zones.
+- **Measurement fixes found on the way (`landmark_dossier.py`, `50_landmark_measure.py`):**
+  - The bowl and roof axes now point along the reported bearing. Before, a profile's `pos` end could point either way, and the Linc's ends were swapped.
+  - Profiles use the 95th percentile per bin instead of the maximum.
+  - `bowl_stats` adds the field's own outline and a stand table by distance band and compass sector. Citizens Bank Park's field isn't a rectangle, and the first model, built from a rectangle and four axis profiles, lost the seats behind home plate.
+- **Dossiers:** new values the kits need, each a measurement or a labeled estimate with a reason:
+  - City Hall: mansard run.
+  - One Liberty: gable orientation and mast thickness.
+  - The ballpark and the Linc: the field outline and stand table.
+  - The arena: replace only under the roof.
+  - The Art Museum: roof run, portico placement and size, pediment slope.
+  - The Tacony-Palmyra: deck axis, deck thickness, pier positions and sizes, rib, hanger and truss sizes, truss and bascule placement.
+  - The rebuilds also keep the earlier hand edits: the spot-check notes and the Tacony-Palmyra's photo colors.
+- **Verification spots:** `config/atlas_lm_<slug>.json` (8), 500 m boxes (900 m for the bridge) at 0.2 m/px, raw data fetched under the new names. All eight build, render and pass `09` (tubes included) and `18`. The landmark fit rms runs from 6.2 m (Boathouse Row) to 15.8 m (City Hall), with One Liberty at 56.6 m (open question: OSM's shaft parts leave a strip at base height). Review sheet: `output/landmarks/phase1_review/index.html`.
+- **Not placed yet** (positions not in the dossiers): the Linc's video boards; Citizens Bank Park's light towers, scoreboard and Liberty Bell; the Art Museum's west and wing porticos; the Tacony-Palmyra's approach piers past the placed spans. The bascule is drawn closed.
+- **Dossier builders in the repo:** `scripts/dossiers/<slug>.py` and `dossier_lib.py`, moved from a scratch folder. Rerunning all eight reproduces the dossiers byte for byte; a test checks that every dossier has its builder.
+- **Tests (written first):** new `tests/test_landmarks3d.py` (primitives, `replace`, the no-op, every kit on its real dossier, the decal, zones, the fit, the stand table); 3 more test functions (7 cases) in `tests/test_landmark_dossiers.py` (axis direction, spikes, outline and table); 1 in `tests/test_alignment.py` (tubes). 860 pass, excluding `tests/test_inertia.py`.
+
+## 2026-11-26: reference photos for the four named bridges
+
+The automatic Commons picks for the Tacony-Palmyra, Betsy Ross, Girard Point and Platt bridges were unreviewed, and two showed other subjects. A search of Commons (categories, subcategories and full-text search) and the Library of Congress, with the project's license rule (public domain, CC0, CC BY), found 33 candidates. They are on a contact sheet, `output/landmarks/bridge_photo_candidates/index.html`, with notes. The LoC had none for these bridges, and most Commons photos of them are CC BY-SA, which the rule excludes (50 of 69 files for the Tacony-Palmyra).
+
+- **Stephen's picks, recorded in `data/landmarks/manifest.json`:**
+  - Tacony-Palmyra: primary is a 1930 black-and-white photo (Philip B. Wallace, public domain); backup is a 1928 construction aerial (CC0). Status `weak`: shape only, no license-OK color photo.
+  - Betsy Ross: primary is a 2007 side view (CC0); backup is a July 2024 view (CC BY 4.0, SnowFire).
+  - Girard Point: primary is a 2010 close oblique (public domain), which shows the old green paint; backup is a 2015 deck view (CC BY 2.0, jaymarable), which shows the current blue.
+  - Platt: primary is a 2010 side view of the truss span (public domain); backup is a 2010 deck view (CC BY 2.0, Michael Murphy).
+- **How they were recorded:** new photos carry `added_by`, so a rebuild of the manifest keeps them; the script's earlier candidates are marked reviewed with a reason. Only these four entries changed. `index.json` was regenerated: only those four `manifest_status` values changed.
+- **One CC BY-SA exception (Stephen, same day):** no license-OK color photo of the Tacony-Palmyra exists, so Stephen allowed one CC BY-SA photo as a color reference only: Mr. Matté's Aug. 2022 view from the Pennsylvania shore (CC BY-SA 4.0), taken after the 2018-19 repaint. It is in the manifest with `pick: "color"` and a `license_exception` note; it isn't shown, redistributed or given to the drawing model.
+- **Tacony-Palmyra dossier:** the steel (pale green, 120, 158, 155 sunlit), shaded steel and stone-pier colors are now read from that photo instead of estimated; both photos are credited.
+
 ## 2026-11-26: landmark dossiers for the pilot eight (v19 landmarks, phase 0 step 4)
 
 Each modeled structure now gets a dossier, `config/landmarks/<slug>.json`, holding everything its 3D model needs: the footprint it replaces, every dimension, colors and the kit's parameters. Every number has an `https://` source or is marked an estimate with a reason, the rule the v18 bridges follow. This first pass covers the eight Phase 2 pilot structures: City Hall, One Liberty Place, Lincoln Financial Field, Citizens Bank Park, Xfinity Mobile Arena, the Art Museum, Boathouse Row and the Tacony-Palmyra Bridge. Format and per-structure sources: new `docs/landmarks.md`.

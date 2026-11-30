@@ -403,7 +403,7 @@
    "value": 28.39,
    "unit": "m above ground",
    "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
-   "note": "Measured: 2nd percentile of the roof cells in the 3 m band along the roof rectangle's edge. The cross-section's end bins read 31.03 and 30.84 m; the lower figure follows the rounded corners down (scripts/50_landmark_measure.py, output/landmarks/measure/xfinity_mobile_arena.json)."
+   "note": "Measured: 2nd percentile of the roof cells in the 3 m band along the roof rectangle's edge. The cross-section's end bins read 31.0 and 30.82 m; the lower figure follows the rounded corners down (scripts/50_landmark_measure.py, output/landmarks/measure/xfinity_mobile_arena.json)."
   },
   "roof_length_m": {
    "value": 143.69,
@@ -432,74 +432,277 @@
    "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
    "note": "Measured: center of the roof rectangle (scripts/50_landmark_measure.py, output/landmarks/measure/xfinity_mobile_arena.json)."
   },
+  "roof_outline": {
+   "value": [
+    [
+     -75.1725743,
+     39.9014613
+    ],
+    [
+     -75.1725035,
+     39.9017855
+    ],
+    [
+     -75.172373,
+     39.901772
+    ],
+    [
+     -75.1723515,
+     39.9017762
+    ],
+    [
+     -75.1723463,
+     39.9017945
+    ],
+    [
+     -75.172308,
+     39.9017945
+    ],
+    [
+     -75.1722717,
+     39.9017852
+    ],
+    [
+     -75.1722267,
+     39.9017587
+    ],
+    [
+     -75.1721632,
+     39.9017853
+    ],
+    [
+     -75.1720456,
+     39.9018126
+    ],
+    [
+     -75.1718695,
+     39.9018171
+    ],
+    [
+     -75.171648,
+     39.9017722
+    ],
+    [
+     -75.171626,
+     39.9017901
+    ],
+    [
+     -75.1715947,
+     39.9017901
+    ],
+    [
+     -75.1714401,
+     39.9017721
+    ],
+    [
+     -75.1714457,
+     39.9017293
+    ],
+    [
+     -75.1714306,
+     39.9017135
+    ],
+    [
+     -75.1713432,
+     39.901709
+    ],
+    [
+     -75.171177,
+     39.9016859
+    ],
+    [
+     -75.1712354,
+     39.9014003
+    ],
+    [
+     -75.1712479,
+     39.9013668
+    ],
+    [
+     -75.1712604,
+     39.9013668
+    ],
+    [
+     -75.1712763,
+     39.9013545
+    ],
+    [
+     -75.1712763,
+     39.9013146
+    ],
+    [
+     -75.1712939,
+     39.9012426
+    ],
+    [
+     -75.1714161,
+     39.9009233
+    ],
+    [
+     -75.171406,
+     39.9009116
+    ],
+    [
+     -75.1713537,
+     39.9009027
+    ],
+    [
+     -75.1713464,
+     39.9008914
+    ],
+    [
+     -75.1714107,
+     39.9005986
+    ],
+    [
+     -75.1714241,
+     39.9005787
+    ],
+    [
+     -75.1716821,
+     39.9006102
+    ],
+    [
+     -75.1718102,
+     39.9005653
+    ],
+    [
+     -75.1718986,
+     39.9005472
+    ],
+    [
+     -75.1720626,
+     39.9005426
+    ],
+    [
+     -75.172496,
+     39.9005967
+    ],
+    [
+     -75.1725099,
+     39.900602
+    ],
+    [
+     -75.1725047,
+     39.900639
+    ],
+    [
+     -75.1725199,
+     39.9006507
+    ],
+    [
+     -75.1727438,
+     39.900683
+    ],
+    [
+     -75.1726795,
+     39.9009822
+    ],
+    [
+     -75.1726725,
+     39.9009929
+    ],
+    [
+     -75.1726602,
+     39.9009929
+    ],
+    [
+     -75.1726444,
+     39.9010051
+    ],
+    [
+     -75.1726444,
+     39.9010585
+    ],
+    [
+     -75.1726328,
+     39.901108
+    ],
+    [
+     -75.17251,
+     39.9014324
+    ],
+    [
+     -75.17251,
+     39.9014531
+    ],
+    [
+     -75.1725743,
+     39.9014613
+    ]
+   ],
+   "unit": "lon, lat",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: outline of the roof cells (the same region as the crown): their concave hull (ratio 0.02), buffered half a cell; it keeps the roof's rounded corners, which the rectangle doesn't (scripts/50_landmark_measure.py, output/landmarks/measure/xfinity_mobile_arena.json)."
+  },
   "roof_cross_section_m": {
    "value": {
     "bin_m": 2.0,
     "from_m": -57.21424910129636,
-    "max_m": [
+    "p95_m": [
      null,
      null,
-     31.03,
-     31.69,
-     32.09,
-     32.52,
-     32.96,
-     33.35,
-     33.74,
-     34.13,
-     34.45,
-     34.8,
-     35.13,
-     35.38,
-     35.6,
+     31.0,
+     31.62,
+     32.05,
+     32.49,
+     32.93,
+     33.31,
+     33.69,
+     34.1,
+     34.4,
+     34.73,
+     35.05,
+     35.33,
+     35.59,
      35.86,
-     36.08,
-     36.31,
-     36.49,
-     36.65,
-     36.8,
-     36.94,
-     37.03,
-     37.11,
+     36.06,
+     36.24,
+     36.47,
+     36.63,
+     36.78,
+     36.92,
+     37.02,
+     37.1,
      37.2,
-     37.26,
-     37.3,
-     37.33,
-     37.34,
-     37.34,
-     37.31,
-     37.29,
      37.25,
-     37.17,
-     37.07,
-     36.97,
-     36.87,
-     36.73,
-     36.54,
-     36.34,
-     36.12,
-     35.92,
-     35.69,
-     35.42,
-     35.16,
-     34.86,
-     34.55,
-     34.23,
-     33.88,
-     33.45,
-     33.13,
-     32.65,
-     32.24,
-     31.82,
-     31.02,
-     30.84,
+     37.29,
+     37.32,
+     37.33,
+     37.33,
+     37.3,
+     37.29,
+     37.22,
+     37.16,
+     37.05,
+     36.95,
+     36.82,
+     36.68,
+     36.51,
+     36.32,
+     36.11,
+     35.87,
+     35.64,
+     35.37,
+     35.12,
+     34.83,
+     34.5,
+     34.17,
+     33.8,
+     33.4,
+     33.06,
+     32.62,
+     32.17,
+     31.74,
+     30.98,
+     30.82,
      null,
      null
     ]
    },
    "unit": "m above ground per 2 m across the roof",
    "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
-   "note": "Measured: maximum LiDAR height per bin within 3 m of the short axis (scripts/50_landmark_measure.py, output/landmarks/measure/xfinity_mobile_arena.json, bowl.profiles.short). Along the long axis the roof is flat at about the crown height."
+   "note": "Measured: 95th-percentile LiDAR height per bin within 3 m of the short axis (scripts/50_landmark_measure.py, output/landmarks/measure/xfinity_mobile_arena.json, bowl.profiles.short). Along the long axis the roof is flat at about the crown height."
   },
   "led_board_height_m": {
    "value": 10.668,
@@ -620,16 +823,26 @@
  },
  "kit_params": {
   "roof": {
-   "form": "barrel: flat along the long axis, curved across the width (LiDAR cross-section)",
+   "form": "vault on the measured roof outline, rising along the measured cross-section (LiDAR)",
    "length_m": "roof_length_m",
    "width_m": "roof_width_m",
    "bearing": "roof_bearing_deg",
    "center": "roof_center",
    "eave_m": "eave_height_m",
    "crown_m": "roof_top_height_m",
+   "outline": "roof_outline",
    "edge": "the 'Brow' (https://www.acclaimlighting.com/blogs/projects/xfinity-mobile-arena): a lit band along the roof edge"
   },
+  "paint": {
+   "brow_depth_m": {
+    "value": 3.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Depth of the white fascia band under the roof edge, scaled from the reference photo (https://commons.wikimedia.org/wiki/File:Wells_Fargo_Center_-_2019_OWL_Grand_Finals.jpg) against the measured 28.4 m eave; no published figure."
+   }
+  },
   "base": "lower blocks inside the L&I outline outside the roof rectangle stay as LiDAR parts",
+  "replace": "inside_model",
   "windows": "glass bands and entries as detail paint; no window grid on the roof volume"
  },
  "credits": [

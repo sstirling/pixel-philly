@@ -788,6 +788,87 @@ def test_paint_out_fills_water_with_river_and_land_with_its_neighbors():
     assert (out[~hole] == rgb[~hole]).all(), "nothing outside the hole changes"
 
 
+def test_photo_shadow_keeps_the_deck_shadow_in_the_margin_only():
+    """bridges.photo_shadow: inside the paint-out hole but outside the deck's
+    own plan (the margin), photo pixels darker than SHADOW_RATIO x the
+    surrounding river are the real bridge's shadow, kept so it meets the
+    modeled deck. Filled with lit river, the margin drew as a pale strip
+    between the Connecting Railway's deck and its shadow (Nov. 29)."""
+    H, W = 120, 200
+    rgb = np.full((H, W, 3), (108, 101, 64), np.uint8)   # lit river
+    rgb[:, 60:100] = (170, 160, 135)                      # the photo deck (light ballast)
+    rgb[:, 20:60] = (35, 38, 30)                          # its shadow, right against the deck
+    rgb[:, 75:78] = (30, 30, 30)                          # dark rails on the photo deck
+    water = np.ones((H, W), bool)
+    hole = np.zeros((H, W), bool)
+    hole[:, 50:110] = True                                # deck grown 10 px
+    core = np.zeros((H, W), bool)
+    core[:, 60:100] = True
+    keep = bridges.photo_shadow(rgb, hole, water, core)
+    assert keep[:, 50:60].all(), "shadow in the margin kept"
+    assert not keep[:, 60:100].any(), "nothing on the deck's own plan (its dark rails go)"
+    assert not keep[:, 100:110].any(), "lit river in the margin is filled as before"
+    assert not keep[:, :50].any(), "outside the hole: nothing to keep"
+
+
+def test_photo_shadow_drops_thin_lines_and_dark_spots_off_the_shadow():
+    """A leaning photo deck's dark truss members (thin lines) and a dark
+    spot not joined to the shadow beyond the hole are not shadow: kept, they
+    would draw as ghost members on the water (Girard Point's NW margin)."""
+    H, W = 120, 200
+    rgb = np.full((H, W, 3), (108, 101, 64), np.uint8)
+    rgb[:, 60:100] = (170, 160, 135)                 # the photo deck
+    rgb[:, 20:60] = (35, 38, 30)                     # the shadow
+    rgb[:, 100:110] = (190, 185, 175)                # the leaning photo deck, lit, in the margin
+    for k in range(0, H, 20):
+        rgb[k:k + 3, 100:110] = (40, 45, 60)         # its dark truss members, 3 px wide
+    rgb[40:52, 104:109] = (30, 30, 30)               # a dark spot, not joined to any shadow
+    water = np.ones((H, W), bool)
+    hole = np.zeros((H, W), bool)
+    hole[:, 50:110] = True
+    core = np.zeros((H, W), bool)
+    core[:, 60:100] = True
+    keep = bridges.photo_shadow(rgb, hole, water, core)
+    assert keep[:, 52:60].all(), "the broad shadow joined to the one outside stays"
+    assert not keep[:, 100:110].any(), "thin members and a lone dark spot go"
+
+
+def test_paint_out_leaves_kept_pixels():
+    H, W = 60, 80
+    rgb = np.full((H, W, 3), (108, 101, 64), np.uint8)
+    rgb[:, 30:50] = (170, 160, 135)
+    rgb[:, 25:30] = (35, 38, 30)
+    water = np.ones((H, W), bool)
+    hole = np.zeros((H, W), bool)
+    hole[:, 25:55] = True
+    keep = np.zeros((H, W), bool)
+    keep[:, 25:30] = True
+    out = bridges.paint_out_decks(rgb, hole, water, keep=keep)
+    assert (out[keep] == rgb[keep]).all()
+    assert np.abs(out[:, 30:50].astype(int) - (108, 101, 64)).max() < 10, "the deck still goes"
+
+
+def test_paint_out_fills_gaps_in_a_kept_shadow_dark():
+    """A lit pier top in the margin, inside the kept shadow, fills from the
+    shadow around it, not from lit river: filled lit, the pier tops drew as
+    pale slivers off the Connecting Railway's deck (Nov. 29)."""
+    H, W = 120, 200
+    rgb = np.full((H, W, 3), (108, 101, 64), np.uint8)
+    rgb[:, 20:60] = (35, 38, 30)          # the shadow
+    rgb[:, 60:100] = (170, 160, 135)      # the photo deck
+    rgb[50:60, 50:60] = (190, 180, 160)   # a lit pier top in the margin
+    water = np.ones((H, W), bool)
+    hole = np.zeros((H, W), bool)
+    hole[:, 50:110] = True
+    core = np.zeros((H, W), bool)
+    core[:, 60:100] = True
+    keep = bridges.photo_shadow(rgb, hole, water, core)
+    out = bridges.paint_out_decks(rgb, hole, water, keep=keep, core=core)
+    assert out[53:57, 53:57].astype(int).mean() < 70, "the pier top fills dark"
+    assert np.abs(out[:, 104:110].astype(int) - (108, 101, 64)).max() < 25, "lit river beside the deck stays lit"
+    assert np.abs(out[:, 70:100].astype(int) - (108, 101, 64)).max() < 10, "under the deck: lit river, as before"
+
+
 # --- Repaint: structure bridges leave the band for a protection region ---
 
 def test_structure_corridor_clips_band_lines_on_the_modeled_bridges_only():

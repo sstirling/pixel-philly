@@ -711,9 +711,97 @@
    "unit": "stories",
    "source": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/philadelphia-city-hall",
    "note": "Wikipedia gives 9 (counting mezzanines); the booklet: basement plus three principal stories, the top one a mansard."
+  },
+  "basement_story_m": {
+   "value": 5.575,
+   "unit": "m",
+   "source": "https://archive.org/details/illustrateddescr00phil",
+   "note": "Published as 18 ft 3.5 in. Illustrated Description of Philadelphia's New City Hall (Frederick Turner, 1901-09), Library of Congress copy; read in the OCR text, https://archive.org/download/illustrateddescr00phil/illustrateddescr00phil_djvu.txt. 'Basement Story 18 ft. 3 1/2 in.' The granite story."
+  },
+  "principal_story_m": {
+   "value": 10.211,
+   "unit": "m",
+   "source": "https://archive.org/details/illustrateddescr00phil",
+   "note": "Published as 33 ft 6 in. Illustrated Description of Philadelphia's New City Hall (Frederick Turner, 1901-09), Library of Congress copy; read in the OCR text, https://archive.org/download/illustrateddescr00phil/illustrateddescr00phil_djvu.txt. 'Principal Story 33 ft. 6 in.'"
+  },
+  "second_story_m": {
+   "value": 10.846,
+   "unit": "m",
+   "source": "https://archive.org/details/illustrateddescr00phil",
+   "note": "Published as 35 ft 7 in. Illustrated Description of Philadelphia's New City Hall (Frederick Turner, 1901-09), Library of Congress copy; read in the OCR text, https://archive.org/download/illustrateddescr00phil/illustrateddescr00phil_djvu.txt. 'Second Story 35 ft. 7 in.' The three add up to cornice_height_m."
+  },
+  "third_story_center_m": {
+   "value": 8.077,
+   "unit": "m",
+   "source": "https://archive.org/details/illustrateddescr00phil",
+   "note": "Published as 26 ft 6 in. Illustrated Description of Philadelphia's New City Hall (Frederick Turner, 1901-09), Library of Congress copy; read in the OCR text, https://archive.org/download/illustrateddescr00phil/illustrateddescr00phil_djvu.txt. 'a third story in the centre pavilions of 26 feet 6 inches', marble."
+  },
+  "attic_center_m": {
+   "value": 4.572,
+   "unit": "m",
+   "source": "https://archive.org/details/illustrateddescr00phil",
+   "note": "Published as 15 ft. Illustrated Description of Philadelphia's New City Hall (Frederick Turner, 1901-09), Library of Congress copy; read in the OCR text, https://archive.org/download/illustrateddescr00phil/illustrateddescr00phil_djvu.txt. 'with an attic over the central pavilions of 15 feet'; above it the pavilion's roof."
+  },
+  "attic_corner_m": {
+   "value": 4.115,
+   "unit": "m",
+   "source": "https://archive.org/details/illustrateddescr00phil",
+   "note": "Published as 13 ft 6 in. Illustrated Description of Philadelphia's New City Hall (Frederick Turner, 1901-09), Library of Congress copy; read in the OCR text, https://archive.org/download/illustrateddescr00phil/illustrateddescr00phil_djvu.txt. 'and over the corner pavilions of 13 feet 6 inches' (OCR 'C)' read as 6); above it the pavilion's roof."
+  },
+  "portal_width_m": {
+   "value": 5.486,
+   "unit": "m",
+   "source": "https://archive.org/details/illustrateddescr00phil",
+   "note": "Published as 18 ft. Illustrated Description of Philadelphia's New City Hall (Frederick Turner, 1901-09), Library of Congress copy; read in the OCR text, https://archive.org/download/illustrateddescr00phil/illustrateddescr00phil_djvu.txt. The four entrance 'Archways of 18 feet in width by 30 feet in height'."
+  },
+  "portal_height_m": {
+   "value": 9.144,
+   "unit": "m",
+   "source": "https://archive.org/details/illustrateddescr00phil",
+   "note": "Published as 30 ft. Illustrated Description of Philadelphia's New City Hall (Frederick Turner, 1901-09), Library of Congress copy; read in the OCR text, https://archive.org/download/illustrateddescr00phil/illustrateddescr00phil_djvu.txt. Same sentence."
   }
  },
  "colors": {
+  "window": {
+   "rgb": [
+    26,
+    24,
+    32
+   ],
+   "source": "https://www.loc.gov/resource/hhh.pa4092.color.361726c",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/city_hall/2_loc_habs.jpg",
+    "box": [
+     443,
+     612,
+     447,
+     615
+    ],
+    "drop_dark": 0.0
+   },
+   "note": "A curtain window on the south facade: median of the 4 x 3 px box, nothing dropped (the opening is only a few pixels wide): median of the box (pixels x0, y0, x1, y1), darkest 0% dropped. Reference photo, a modeling reference only."
+  },
+  "portal": {
+   "rgb": [
+    21,
+    15,
+    17
+   ],
+   "source": "https://www.loc.gov/resource/hhh.pa4092.color.361726c",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/city_hall/2_loc_habs.jpg",
+    "box": [
+     343,
+     650,
+     353,
+     670
+    ],
+    "drop_dark": 0.0
+   },
+   "note": "Inside the south entrance arch: median of the box (pixels x0, y0, x1, y1), darkest 0% dropped. Reference photo, a modeling reference only."
+  },
   "marble_lit": {
    "rgb": [
     144,
@@ -860,6 +948,26 @@
    },
    "note": "Clock dial in daylight: dark teal glass with light numerals and hands. Lit at night, the dials were yellow until the LED conversion and are now 'creamy white' (Inquirer, 2018, https://inquirer.com/philly/opinion/commentary/philadelphia-lighting-public-spaces-20180706.html): median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
   },
+  "tower_metal": {
+   "rgb": [
+    202,
+    209,
+    214
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:A_view_down_Broad_Street.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/city_hall/1_wikimedia_commons.jpg",
+    "box": [
+     880,
+     1215,
+     905,
+     1290
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "Painted metal of the clock story, sunlit; the dome is the same paint (HABS: the iron was 'painted grey to resemble stone'; today it reads near-white). The photo is hazy, so this is a little blue: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
   "statue": {
    "rgb": [
     69,
@@ -950,6 +1058,248 @@
     }
    }
   ],
+  "tower_detail": {
+   "note": "Stages, openings and sculpture of the tower above the main block, for kit_mansard_tower (Nov. 27, second pass). Heights above ground.",
+   "base_top_m": {
+    "value": 59.436,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. The plain base shaft steps in through splayed corners at about 168-193 ft; its top about 195 ft."
+   },
+   "middle_width_m": {
+    "value": 22.555,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. About 69-74 ft across a face above 195 ft (the 90 ft base 'falling off at each story', booklet)."
+   },
+   "middle_top_m": {
+    "value": 83.21,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. The middle stage ends under an entablature with a frieze of round medallions at about 269-279 ft."
+   },
+   "top_width_m": {
+    "value": 21.336,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. About 70 ft across at the top marble stage; the clock story above it matches."
+   },
+   "lower_balcony_m": {
+    "value": 60.046,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. A balustraded balcony on corbels across each face's central bay, about 197 ft. No published height."
+   },
+   "upper_balcony_m": {
+    "value": 90.221,
+    "unit": "m",
+    "source": "https://archive.org/details/illustrateddescr00phil",
+    "note": "Published as 296 ft. Illustrated Description of Philadelphia's New City Hall (Frederick Turner, 1901-09), Library of Congress copy; read in the OCR text, https://archive.org/download/illustrateddescr00phil/illustrateddescr00phil_djvu.txt. 'Height of Upper Balcony 296 ft.' (table). The top stage's sill balcony scales to about 285-290 ft in HABS photo 22; probably the same balcony."
+   },
+   "balcony_width_m": {
+    "value": 9.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. The balconies span each face's central bay, between the corner piers."
+   },
+   "balcony_depth_m": {
+    "value": 1.2,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Projection of the balconies past the wall; drawn so their shadow line survives at 0.2 m/px."
+   },
+   "cornice_depth_m": {
+    "value": 0.8,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Projection of the stage cornices (and the main block's) past the wall below; drawn as slabs so the drawing gets a shadow line. No published figure."
+   },
+   "cornice_m": {
+    "value": 1.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Drawn thickness of each cornice slab (the granite cap on the marble is 18 in, booklet; drawn at 1 m, the thinnest band that survives)."
+   },
+   "triple_arch_m": {
+    "value": [
+     1.0,
+     2.7
+    ],
+    "unit": "m wide, m tall",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. Three small round-arched windows per face just above the lower balcony, at about 204-213 ft."
+   },
+   "middle_window_m": {
+    "value": [
+     3.6,
+     10.4
+    ],
+    "unit": "m wide, m tall",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. One tall round-arched window per face, about 230-264 ft, split by mullions into three lights."
+   },
+   "top_window_m": {
+    "value": [
+     3.4,
+     10.0
+    ],
+    "unit": "m wide, m tall",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. The top stage's large round-arched window per face, in a columned frame, from the balcony up."
+   },
+   "column_m": {
+    "value": 1.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. Width (and drawn depth) of the tower's paired Corinthian columns: two pairs per face flank the top-stage window and the clock dial."
+   },
+   "column_pairs_s_m": {
+    "value": [
+     4.0,
+     5.4
+    ],
+    "unit": "m from the face center",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. Centers of each pair's two columns from the face's center line, both sides."
+   },
+   "medallion_m": {
+    "value": 1.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. The frieze's round medallions, drawn at 1 m every 2.5 m (the thinnest mark that survives)."
+   },
+   "clock_corner_chamfer_m": {
+    "value": 2.5,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. The clock story's corners are recessed, rounded drums: drawn as a chamfer cut off each corner."
+   },
+   "dial_frame_m": {
+    "value": 0.6,
+    "unit": "m",
+    "estimate": true,
+    "reason": "The dial's light ring frame (Commons photo, https://commons.wikimedia.org/wiki/File:A_view_down_Broad_Street.jpg; CC BY 4.0)."
+   },
+   "hands_m": {
+    "value": [
+     2.7432000000000003,
+     4.8768
+    ],
+    "unit": "m long (hour, minute)",
+    "source": "https://archive.org/details/illustrateddescr00phil",
+    "note": "Illustrated Description of Philadelphia's New City Hall (Frederick Turner, 1901-09), Library of Congress copy; read in the OCR text, https://archive.org/download/illustrateddescr00phil/illustrateddescr00phil_djvu.txt. 'hour hands are 9 feet long', 'minute hands ... sixteen feet long' (the minute hand with its counterweight; drawn to 0.9 of the dial radius). Drawn at 10:10, our pick."
+   },
+   "hood_m": {
+    "value": 1.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. The arched hood over each dial: drawn as a 1 m shadow arch over the dial frame."
+   },
+   "eagle_span_m": {
+    "value": 3.658,
+    "unit": "m",
+    "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf",
+    "note": "Published as 12 ft. HABS PA-1530 data pages (Library of Congress, public domain): 'On each of the four faces of the tower, between the statues, perches a bronze eagle with a wing spread of 12 feet'; Wikipedia (https://en.wikipedia.org/wiki/Philadelphia_City_Hall): 'perched above the tower's four clocks'."
+   },
+   "eagle_height_m": {
+    "value": 1.8,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. The eagle on the dial hood at the foot of the dome, about 400-405 ft."
+   },
+   "group_height_m": {
+    "value": 7.315,
+    "unit": "m",
+    "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf",
+    "note": "Published as 24 ft. HABS PA-1530 data pages (Library of Congress, public domain): 'Below the dome, four colossal bronze statues adorn the four corners of the tower. Each stands 24 feet tall.' Early settlers and Lenape figures (HABS), not the booklet's 'four quarters of the earth'."
+   },
+   "group_width_m": {
+    "value": 2.4,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. Each group on a round pedestal at a corner of the clock story's top; drawn as a tapering block about as wide as its pedestal."
+   },
+   "group_pedestal_m": {
+    "value": 1.5,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. Height of the groups' round pedestals."
+   },
+   "collar_m": {
+    "value": [
+     145.39,
+     9.449
+    ],
+    "unit": "m above ground, m across",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. A cylindrical collar starts at about 477 ft, about 31 ft across."
+   },
+   "platform_m": {
+    "value": 150.266,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. Observation platform railing at about 493 ft (Wikipedia: 'now enclosed by glass')."
+   },
+   "pedestal_m": {
+    "value": 4.572,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. The fluted, bell-shaped pedestal under the statue, about 15 ft across, to the statue's base (about 510.6 ft)."
+   },
+   "oculus_m": {
+    "value": [
+     139.903,
+     1.6
+    ],
+    "unit": "m above ground, m across",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. One round window per dome face in an ornate frame, at about 456-463 ft."
+   },
+   "louver_m": {
+    "value": [
+     0.45,
+     0.55
+    ],
+    "unit": "share of the dome face's width, share of its height",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif, the north face; the TIFF at about 0.212 ft/px between the 361 ft clock center and the 548 ft statue top), with HABS photo 8 (https://www.loc.gov/item/pa1054/) for the corners; about +-5 to 10 ft, more with perspective. Each dome face has a tall recessed panel of horizontal louvers."
+   },
+   "statue": {
+    "facing_deg": {
+     "value": 45.0,
+     "unit": "degrees",
+     "source": "https://en.wikipedia.org/wiki/Philadelphia_City_Hall",
+     "note": "Faces northeast (Wikipedia)."
+    },
+    "pose": {
+     "value": "one hand, holding a scroll, rests on a tree trunk; the other is outstretched",
+     "unit": "text",
+     "source": "https://archive.org/details/illustrateddescr00phil",
+     "note": "Illustrated Description of Philadelphia's New City Hall (Frederick Turner, 1901-09), Library of Congress copy; read in the OCR text, https://archive.org/download/illustrateddescr00phil/illustrateddescr00phil_djvu.txt: 'resting one hand, containing a scroll, on a section of a tree trunk, with the other hand outstretched'. The outstretched arm is the right one in the photos."
+    },
+    "arm_m": {
+     "value": 4.775,
+     "unit": "m",
+     "source": "https://archive.org/details/illustrateddescr00phil",
+     "note": "Published as 15 ft 8 in. Illustrated Description of Philadelphia's New City Hall (Frederick Turner, 1901-09), Library of Congress copy; read in the OCR text, https://archive.org/download/illustrateddescr00phil/illustrateddescr00phil_djvu.txt. The arm's length; drawn reaching forward and out from the right shoulder."
+    },
+    "coat_m": {
+     "value": 5.994,
+     "unit": "m",
+     "source": "https://archive.org/details/illustrateddescr00phil",
+     "note": "Published as 19 ft 8 in. Illustrated Description of Philadelphia's New City Hall (Frederick Turner, 1901-09), Library of Congress copy; read in the OCR text, https://archive.org/download/illustrateddescr00phil/illustrateddescr00phil_djvu.txt. The coat's length."
+    },
+    "hat_m": {
+     "value": [
+      2.134,
+      0.914
+     ],
+     "unit": "m long, m high",
+     "source": "https://archive.org/details/illustrateddescr00phil",
+     "note": "Illustrated Description of Philadelphia's New City Hall (Frederick Turner, 1901-09), Library of Congress copy; read in the OCR text, https://archive.org/download/illustrateddescr00phil/illustrateddescr00phil_djvu.txt: 'The hat is 3 feet high and 7 feet long.'"
+    }
+   }
+  },
   "pavilions": {
    "center": {
     "count": {
@@ -976,9 +1326,199 @@
   },
   "mansard": {
    "eave_m": "cornice_height_m",
-   "ridge_m": "main_block_height_m"
+   "ridge_m": "main_block_height_m",
+   "run_m": {
+    "value": 4.5,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Horizontal run of the mansard slope from the cornice to the flat roof. Not published; a steep Second Empire mansard (about 70 degrees) over the 12.4 m from the cornice (87 ft 4 1/2 in) to the wings' 128 ft gives about 4.5 m, consistent with the HABS photo."
+   }
   },
-  "windows": "detail paint on the main block's stories only; none on the tower's masonry above the clock story"
+  "paint": {
+   "bays": "each front, corner to corner: corner pavilion (1 bay) | curtain (4) | wing (3) | center pavilion (3) | wing (3) | curtain (4) | corner pavilion (1); counted in HABS photo 22, the booklet's plan photo agrees",
+   "wing_length_m": {
+    "value": 19.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. 177 px: the wing's three bays and its end piers."
+   },
+   "wing_bays": {
+    "value": 3,
+    "unit": "count",
+    "source": "https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif",
+    "note": "Counted in HABS photo 22."
+   },
+   "wing_bay_m": {
+    "value": 5.1,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. 47.5 px, window axis to axis."
+   },
+   "curtain_bay_m": {
+    "value": 5.7,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. 53.5 px, window axis to axis."
+   },
+   "window_width_m": {
+    "value": 2.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. 17.5-20 px on both marble stories."
+   },
+   "wing_principal_window_m": {
+    "value": 6.1,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. 62 px, arched head; the booklet's 'three windows 21 feet high' in the Mayor's reception room agree."
+   },
+   "wing_second_window_m": {
+    "value": 4.9,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. 50 px, arched head."
+   },
+   "curtain_principal_window_m": {
+    "value": 4.7,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. 47 px, square head; a 2.0 m mezzanine window above it (curtain_mezzanine_window_m)."
+   },
+   "curtain_mezzanine_window_m": {
+    "value": 2.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. 20 px."
+   },
+   "curtain_second_window_m": {
+    "value": 3.1,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. 32 px, with a 2.5 m window above it (curtain_second_upper_window_m)."
+   },
+   "curtain_second_upper_window_m": {
+    "value": 2.5,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. 25 px."
+   },
+   "cornice_band_m": {
+    "value": 1.2,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. The cornice alone, about 12 px; with its frieze up to 2.2 m."
+   },
+   "dormer_width_m": {
+    "value": 4.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. 37 px: the pedimented surround of the wing and curtain dormers, one per bay."
+   },
+   "dormer_height_m": {
+    "value": 4.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. About as tall as the surround is wide, read off the photo, plus its pediment (drawn at a third of the width)."
+   },
+   "dormer_opening_m": {
+    "value": 1.6,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. 15 px."
+   },
+   "center_dormer_width_m": {
+    "value": 8.3,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. 77 px: the center pavilions' dormer aedicule; opening 2.3 m (21 px)."
+   },
+   "center_dormer_opening_m": {
+    "value": 2.3,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. 21 px."
+   },
+   "corner_window_m": {
+    "value": [
+     2.8,
+     5.6
+    ],
+    "unit": "m wide, m tall",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. The corner pavilions' single arched window per story, 27 px wide at the pavilion's local 0.097 m/px."
+   },
+   "column_m": {
+    "value": 1.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Width and drawn depth of the pavilions' freestanding columns; HABS photo 7 (https://www.loc.gov/item/pa1054/) shows fluted Corinthian columns about a meter thick."
+   },
+   "center_columns_s_m": {
+    "value": [
+     3.2,
+     4.6,
+     7.6,
+     11.5,
+     12.9
+    ],
+    "unit": "m from the pavilion center line, both sides",
+    "estimate": true,
+    "reason": "Ten columns per story across a center pavilion: a pair each side of the central bay, a single column, and a pair at each edge (counted in HABS photo 7, https://www.loc.gov/item/pa1054/); spacing scaled to the 90 ft pavilion."
+   },
+   "corner_columns_s_m": {
+    "value": [
+     2.1,
+     3.3
+    ],
+    "unit": "m from the pavilion center line, both sides",
+    "estimate": true,
+    "reason": "Paired columns flanking the corner pavilions' central bay (HABS photo 7, https://www.loc.gov/item/pa1054/; HABS photo 22)."
+   },
+   "pilaster_m": {
+    "value": 1.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Flat pilasters between the wing bays ('Arched, eliptical and pedimented window openings, divided by flat pilasters, stand in groups of three and four', HABS PA-1530 data pages (Library of Congress, public domain), https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf); drawn 1 m wide."
+   },
+   "surround_m": {
+    "value": 0.4,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Scaled from HABS PA-1530 photo 22 (Jack Boucher, 1982, near-frontal north facade, public domain, https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) at about 0.107 m/px across (wing plus curtain, 139 ft from the booklet) and 0.098 m/px up (the booklet's story heights); about +-15%. The carved window surrounds, about 4 px; drawn as a 0.4 m light frame (a drawing cue around marks that are already at least 1 m)."
+   },
+   "string_course_m": {
+    "value": 0.5,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Drawn projection of the string course between the principal and second stories (HABS photo 22)."
+   },
+   "porthole_m": {
+    "value": 1.6,
+    "unit": "m",
+    "estimate": true,
+    "reason": "The round 'porthole' dormers of the center pavilions' convex mansards (HABS PA-1530 data pages (Library of Congress, public domain): 'A Mansard roof with convex slopes, porthold and pedimented dormers'); size scaled in HABS photo 22."
+   },
+   "tower_arch_m": {
+    "value": [
+     2.9,
+     8.2
+    ],
+    "unit": "m wide, m tall",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) on the tower at about 0.12 m/px (the 26 ft clock dial and the 37 ft statue agree); about +-15%. The single arched opening per face on the stage below the clock (24 x 68 px)."
+   },
+   "tower_triple_arch_m": {
+    "value": [
+     1.0,
+     7.2
+    ],
+    "unit": "m wide, m tall",
+    "estimate": true,
+    "reason": "Scaled from HABS photo 22 (https://commons.wikimedia.org/wiki/File:Jack_Boucher,photographer,August_1982,_elevated_view_of_main_(north)_facade_-_The_New_Public_Buildings,_Penn_Square,_Broad_and_Market_Streets,_Philadelphia,_Philadelphia_County,_HABS_PA,51-PHIL,327-22.tif) on the tower at about 0.12 m/px (the 26 ft clock dial and the 37 ft statue agree); about +-15%. Each of the three arched openings per face on the next stage down (8 x 60 px)."
+   },
+   "shadow_note": "Shadow lines (under the cornice and the story course) use marble_facade, the photo's marble in shade; they are drawing cues at least 0.8 m tall so they survive at 0.2 m/px."
+  },
+  "windows": "detail paint (kit_params.paint): dark openings per bay on the marble stories, entrance arches, dormers on the mansard, arched openings on the tower; no generic window grid"
  },
  "credits": [
   "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",

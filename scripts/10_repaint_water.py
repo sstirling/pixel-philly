@@ -381,7 +381,10 @@ def structures_for(cfg, frame, cam, x_origin, y_origin):
     """Whole screen region of the bridges modeled in 3D (pixelphilly.bridges
     .structure_protect_for; "bridge_structures": true), for the checks that
     treat a bridge as one object (invented-water scan, single-mosaic run).
-    These bridges are clipped out of bridges_for and decks_for (Nov. 9)."""
+    These bridges are clipped out of bridges_for and decks_for (Nov. 9).
+    With "landmarks3d", the hand-modeled landmarks count too."""
+    if cfg.get("landmarks3d"):
+        return unary_union(structure_zones_for(cfg, frame, cam, x_origin, y_origin))
     return bridges.structure_protect_for(cfg, frame, cam, x_origin, y_origin)
 
 
@@ -389,8 +392,20 @@ def structure_zones_for(cfg, frame, cam, x_origin, y_origin):
     """(solid, members) of the bridges modeled in 3D (pixelphilly.bridges
     .structure_zones_for), for the per-frame repaint: deck, approach, pier,
     anchorage and tower prisms never repainted; cables and the hanger zone
-    repainted where the drawing drew river (bridge_water)."""
-    return bridges.structure_zones_for(cfg, frame, cam, x_origin, y_origin)
+    repainted where the drawing drew river (bridge_water). With
+    "landmarks3d", the hand-modeled landmarks' prisms and roofs are added to
+    the solid zone and their tubes (arch ribs, hangers, trusses) to the
+    members (pixelphilly.landmarks3d.landmark_zones), so Boathouse Row and
+    the Tacony-Palmyra aren't painted over as river."""
+    solid, members = bridges.structure_zones_for(cfg, frame, cam, x_origin, y_origin)
+    if cfg.get("landmarks3d"):
+        from pixelphilly import landmarks3d
+
+        ls, lmem = landmarks3d.landmark_zones(cfg, frame, cam, x_origin, y_origin)
+        if ls is not None:  # None under PP_LANDMARKS3D=off (a baseline drawing)
+            solid = unary_union([solid, ls])
+            members = unary_union([members, lmem]).difference(solid)
+    return solid, members
 
 
 # Render-mask growth near a modeled bridge's solid parts. The default grow (a

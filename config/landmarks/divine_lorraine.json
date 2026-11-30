@@ -1,0 +1,971 @@
+{
+ "slug": "divine_lorraine",
+ "name": "Divine Lorraine Hotel",
+ "wikidata": "Q5284100",
+ "kit": "tower_stages",
+ "about": "Willis G. Hale's ten-story apartment hotel (1892-94) on the east side of Broad at Fairmount: a U of gray-tan Pompeian brick with its wings toward Broad, the light court between them opening west behind two stacked giant arches; bay windows to the eighth floor, stepped gables with pediments over the wings, barrel-vaulted penthouses (the banquet hall south, the auditorium north) and the rooftop 'Divine Lorraine Hotel' signs facing north and south. Heights from the LiDAR and the city footprint; the court and arches scaled from a HABS photo.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.159862,
+    39.9668498
+   ],
+   [
+    -75.1598547,
+    39.9668423
+   ],
+   [
+    -75.1598673,
+    39.9667858
+   ],
+   [
+    -75.1598564,
+    39.9667748
+   ],
+   [
+    -75.1598596,
+    39.9667605
+   ],
+   [
+    -75.1598723,
+    39.9667524
+   ],
+   [
+    -75.159885,
+    39.966695
+   ],
+   [
+    -75.159874,
+    39.9666846
+   ],
+   [
+    -75.1598778,
+    39.9666676
+   ],
+   [
+    -75.1598944,
+    39.9666616
+   ],
+   [
+    -75.1599091,
+    39.9665919
+   ],
+   [
+    -75.1599313,
+    39.9665801
+   ],
+   [
+    -75.160303,
+    39.96663
+   ],
+   [
+    -75.1603189,
+    39.966647
+   ],
+   [
+    -75.1602602,
+    39.9669126
+   ],
+   [
+    -75.1602384,
+    39.9669216
+   ],
+   [
+    -75.1601489,
+    39.9669118
+   ],
+   [
+    -75.1601395,
+    39.9669183
+   ],
+   [
+    -75.1601173,
+    39.9669152
+   ],
+   [
+    -75.160109,
+    39.9669067
+   ],
+   [
+    -75.1599893,
+    39.9668864
+   ],
+   [
+    -75.1599762,
+    39.9668913
+   ],
+   [
+    -75.1599571,
+    39.9668864
+   ],
+   [
+    -75.1599487,
+    39.9668769
+   ],
+   [
+    -75.1598723,
+    39.9668604
+   ],
+   [
+    -75.159862,
+    39.9668498
+   ]
+  ],
+  "source": "https://www.openstreetmap.org/way/435981433",
+  "note": "OSM way 435981433, the main building (about 36.9 x 33.9 m; L&I objectid 98901, 'Main Building', is the same outline). The rear annex stays as the map has it.",
+  "replaces": {
+   "li_footprint_ids": [
+    98901
+   ],
+   "osm_ways": [
+    435981433
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 20.18,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around OSM way 435981433 (scripts/50_landmark_measure.py, output/landmarks/measure/divine_lorraine.json)."
+  },
+  "roof_m": {
+   "value": 38.52,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height inside OSM way 435981433 (the main roof; the city footprint's approx_hgt is 133 ft, 40.5 m) (scripts/50_landmark_measure.py, output/landmarks/measure/divine_lorraine.json)."
+  },
+  "penthouse_eave_m": {
+   "value": 40.19,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: 90th-percentile surface height inside OSM way 435981433: the penthouses' walls (scripts/50_landmark_measure.py, output/landmarks/measure/divine_lorraine.json)."
+  },
+  "height_total_m": {
+   "value": 43.87,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: 99th-percentile surface height inside OSM way 435981433: the wing pediments and sign (city max_hgt 146.13 ft, 44.5 m) (scripts/50_landmark_measure.py, output/landmarks/measure/divine_lorraine.json)."
+  },
+  "stories": {
+   "value": 10,
+   "unit": "stories",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3878/data/pa3878data.pdf",
+   "note": "HABS PA-6683, Divine Lorraine Hotel: data pages (Library of Congress, public domain): 'The ten-story Divine Lorraine Hotel'; NRHP nomination, Lorraine Apartments (02001427, 2002) agrees."
+  },
+  "court_width_m": {
+   "value": 6.4,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The court's opening on Broad; Scaled from HABS photo PA-6683-1 (Joseph Elliott, 2000, public domain, https://commons.wikimedia.org/wiki/File:Divine_Lorraine_(cropped).jpg) against the 33.4 m Broad Street frontage (NRHP boundary, 109.64 ft) and the 133 ft main roof (city footprint approx_hgt); about +-10%."
+  },
+  "court_depth_m": {
+   "value": 18.908,
+   "unit": "m",
+   "estimate": true,
+   "reason": "HABS: an areaway that 'extends about halfway back into the edifice mass'."
+  },
+  "bridge_m": {
+   "value": 33.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The court is bridged at the fifth and ninth floors (NRHP); the upper giant arch tops out about 109 ft; Scaled from HABS photo PA-6683-1 (Joseph Elliott, 2000, public domain, https://commons.wikimedia.org/wiki/File:Divine_Lorraine_(cropped).jpg) against the 33.4 m Broad Street frontage (NRHP boundary, 109.64 ft) and the 133 ft main roof (city footprint approx_hgt); about +-10%."
+  },
+  "base_m": {
+   "value": 10.4,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The two-story base under the belt course, about 34 ft; Scaled from HABS photo PA-6683-1 (Joseph Elliott, 2000, public domain, https://commons.wikimedia.org/wiki/File:Divine_Lorraine_(cropped).jpg) against the 33.4 m Broad Street frontage (NRHP boundary, 109.64 ft) and the 133 ft main roof (city footprint approx_hgt); about +-10%."
+  },
+  "floor_height_m": {
+   "value": 3.81,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Floors 3-8 about 12.5 ft apart; Scaled from HABS photo PA-6683-1 (Joseph Elliott, 2000, public domain, https://commons.wikimedia.org/wiki/File:Divine_Lorraine_(cropped).jpg) against the 33.4 m Broad Street frontage (NRHP boundary, 109.64 ft) and the 133 ft main roof (city footprint approx_hgt); about +-10%."
+  },
+  "penthouse_width_m": {
+   "value": 6.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The raised bands over the north and south wings in the LiDAR roof profile (about 6 m wide, 39.5-40 m high) along the building's length."
+  }
+ },
+ "colors": {
+  "brick": {
+   "rgb": [
+    190,
+    178,
+    152
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Gray-tan Pompeian brick 'that gives the building something of the appearance of stone' (NRHP). The color photo (https://commons.wikimedia.org/wiki/File:Divine_Lorraine.jpg) is overcast and before the 2015-16 cleaning (a wall reads 140,135,121), so this lighter gray-tan is our pick."
+  },
+  "brick_shade": {
+   "rgb": [
+    150,
+    140,
+    120
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The brick in shade, for the base courses and the cornice's shadow (a drawing cue, our pick)."
+  },
+  "window": {
+   "rgb": [
+    52,
+    50,
+    54
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark window openings (HABS photos, black and white); our pick."
+  },
+  "trim": {
+   "rgb": [
+    214,
+    206,
+    186
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Stone and light brick trim around the windows and arches (HABS: 'generous quantities of decorative brick and stone detailing'); our pick."
+  },
+  "sign": {
+   "rgb": [
+    60,
+    60,
+    64
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The sign's exposed steel frame (HABS photos 1-2); our pick."
+  },
+  "letters": {
+   "rgb": [
+    226,
+    220,
+    204
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The sign's letters, three lines (HABS photos 1-2); their color by day isn't documented, so light bands are our pick."
+  },
+  "roof": {
+   "rgb": [
+    212,
+    209,
+    191
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "osm:435981433"
+   },
+   "note": "The roofs seen from above (metal, NRHP): median of the lit pixels (darkest 25% dropped) inside osm 435981433 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/divine_lorraine.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1598547,
+       39.9668423
+      ],
+      [
+       -75.1598673,
+       39.9667858
+      ],
+      [
+       -75.1598564,
+       39.9667748
+      ],
+      [
+       -75.1598596,
+       39.9667605
+      ],
+      [
+       -75.1598723,
+       39.9667524
+      ],
+      [
+       -75.159885,
+       39.966695
+      ],
+      [
+       -75.159874,
+       39.9666846
+      ],
+      [
+       -75.1598778,
+       39.9666676
+      ],
+      [
+       -75.1598944,
+       39.9666616
+      ],
+      [
+       -75.1599091,
+       39.9665919
+      ],
+      [
+       -75.1599313,
+       39.9665801
+      ],
+      [
+       -75.160303,
+       39.96663
+      ],
+      [
+       -75.1603189,
+       39.966647
+      ],
+      [
+       -75.160295,
+       39.966755
+      ],
+      [
+       -75.1600882,
+       39.9667262
+      ],
+      [
+       -75.1600749,
+       39.9667831
+      ],
+      [
+       -75.1602824,
+       39.9668121
+      ],
+      [
+       -75.1602602,
+       39.9669126
+      ],
+      [
+       -75.1602384,
+       39.9669216
+      ],
+      [
+       -75.1601489,
+       39.9669118
+      ],
+      [
+       -75.1601395,
+       39.9669183
+      ],
+      [
+       -75.1601173,
+       39.9669152
+      ],
+      [
+       -75.160109,
+       39.9669067
+      ],
+      [
+       -75.1599893,
+       39.9668864
+      ],
+      [
+       -75.1599762,
+       39.9668913
+      ],
+      [
+       -75.1599571,
+       39.9668864
+      ],
+      [
+       -75.1599487,
+       39.9668769
+      ],
+      [
+       -75.1598723,
+       39.9668604
+      ],
+      [
+       -75.159862,
+       39.9668498
+      ],
+      [
+       -75.1598547,
+       39.9668423
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The OSM outline less the light court (court_width_m by court_depth_m from the Broad Street front)."
+    },
+    "eave_m": "roof_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.8,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The main cornice's projection; drawn as a slab for its shadow line."
+     },
+     "thick_m": {
+      "value": 1.2,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "trim"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Window axes about 10 ft apart on the wing fronts and the south side; Scaled from HABS photo PA-6683-1 (Joseph Elliott, 2000, public domain, https://commons.wikimedia.org/wiki/File:Divine_Lorraine_(cropped).jpg) against the 33.4 m Broad Street frontage (NRHP boundary, 109.64 ft) and the 133 ft main roof (city footprint approx_hgt); about +-10%."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The first floor's large round-headed windows (NRHP); Scaled from HABS photo PA-6683-1 (Joseph Elliott, 2000, public domain, https://commons.wikimedia.org/wiki/File:Divine_Lorraine_(cropped).jpg) against the 33.4 m Broad Street frontage (NRHP boundary, 109.64 ft) and the 133 ft main roof (city footprint approx_hgt); about +-10%."
+       },
+       "t1_m": {
+        "value": 5.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Second-floor windows, same scaling."
+       },
+       "t1_m": {
+        "value": 8.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 1.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 11.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Floor 3's windows, a floor height above the last; Scaled from HABS photo PA-6683-1 (Joseph Elliott, 2000, public domain, https://commons.wikimedia.org/wiki/File:Divine_Lorraine_(cropped).jpg) against the 33.4 m Broad Street frontage (NRHP boundary, 109.64 ft) and the 133 ft main roof (city footprint approx_hgt); about +-10%."
+       },
+       "t1_m": {
+        "value": 13.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 1.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 15.11,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Floor 4's windows, a floor height above the last; Scaled from HABS photo PA-6683-1 (Joseph Elliott, 2000, public domain, https://commons.wikimedia.org/wiki/File:Divine_Lorraine_(cropped).jpg) against the 33.4 m Broad Street frontage (NRHP boundary, 109.64 ft) and the 133 ft main roof (city footprint approx_hgt); about +-10%."
+       },
+       "t1_m": {
+        "value": 17.21,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 1.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 18.92,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Floor 5's windows, a floor height above the last; Scaled from HABS photo PA-6683-1 (Joseph Elliott, 2000, public domain, https://commons.wikimedia.org/wiki/File:Divine_Lorraine_(cropped).jpg) against the 33.4 m Broad Street frontage (NRHP boundary, 109.64 ft) and the 133 ft main roof (city footprint approx_hgt); about +-10%."
+       },
+       "t1_m": {
+        "value": 21.02,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 1.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 22.73,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Floor 6's windows, a floor height above the last; Scaled from HABS photo PA-6683-1 (Joseph Elliott, 2000, public domain, https://commons.wikimedia.org/wiki/File:Divine_Lorraine_(cropped).jpg) against the 33.4 m Broad Street frontage (NRHP boundary, 109.64 ft) and the 133 ft main roof (city footprint approx_hgt); about +-10%."
+       },
+       "t1_m": {
+        "value": 24.83,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 1.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 26.54,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Floor 7's windows, a floor height above the last; Scaled from HABS photo PA-6683-1 (Joseph Elliott, 2000, public domain, https://commons.wikimedia.org/wiki/File:Divine_Lorraine_(cropped).jpg) against the 33.4 m Broad Street frontage (NRHP boundary, 109.64 ft) and the 133 ft main roof (city footprint approx_hgt); about +-10%."
+       },
+       "t1_m": {
+        "value": 28.64,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 1.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 30.35,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Floor 8's windows, a floor height above the last; Scaled from HABS photo PA-6683-1 (Joseph Elliott, 2000, public domain, https://commons.wikimedia.org/wiki/File:Divine_Lorraine_(cropped).jpg) against the 33.4 m Broad Street frontage (NRHP boundary, 109.64 ft) and the 133 ft main roof (city footprint approx_hgt); about +-10%."
+       },
+       "t1_m": {
+        "value": 32.45,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 1.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 34.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The ninth floor's arched windows over the figured cornice, same scaling."
+       },
+       "t1_m": {
+        "value": 37.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The base's recessed brick courses (NRHP), a darker band."
+       },
+       "t1_m": "base_m",
+       "color": "brick_shade"
+      },
+      {
+       "t0_m": {
+        "value": 33.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The cornice with carved figures over the eighth floor, about 112 ft; Scaled from HABS photo PA-6683-1 (Joseph Elliott, 2000, public domain, https://commons.wikimedia.org/wiki/File:Divine_Lorraine_(cropped).jpg) against the 33.4 m Broad Street frontage (NRHP boundary, 109.64 ft) and the 133 ft main roof (city footprint approx_hgt); about +-10%."
+       },
+       "t1_m": {
+        "value": 34.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "color": "trim"
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.3,
+       "unit": "m",
+       "estimate": true,
+       "reason": "Light trim around each window (a drawing cue)."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The fronts and the court's sides."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1603063,
+       39.9667566
+      ],
+      [
+       -75.1600882,
+       39.9667262
+      ],
+      [
+       -75.1600749,
+       39.9667831
+      ],
+      [
+       -75.1602929,
+       39.9668136
+      ],
+      [
+       -75.1603063,
+       39.9667566
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The light court's front, closed up to the ninth-floor bridge so its two giant arches can be painted on Broad."
+    },
+    "eave_m": "bridge_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": "court_width_m",
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 6.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The lower giant arch, about 21-55 ft; Scaled from HABS photo PA-6683-1 (Joseph Elliott, 2000, public domain, https://commons.wikimedia.org/wiki/File:Divine_Lorraine_(cropped).jpg) against the 33.4 m Broad Street frontage (NRHP boundary, 109.64 ft) and the 133 ft main roof (city footprint approx_hgt); about +-10%."
+       },
+       "t1_m": {
+        "value": 16.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 5.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The court's width less its piers, same scaling."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 21.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The upper giant arch, about 72-109 ft; Scaled from HABS photo PA-6683-1 (Joseph Elliott, 2000, public domain, https://commons.wikimedia.org/wiki/File:Divine_Lorraine_(cropped).jpg) against the 33.4 m Broad Street frontage (NRHP boundary, 109.64 ft) and the 133 ft main roof (city footprint approx_hgt); about +-10%."
+       },
+       "t1_m": {
+        "value": 32.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 5.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.5,
+       "unit": "m",
+       "estimate": true,
+       "reason": "The arches' light voussoirs and keystones ('oversized, elongated keystones', NRHP), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 5.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The court's Broad Street face."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1603214,
+       39.9666414
+      ],
+      [
+       -75.1599083,
+       39.9665837
+      ],
+      [
+       -75.1598958,
+       39.9666371
+      ],
+      [
+       -75.1603089,
+       39.9666948
+      ],
+      [
+       -75.1603214,
+       39.9666414
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The south (banquet hall) penthouse over its wing: the band in the LiDAR roof profile, the building's length less 1 m at each end."
+    },
+    "z0_m": "roof_m",
+    "eave_m": "penthouse_eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "height_total_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "trim"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1602673,
+       39.9668722
+      ],
+      [
+       -75.1598542,
+       39.9668145
+      ],
+      [
+       -75.1598417,
+       39.9668679
+      ],
+      [
+       -75.1602548,
+       39.9669256
+      ],
+      [
+       -75.1602673,
+       39.9668722
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The north (auditorium) penthouse over its wing: the band in the LiDAR roof profile, the building's length less 1 m at each end."
+    },
+    "z0_m": "roof_m",
+    "eave_m": "penthouse_eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "height_total_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "trim"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1603107,
+       39.9666362
+      ],
+      [
+       -75.1601492,
+       39.9666136
+      ],
+      [
+       -75.1601476,
+       39.9666208
+      ],
+      [
+       -75.160309,
+       39.9666433
+      ],
+      [
+       -75.1603107,
+       39.9666362
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The south sign along the south roof edge near the west end (HABS photo PA-6683-2); about 14 m long, scaled from the photo's 6-7 ft letters (research notes)."
+    },
+    "z0_m": "roof_m",
+    "eave_m": {
+     "value": 45.4,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The sign's top about 146-152 ft (research notes, HABS photo 2, a lower bound)."
+    },
+    "wall_color": "sign",
+    "roof": {
+     "form": "flat",
+     "color": "sign"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 14.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The whole sign as one panel of three lines."
+     },
+     "window_color": "letters",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 0.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three lines of letters about 6-7 ft tall (research notes), drawn as light bands (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 2.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 1.8 m."
+       },
+       "width_m": {
+        "value": 12.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Nearly the sign's length."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 2.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three lines of letters about 6-7 ft tall (research notes), drawn as light bands (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 4.7,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 1.8 m."
+       },
+       "width_m": {
+        "value": 12.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Nearly the sign's length."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 5.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Three lines of letters about 6-7 ft tall (research notes), drawn as light bands (a drawing cue)."
+       },
+       "t1_m": {
+        "value": 7.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 1.8 m."
+       },
+       "width_m": {
+        "value": 12.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Nearly the sign's length."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Only the sign's long faces."
+     }
+    }
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): arched first-floor windows, eight rows of upper windows and the ninth floor's arches; the court's two giant arches"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Data pages and photos: HABS PA-6683, Divine Lorraine Hotel: data pages (Library of Congress, public domain), https://www.loc.gov/item/pa3878/",
+  "Reference photo: Joseph Elliott, HABS, public domain, https://commons.wikimedia.org/wiki/File:Divine_Lorraine_(cropped).jpg"
+ ],
+ "review": {
+  "open_questions": [
+   "Window sizes, bay widths and the court's width aren't published; all are photo-scaled.",
+   "The 2016 replacement sign's layout isn't documented; the 2000 sign is drawn. The north sign faces away from the camera and isn't drawn.",
+   "The bay windows (two per wing on Broad, floors 2-8) aren't modeled."
+  ]
+ }
+}

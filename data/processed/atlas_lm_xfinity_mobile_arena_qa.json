@@ -1,0 +1,114 @@
+{
+  "buildings_downloaded": 36,
+  "buildings_in_scene": 149,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 34,
+    "default": 1,
+    "max_hgt": 1
+  },
+  "height_outliers_max_gt_ratio_x_approx": [],
+  "tallest_buildings_m": [
+    {
+      "id": 36543,
+      "h": 54.56
+    },
+    {
+      "id": 40567,
+      "h": 41.15
+    },
+    {
+      "id": "lm-xfinity_mobile_arena-body-0",
+      "h": 28.39
+    },
+    {
+      "id": "80468-62",
+      "h": 25.85
+    },
+    {
+      "id": "80468-61",
+      "h": 24.44
+    },
+    {
+      "id": "80468-59",
+      "h": 24.29
+    },
+    {
+      "id": "80468-60",
+      "h": 24.08
+    },
+    {
+      "id": "80468-58",
+      "h": 23.34
+    },
+    {
+      "id": "80468-57",
+      "h": 22.83
+    },
+    {
+      "id": "80468-53",
+      "h": 21.98
+    }
+  ],
+  "trees_in_scene": 455,
+  "ground_texture_px": [
+    5632,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5632,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.072462641966012e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 3,
+  "lidar_fallback_single_height": 0,
+  "lidar_parts": 86,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 15,
+  "lidar_structure_parts": 47,
+  "lidar_structure_area_m2": 2778.6,
+  "lidar_structures_dropped_photo": 18,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 45140.8,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "xfinity_mobile_arena": {
+      "kit": "arena_dome",
+      "prisms": 1,
+      "tubes": 0,
+      "facet_groups": 2,
+      "replaced_parts": 18,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 1,
+        "rms_m": 8.89,
+        "worst_m": -8.89
+      }
+    }
+  },
+  "facade_join": {
+    "address": 2,
+    "parcel": 26,
+    "unmatched": 8
+  },
+  "facade_match_rate": 0.778,
+  "facade_styles": {
+    "other": 26,
+    "warehouse": 2
+  },
+  "facade_materials": {
+    "brick": 28
+  },
+  "facade_colour_source": {
+    "palette": 25,
+    "aerial": 3
+  },
+  "facade_osm_footprints": 0,
+  "facade_osm_items": 0,
+  "facade_street_fronts": 0,
+  "facade_unmatched": "plain walls (no facade)"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "atlas_lm_barbelin_hall",
+  "label": "v19 landmark spot: Barbelin Hall (Saint Joseph's University) (kit steeple_block), Phase 3",
+  "bbox_wgs84": [
+    -75.24091,
+    39.99306,
+    -75.23505,
+    39.99758
+  ],
+  "camera": {
+    "view_bearing_deg": 54,
+    "elevation_deg": 45,
+    "meters_per_pixel": 0.2,
+    "frame_px": 1024
+  },
+  "max_height_m": 80,
+  "imagery_zoom": 19,
+  "default_building_height_m": 10.0,
+  "ground_filter": {
+    "median_px": 5
+  },
+  "wall_tint": {
+    "max_height_m": 20,
+    "color": [
+      150,
+      82,
+      62
+    ],
+    "mix": 0.55
+  },
+  "height_outlier_ratio": 3.0,
+  "building_shapes": "lidar",
+  "facades": "opa",
+  "clip_frames_to_area": true,
+  "landmarks3d": [
+    "barbelin_hall"
+  ]
+}

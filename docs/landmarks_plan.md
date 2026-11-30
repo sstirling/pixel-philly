@@ -83,7 +83,7 @@ Stephen chose about 50 well-known structures plus all the bridges named in this 
 
 The pilot structures are City Hall, One Liberty Place, Lincoln Financial Field, Citizens Bank Park, the arena, the Art Museum, Boathouse Row and Tacony-Palmyra.
 - Each gets a 0.2 m/px atlas spot (`config/atlas_lm_<slug>.json`, about 500 m square) and runs through build, 09 and 18, then a drawing run you start (about $0.15 each, estimate).
-- **Review sheet per landmark** (new `scripts/51_landmark_review.py`, reusing `48_scale_test.py`'s placer and `32_stage_crops.box_for`): v18 crop, new render, new drawing, reference photo and credit, and `landmark_fit` numbers.
+- **Review sheet per landmark** (`scripts/51_landmark_review.py`; the runs are driven by `scripts/52_landmark_pilot.py`, reusing `48_scale_test.py`'s placer and `32_stage_crops.box_for`): v18 crop, new render, new drawing, reference photo and credit, and `landmark_fit` numbers.
 - **Gate.** Stephen reviews the eight. Iterate on kits; a second drawing round is about $1.20 (estimate). Phase 3 doesn't start until the pilot is accepted.
 
 ## Phase 3: the rest (about 3–4 weeks; GPU about $8, estimate)

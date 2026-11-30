@@ -1,0 +1,792 @@
+{
+ "slug": "fairmount_water_works",
+ "name": "Fairmount Water Works",
+ "wikidata": "Q5430659",
+ "kit": "colonnade_portico",
+ "about": "Philadelphia's waterworks below Fairmount (Frederick Graff, 1812-72; a National Historic Landmark): along the river from south to north, the Engine House (1812-15) with its ten-column Doric portico, and the Old Mill House (1821-22, remodeled 1867-72), whose flat roof is a deck carrying the Caretaker's House, the two Entrance Houses, the open Central Pavilion of wooden Doric columns and the Watering Committee Building. Heights above the deck are the HAER drawings' dimension strings; the deck and the Engine House are from the 2022 LiDAR. The New Mill House, the gazebo and the Mercury Pavilion stay as the map has them.",
+ "footprint": {
+  "polygons": [
+   [
+    [
+     -75.1833381,
+     39.9659612
+    ],
+    [
+     -75.1835417,
+     39.96669
+    ],
+    [
+     -75.1835479,
+     39.9667094
+    ],
+    [
+     -75.1835532,
+     39.9667288
+    ],
+    [
+     -75.1835592,
+     39.9667278
+    ],
+    [
+     -75.1835715,
+     39.966772
+    ],
+    [
+     -75.1835796,
+     39.9667909
+    ],
+    [
+     -75.1835877,
+     39.9668008
+    ],
+    [
+     -75.1835994,
+     39.9668081
+    ],
+    [
+     -75.183625,
+     39.9668152
+    ],
+    [
+     -75.1836879,
+     39.9666664
+    ],
+    [
+     -75.1837741,
+     39.9666517
+    ],
+    [
+     -75.1837706,
+     39.9666398
+    ],
+    [
+     -75.1837546,
+     39.9665848
+    ],
+    [
+     -75.1837137,
+     39.9665918
+    ],
+    [
+     -75.1837028,
+     39.9665506
+    ],
+    [
+     -75.1837257,
+     39.966547
+    ],
+    [
+     -75.1836953,
+     39.9664329
+    ],
+    [
+     -75.1836659,
+     39.9664375
+    ],
+    [
+     -75.1836552,
+     39.966397
+    ],
+    [
+     -75.1836917,
+     39.9663911
+    ],
+    [
+     -75.1836599,
+     39.9662746
+    ],
+    [
+     -75.1836244,
+     39.9662804
+    ],
+    [
+     -75.1836126,
+     39.9662361
+    ],
+    [
+     -75.1836385,
+     39.9662321
+    ],
+    [
+     -75.1836094,
+     39.9661229
+    ],
+    [
+     -75.1835826,
+     39.966127
+    ],
+    [
+     -75.1835711,
+     39.9660837
+    ],
+    [
+     -75.1836128,
+     39.9660769
+    ],
+    [
+     -75.1835947,
+     39.9660119
+    ],
+    [
+     -75.1835864,
+     39.9659781
+    ],
+    [
+     -75.1835382,
+     39.9659715
+    ],
+    [
+     -75.1835344,
+     39.9659879
+    ],
+    [
+     -75.1833381,
+     39.9659612
+    ]
+   ],
+   [
+    [
+     -75.1833658,
+     39.9657381
+    ],
+    [
+     -75.1833395,
+     39.9658516
+    ],
+    [
+     -75.1833148,
+     39.965958
+    ],
+    [
+     -75.1833381,
+     39.9659612
+    ],
+    [
+     -75.1835344,
+     39.9659879
+    ],
+    [
+     -75.1835382,
+     39.9659715
+    ],
+    [
+     -75.1835864,
+     39.9659781
+    ],
+    [
+     -75.1835928,
+     39.965979
+    ],
+    [
+     -75.18364,
+     39.9657755
+    ],
+    [
+     -75.1835655,
+     39.9657653
+    ],
+    [
+     -75.1833658,
+     39.9657381
+    ]
+   ],
+   [
+    [
+     -75.1834648,
+     39.9664275
+    ],
+    [
+     -75.1836552,
+     39.966397
+    ],
+    [
+     -75.1836917,
+     39.9663911
+    ],
+    [
+     -75.1836599,
+     39.9662746
+    ],
+    [
+     -75.1836244,
+     39.9662804
+    ],
+    [
+     -75.183433,
+     39.9663111
+    ],
+    [
+     -75.1834648,
+     39.9664275
+    ]
+   ],
+   [
+    [
+     -75.1834452,
+     39.9660363
+    ],
+    [
+     -75.1834633,
+     39.9661013
+    ],
+    [
+     -75.1835711,
+     39.9660837
+    ],
+    [
+     -75.1836128,
+     39.9660769
+    ],
+    [
+     -75.1835947,
+     39.9660119
+    ],
+    [
+     -75.1834452,
+     39.9660363
+    ]
+   ],
+   [
+    [
+     -75.1836029,
+     39.9666107
+    ],
+    [
+     -75.1837137,
+     39.9665918
+    ],
+    [
+     -75.1837546,
+     39.9665848
+    ],
+    [
+     -75.1837706,
+     39.9666398
+    ],
+    [
+     -75.1837741,
+     39.9666517
+    ],
+    [
+     -75.1836879,
+     39.9666664
+    ],
+    [
+     -75.1836223,
+     39.9666776
+    ],
+    [
+     -75.1836029,
+     39.9666107
+    ]
+   ],
+   [
+    [
+     -75.1835781,
+     39.9662446
+    ],
+    [
+     -75.183528,
+     39.9662531
+    ],
+    [
+     -75.1834948,
+     39.9661372
+    ],
+    [
+     -75.1835449,
+     39.9661288
+    ],
+    [
+     -75.1835781,
+     39.9662446
+    ]
+   ],
+   [
+    [
+     -75.183668,
+     39.9665609
+    ],
+    [
+     -75.1836145,
+     39.9665696
+    ],
+    [
+     -75.1835822,
+     39.9664531
+    ],
+    [
+     -75.1836357,
+     39.9664444
+    ],
+    [
+     -75.183668,
+     39.9665609
+    ]
+   ]
+  ],
+  "source": "https://www.openstreetmap.org/way/865740088",
+  "note": "OSM ways 865740088, 865740087, 74728259, 865740089, 74728261, 74728243, 74728242 (each named for its building). L&I has only some of them (487012, 253553, 265411, 258127).",
+  "replaces": {
+   "li_footprint_ids": [
+    487012,
+    253553,
+    265411,
+    258127
+   ],
+   "osm_ways": [
+    865740088,
+    865740087,
+    74728259,
+    865740089,
+    74728261,
+    74728243,
+    74728242
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 7.34,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around OSM way 865740088 (the drive and terrace beside the deck) (scripts/50_landmark_measure.py, output/landmarks/measure/fairmount_water_works.json)."
+  },
+  "deck_m": {
+   "value": 3.33,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height inside OSM way 865740088: the Old Mill House's roof deck (red brick) (scripts/50_landmark_measure.py, output/landmarks/measure/fairmount_water_works.json)."
+  },
+  "engine_roof_m": {
+   "value": 6.04,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height inside OSM way 865740087 (the Engine House's roof) (scripts/50_landmark_measure.py, output/landmarks/measure/fairmount_water_works.json)."
+  },
+  "engine_ridge_m": {
+   "value": 14.21,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: 90th-percentile surface height inside OSM way 865740087 (its ridge; the chimneys reach 50 ft 7 in, HAER sheet 15) (scripts/50_landmark_measure.py, output/landmarks/measure/fairmount_water_works.json)."
+  },
+  "pavilion_apex_m": {
+   "value": 12.042,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The deck (deck_m, LiDAR) plus 28 ft 7 in, the Central Pavilion's apex (sheet 31) (HAER PA-51, Fairmount Water Works: data pages and measured drawings (Library of Congress, public domain), https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/sheet/)."
+  },
+  "pavilion_cornice_m": {
+   "value": 9.172,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The deck (deck_m, LiDAR) plus 19 ft 2 in, the Central Pavilion's floor to cornice top (sheet 31, section E-E) (HAER PA-51, Fairmount Water Works: data pages and measured drawings (Library of Congress, public domain), https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/sheet/)."
+  },
+  "caretaker_eave_m": {
+   "value": 8.08,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The deck (deck_m, LiDAR) plus 15 ft 7 in, the Caretaker's House's eave (sheet 25) (HAER PA-51, Fairmount Water Works: data pages and measured drawings (Library of Congress, public domain), https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/sheet/)."
+  },
+  "caretaker_ridge_m": {
+   "value": 9.388,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The deck (deck_m, LiDAR) plus 19 ft 10.5 in, its ridge (sheet 25) (HAER PA-51, Fairmount Water Works: data pages and measured drawings (Library of Congress, public domain), https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/sheet/)."
+  },
+  "entrance_m": {
+   "value": 5.946,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The deck (deck_m, LiDAR) plus 8 ft 7 in, the Entrance Houses' walls (sheet 25) (HAER PA-51, Fairmount Water Works: data pages and measured drawings (Library of Congress, public domain), https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/sheet/)."
+  },
+  "column_count": {
+   "value": 6,
+   "unit": "columns on the river front",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/sheet/00031a.tif",
+   "note": "HAER PA-51, Fairmount Water Works: data pages and measured drawings (Library of Congress, public domain): the Central Pavilion has 6 columns on the river front and 9 per side (sheets 29-31)."
+  }
+ },
+ "colors": {
+  "stucco": {
+   "rgb": [
+    222,
+    210,
+    172
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The cream-painted stucco and wood of the buildings (research notes). The reference photo (https://commons.wikimedia.org/wiki/File:Fairmount_Water_Works_LOC_314409cu.jpg) is in low sunset light (a wall reads 205,191,117), so this cream is our pick."
+  },
+  "columns": {
+   "rgb": [
+    236,
+    230,
+    210
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The white-painted wooden columns, lighter than the walls in the photo; our pick for the same reason."
+  },
+  "stone": {
+   "rgb": [
+    150,
+    140,
+    118
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The cut Leiperville stone of the river walls (HAER); the sunset photo reads it 169,146,80, so this gray-tan is our pick."
+  },
+  "roof": {
+   "rgb": [
+    170,
+    179,
+    143
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Fairmount_Water_Works_LOC_314409cu.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/fairmount_water_works/0_wikimedia_commons.jpg",
+    "box": [
+     1365,
+     384,
+     1471,
+     426
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The Engine House's standing-seam metal roof, gray-green (warm sunset light): median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "deck": {
+   "rgb": [
+    192,
+    190,
+    169
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "osm:865740088"
+   },
+   "note": "The Old Mill House's roof deck seen from above: median of the lit pixels (darkest 25% dropped) inside osm 865740088 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/fairmount_water_works.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": "footprint:0",
+    "eave_m": "deck_m",
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "deck"
+    }
+   },
+   {
+    "type": "block",
+    "outline": "footprint:1",
+    "eave_m": "engine_roof_m",
+    "wall_color": "stucco",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "engine_ridge_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "stucco"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1834784,
+       39.9664115
+      ],
+      [
+       -75.1834538,
+       39.9663216
+      ],
+      [
+       -75.183628,
+       39.9662937
+      ],
+      [
+       -75.1836463,
+       39.9662907
+      ],
+      [
+       -75.1836709,
+       39.9663806
+      ],
+      [
+       -75.1836516,
+       39.9663837
+      ],
+      [
+       -75.1834784,
+       39.9664115
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The Central Pavilion's enclosed core (glass walls since the 2000s), 1.5 m inside its outline so the columns stand at the outline's edge."
+    },
+    "z0_m": "deck_m",
+    "eave_m": "pavilion_cornice_m",
+    "wall_color": "stucco",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "pavilion_apex_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "stucco",
+     "extend_m": {
+      "value": 1.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The roof covers the colonnade out to the outline."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": "footprint:3",
+    "z0_m": "deck_m",
+    "eave_m": "caretaker_eave_m",
+    "wall_color": "stucco",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "caretaker_ridge_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "stucco"
+    }
+   },
+   {
+    "type": "block",
+    "outline": "footprint:4",
+    "z0_m": "deck_m",
+    "eave_m": {
+     "value": 8.08,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Drawn like the Caretaker's House it mirrors (the eave from sheet 25); no dimension string for it."
+    },
+    "wall_color": "stucco",
+    "roof": {
+     "form": "gable",
+     "ridge_m": {
+      "value": 9.388,
+      "unit": "m",
+      "estimate": true,
+      "reason": "As the Caretaker's House's ridge (sheet 25)."
+     },
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "stucco"
+    }
+   },
+   {
+    "type": "block",
+    "outline": "footprint:5",
+    "z0_m": "deck_m",
+    "eave_m": "entrance_m",
+    "wall_color": "stucco",
+    "roof": {
+     "form": "flat",
+     "color": "stucco"
+    }
+   },
+   {
+    "type": "block",
+    "outline": "footprint:6",
+    "z0_m": "deck_m",
+    "eave_m": "entrance_m",
+    "wall_color": "stucco",
+    "roof": {
+     "form": "flat",
+     "color": "stucco"
+    }
+   },
+   {
+    "type": "peristyle",
+    "block": {
+     "value": 2,
+     "unit": "index",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/sheet/00031a.tif",
+     "note": "The Central Pavilion's core above."
+    },
+    "offset_m": {
+     "value": 1.5,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The columns' outer faces on the outline's edge."
+    },
+    "columns_end": "column_count",
+    "columns_side": {
+     "value": 9,
+     "unit": "columns",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/sheet/00031a.tif",
+     "note": "HAER PA-51, Fairmount Water Works: data pages and measured drawings (Library of Congress, public domain): 9 columns per side."
+    },
+    "column_d_m": {
+     "value": 0.9,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Hollow wooden Doric columns about 2 ft thick (sheet 31); drawn at 0.9 m, the thinnest prism kept."
+    },
+    "z0_m": "deck_m",
+    "column_top_m": {
+     "value": 8.33,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Base to capital top about 16.5 ft, scaled on sheet 29."
+    },
+    "entablature_m": {
+     "value": 0.842,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The rest of the 19 ft 2 in to the cornice top (sheet 31)."
+    },
+    "color": "columns"
+   },
+   {
+    "type": "portico",
+    "block": {
+     "value": 1,
+     "unit": "index",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/data/pa0837data.pdf",
+     "note": "The Engine House above."
+    },
+    "face_deg": {
+     "value": 270.0,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "The Engine House's portico faces the river, west (HAER sheet 15, the west elevation)."
+    },
+    "width_m": {
+     "value": 18.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Ten columns across most of the river front (sheet 15); scaled on the OSM outline."
+    },
+    "depth_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Portico depth, scaled on sheet 15."
+    },
+    "columns": {
+     "value": 10,
+     "unit": "columns",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/data/pa0837data.pdf",
+     "note": "HAER PA-51, Fairmount Water Works: data pages and measured drawings (Library of Congress, public domain): the 1835 ten-column Doric portico."
+    },
+    "column_d_m": {
+     "value": 0.9,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Drawn at 0.9 m, the thinnest prism kept."
+    },
+    "z0_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The portico floor at the drive's level."
+    },
+    "column_top_m": {
+     "value": 5.24,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Just under the Engine House's eave (engine_roof_m)."
+    },
+    "entablature_m": {
+     "value": 0.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The entablature up to the eave."
+    },
+    "color": "columns",
+    "roof_color": "roof"
+   },
+   {
+    "type": "portico",
+    "block": {
+     "value": 3,
+     "unit": "index",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/sheet/00025a.tif",
+     "note": "The Caretaker's House above."
+    },
+    "face_deg": {
+     "value": 270.0,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Its four-column portico faces the river (sheet 25)."
+    },
+    "width_m": {
+     "value": 6.5,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The portico across the house's river end (sheet 25)."
+    },
+    "depth_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Scaled on sheet 25."
+    },
+    "columns": {
+     "value": 4,
+     "unit": "columns",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/sheet/00025a.tif",
+     "note": "HAER PA-51, Fairmount Water Works: data pages and measured drawings (Library of Congress, public domain): a four-column Doric portico."
+    },
+    "column_d_m": {
+     "value": 0.9,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Drawn at 0.9 m, the thinnest prism kept."
+    },
+    "z0_m": "deck_m",
+    "column_top_m": {
+     "value": 7.28,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Under the eave (sheet 25)."
+    },
+    "entablature_m": {
+     "value": 0.8,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Up to the eave (sheet 25)."
+    },
+    "pediment_slope": {
+     "value": 0.37,
+     "unit": "rise per run",
+     "estimate": true,
+     "reason": "From the eave (15 ft 7 in) to the ridge (19 ft 10 1/2 in) over the portico's half width (sheet 25)."
+    },
+    "color": "columns",
+    "roof_color": "roof",
+    "tympanum_color": "stucco"
+   }
+  ],
+  "windows": "none painted in this round: the river fronts' arched windows are in the HAER drawings but weren't counted"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Measured drawings and data: HAER PA-51, Fairmount Water Works: data pages and measured drawings (Library of Congress, public domain), https://www.loc.gov/item/pa0837/",
+  "Reference photo: Jack E. Boucher, HAER, public domain, https://commons.wikimedia.org/wiki/File:Fairmount_Water_Works_LOC_314409cu.jpg"
+ ],
+ "review": {
+  "open_questions": [
+   "Paint and roof colors aren't written down; the cream and gray-green are picks from a sunset photo.",
+   "The Old Mill House's river wall: 43 ft (sheet 29) against 26 ft 2 1/2 in (sheet 31) below the deck; the scene shows it to the LiDAR ground."
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+  "buildings_downloaded": 361,
+  "buildings_in_scene": 897,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 355,
+    "max_hgt": 5,
+    "default": 1
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 21714,
+      "address": "3400 W GIRARD AVE",
+      "approx_hgt_ft": 14,
+      "max_hgt_ft": 55.25996408
+    },
+    {
+      "objectid": 269185,
+      "address": "3807 CAMBRIDGE ST",
+      "approx_hgt_ft": 2,
+      "max_hgt_ft": 35.06014633
+    },
+    {
+      "objectid": 269719,
+      "address": "3809 CAMBRIDGE ST",
+      "approx_hgt_ft": 1,
+      "max_hgt_ft": 25.10983675
+    },
+    {
+      "objectid": 272975,
+      "address": "3400 W GIRARD AVE",
+      "approx_hgt_ft": 14,
+      "max_hgt_ft": 44.920004330000005
+    },
+    {
+      "objectid": 279622,
+      "address": "3841 CAMBRIDGE ST",
+      "approx_hgt_ft": 9,
+      "max_hgt_ft": 36.08998492
+    },
+    {
+      "objectid": 280638,
+      "address": "3400 W GIRARD AVE",
+      "approx_hgt_ft": 11,
+      "max_hgt_ft": 59.450131999999996
+    },
+    {
+      "objectid": 280740,
+      "address": "3400 W GIRARD AVE",
+      "approx_hgt_ft": 2,
+      "max_hgt_ft": 28.10991417
+    },
+    {
+      "objectid": 291222,
+      "address": "3400 W GIRARD AVE",
+      "approx_hgt_ft": 9,
+      "max_hgt_ft": 55.52991325
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": "490647-19",
+      "h": 24.05
+    },
+    {
+      "id": "490647-17",
+      "h": 22.18
+    },
+    {
+      "id": "lm-connecting_railroad_bridge-deck-110",
+      "h": 21.71
+    },
+    {
+      "id": "lm-connecting_railroad_bridge-deck-111",
+      "h": 21.7
+    },
+    {
+      "id": "lm-connecting_railroad_bridge-deck-112",
+      "h": 21.69
+    },
+    {
+      "id": "lm-connecting_railroad_bridge-deck-113",
+      "h": 21.69
+    },
+    {
+      "id": "lm-connecting_railroad_bridge-deck-114",
+      "h": 21.69
+    },
+    {
+      "id": "lm-connecting_railroad_bridge-deck-115",
+      "h": 21.69
+    },
+    {
+      "id": "lm-connecting_railroad_bridge-deck-116",
+      "h": 21.69
+    },
+    {
+      "id": "lm-connecting_railroad_bridge-deck-117",
+      "h": 21.69
+    }
+  ],
+  "trees_in_scene": 1143,
+  "ground_texture_px": [
+    6400,
+    5888
+  ],
+  "ground_texture_source_px": [
+    6400,
+    5888
+  ],
+  "uv_fit_max_residual_m": 6.061499686871453e-06,
+  "ground_median_filter_px": 5,
+  "frames": 17,
+  "lidar_buildings_shaped": 45,
+  "lidar_fallback_single_height": 2,
+  "lidar_parts": 201,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 26,
+  "lidar_structure_parts": 63,
+  "lidar_structure_area_m2": 2150.1,
+  "lidar_structures_dropped_photo": 10,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 46206.7,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "connecting_railroad_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 317,
+      "tubes": 20,
+      "facet_groups": 5,
+      "replaced_parts": 0,
+      "notes": []
+    }
+  },
+  "facade_join": {
+    "unmatched": 16,
+    "address": 2,
+    "parcel": 343
+  },
+  "facade_match_rate": 0.956,
+  "facade_styles": {
+    "row_porch": 177,
+    "apartment_low": 50,
+    "institutional": 49,
+    "row_typical": 49,
+    "other": 11,
+    "row_modern": 7,
+    "mixed_storefront": 1,
+    "warehouse": 1
+  },
+  "facade_materials": {
+    "brick": 345
+  },
+  "facade_colour_source": {
+    "palette": 345
+  },
+  "facade_osm_footprints": 0,
+  "facade_osm_items": 0,
+  "facade_street_fronts": 177,
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 191043,
+  "bridge_deck_shadow_kept_px": 32453
+}

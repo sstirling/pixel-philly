@@ -1,0 +1,112 @@
+{
+  "buildings_downloaded": 77,
+  "buildings_in_scene": 1868,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 70,
+    "max_hgt": 7
+  },
+  "height_outliers_max_gt_ratio_x_approx": [],
+  "tallest_buildings_m": [
+    {
+      "id": "s23-1",
+      "h": 66.5
+    },
+    {
+      "id": "s22-1",
+      "h": 66.49
+    },
+    {
+      "id": "s23-0",
+      "h": 65.89
+    },
+    {
+      "id": "s22-0",
+      "h": 65.86
+    },
+    {
+      "id": 418003,
+      "h": 64.31
+    },
+    {
+      "id": 418501,
+      "h": 64.31
+    },
+    {
+      "id": 418110,
+      "h": 63.4
+    },
+    {
+      "id": 419712,
+      "h": 63.09
+    },
+    {
+      "id": "lm-girard_point_bridge-deck-74",
+      "h": 52.26
+    },
+    {
+      "id": "lm-girard_point_bridge-deck-76",
+      "h": 52.26
+    }
+  ],
+  "trees_in_scene": 0,
+  "ground_texture_px": [
+    7424,
+    7168
+  ],
+  "ground_texture_source_px": [
+    7424,
+    7168
+  ],
+  "uv_fit_max_residual_m": 1.0139602866838408e-05,
+  "ground_median_filter_px": 5,
+  "frames": 27,
+  "lidar_buildings_shaped": 40,
+  "lidar_fallback_single_height": 3,
+  "lidar_parts": 315,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 44,
+  "lidar_structure_parts": 91,
+  "lidar_structure_area_m2": 5052.1,
+  "lidar_structures_dropped_photo": 32,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 40882.7,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "girard_point_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 1425,
+      "tubes": 179,
+      "facet_groups": 4,
+      "replaced_parts": 0,
+      "notes": []
+    }
+  },
+  "facade_join": {
+    "unmatched": 15,
+    "point": 1,
+    "address": 8,
+    "parcel": 53
+  },
+  "facade_match_rate": 0.805,
+  "facade_styles": {
+    "warehouse": 53,
+    "other": 9
+  },
+  "facade_materials": {
+    "brick": 59,
+    "metal": 3
+  },
+  "facade_colour_source": {
+    "palette": 55,
+    "aerial": 7
+  },
+  "facade_osm_footprints": 0,
+  "facade_osm_items": 0,
+  "facade_street_fronts": 0,
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 1381388,
+  "bridge_deck_shadow_kept_px": 106768
+}

@@ -1,0 +1,775 @@
+{
+ "slug": "lit_brothers",
+ "name": "Lit Brothers",
+ "wikidata": "Q6647346",
+ "kit": "block_detail",
+ "about": "The Lit Brothers department store block, Market to Filbert and 7th to 8th: 33 buildings of 1859-1918 with a common interior, 'Approx. 400' (fifty-bay front) X 350'; five, six and seven stories', flat roofs (HABS). The brick end pavilions with terra cotta and galvanized iron trim have semi-octagonal corner bays and four floors of round-arched windows over a tall storefront level; all the upper fronts are painted one light color. The 1917-18 building along 7th Street (buff brick) stands taller. Since 2015 mesh LED screens wrap the roofs of both corner pavilions. Heights and the screens' extents are LiDAR and aerial estimates (research notes).",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1522104,
+    39.952059
+   ],
+   [
+    -75.1520572,
+    39.9520395
+   ],
+   [
+    -75.152057,
+    39.9520406
+   ],
+   [
+    -75.1520485,
+    39.9520799
+   ],
+   [
+    -75.1520346,
+    39.9520782
+   ],
+   [
+    -75.1518979,
+    39.9520607
+   ],
+   [
+    -75.1518671,
+    39.9520204
+   ],
+   [
+    -75.1519658,
+    39.9515619
+   ],
+   [
+    -75.1519397,
+    39.9515586
+   ],
+   [
+    -75.1519542,
+    39.951491
+   ],
+   [
+    -75.1519779,
+    39.951494
+   ],
+   [
+    -75.1520038,
+    39.9513736
+   ],
+   [
+    -75.1520113,
+    39.9513746
+   ],
+   [
+    -75.1520704,
+    39.9511003
+   ],
+   [
+    -75.1520673,
+    39.9510963
+   ],
+   [
+    -75.1520666,
+    39.9510956
+   ],
+   [
+    -75.1520711,
+    39.9510745
+   ],
+   [
+    -75.152095,
+    39.9510623
+   ],
+   [
+    -75.1521231,
+    39.9510659
+   ],
+   [
+    -75.1521311,
+    39.951075
+   ],
+   [
+    -75.1521315,
+    39.9510755
+   ],
+   [
+    -75.1525731,
+    39.9511318
+   ],
+   [
+    -75.152578,
+    39.9511092
+   ],
+   [
+    -75.1526401,
+    39.9511171
+   ],
+   [
+    -75.1526413,
+    39.9511148
+   ],
+   [
+    -75.1526435,
+    39.9511107
+   ],
+   [
+    -75.1527063,
+    39.9511188
+   ],
+   [
+    -75.1527046,
+    39.9511227
+   ],
+   [
+    -75.1527032,
+    39.9511259
+   ],
+   [
+    -75.1527676,
+    39.9511342
+   ],
+   [
+    -75.1527637,
+    39.9511524
+   ],
+   [
+    -75.1529006,
+    39.9511698
+   ],
+   [
+    -75.1529043,
+    39.9511528
+   ],
+   [
+    -75.1535081,
+    39.9512298
+   ],
+   [
+    -75.1534486,
+    39.951506
+   ],
+   [
+    -75.1534367,
+    39.9515045
+   ],
+   [
+    -75.1534254,
+    39.9515115
+   ],
+   [
+    -75.1533928,
+    39.9516634
+   ],
+   [
+    -75.1534195,
+    39.9516668
+   ],
+   [
+    -75.153404,
+    39.9517386
+   ],
+   [
+    -75.1533767,
+    39.9517351
+   ],
+   [
+    -75.1532794,
+    39.9521873
+   ],
+   [
+    -75.1532872,
+    39.9521991
+   ],
+   [
+    -75.1532818,
+    39.9522242
+   ],
+   [
+    -75.1532624,
+    39.9522364
+   ],
+   [
+    -75.153258,
+    39.9522566
+   ],
+   [
+    -75.1528474,
+    39.9522047
+   ],
+   [
+    -75.1528443,
+    39.9522043
+   ],
+   [
+    -75.1528501,
+    39.9521775
+   ],
+   [
+    -75.1525875,
+    39.952144
+   ],
+   [
+    -75.1525353,
+    39.9521325
+   ],
+   [
+    -75.1522203,
+    39.9520923
+   ],
+   [
+    -75.1522037,
+    39.9520902
+   ],
+   [
+    -75.1522102,
+    39.9520599
+   ],
+   [
+    -75.1522104,
+    39.952059
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 13173 (701-39 MARKET ST, 'Market Place East Shopping Center'), about 123 x 109.5 m: the whole Lit block (HABS: about 400 x 350 ft). OSM way 332786660 and its parts cover the same ground.",
+  "replaces": {
+   "li_footprint_ids": [
+    13173
+   ],
+   "osm_ways": [
+    332786660,
+    332786661,
+    354994841,
+    351509821
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 9.82,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 13173 (scripts/50_landmark_measure.py, output/landmarks/measure/lit_brothers.json)."
+  },
+  "roof_m": {
+   "value": 23.59,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height inside L&I 13173 (the shared roofline; research notes: 23.0-23.5 m along Market) (scripts/50_landmark_measure.py, output/landmarks/measure/lit_brothers.json)."
+  },
+  "seventh_m": {
+   "value": 33.0,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height, 32-34 m, of the strip along 7th Street in profiles across L&I 13173 (the 1917-18 building, 10-34 N. Seventh, HABS) (scripts/50_landmark_measure.py, output/landmarks/measure/lit_brothers.json)."
+  },
+  "seventh_width_m": {
+   "value": 16.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The 7th Street strip's width in the same profiles (about 16 m from the east face)."
+  },
+  "seventh_length_m": {
+   "value": 85.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "From about 25 m north of Market to Filbert (research notes, LiDAR)."
+  },
+  "screen_top_m": {
+   "value": 30.3,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The mesh screens about 7 m over the roof, top about 30 m: LiDAR maximum 30.6 m and a photo ratio in the CC BY 2.0 photo (research notes)."
+  },
+  "store_m": {
+   "value": 6.5,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The tall storefront level, about 6.5 m, combined from the LiDAR roof and the photo count (research notes)."
+  },
+  "floor_height_m": {
+   "value": 4.1,
+   "unit": "m",
+   "estimate": true,
+   "reason": "About 13.5 ft: (23.3 m roof - about 6.5 m storefront level) / 4 arched floors (research notes)."
+  }
+ },
+ "colors": {
+  "paint": {
+   "rgb": [
+    236,
+    235,
+    231
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Lit_Brothers_-_Philadelphia_(53573328522).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/lit_brothers/2_wikimedia_commons.jpg",
+    "box": [
+     1056,
+     640,
+     1216,
+     832
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The 7th Street pavilion's painted front, lit: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "paint_shade": {
+   "rgb": [
+    196,
+    194,
+    186
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The painted fronts in shade, for cornice bands (a drawing cue, our pick)."
+  },
+  "store": {
+   "rgb": [
+    39,
+    34,
+    27
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Lit_Brothers_-_Philadelphia_(53573328522).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/lit_brothers/2_wikimedia_commons.jpg",
+    "box": [
+     1280,
+     1024,
+     1472,
+     1104
+    ],
+    "drop_dark": 0.0
+   },
+   "note": "The storefront level's dark bronze-colored metal and glass: median of the box (pixels x0, y0, x1, y1), darkest 0% dropped. Reference photo, a modeling reference only."
+  },
+  "buff": {
+   "rgb": [
+    196,
+    176,
+    140
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The 1917-18 building's buff brick (HABS: 'Reinforced concrete and buff brick'); our pick."
+  },
+  "mesh": {
+   "rgb": [
+    86,
+    88,
+    92
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The dark gray mesh screens by day (the CC BY 2.0 photo, https://commons.wikimedia.org/wiki/File:Lit_Brothers_-_Philadelphia_(53573328522).jpg); our pick."
+  },
+  "window": {
+   "rgb": [
+    48,
+    50,
+    56
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark window openings; our pick."
+  },
+  "roof": {
+   "rgb": [
+    133,
+    130,
+    112
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:13173"
+   },
+   "note": "The roofs seen from above: median of the lit pixels (darkest 25% dropped) inside li 13173 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/lit_brothers.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": "footprint",
+    "eave_m": "roof_m",
+    "wall_color": "paint",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.8,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The fronts' cornices; drawn as a slab for the shadow line."
+     },
+     "thick_m": {
+      "value": 1.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "paint"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 2.8,
+      "unit": "m",
+      "estimate": true,
+      "reason": "About 11 arched windows per floor on the 8th Street pavilion's west face (research notes, HABS photo PA-1438-1)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 7.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Arched floor 1 of four over the storefront level (research notes)."
+       },
+       "t1_m": {
+        "value": 9.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The window's round head under the floor's cornice band."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 1.6 m, from the photo count over the pavilion's width."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 11.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Arched floor 2 of four over the storefront level (research notes)."
+       },
+       "t1_m": {
+        "value": 14.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The window's round head under the floor's cornice band."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 1.6 m, from the photo count over the pavilion's width."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 15.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Arched floor 3 of four over the storefront level (research notes)."
+       },
+       "t1_m": {
+        "value": 18.1,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The window's round head under the floor's cornice band."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 1.6 m, from the photo count over the pavilion's width."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 19.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Arched floor 4 of four over the storefront level (research notes)."
+       },
+       "t1_m": {
+        "value": 22.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The window's round head under the floor's cornice band."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 1.6 m, from the photo count over the pavilion's width."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The storefront level: dark piers, metal and glass, a continuous fascia (research notes)."
+       },
+       "t1_m": "store_m",
+       "color": "store"
+      },
+      {
+       "t0_m": {
+        "value": 10.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A cornice band dividing the arched floors (research notes)."
+       },
+       "t1_m": {
+        "value": 10.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 0.6 m, the thinnest line kept."
+       },
+       "color": "paint_shade"
+      },
+      {
+       "t0_m": {
+        "value": 14.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A cornice band dividing the arched floors (research notes)."
+       },
+       "t1_m": {
+        "value": 15.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 0.6 m, the thinnest line kept."
+       },
+       "color": "paint_shade"
+      },
+      {
+       "t0_m": {
+        "value": 18.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A cornice band dividing the arched floors (research notes)."
+       },
+       "t1_m": {
+        "value": 19.1,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 0.6 m, the thinnest line kept."
+       },
+       "color": "paint_shade"
+      }
+     ],
+     "min_len_m": {
+      "value": 30.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The long fronts."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1522577,
+       39.9510385
+      ],
+      [
+       -75.1520737,
+       39.9510105
+      ],
+      [
+       -75.1518816,
+       39.9517651
+      ],
+      [
+       -75.1520656,
+       39.951793
+      ],
+      [
+       -75.1522577,
+       39.9510385
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The 7th Street building (1917-18): seventh_width_m from the east face, seventh_length_m from Filbert north."
+    },
+    "eave_m": "seventh_m",
+    "wall_color": "buff",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1533572,
+       39.9520348
+      ],
+      [
+       -75.153348,
+       39.9520334
+      ],
+      [
+       -75.153287,
+       39.9522731
+      ],
+      [
+       -75.1532962,
+       39.9522745
+      ],
+      [
+       -75.1533572,
+       39.9520348
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The west screen's 8th Street leg, about 27 m from Market (aerial)."
+    },
+    "z0_m": "roof_m",
+    "eave_m": "screen_top_m",
+    "wall_color": "mesh",
+    "roof": {
+     "form": "flat",
+     "color": "mesh"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.153298,
+       39.9522674
+      ],
+      [
+       -75.1527231,
+       39.9521801
+      ],
+      [
+       -75.1527213,
+       39.9521872
+      ],
+      [
+       -75.1532962,
+       39.9522745
+      ],
+      [
+       -75.153298,
+       39.9522674
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The west screen's Market leg, about 50 m from 8th (aerial)."
+    },
+    "z0_m": "roof_m",
+    "eave_m": "screen_top_m",
+    "wall_color": "mesh",
+    "roof": {
+     "form": "flat",
+     "color": "mesh"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1518773,
+       39.9518195
+      ],
+      [
+       -75.1518681,
+       39.9518181
+      ],
+      [
+       -75.1518094,
+       39.9520489
+      ],
+      [
+       -75.1518186,
+       39.9520503
+      ],
+      [
+       -75.1518773,
+       39.9518195
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The east screen's 7th Street leg, about 26 m from Market (aerial)."
+    },
+    "z0_m": "roof_m",
+    "eave_m": "screen_top_m",
+    "wall_color": "mesh",
+    "roof": {
+     "form": "flat",
+     "color": "mesh"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1520986,
+       39.9520854
+      ],
+      [
+       -75.1518112,
+       39.9520418
+      ],
+      [
+       -75.1518094,
+       39.9520489
+      ],
+      [
+       -75.1520968,
+       39.9520925
+      ],
+      [
+       -75.1520986,
+       39.9520854
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The east screen's Market leg, about 25 m from 7th (aerial)."
+    },
+    "z0_m": "roof_m",
+    "eave_m": "screen_top_m",
+    "wall_color": "mesh",
+    "roof": {
+     "form": "flat",
+     "color": "mesh"
+    }
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): four floors of arched windows over a dark storefront band, with cornice bands between the floors"
+ },
+ "credits": [
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Data form and photos: HABS PA-1438, Lits Department Store: Architectural Data Form, 1984 (Library of Congress, public domain), https://www.loc.gov/item/pa0971/",
+  "Reference photos: ajay_suresh / Wikimedia Commons, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Lit_Brothers_-_Philadelphia_(53573328522).jpg; grenavitar / Wikimedia Commons, CC0, https://commons.wikimedia.org/wiki/File:Lit_Brothers_from_7th_and_Market.jpg"
+ ],
+ "review": {
+  "open_questions": [
+   "The Filbert Street (south) side, which the camera sees, isn't described in any source; it gets the pavilions' arched-window pattern, a guess.",
+   "The center buildings' individual fronts (8 or 9 campaigns, some cast iron: sources conflict) and the semi-octagonal corner bays aren't modeled.",
+   "The mesh screens' sizes are aerial estimates (+-5 m); the west Market leg's 50 m conflicts with the unlit middle 250 ft (https://whyy.org/articles/historical-commission-approves-lit-brothers-sign/)."
+  ]
+ }
+}

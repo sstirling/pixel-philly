@@ -1,0 +1,1100 @@
+{
+ "slug": "fisher_fine_arts_library",
+ "name": "Fisher Fine Arts Library",
+ "wikidata": "Q5454798",
+ "kit": "steeple_block",
+ "about": "The Furness Library (Furness, Evans & Co., 1888-91), now the Fisher Fine Arts Library, on College Green: 'a large red brick, brownstone and terra cotta building' (NRHP 1972) with a 95 ft five-story battlemented tower on the west front, the reading-room block under 'a tile hipped roof with cross gable,' the apse-ended north reading room under a 'tiled conical roof' and the stacks under glass (NHL). The Duhring wing (1915), the 1931 gallery and the Lea Library (1905) fill out the footprint. Blocks traced on the LiDAR; heights from their profiles where no source gives them.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1925654,
+    39.9519001
+   ],
+   [
+    -75.1925616,
+    39.951898
+   ],
+   [
+    -75.1925388,
+    39.9518738
+   ],
+   [
+    -75.1925329,
+    39.9518641
+   ],
+   [
+    -75.1925267,
+    39.9518538
+   ],
+   [
+    -75.1925208,
+    39.9518285
+   ],
+   [
+    -75.1925232,
+    39.9518171
+   ],
+   [
+    -75.192525,
+    39.9518083
+   ],
+   [
+    -75.1924515,
+    39.9517992
+   ],
+   [
+    -75.192438,
+    39.9517975
+   ],
+   [
+    -75.1924788,
+    39.951603
+   ],
+   [
+    -75.1924795,
+    39.9515997
+   ],
+   [
+    -75.1924715,
+    39.9515951
+   ],
+   [
+    -75.1924591,
+    39.951588
+   ],
+   [
+    -75.192464,
+    39.9515643
+   ],
+   [
+    -75.192487,
+    39.9515535
+   ],
+   [
+    -75.1924948,
+    39.9515164
+   ],
+   [
+    -75.1925167,
+    39.9515191
+   ],
+   [
+    -75.19252,
+    39.9515036
+   ],
+   [
+    -75.1925387,
+    39.9515059
+   ],
+   [
+    -75.1925388,
+    39.9515055
+   ],
+   [
+    -75.1925824,
+    39.9512977
+   ],
+   [
+    -75.1928306,
+    39.9513285
+   ],
+   [
+    -75.1928578,
+    39.9513319
+   ],
+   [
+    -75.1929573,
+    39.9513442
+   ],
+   [
+    -75.1929496,
+    39.9513814
+   ],
+   [
+    -75.1929396,
+    39.9514289
+   ],
+   [
+    -75.1929531,
+    39.9514306
+   ],
+   [
+    -75.1929947,
+    39.9514357
+   ],
+   [
+    -75.1929929,
+    39.9514442
+   ],
+   [
+    -75.192958,
+    39.9516107
+   ],
+   [
+    -75.1929715,
+    39.9516123
+   ],
+   [
+    -75.1929931,
+    39.951615
+   ],
+   [
+    -75.1930036,
+    39.9516163
+   ],
+   [
+    -75.1930018,
+    39.9516251
+   ],
+   [
+    -75.1929892,
+    39.9516853
+   ],
+   [
+    -75.1929077,
+    39.9516752
+   ],
+   [
+    -75.192886,
+    39.951779
+   ],
+   [
+    -75.1928412,
+    39.9517735
+   ],
+   [
+    -75.1928373,
+    39.951783
+   ],
+   [
+    -75.192815,
+    39.9517802
+   ],
+   [
+    -75.1928137,
+    39.9517866
+   ],
+   [
+    -75.1927992,
+    39.9517848
+   ],
+   [
+    -75.1927831,
+    39.9518618
+   ],
+   [
+    -75.1927607,
+    39.9518887
+   ],
+   [
+    -75.1927366,
+    39.9519078
+   ],
+   [
+    -75.1926937,
+    39.9519247
+   ],
+   [
+    -75.1926562,
+    39.9519281
+   ],
+   [
+    -75.1926222,
+    39.9519239
+   ],
+   [
+    -75.1925891,
+    39.9519134
+   ],
+   [
+    -75.1925654,
+    39.9519001
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 318426, about 68 x 47 m along its axes: the library with the Duhring wing, the 1931 gallery and the Lea Library.",
+  "replaces": {
+   "li_footprint_ids": [
+    318426
+   ],
+   "osm_ways": []
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 15.05,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 318426 (scripts/50_landmark_measure.py, output/landmarks/measure/fisher_fine_arts_library.json)."
+  },
+  "main_length_m": {
+   "value": 42.672,
+   "unit": "m",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/72001154_text",
+   "note": "Published as 140 ft. NHL nomination, 'Furness Library/School of Fine Arts, University of Pennsylvania' (Carolyn Pitts, NPS; NHL 1985): 'approximately 140 feet along an 8 bay front by 80 feet'."
+  },
+  "main_width_m": {
+   "value": 24.384,
+   "unit": "m",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/72001154_text",
+   "note": "Published as 80 ft. NHL nomination, 'Furness Library/School of Fine Arts, University of Pennsylvania' (Carolyn Pitts, NPS; NHL 1985), as main_length_m; Nitzsche 1918: '140 by 80 feet'."
+  },
+  "height_total_m": {
+   "value": 28.956,
+   "unit": "m",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/72001154_text",
+   "note": "Published as 95 ft. NHL nomination, 'Furness Library/School of Fine Arts, University of Pennsylvania' (Carolyn Pitts, NPS; NHL 1985): 'the full height of the 95 foot tower'; Nitzsche 1918: 'a tower 95 feet high' (no datum stated). The LiDAR's tower cells run 29.0-29.4 m, its edge 30.7 m (the battlements)."
+  },
+  "apse_d_m": {
+   "value": 23.592,
+   "unit": "m",
+   "source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/72001154_text",
+   "note": "Published as 77 ft 4.8 in. NHL nomination, 'Furness Library/School of Fine Arts, University of Pennsylvania' (Carolyn Pitts, NPS; NHL 1985), boundary description: 'an apse 38.7 feet in radius' (38.7 ft x 2 = 77.4 ft); the 1891 plan scales to 36-39 ft (research notes)."
+  },
+  "apse_eave_m": {
+   "value": 19.7,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the apse roof's eave, where its profile across L&I 318426 meets the drum (19.7-20.0 m) (scripts/50_landmark_measure.py, output/landmarks/measure/fisher_fine_arts_library.json)."
+  },
+  "apse_top_m": {
+   "value": 24.8,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the conical roof's top in the same profile (scripts/50_landmark_measure.py, output/landmarks/measure/fisher_fine_arts_library.json)."
+  }
+ },
+ "colors": {
+  "brick": {
+   "rgb": [
+    158,
+    79,
+    51
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Furness_Lib_from_N_UPenn.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/fisher_fine_arts_library/0_wikimedia_commons.jpg",
+    "box": [
+     1290,
+     480,
+     1330,
+     640
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The tower's red brick between its windows: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "terracotta": {
+   "rgb": [
+    156,
+    75,
+    46
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Furness_Lib_from_N_UPenn.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/fisher_fine_arts_library/0_wikimedia_commons.jpg",
+    "box": [
+     950,
+     625,
+     1075,
+     700
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The apse's upper walls and terra cotta: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "sandstone": {
+   "rgb": [
+    132,
+    75,
+    43
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Furness_Lib_from_N_UPenn.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/fisher_fine_arts_library/0_wikimedia_commons.jpg",
+    "box": [
+     1125,
+     1075,
+     1400,
+     1200
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The apse's rusticated red sandstone drum: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "tile": {
+   "rgb": [
+    180,
+    140,
+    129
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:FisherLibrary.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/fisher_fine_arts_library/1_wikimedia_commons.jpg",
+    "box": [
+     1000,
+     490,
+     1150,
+     560
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The red-orange tile roof over the front gable, in sun: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "glass": {
+   "rgb": [
+    120,
+    140,
+    150
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The stacks' 'glass gable, shed roofs' (NHL); the glazing's color isn't documented, our pick."
+  },
+  "window": {
+   "rgb": [
+    46,
+    40,
+    40
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark window openings; our pick."
+  },
+  "roof": {
+   "rgb": [
+    142,
+    133,
+    112
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:318426"
+   },
+   "note": "The roofs seen from above (tile, glass, metal and the additions): median of the lit pixels (darkest 25% dropped) inside li 318426 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/fisher_fine_arts_library.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1926112,
+       39.9515269
+      ],
+      [
+       -75.1925799,
+       39.951779
+      ],
+      [
+       -75.1928482,
+       39.9517989
+      ],
+      [
+       -75.1928795,
+       39.9515467
+      ],
+      [
+       -75.1926112,
+       39.9515269
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -10..18 m by t -11..12 m in L&I footprint 318426's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The reading-room block ('140 feet ... by 80 feet,' NHL) without the apse, tower and additions."
+    },
+    "eave_m": {
+     "value": 20.39,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the east edge of the reading-room block's median height profile across it, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "brick",
+    "facade": {
+     "bay_m": {
+      "value": 5.33,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The 140 ft front's 8 bays (NHL: 'approximately 140 feet along an 8 bay front'), 17.5 ft each."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 2.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Round-arched lower windows over the rusticated base (HABS PA-1644 photos, research notes); our estimate."
+       },
+       "t1_m": {
+        "value": 6.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 13.39,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper round-arched windows of the reading rooms (research notes); our estimate."
+       },
+       "t1_m": {
+        "value": 18.39,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The rusticated red sandstone base (NHL: 'heavily rusticated stone')."
+       },
+       "t1_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Base about 6.5 ft; our estimate."
+       },
+       "color": "sandstone"
+      },
+      {
+       "t0_m": {
+        "value": 19.39,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The terra-cotta cornice band under the eaves (research notes), a 1 m line."
+       },
+       "t1_m": {
+        "value": 20.39,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "terracotta"
+      }
+     ],
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 8 m or longer."
+     }
+    },
+    "roof": {
+     "form": "hip_rect",
+     "color": "tile",
+     "ridge_m": {
+      "value": 27.65,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the reading-room block's median height profile across it, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+     },
+     "paint": {
+      "dormer": {
+       "w_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Terra-cotta gabled dormers with arched windows in the tile roof (HABS PA-1644-5); our estimate."
+       },
+       "h_m": {
+        "value": 2.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up the slope; our estimate."
+       },
+       "pitch_m": {
+        "value": 5.33,
+        "unit": "m",
+        "estimate": true,
+        "reason": "One dormer per bay, as the 8-bay front; our estimate."
+       },
+       "shape": "arch",
+       "color": "terracotta",
+       "opening_color": "window"
+      }
+     }
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1926034,
+       39.9515899
+      ],
+      [
+       -75.1925922,
+       39.95168
+      ],
+      [
+       -75.1928605,
+       39.9516998
+      ],
+      [
+       -75.1928717,
+       39.9516098
+      ],
+      [
+       -75.1926034,
+       39.9515899
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -3..7 m by t -11..12 m in L&I footprint 318426's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The cross gable over the block's middle, facing the west front (NHL: 'a tile hipped roof with cross gable')."
+    },
+    "eave_m": {
+     "value": 20.39,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the east edge of the reading-room block's median height profile across it, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "roof": {
+     "form": "gable",
+     "axis": "long",
+     "color": "tile",
+     "gable_color": "terracotta",
+     "ridge_m": {
+      "value": 27.65,
+      "unit": "m above ground",
+      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+      "note": "Measured: the top of the reading-room block's median height profile across it, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1927572,
+       39.9516404
+      ],
+      [
+       -75.1927435,
+       39.9517511
+      ],
+      [
+       -75.1928835,
+       39.9517615
+      ],
+      [
+       -75.1928972,
+       39.9516507
+      ],
+      [
+       -75.1927572,
+       39.9516404
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s 1.3..13.6 m by t 2.6..14.6 m in L&I footprint 318426's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The tower: the LiDAR's cells above 28.5 m (research notes' plan estimate: about 32-34 ft square)."
+    },
+    "eave_m": "height_total_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 6.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The tower front's giant round arch with two tall windows under a rose window (HABS PA-1644-4), drawn as one pair per face."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 9.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The tower's tall paired round-headed windows (HABS PA-1644-1); our estimate."
+       },
+       "t1_m": {
+        "value": 16.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 23.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The band of small arched windows under the battlement (HABS PA-1644-1); our estimate."
+       },
+       "t1_m": {
+        "value": 25.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The 1 m rule."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The rusticated base."
+       },
+       "t1_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the block's."
+       },
+       "color": "sandstone"
+      }
+     ],
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The tower's faces."
+     }
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1926616,
+      39.9517851
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The apse's lower drum, centered on the half-round traced on the LiDAR."
+    },
+    "z0_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "From the ground."
+    },
+    "base_d_m": {
+     "value": 26.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The rusticated lower drum with its copper-edged ledge, wider than the upper drum (2010 and 2023 photos, research notes); traced on the LiDAR, about 13 m out from the center."
+    },
+    "top_d_m": {
+     "value": 26.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A drum, straight-sided."
+    },
+    "top_m": {
+     "value": 8.7,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the apse's lower ledge, the median at the half-round's edge in a profile across L&I 318426 (scripts/50_landmark_measure.py, output/landmarks/measure/fisher_fine_arts_library.json)."
+    },
+    "color": "sandstone"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1926616,
+      39.9517851
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "As the lower drum."
+    },
+    "z0_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "From the ground (inside the lower drum)."
+    },
+    "base_d_m": "apse_d_m",
+    "top_d_m": "apse_d_m",
+    "top_m": "apse_eave_m",
+    "color": "brick"
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1926616,
+      39.9517851
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "As the lower drum."
+    },
+    "z0_m": "apse_eave_m",
+    "base_d_m": "apse_d_m",
+    "top_d_m": {
+     "value": 1.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The roof's top below the finial."
+    },
+    "top_m": "apse_top_m",
+    "color": "tile"
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1925683,
+       39.9513029
+      ],
+      [
+       -75.1925565,
+       39.9513983
+      ],
+      [
+       -75.1929414,
+       39.9514268
+      ],
+      [
+       -75.1929533,
+       39.9513313
+      ],
+      [
+       -75.1925683,
+       39.9513029
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -34.3..-23.7 m by t -17..16 m in L&I footprint 318426's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The Duhring stack wing (1915), 'across the entire south end of the old Library stack room' (Nitzsche 1918)."
+    },
+    "eave_m": {
+     "value": 17.8,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the two long edges of the Duhring wing's median height profile across it, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "terracotta",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 5.33,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The 140 ft front's 8 bays (NHL: 'approximately 140 feet along an 8 bay front'), 17.5 ft each."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 2.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Round-arched lower windows over the rusticated base (HABS PA-1644 photos, research notes); our estimate."
+       },
+       "t1_m": {
+        "value": 6.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 10.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper round-arched windows of the reading rooms (research notes); our estimate."
+       },
+       "t1_m": {
+        "value": 15.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The rusticated red sandstone base (NHL: 'heavily rusticated stone')."
+       },
+       "t1_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Base about 6.5 ft; our estimate."
+       },
+       "color": "sandstone"
+      },
+      {
+       "t0_m": {
+        "value": 16.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The terra-cotta cornice band under the eaves (research notes), a 1 m line."
+       },
+       "t1_m": {
+        "value": 17.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The wall's top."
+       },
+       "color": "terracotta"
+      }
+     ],
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees, 8 m or longer."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1925682,
+       39.9513992
+      ],
+      [
+       -75.1925529,
+       39.9515226
+      ],
+      [
+       -75.1928678,
+       39.9515459
+      ],
+      [
+       -75.1928831,
+       39.9514225
+      ],
+      [
+       -75.1925682,
+       39.9513992
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -23.7..-10 m by t -16..11 m in L&I footprint 318426's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The original stack wing ('32 by 110 feet,' Nitzsche 1918), its west side behind the 1931 gallery."
+    },
+    "eave_m": {
+     "value": 15.02,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the two long edges of the stack wing's median height profile across it, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges); its glass shed roofs saw-tooth between 14.2 and 15.3 m, drawn flat."
+    },
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "glass"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1928929,
+       39.9514387
+      ],
+      [
+       -75.1928739,
+       39.9515918
+      ],
+      [
+       -75.1929731,
+       39.9515991
+      ],
+      [
+       -75.192992,
+       39.951446
+      ],
+      [
+       -75.1928929,
+       39.9514387
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -22..-5 m by t 12..20.5 m in L&I footprint 318426's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The 1931 reading room, now the Arthur Ross Gallery, on College Green (research notes)."
+    },
+    "eave_m": {
+     "value": 11.41,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the edges of the 1931 gallery's median height profile across it, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "sandstone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The Gothic room's tall windows (research notes: 'a perpendicular gothic room'); our estimate."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 3.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Tall pointed windows; our estimate."
+       },
+       "t1_m": {
+        "value": 8.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Walls the camera sees."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1924945,
+       39.9515183
+      ],
+      [
+       -75.1924588,
+       39.9518064
+      ],
+      [
+       -75.1925696,
+       39.9518146
+      ],
+      [
+       -75.1926054,
+       39.9515265
+      ],
+      [
+       -75.1924945,
+       39.9515183
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Traced on the LiDAR (PASDA 7154) as the rectangle s -10..22 m by t -21..-11.5 m in L&I footprint 318426's own axes (scripts/dossiers/dossier_lib.py lidar_axes_grid); our tracing. The Lea Library (1905), the 'two-story addition to the building's east side' (Wikipedia, research notes)."
+    },
+    "eave_m": {
+     "value": 9.26,
+     "unit": "m above ground",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the mean of the two long edges of the Lea Library's median height profile across it, above the footprint's ground ring (scripts/dossiers/dossier_lib.py lidar_wing, inset 0.5 m from the edges)."
+    },
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): round-arched windows over a rusticated sandstone base, a terra-cotta cornice band, dormers on the tile roof, the tower's paired windows and arcade band"
+ },
+ "credits": [
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Sources: NHL nomination, 'Furness Library/School of Fine Arts, University of Pennsylvania' (Carolyn Pitts, NPS; NHL 1985) (https://npgallery.nps.gov/NRHP/GetAsset/NHLS/72001154_text); NRHP nomination 72001154 (https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_PA/72001154.pdf); George E. Nitzsche, 'University of Pennsylvania: its history, traditions, buildings and memorials' (1918, public domain) (https://archive.org/download/universityofpenn01nitz/universityofpenn01nitz_djvu.txt); HABS PA-1644 photos (https://www.loc.gov/item/pa0675/?fo=json)",
+  "Reference photos: Smallbones / Wikimedia Commons, CC0, https://commons.wikimedia.org/wiki/File:Furness_Lib_from_N_UPenn.JPG; MatthewMarcucci / Wikimedia Commons, public domain, https://commons.wikimedia.org/wiki/File:FisherLibrary.JPG"
+ ],
+ "review": {
+  "open_questions": [
+   "No source gives eave or ridge heights or roof pitches; the blocks are LiDAR tracings, and the roofs simplified to a hip with one cross gable.",
+   "The tower's corbeled battlements (to about 30.7 m in the LiDAR) aren't drawn: a block's parapet is drawn as a zero-depth slab, which the box builder drops (a toolkit gap); the tower stops at the published 95 ft.",
+   "The entrance porch (a stone porch with a round arch and carved gable on the west front) and the great chimney aren't drawn: no sizes.",
+   "The Duhring wing's and the 1931 gallery's heights are LiDAR medians; their facades are our estimates.",
+   "Reference photos on file show the north (apse) and west fronts; the public-domain Daderot 2010 west front (https://commons.wikimedia.org/wiki/File:Fisher_Fine_Arts_Library_-_IMG_6602.JPG) and the 1904 view (https://commons.wikimedia.org/wiki/File:Library,_University_of_Pennsylvania_ca.1904_LOC4a11779v.jpg) are alternates."
+  ]
+ }
+}

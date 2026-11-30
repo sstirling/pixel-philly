@@ -1,0 +1,1923 @@
+{
+ "slug": "independence_hall",
+ "name": "Independence Hall",
+ "wikidata": "Q390028",
+ "kit": "steeple_block",
+ "about": "Independence Hall on Chestnut Street (1732-56), its front north on Chestnut and its brick tower on the south face toward Independence Square, under William Strickland's 1828 painted wood steeple: clock stage, balustrade deck, small square stage, octagonal belfry, ogee dome, lantern and spire, 167 ft 5 in above grade (HABS). The main block's gable roof is cut by a copper deck with a balustrade between paired chimneys. The L&I footprint also covers the two arcades and the east and west wings, modeled simply. Sizes and levels from the HABS PA-1430 measured drawings; the profile heights are measured off the scaled HABS elevations.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1498201,
+    39.9489436
+   ],
+   [
+    -75.1498224,
+    39.948933
+   ],
+   [
+    -75.1498203,
+    39.9489328
+   ],
+   [
+    -75.1497076,
+    39.9489183
+   ],
+   [
+    -75.1497066,
+    39.9489182
+   ],
+   [
+    -75.1497032,
+    39.9489341
+   ],
+   [
+    -75.149703,
+    39.948935
+   ],
+   [
+    -75.1495331,
+    39.9489131
+   ],
+   [
+    -75.1495522,
+    39.9488254
+   ],
+   [
+    -75.1495895,
+    39.9488302
+   ],
+   [
+    -75.1497199,
+    39.9488469
+   ],
+   [
+    -75.1497123,
+    39.9488824
+   ],
+   [
+    -75.1498308,
+    39.9488976
+   ],
+   [
+    -75.1498309,
+    39.9488971
+   ],
+   [
+    -75.1498501,
+    39.9488084
+   ],
+   [
+    -75.1498656,
+    39.9488103
+   ],
+   [
+    -75.1499721,
+    39.948824
+   ],
+   [
+    -75.1499868,
+    39.9487558
+   ],
+   [
+    -75.1499905,
+    39.9487391
+   ],
+   [
+    -75.1501325,
+    39.9487574
+   ],
+   [
+    -75.1501289,
+    39.948774
+   ],
+   [
+    -75.150114,
+    39.9488425
+   ],
+   [
+    -75.1502202,
+    39.9488561
+   ],
+   [
+    -75.1502321,
+    39.9488577
+   ],
+   [
+    -75.1502317,
+    39.9488599
+   ],
+   [
+    -75.150222,
+    39.9489042
+   ],
+   [
+    -75.1502229,
+    39.9489043
+   ],
+   [
+    -75.1502458,
+    39.9489073
+   ],
+   [
+    -75.1502369,
+    39.9489487
+   ],
+   [
+    -75.1502366,
+    39.9489498
+   ],
+   [
+    -75.1503334,
+    39.9489622
+   ],
+   [
+    -75.1503406,
+    39.9489292
+   ],
+   [
+    -75.1503414,
+    39.9489257
+   ],
+   [
+    -75.1505187,
+    39.9489484
+   ],
+   [
+    -75.1504992,
+    39.9490383
+   ],
+   [
+    -75.1503192,
+    39.9490152
+   ],
+   [
+    -75.1503228,
+    39.9489985
+   ],
+   [
+    -75.1502076,
+    39.9489837
+   ],
+   [
+    -75.1502051,
+    39.9489949
+   ],
+   [
+    -75.1498197,
+    39.9489454
+   ],
+   [
+    -75.1498201,
+    39.9489436
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 101330 (520 CHESTNUT ST): the main block, the tower, both arcades and both wings, about 84 x 25.5 m along its axes. OSM way 25271595 outlines the same complex; its building:parts are listed below.",
+  "replaces": {
+   "li_footprint_ids": [
+    101330
+   ],
+   "osm_ways": [
+    25271595,
+    335689527,
+    335689537,
+    335689528,
+    335689529,
+    335689530,
+    335689532,
+    335689536,
+    336004603,
+    335689535,
+    335689534,
+    335689531,
+    335689533
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 9.82,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 101330 (scripts/50_landmark_measure.py, output/landmarks/measure/independence_hall.json)."
+  },
+  "main_length_m": {
+   "value": 32.575,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00009a.tif",
+   "note": "Published as 106 ft 10.5 in. HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 9 (first floor plan): '106'-10 1/2\"' along the north face."
+  },
+  "main_depth_m": {
+   "value": 13.564,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The written end depths, 44'-5\" (west) and 44'-7 1/4\" (east), averaged (HABS sheet 9, https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00009a.tif; the building is out of square)."
+  },
+  "tower_width_m": {
+   "value": 10.417,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00009a.tif",
+   "note": "Published as 34 ft 2.125 in. HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 9: the tower base 34'-2 1/8\" east to west."
+  },
+  "tower_projection_m": {
+   "value": 9.442,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00009a.tif",
+   "note": "Published as 30 ft 11.75 in. HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 9: the tower projects 30'-11 3/4\" south of the main block (west side)."
+  },
+  "tower_top_width_m": {
+   "value": 10.871,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00013a.tif",
+   "note": "Published as 35 ft 8 in. HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 13 (tower plans): level 4, the brick tower's top outline, 35'-7 3/4\" x 35'-8 1/8\"."
+  },
+  "eave_m": {
+   "value": 12.192,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The main cornice's top, 40.0 ft (level 2, the attic floor, is 40.25 ft)."
+  },
+  "deck_m": {
+   "value": 15.179,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The low-slope copper deck's edge, about 49.4-50.1 ft; about 27 degrees on the west rake (sheet 19)."
+  },
+  "deck_width_m": {
+   "value": 5.8,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The deck about 18.9 ft across north to south, scaled on HABS sheet 12 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00012a.tif)."
+  },
+  "balustrade_m": {
+   "value": 16.246,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The roof balustrade's top."
+  },
+  "chimney_m": {
+   "value": 18.318,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The chimney tops; each end's pair is joined by a brick screen about 19.6 ft wide."
+  },
+  "chimney_base_m": {
+   "value": 13.411,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Where the chimney screen meets the roof slope, at the gable end; drawn from inside the roof."
+  },
+  "tower_top_m": {
+   "value": 20.949,
+   "unit": "m above grade",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00022a.tif",
+   "note": "HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 22 (transverse section): 'LEVEL 4' at 69'-11\" on the section's datum, on which grade at the south door is 1'-2 1/4\"; converted to height above grade."
+  },
+  "tower_cap_m": {
+   "value": 21.519,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The top of the brick tower's hipped deck."
+  },
+  "clock_stage_m": {
+   "value": 23.165,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The plinth's top and the clock stage's foot (level 5, the stage's floor, is 78.15 ft)."
+  },
+  "clock_stage_top_m": {
+   "value": 28.658,
+   "unit": "m above grade",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00022a.tif",
+   "note": "HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 22 (transverse section): 'LEVEL 6' at 95'-2.5\" on the section's datum, on which grade at the south door is 1'-2 1/4\"; converted to height above grade."
+  },
+  "clock_stage_width_m": {
+   "value": 7.677,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00013a.tif",
+   "note": "Published as 25 ft 2.25 in. HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 13: level 5, the clock stage, 25'-2 1/4\" x 25'-0 3/8\" with its corner pilasters."
+  },
+  "deck2_width_m": {
+   "value": 8.128,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00013a.tif",
+   "note": "Published as 26 ft 8 in. HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 13: level 6, the balustrade deck, 26'-8\" x 26'-9 3/4\"."
+  },
+  "balustrade2_m": {
+   "value": 29.718,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The clock stage's balustrade top."
+  },
+  "clock_center_m": {
+   "value": 25.695,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The clock's center on the south face; the same on the west face (sheet 19)."
+  },
+  "clock_d_m": {
+   "value": 2.972,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The dial's outer ring about 9.7-9.8 ft across, inside a carved wreath."
+  },
+  "small_stage_width_m": {
+   "value": 5.518,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00013a.tif",
+   "note": "Published as 18 ft 1.25 in. HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 13: level 7, the small square stage, 18'-1 1/4\" x 18'-1 1/2\"."
+  },
+  "small_stage_top_m": {
+   "value": 32.087,
+   "unit": "m above grade",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00022a.tif",
+   "note": "HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 22 (transverse section): 'LEVEL 7' at 106'-5.5\" on the section's datum, on which grade at the south door is 1'-2 1/4\"; converted to height above grade."
+  },
+  "belfry_top_m": {
+   "value": 36.332,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The octagonal belfry's cornice top (level 8 is 117.15 ft)."
+  },
+  "belfry_d_m": {
+   "value": 5.312,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. Across the belfry's pilasters about 16.1 ft in elevation (flat to flat), so about 17.4 ft across the corners of the octagon."
+  },
+  "dome_top_m": {
+   "value": 39.189,
+   "unit": "m above grade",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00022a.tif",
+   "note": "HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 22 (transverse section): 'LEVEL 9' at 129'-9.125\" on the section's datum, on which grade at the south door is 1'-2 1/4\"; converted to height above grade."
+  },
+  "lantern_d_m": {
+   "value": 1.848,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The small octagonal lantern about 5.6 ft wide (flat to flat)."
+  },
+  "lantern_top_m": {
+   "value": 40.996,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The lantern's top, under its small dome."
+  },
+  "cap_top_m": {
+   "value": 42.672,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The lantern cap's top, where the spire begins."
+  },
+  "cap_d_m": {
+   "value": 2.316,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The lantern's cornice about 7.6 ft wide."
+  },
+  "height_total_m": {
+   "value": 51.029,
+   "unit": "m above grade",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00022a.tif",
+   "note": "HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 22 (transverse section): 'TOP OF SPIRE' at 168'-7.25\" on the section's datum, on which grade at the south door is 1'-2 1/4\"; converted to height above grade."
+  },
+  "wing_eave_m": {
+   "value": 6.233,
+   "unit": "m",
+   "estimate": true,
+   "reason": "'20'-5 3/8\" ATTIC FLOOR' above the wing's first floor (HABS sheet 21, https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00021a.tif), about the eave, taken as above grade: the wing's doors open at grade (the NPS reference photo)."
+  },
+  "wing_ridge_m": {
+   "value": 8.979,
+   "unit": "m",
+   "estimate": true,
+   "reason": "'29'-5 1/2\" PEAK OF ROOF' above the wing's first floor (HABS sheet 21, https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00021a.tif), taken as above grade as the eave."
+  },
+  "wing_length_m": {
+   "value": 14.573,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00015a.tif",
+   "note": "Published as 47 ft 9.75 in. HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 15: the west wing's walls 47'-9 3/4\" x 29'-5 3/4\"; the east wing mirrors it."
+  },
+  "wing_width_m": {
+   "value": 8.985,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00015a.tif",
+   "note": "Published as 29 ft 5.75 in. HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 15."
+  },
+  "arcade_eave_m": {
+   "value": 5.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The arcades' cornice a little below the wings' (the NPS reference photo, https://commons.wikimedia.org/wiki/File:Independence_Hall_with_reconstructed_clock.JPG_(cb918502-896a-44b4-85e8-a67b4f922832).JPG); our estimate."
+  },
+  "arcade_ridge_m": {
+   "value": 6.888,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 21 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00021a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The arcade's hipped roof apex about 22.6 ft."
+  },
+  "bay_m": {
+   "value": 3.518,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Window axes about 11.5 ft apart: windows 6'-0 1/2\" wide between 5'-6\" piers (HABS sheet 9, https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00009a.tif)."
+  },
+  "clock_pillar_m": {
+   "value": 15.545,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 19 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00019a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The west wall's stone tall-case clock pillar, to the top of its pediment."
+  },
+  "clock_pillar_dial_m": {
+   "value": 13.045,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Measured on HABS sheet 19 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00019a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The pillar clock's dial center; its dial about 8.2 ft across."
+  },
+  "lidar_top_m": {
+   "value": 50.61,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: maximum surface height inside L&I 101330 (the spire; HABS gives 51.03 m above grade) (scripts/50_landmark_measure.py, output/landmarks/measure/independence_hall.json)."
+  }
+ },
+ "colors": {
+  "brick": {
+   "rgb": [
+    133,
+    104,
+    99
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Independence_Hall_with_reconstructed_clock.JPG_(cb918502-896a-44b4-85e8-a67b4f922832).JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/independence_hall/1_wikimedia_commons.jpg",
+    "box": [
+     660,
+     765,
+     690,
+     790
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The main block's red brick between the south-face windows, lit: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "trim": {
+   "rgb": [
+    229,
+    236,
+    240
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Independence_Hall_with_reconstructed_clock.JPG_(cb918502-896a-44b4-85e8-a67b4f922832).JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/independence_hall/1_wikimedia_commons.jpg",
+    "box": [
+     700,
+     595,
+     780,
+     610
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The roof balustrade's white paint: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "wood": {
+   "rgb": [
+    200,
+    190,
+    172
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Independence_Hall_with_reconstructed_clock.JPG_(cb918502-896a-44b4-85e8-a67b4f922832).JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/independence_hall/1_wikimedia_commons.jpg",
+    "box": [
+     812,
+     495,
+     826,
+     545
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The steeple's painted wood clock stage, off-white: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "dome": {
+   "rgb": [
+    104,
+    90,
+    67
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Independence_Hall_with_reconstructed_clock.JPG_(cb918502-896a-44b4-85e8-a67b4f922832).JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/independence_hall/1_wikimedia_commons.jpg",
+    "box": [
+     860,
+     380,
+     905,
+     395
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The belfry's ogee dome (cedar shakes, HABS): median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "dial": {
+   "rgb": [
+    236,
+    234,
+    224
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The clock dial: 'CLOCK FACE: GLASS' (HABS sheet 22), white in the reference photo; too small to sample cleanly, so our pick."
+  },
+  "gilt": {
+   "rgb": [
+    196,
+    160,
+    84
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The spire, ball and vane read gold or bronze in the NPS photos (research notes); no written color, our pick."
+  },
+  "stone": {
+   "rgb": [
+    150,
+    146,
+    136
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The soapstone clock pillar and the tower's gray stone quoins in the reference photo; our pick."
+  },
+  "window": {
+   "rgb": [
+    44,
+    40,
+    40
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark window glass; our pick."
+  },
+  "roof": {
+   "rgb": [
+    187,
+    181,
+    153
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:101330"
+   },
+   "note": "The roofs seen from above (cedar shakes and the copper deck, HABS): median of the lit pixels (darkest 25% dropped) inside li 101330 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/independence_hall.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1502287,
+       39.9488573
+      ],
+      [
+       -75.1498523,
+       39.9488084
+      ],
+      [
+       -75.149826,
+       39.9489294
+      ],
+      [
+       -75.1502024,
+       39.9489783
+      ],
+      [
+       -75.1502287,
+       39.9488573
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The main block, main_length_m by main_depth_m. Placed in the L&I outline's own axes: the outline's main block, tower and wing edges (scripts/dossiers/independence_hall.py), with HABS's written sizes."
+    },
+    "eave_m": "eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "deck_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "brick",
+     "run_m": {
+      "value": 3.882,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Each slope rises from the eave to the deck's edge: half of main_depth_m less deck_width_m. With deck_m that is about 37 degrees, steeper than the 25-30 degrees read off the west rake (sheet 19); the plan and elevation measurements are kept and the difference is an open question."
+     },
+     "top_color": "roof",
+     "paint": {
+      "eave": {
+       "w_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The carved wooden cornice's shadow on the slope (NPS: 'a carved wooden cornice'), a drawing cue."
+       },
+       "color": "trim"
+      }
+     }
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.6,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The cornice's projection, drawn as a slab for its shadow line."
+     },
+     "thick_m": {
+      "value": 0.8,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "trim"
+    },
+    "facade": {
+     "bay_m": "bay_m",
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.646,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. First-floor sills."
+       },
+       "t1_m": {
+        "value": 4.572,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. First-floor heads."
+       },
+       "width_m": {
+        "value": 1.842,
+        "unit": "m",
+        "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00009a.tif",
+        "note": "Published as 6 ft 0.5 in. HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 9: the south-face window openings, 6'-0 1/2\"."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 8.016,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. Second-floor sills."
+       },
+       "t1_m": {
+        "value": 10.942,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. Second-floor heads."
+       },
+       "width_m": {
+        "value": 1.842,
+        "unit": "m",
+        "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00009a.tif",
+        "note": "Published as 6 ft 0.5 in. HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 9."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.25,
+       "unit": "m",
+       "estimate": true,
+       "reason": "The white-painted wood frames and sash around each window (HABS sheet 18: 'WOOD FRAMES, TRIM, AND SASH'), a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 20.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Only the 32.6 m south face; the west gable wall has no upper windows (sheet 19) and carries the clock pillar."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1501981,
+       39.9488889
+      ],
+      [
+       -75.1498679,
+       39.9488461
+      ],
+      [
+       -75.1498672,
+       39.9488492
+      ],
+      [
+       -75.1501974,
+       39.9488921
+      ],
+      [
+       -75.1501981,
+       39.9488889
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The painted wood balustrade along the deck's south edge, between the chimney screens (NPS: 'a wooden balustrade stretching between the chimneys on the roof')."
+    },
+    "z0_m": {
+     "value": 14.879,
+     "unit": "m",
+     "estimate": true,
+     "reason": "From the deck."
+    },
+    "eave_m": "balustrade_m",
+    "wall_color": "trim",
+    "roof": {
+     "form": "flat",
+     "color": "trim"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1501875,
+       39.9489376
+      ],
+      [
+       -75.1498573,
+       39.9488947
+      ],
+      [
+       -75.1498566,
+       39.9488978
+      ],
+      [
+       -75.1501868,
+       39.9489407
+      ],
+      [
+       -75.1501875,
+       39.9489376
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The painted wood balustrade along the deck's north edge, between the chimney screens (NPS: 'a wooden balustrade stretching between the chimneys on the roof')."
+    },
+    "z0_m": {
+     "value": 14.879,
+     "unit": "m",
+     "estimate": true,
+     "reason": "From the deck."
+    },
+    "eave_m": "balustrade_m",
+    "wall_color": "trim",
+    "roof": {
+     "form": "flat",
+     "color": "trim"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1502179,
+       39.9488906
+      ],
+      [
+       -75.1502041,
+       39.9488888
+      ],
+      [
+       -75.1501924,
+       39.9489423
+      ],
+      [
+       -75.1502063,
+       39.9489441
+      ],
+      [
+       -75.1502179,
+       39.9488906
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The west end's paired chimneys and the brick screen joining them, about 19.6 ft wide, scaled on HABS sheet 19 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00019a.tif)."
+    },
+    "z0_m": "chimney_base_m",
+    "eave_m": "chimney_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "brick"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 2.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The screen's three arched openings (sheet 19), spaced across it."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Above the roof slope; scaled on sheet 19."
+       },
+       "t1_m": {
+        "value": 3.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Under the cap; same sheet."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arched openings about 3-4 ft wide; same sheet."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 5.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The screen's broad faces."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1498623,
+       39.9488444
+      ],
+      [
+       -75.1498484,
+       39.9488426
+      ],
+      [
+       -75.1498368,
+       39.9488961
+      ],
+      [
+       -75.1498506,
+       39.9488979
+      ],
+      [
+       -75.1498623,
+       39.9488444
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The east end's paired chimneys and the brick screen joining them, about 19.6 ft wide, scaled on HABS sheet 19 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00019a.tif)."
+    },
+    "z0_m": "chimney_base_m",
+    "eave_m": "chimney_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "brick"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 2.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The screen's three arched openings (sheet 19), spaced across it."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Above the roof slope; scaled on sheet 19."
+       },
+       "t1_m": {
+        "value": 3.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Under the cap; same sheet."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The arched openings about 3-4 ft wide; same sheet."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 5.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The screen's broad faces."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1501214,
+       39.9487568
+      ],
+      [
+       -75.150001,
+       39.9487411
+      ],
+      [
+       -75.1499799,
+       39.9488381
+      ],
+      [
+       -75.1501003,
+       39.9488537
+      ],
+      [
+       -75.1501214,
+       39.9487568
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The brick tower, tower_width_m wide, from tower_projection_m south of the main block back to the tower_top_width_m square above the roof. Placed in the L&I outline's own axes: the outline's main block, tower and wing edges (scripts/dossiers/independence_hall.py), with HABS's written sizes."
+    },
+    "eave_m": "tower_top_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "hip_rect",
+     "ridge_m": "tower_cap_m",
+     "run_m": {
+      "value": 1.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The brick tower's low hipped deck (sheet 13: 'hipped deck with urn pedestals'), drawn about 1 m deep."
+     },
+     "color": "roof",
+     "top_color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The top cornice's projection (sheet 13: level 4 outline wider than the base)."
+     },
+     "thick_m": {
+      "value": 0.8,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "trim"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 10.417,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One axis per tower face: the door, the Palladian window and the windows above stand on the center line (sheets 18-19)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.524,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 19 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00019a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The tower's first window (the south door below the Palladian window: 4'-8 1/4\" wide, sheet 9)."
+       },
+       "t1_m": {
+        "value": 4.633,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 19 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00019a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft."
+       },
+       "width_m": {
+        "value": 1.842,
+        "unit": "m",
+        "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00009a.tif",
+        "note": "Published as 6 ft 0.5 in. HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 9: drawn as wide as the main windows."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 6.706,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The Palladian window's center light, arched to about 32.5 ft."
+       },
+       "t1_m": {
+        "value": 9.906,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The center light."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 16.764,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. Stage 3's tall window with its mask keystone."
+       },
+       "t1_m": {
+        "value": 20.117,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft."
+       }
+      }
+     ],
+     "clock": [
+      {
+       "d_m": {
+        "value": 2.225,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The oculus with its stone surround on brick stage 2, about 7.3 ft across, drawn as a light disc."
+       },
+       "t_m": {
+        "value": 14.417,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The oculus's center."
+       },
+       "color": "trim"
+      }
+     ],
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The tower's faces."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1500957,
+       39.9487627
+      ],
+      [
+       -75.1500057,
+       39.9487627
+      ],
+      [
+       -75.1500057,
+       39.9488321
+      ],
+      [
+       -75.1500957,
+       39.9488321
+      ],
+      [
+       -75.1500957,
+       39.9487627
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The clock stage, clock_stage_width_m square, on the tower's axis (drawn north-aligned; the grid's 10 degree turn is under a pixel at this size)."
+    },
+    "z0_m": "tower_cap_m",
+    "eave_m": "clock_stage_top_m",
+    "wall_color": "wood",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.225,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Out to the level 6 deck's outline (deck2_width_m)."
+     },
+     "thick_m": {
+      "value": 0.6,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "wood"
+    },
+    "parapet": {
+     "height_m": {
+      "value": 1.06,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The balustrade, deck to top (balustrade2_m)."
+     },
+     "color": "trim"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 7.677,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One dial centered on each face of the stage."
+     },
+     "window_color": "window",
+     "rows": [],
+     "clock": [
+      {
+       "d_m": "clock_d_m",
+       "t_m": {
+        "value": 4.176,
+        "unit": "m",
+        "estimate": true,
+        "reason": "clock_center_m above the stage's foot (tower_cap_m)."
+       },
+       "color": "dial"
+      }
+     ],
+     "min_len_m": {
+      "value": 6.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The stage's faces."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.150083,
+       39.9487724
+      ],
+      [
+       -75.1500184,
+       39.9487724
+      ],
+      [
+       -75.1500184,
+       39.9488224
+      ],
+      [
+       -75.150083,
+       39.9488224
+      ],
+      [
+       -75.150083,
+       39.9487724
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The small square stage, small_stage_width_m square, on the tower's axis."
+    },
+    "z0_m": "clock_stage_top_m",
+    "eave_m": "small_stage_top_m",
+    "wall_color": "wood",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1500388,
+       39.9488196
+      ],
+      [
+       -75.1500626,
+       39.9488196
+      ],
+      [
+       -75.1500795,
+       39.9488066
+      ],
+      [
+       -75.1500795,
+       39.9487882
+      ],
+      [
+       -75.1500626,
+       39.9487752
+      ],
+      [
+       -75.1500388,
+       39.9487752
+      ],
+      [
+       -75.1500219,
+       39.9487882
+      ],
+      [
+       -75.1500219,
+       39.9488066
+      ],
+      [
+       -75.1500388,
+       39.9488196
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The octagonal belfry, belfry_d_m across its corners, on the tower's axis."
+    },
+    "z0_m": "small_stage_top_m",
+    "eave_m": "belfry_top_m",
+    "wall_color": "wood",
+    "roof": {
+     "form": "flat",
+     "color": "dome"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 1.9,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One arched opening per face of the octagon (sheet 18)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 0.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The belfry's arched openings, from about 107 ft."
+       },
+       "t1_m": {
+        "value": 3.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. To about 116 ft."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 18 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. About 3.3 ft wide."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 1.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Each face of the octagon, about 2 m."
+     }
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1500507,
+      39.9487974
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The steeple's axis."
+    },
+    "z0_m": "belfry_top_m",
+    "base_d_m": "belfry_d_m",
+    "top_d_m": "lantern_d_m",
+    "top_m": "dome_top_m",
+    "color": "dome",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00013a.tif",
+     "note": "HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 13: the octagonal dome base."
+    },
+    "face_deg": {
+     "value": 189.5,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Square to the tower's south face."
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1500507,
+      39.9487974
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The steeple's axis."
+    },
+    "z0_m": "dome_top_m",
+    "base_d_m": "lantern_d_m",
+    "top_d_m": "lantern_d_m",
+    "top_m": "lantern_top_m",
+    "color": "wood",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif",
+     "note": "HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 18: the small octagonal lantern."
+    },
+    "face_deg": {
+     "value": 189.5,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Square to the tower's south face."
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1500507,
+      39.9487974
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The steeple's axis."
+    },
+    "z0_m": "lantern_top_m",
+    "base_d_m": "cap_d_m",
+    "top_d_m": {
+     "value": 0.6,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The cap's top, where the spire begins."
+    },
+    "top_m": "cap_top_m",
+    "color": "dome",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif",
+     "note": "HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 18."
+    },
+    "face_deg": {
+     "value": 189.5,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Square to the tower's south face."
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1500507,
+      39.9487974
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The steeple's axis."
+    },
+    "z0_m": "cap_top_m",
+    "base_d_m": {
+     "value": 0.6,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The spire's foot, as the cap's top."
+    },
+    "top_d_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A point: the shingled spire, ball and vane drawn as one taper to the written top."
+    },
+    "top_m": "height_total_m",
+    "color": "gilt",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00018a.tif",
+     "note": "HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), sheet 18: 'shingled, octagonal taper'."
+    },
+    "face_deg": {
+     "value": 189.5,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Square to the tower's south face."
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1502304,
+       39.9488936
+      ],
+      [
+       -75.1502211,
+       39.9488924
+      ],
+      [
+       -75.1502159,
+       39.9489165
+      ],
+      [
+       -75.1502251,
+       39.9489177
+      ],
+      [
+       -75.1502304,
+       39.9488936
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The stone tall-case clock pillar on the west gable wall, near its south end (sheet 19), about 2.7 m wide (its clock head) and 0.8 m deep; our estimate."
+    },
+    "eave_m": "clock_pillar_m",
+    "wall_color": "stone",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 2.7,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One dial on the pillar's west face."
+     },
+     "window_color": "window",
+     "rows": [],
+     "clock": [
+      {
+       "d_m": {
+        "value": 2.499,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Measured on HABS sheet 19 (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00019a.tif) calibrated at 74.95 px/ft on sheet 22's written level marks (research notes, research_batch3_independence_carpenters.md); about +-0.5 ft. The pillar clock's dial about 8.2 ft across."
+       },
+       "t_m": "clock_pillar_dial_m",
+       "color": "dial"
+      }
+     ],
+     "min_len_m": {
+      "value": 2.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The pillar's west face."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1505117,
+       39.9489524
+      ],
+      [
+       -75.1503433,
+       39.9489305
+      ],
+      [
+       -75.1503258,
+       39.9490107
+      ],
+      [
+       -75.1504942,
+       39.9490325
+      ],
+      [
+       -75.1505117,
+       39.9489524
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The west wing, wing_length_m by wing_width_m, its outer wall 0.5 m inside the L&I outline's end (the roof's overhang). Placed in the L&I outline's own axes: the outline's main block, tower and wing edges (scripts/dossiers/independence_hall.py), with HABS's written sizes."
+    },
+    "eave_m": "wing_eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "hip_rect",
+     "ridge_m": "wing_ridge_m",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The wing's cornice, drawn as a slab."
+     },
+     "thick_m": {
+      "value": 0.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "trim"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Six bays along the wing's 14.6 m (sheet 21: six bays on the north face)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor windows, scaled by eye from the NPS reference photo."
+       },
+       "t1_m": {
+        "value": 2.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo."
+       },
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Second-floor windows, same photo."
+       },
+       "t1_m": {
+        "value": 5.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo."
+       },
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.2,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White window frames, a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The wing's walls."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1497255,
+       39.9488517
+      ],
+      [
+       -75.1495571,
+       39.9488298
+      ],
+      [
+       -75.1495397,
+       39.9489099
+      ],
+      [
+       -75.149708,
+       39.9489318
+      ],
+      [
+       -75.1497255,
+       39.9488517
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The east wing, wing_length_m by wing_width_m, its outer wall 0.5 m inside the L&I outline's end (the roof's overhang). Placed in the L&I outline's own axes: the outline's main block, tower and wing edges (scripts/dossiers/independence_hall.py), with HABS's written sizes."
+    },
+    "eave_m": "wing_eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "hip_rect",
+     "ridge_m": "wing_ridge_m",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The wing's cornice, drawn as a slab."
+     },
+     "thick_m": {
+      "value": 0.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "trim"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 2.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Six bays along the wing's 14.6 m (sheet 21: six bays on the north face)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "First-floor windows, scaled by eye from the NPS reference photo."
+       },
+       "t1_m": {
+        "value": 2.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo."
+       },
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 3.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Second-floor windows, same photo."
+       },
+       "t1_m": {
+        "value": 5.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo."
+       },
+       "width_m": {
+        "value": 1.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo."
+       }
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.2,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White window frames, a drawing cue."
+      },
+      "color": "trim"
+     },
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The wing's walls."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1503362,
+       39.948963
+      ],
+      [
+       -75.1502093,
+       39.9489465
+      ],
+      [
+       -75.1502013,
+       39.9489831
+      ],
+      [
+       -75.1503282,
+       39.9489996
+      ],
+      [
+       -75.1503362,
+       39.948963
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The west arcade between the main block and the wing, about 4 m deep as the L&I outline. Placed in the L&I outline's own axes: the outline's main block, tower and wing edges (scripts/dossiers/independence_hall.py), with HABS's written sizes."
+    },
+    "eave_m": "arcade_eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "hip_rect",
+     "ridge_m": "arcade_ridge_m",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 3.3,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Three round arches along the arcade (sheet 21)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The open arches from the ground (sheet 21; the NPS photo)."
+       },
+       "t1_m": {
+        "value": 4.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the arches' crowns; same photo."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 2.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The arcade's long faces."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1498329,
+       39.9488976
+      ],
+      [
+       -75.1497187,
+       39.9488828
+      ],
+      [
+       -75.149711,
+       39.9489185
+      ],
+      [
+       -75.1498251,
+       39.9489333
+      ],
+      [
+       -75.1498329,
+       39.9488976
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The east arcade between the main block and the wing, about 4 m deep as the L&I outline. Placed in the L&I outline's own axes: the outline's main block, tower and wing edges (scripts/dossiers/independence_hall.py), with HABS's written sizes."
+    },
+    "eave_m": "arcade_eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "hip_rect",
+     "ridge_m": "arcade_ridge_m",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 3.3,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Three round arches along the arcade (sheet 21)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The open arches from the ground (sheet 21; the NPS photo)."
+       },
+       "t1_m": {
+        "value": 4.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Up to the arches' crowns; same photo."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 2.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same photo."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The arcade's long faces."
+     }
+    }
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): two rows of white-framed windows on the south face, the tower's door, Palladian light, oculus and tall window, clock dials on the steeple's clock stage and the west wall's clock pillar, belfry arches, and the wings' and arcades' openings"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Measured drawings: HABS PA-1430, Independence Hall, measured drawings 1985-90 (Library of Congress, public domain), https://www.loc.gov/item/pa0939/",
+  "Description: NPS, 'Architecture of Independence Hall', https://home.nps.gov/inde/learn/historyculture/places-independencehall-architecture.htm",
+  "Reference photo: NPS / Wikimedia Commons, public domain, https://commons.wikimedia.org/wiki/File:Independence_Hall_with_reconstructed_clock.JPG_(cb918502-896a-44b4-85e8-a67b4f922832).JPG"
+ ],
+ "review": {
+  "open_questions": [
+   "No written paint colors: the steeple's off-white and the spire's gilt are read from photos.",
+   "The main roof's eave, deck and pitch are measured off the HABS elevations, not written; the roof is a gable cut off by a flat deck (deck_width_m wide at deck_m), which makes the slopes about 37 degrees against the 25-30 read off the west rake.",
+   "The south face's windows are spaced evenly across the whole wall (nine axes; three each side of the tower in fact); the tower hides the middle ones.",
+   "The tower's stage-2 pediment, the urns and the corner pilasters are below the 1 m drawing rule or not modeled.",
+   "The wings' and arcades' heights: HABS writes them above the wing's first floor, taken here as grade; the arcade eave is a photo estimate."
+  ]
+ }
+}

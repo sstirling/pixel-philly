@@ -1,0 +1,536 @@
+{
+ "slug": "pafa",
+ "name": "Pennsylvania Academy of the Fine Arts (Historic Landmark Building)",
+ "wikidata": "Q1952033",
+ "kit": "block_detail",
+ "about": "Furness and Hewitt's academy building (1871-76) at the southwest corner of Broad and Cherry: a two-story, fireproof building with top-lit galleries on the upper floor (NRHP). The Broad Street front is a tripartite composition, a high central pavilion of dressed sandstone over two lower red brick wings, all under slate mansards; behind it the gallery block runs about 60 m to Burns Street under one long pitched roof, 'greater part' heavy glass (Sanborn 1916), on iron trusses. The long south wall faces the Appletree Street alley; its materials and openings aren't documented. Heights from the 2022 LiDAR.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1640967,
+    39.9554332
+   ],
+   [
+    -75.1641555,
+    39.9551588
+   ],
+   [
+    -75.1637482,
+    39.9551087
+   ],
+   [
+    -75.1632403,
+    39.9550405
+   ],
+   [
+    -75.1631781,
+    39.9553158
+   ],
+   [
+    -75.1640967,
+    39.9554332
+   ]
+  ],
+  "source": "https://www.openstreetmap.org/way/333931830",
+  "note": "OSM way 333931830, 'Pennsylvania Academy of the Fine Arts' (about 81.4 x 31.0 m). L&I objectid 487625 (118-26 N BROAD ST, misnamed 'Court Adult Probation and Pretrial') is the same building; L&I 290829, named for PAFA, is the Hamilton Building.",
+  "replaces": {
+   "li_footprint_ids": [
+    487625
+   ],
+   "osm_ways": [
+    333931830
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 11.33,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around OSM way 333931830 (scripts/50_landmark_measure.py, output/landmarks/measure/pafa.json)."
+  },
+  "stories": {
+   "value": 2,
+   "unit": "stories",
+   "source": "https://npgallery.nps.gov/GetAsset/7b3690b1-f02f-487a-a66c-f1149a2e7240",
+   "note": "NRHP nomination, Pennsylvania Academy of the Fine Arts (1975): 'a two story, fireproof building with top lighted galleries of varying sizes on the upper floor'."
+  },
+  "front_depth_m": {
+   "value": 20.7,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The Broad Street front block's depth, where the roof steps from the front's mansards to the gallery gable; LiDAR profile in building axes (PASDA 7154, 2022; research notes research_batch2_academy_pafa.md, checked with a profile across OSM way 333931830 on data/processed/south_lidar_lidar_grid.npz)."
+  },
+  "gallery_eave_m": {
+   "value": 15.2,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The gallery block's eaves, 15.2-15.5 m along both long walls; LiDAR profile in building axes (PASDA 7154, 2022; research notes research_batch2_academy_pafa.md, checked with a profile across OSM way 333931830 on data/processed/south_lidar_lidar_grid.npz). Sanborn's '46'' along Cherry Street (14.0 m) is to the wall top."
+  },
+  "gallery_ridge_m": {
+   "value": 20.8,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The gallery roof's central ridge band, 20.8 m median about 6 m wide; LiDAR profile in building axes (PASDA 7154, 2022; research notes research_batch2_academy_pafa.md, checked with a profile across OSM way 333931830 on data/processed/south_lidar_lidar_grid.npz). The cross-section steps up symmetrically, a gable about 20 degrees."
+  },
+  "wing_m": {
+   "value": 16.6,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The front wings' low mansards at the north and south edges, 16.6-16.7 m median; LiDAR profile in building axes (PASDA 7154, 2022; research notes research_batch2_academy_pafa.md, checked with a profile across OSM way 333931830 on data/processed/south_lidar_lidar_grid.npz)."
+  },
+  "pavilion_eave_m": {
+   "value": 20.7,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The central pavilion's cornice and mansard foot, the 20.7-21.3 m shoulders beside it; LiDAR profile in building axes (PASDA 7154, 2022; research notes research_batch2_academy_pafa.md, checked with a profile across OSM way 333931830 on data/processed/south_lidar_lidar_grid.npz). The NRHP's 65 ft facade and Sanborn's 70 ft agree within a meter or so."
+  },
+  "height_total_m": {
+   "value": 25.6,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The central mansard's flat top, 25.6 m median (26.5 m 90th percentile) over about 10 by 17 m; LiDAR profile in building axes (PASDA 7154, 2022; research notes research_batch2_academy_pafa.md, checked with a profile across OSM way 333931830 on data/processed/south_lidar_lidar_grid.npz)."
+  },
+  "pavilion_width_m": {
+   "value": 13.564,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The central pavilion about 44.5 ft wide, scaled from the HABS east elevation (PA-1525-13, public domain, https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa1000/pa1035/photos/138280pv.jpg) against the 100 ft Broad Street frontage; about +-10%."
+  },
+  "pavilion_depth_m": {
+   "value": 17.0,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The central mansard's plateau about 17 m deep from the Broad Street front; LiDAR profile in building axes (PASDA 7154, 2022; research notes research_batch2_academy_pafa.md, checked with a profile across OSM way 333931830 on data/processed/south_lidar_lidar_grid.npz)."
+  },
+  "chimney_m": {
+   "value": 23.8,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The stack at the southwest corner, 23.8 m median; LiDAR profile in building axes (PASDA 7154, 2022; research notes research_batch2_academy_pafa.md, checked with a profile across OSM way 333931830 on data/processed/south_lidar_lidar_grid.npz). Sanborn 1916 marks a chimney there, 'CH. 20' AB. ROOF'."
+  }
+ },
+ "colors": {
+  "brick": {
+   "rgb": [
+    129,
+    91,
+    69
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Frank_Furness_-_Philadelphia,_PA_-_Pennsylvania_Academy_of_the_Fine_Arts_(8).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/pafa/3_wikimedia_commons.jpg",
+    "box": [
+     580,
+     700,
+     640,
+     760
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "Red pressed brick on a front wing, between its arches: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "brownstone": {
+   "rgb": [
+    100,
+    99,
+    99
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Frank_Furness_-_Philadelphia,_PA_-_Pennsylvania_Academy_of_the_Fine_Arts_(8).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/pafa/3_wikimedia_commons.jpg",
+    "box": [
+     680,
+     780,
+     820,
+     1000
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The rock-faced brownstone base at the southeast corner: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "sandstone": {
+   "rgb": [
+    161,
+    162,
+    157
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Frank_Furness_-_Philadelphia,_PA_-_Pennsylvania_Academy_of_the_Fine_Arts_(8).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/pafa/3_wikimedia_commons.jpg",
+    "box": [
+     680,
+     520,
+     820,
+     600
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "Light dressed sandstone above the base: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "slate": {
+   "rgb": [
+    144,
+    160,
+    167
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Frank_Furness_-_Philadelphia,_PA_-_Pennsylvania_Academy_of_the_Fine_Arts_(1).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/pafa/2_wikimedia_commons.jpg",
+    "box": [
+     549,
+     91,
+     701,
+     183
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The central pavilion's slate mansard (sky reflection included): median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "skylight": {
+   "rgb": [
+    96,
+    108,
+    116
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The gallery roof's glass ('greater part of roof is of heavy glass', Sanborn 1916); today's glazing color isn't documented (research notes), so this dark blue-gray is our pick."
+  },
+  "roof": {
+   "rgb": [
+    78,
+    80,
+    71
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "osm:333931830"
+   },
+   "note": "The roofs seen from above (glass and slate): median of the lit pixels (darkest 25% dropped) inside osm 333931830 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/pafa.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1634054,
+       39.9553455
+      ],
+      [
+       -75.1641075,
+       39.9554363
+      ],
+      [
+       -75.1641674,
+       39.95516
+      ],
+      [
+       -75.1634653,
+       39.9550693
+      ],
+      [
+       -75.1634054,
+       39.9553455
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The gallery block: the outline's rectangle from Burns Street to the front block (front_depth_m from Broad)."
+    },
+    "eave_m": "gallery_eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "gallery_ridge_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "brick",
+     "paint": {
+      "ridge": {
+       "w_m": {
+        "value": 3.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The glazed band over the galleries, about 6 m across the ridge (3 m down each slope), as the LiDAR's ridge band (Sanborn: mostly glass)."
+       },
+       "color": "skylight"
+      }
+     }
+    },
+    "facade": {
+     "bay_m": {
+      "value": 30.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No windows are painted: the south and west walls' openings aren't documented (research notes)."
+     },
+     "window_color": "brownstone",
+     "rows": [],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A brownstone base, as on the Broad and Cherry fronts (NRHP; photos). Unverified on the south and west walls (research notes)."
+       },
+       "t1_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About to the first-floor sills on the documented fronts (photos); a guess here."
+       },
+       "color": "brownstone"
+      },
+      {
+       "t0_m": {
+        "value": 7.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A band at the second floor, as on the documented fronts; a guess on these walls (research notes)."
+       },
+       "t1_m": {
+        "value": 7.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 0.8 m, a drawing cue."
+       },
+       "color": "sandstone"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The long south wall and the west end."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1631662,
+       39.9553146
+      ],
+      [
+       -75.1634054,
+       39.9553455
+      ],
+      [
+       -75.1634653,
+       39.9550693
+      ],
+      [
+       -75.1632261,
+       39.9550383
+      ],
+      [
+       -75.1631662,
+       39.9553146
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The Broad Street front block: front_depth_m by the full width."
+    },
+    "eave_m": "wing_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "slate"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 30.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "No windows on the camera-facing south end of the wings: not documented (research notes)."
+     },
+     "window_color": "brownstone",
+     "rows": [],
+     "bands": [
+      {
+       "t0_m": {
+        "value": 0.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The brownstone base (NRHP; photos)."
+       },
+       "t1_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About to the first-floor sills (photos)."
+       },
+       "color": "brownstone"
+      },
+      {
+       "t0_m": {
+        "value": 7.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "A sandstone band at the second floor, as on the wings' fronts (photos)."
+       },
+       "t1_m": {
+        "value": 7.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About 0.8 m, a drawing cue."
+       },
+       "color": "sandstone"
+      }
+     ],
+     "min_len_m": {
+      "value": 10.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The front block's south end."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.163183,
+       39.955237
+      ],
+      [
+       -75.1633795,
+       39.9552624
+      ],
+      [
+       -75.1634057,
+       39.9551413
+      ],
+      [
+       -75.1632092,
+       39.9551159
+      ],
+      [
+       -75.163183,
+       39.955237
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The central pavilion: pavilion_width_m wide, centered on the Broad Street front, pavilion_depth_m deep."
+    },
+    "eave_m": "pavilion_eave_m",
+    "wall_color": "sandstone",
+    "roof": {
+     "form": "flat",
+     "color": "slate"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.163183,
+       39.955237
+      ],
+      [
+       -75.1633795,
+       39.9552624
+      ],
+      [
+       -75.1634057,
+       39.9551413
+      ],
+      [
+       -75.1632092,
+       39.9551159
+      ],
+      [
+       -75.163183,
+       39.955237
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The central pavilion's steep slate mansard over its plan."
+    },
+    "eave_m": "pavilion_eave_m",
+    "roof": {
+     "form": "hip_rect",
+     "ridge_m": "height_total_m",
+     "run_m": {
+      "value": 1.8,
+      "unit": "m",
+      "estimate": true,
+      "reason": "From the 13.6 m pavilion in to the LiDAR's 10 m flat top: (13.6 - 10) / 2."
+     },
+     "color": "slate"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1641135,
+       39.9551897
+      ],
+      [
+       -75.1641539,
+       39.955195
+      ],
+      [
+       -75.1641607,
+       39.9551637
+      ],
+      [
+       -75.1641202,
+       39.9551585
+      ],
+      [
+       -75.1641135,
+       39.9551897
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The southwest corner stack, about 3-4 m square (LiDAR; Sanborn's chimney)."
+    },
+    "eave_m": "chimney_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "brick"
+    }
+   }
+  ],
+  "windows": "none painted: the south (Appletree) and west (Burns) walls' openings aren't documented; brownstone base and a sandstone band (guesses) instead"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "NRHP nomination (1975): https://npgallery.nps.gov/GetAsset/7b3690b1-f02f-487a-a66c-f1149a2e7240",
+  "Sanborn 1916: https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Philadelphia,_Philadelphia_County,_Pennsylvania,_1916,_Volume_2,_Plate_0120.jpg",
+  "HABS PA-1525 drawings (public domain): https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa1000/pa1035/photos/138280pv.jpg, https://tile.loc.gov/storage-services/service/pnp/habshaer/pa/pa1000/pa1035/photos/138281pv.jpg",
+  "Reference photos: Bmzuckerman / Wikimedia Commons, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Frank_Furness_-_Philadelphia,_PA_-_Pennsylvania_Academy_of_the_Fine_Arts_(1).jpg, https://commons.wikimedia.org/wiki/File:Frank_Furness_-_Philadelphia,_PA_-_Pennsylvania_Academy_of_the_Fine_Arts_(8).jpg"
+ ],
+ "review": {
+  "open_questions": [
+   "The south (Appletree) and west (Burns) walls: materials, windows and bands not found; the base and band are guesses from the documented fronts.",
+   "Today's skylight layout and glazing color on the gallery roof.",
+   "The front wings' low mansards and dormers are drawn as flat slate tops at their LiDAR height.",
+   "Tall neighbors south across Appletree Street will hide much of the south wall from the camera."
+  ]
+ }
+}

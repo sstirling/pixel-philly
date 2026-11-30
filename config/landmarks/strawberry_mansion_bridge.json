@@ -1,0 +1,1448 @@
+{
+ "slug": "strawberry_mansion_bridge",
+ "name": "Strawberry Mansion Bridge",
+ "wikidata": "Q7622457",
+ "kit": "bridge_spans",
+ "about": "Strawberry Drive over the Schuylkill in Fairmount Park (Phoenix Bridge Co., 1896-97; Russell M. Thayer, chief engineer, with Theodore Cooper): four spandrel-braced, three-hinged steel deck arches, each 200 ft hinge to hinge on three ribs 28 ft apart, with Warren deck-truss approaches on steel bents, 1,237 ft in all and 80 ft wide. The deck climbs west to east (2.56% approaches, 1.20% over the arches). Granite piers and abutments. It carries one roadway and, on the south strip where streetcars ran until 1947, a promenade. The camera sees the south face nearly square on.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1958336,
+    39.9960204
+   ],
+   [
+    -75.1958078,
+    39.9960552
+   ],
+   [
+    -75.1957956,
+    39.9960717
+   ],
+   [
+    -75.1957836,
+    39.9960878
+   ],
+   [
+    -75.1957545,
+    39.9961266
+   ],
+   [
+    -75.1957235,
+    39.9961677
+   ],
+   [
+    -75.195711,
+    39.9961844
+   ],
+   [
+    -75.1956959,
+    39.9962041
+   ],
+   [
+    -75.1918363,
+    39.9945388
+   ],
+   [
+    -75.1918534,
+    39.9945146
+   ],
+   [
+    -75.1918641,
+    39.9945003
+   ],
+   [
+    -75.1918967,
+    39.9944579
+   ],
+   [
+    -75.1919238,
+    39.9944204
+   ],
+   [
+    -75.1919352,
+    39.9944052
+   ],
+   [
+    -75.1919451,
+    39.9943917
+   ],
+   [
+    -75.1919772,
+    39.9943483
+   ],
+   [
+    -75.1926691,
+    39.9946483
+   ],
+   [
+    -75.1952855,
+    39.9957828
+   ],
+   [
+    -75.1958336,
+    39.9960204
+   ]
+  ],
+  "source": "https://www.openstreetmap.org/way/658548227",
+  "note": "OSM way 658548227 (man_made=bridge, bridge:structure=arch, ODbL): the bridge outline.",
+  "replaces": {
+   "li_footprint_ids": [],
+   "osm_ways": [
+    658548227,
+    49887262,
+    145818797,
+    658548229,
+    658548247
+   ]
+  }
+ },
+ "dims": {
+  "total_length_m": {
+   "value": 377.038,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+   "note": "Published as 1237 ft. HAER PA-92 data pages (Helen P. Ross, 1998; rev. Justin M. Spivey, 2001), p. 6: 'The Strawberry Mansion Bridge's total length is 1,237'-0\"'. Wikipedia gives 1,242.2 ft (https://en.wikipedia.org/wiki/Strawberry_Mansion_Bridge), likely out to out; OSM's outline is 378.9 m."
+  },
+  "deck_width_m": {
+   "value": 24.384,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+   "note": "Published as 80 ft. p. 6: 'its 80'-0\"-wide deck': 56 ft between the outer ribs plus 12 ft floor-beam cantilevers each side."
+  },
+  "arch_count": {
+   "value": 4,
+   "unit": "arches",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+   "note": "p. 6: 'four spandrel-braced, three-hinged steel arch spans over the river'."
+  },
+  "arch_span_m": {
+   "value": 60.96,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+   "note": "Published as 200 ft. p. 6: each arch is 200 ft 'measured from center to center of its hinges', with 8 ft between the hinges of adjacent spans (the 208 ft module)."
+  },
+  "arch_module_m": {
+   "value": 63.398,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+   "note": "Published as 208 ft. p. 6: arch plus the 8 ft between hinges."
+  },
+  "rib_spacing_m": {
+   "value": 8.534,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+   "note": "Published as 28 ft. p. 6: 'Each span has three arch ribs on 28'-0\" centers'."
+  },
+  "panel_m": {
+   "value": 5.08,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+   "note": "Published as 16 ft 8 in. p. 6: 'divided into twelve 16'-8\" panels by the spandrel bracing'."
+  },
+  "rib_crown_depth_m": {
+   "value": 1.829,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+   "note": "Published as 6 ft. p. 6: the arches 'are 6'-0\" deep between upper and lower chords at the crown'."
+  },
+  "arch_rise_west_m": {
+   "value": 12.192,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+   "note": "Published as 40 ft. p. 6: 'The westernmost arch rises 40'-0\" from springing to crown'."
+  },
+  "arch_rise_east_m": {
+   "value": 14.478,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+   "note": "Published as 47 ft 6 in. p. 6: 'while the easternmost arch rises 47'-6\"'."
+  },
+  "arch_rise_2_m": {
+   "value": 12.954,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Second arch from the west: all four arches share one springing line (HAER p. 6) and the deck climbs 1.20% x 208 ft = 2.5 ft per arch, so each is 2.5 ft taller than the one west of it (40 + 3 x 2.5 = 47.5 checks)."
+  },
+  "arch_rise_3_m": {
+   "value": 13.716,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Third arch from the west: the same reasoning as arch_rise_2_m, 2.5 ft taller again."
+  },
+  "springing_navd88_m": {
+   "value": 8.5,
+   "unit": "m NAVD88",
+   "estimate": true,
+   "reason": "Not published. The deck at each arch crown on the LiDAR minus (rise + 6 ft crown depth + 3 ft floor beams + about 1.2 ft of stringers and deck): 8.50, 8.57, 8.61 and 8.63 m for the four arches, which agree within 0.15 m as HAER's 'same springing line' requires (research notes)."
+  },
+  "floor_beam_depth_m": {
+   "value": 0.914,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+   "note": "Published as 3 ft. p. 6: 'plate-girder floor beams 36\" deep' resting on the upper chords."
+  },
+  "approach_truss_depth_m": {
+   "value": 1.829,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+   "note": "Published as 6 ft. p. 6: Warren deck trusses 'approximately 6'-0\" deep ... carried on slender columns with cross bracing'."
+  },
+  "west_approach_m": {
+   "value": 54.864,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+   "note": "Published as 180 ft. p. 6: 'two 70'-0\" and one 40'-0\" long on the west'; their order is not stated."
+  },
+  "east_approach_m": {
+   "value": 68.58,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+   "note": "Published as 225 ft. p. 6: 'two 70'-0\" and one 85'-0\" long on the east'; their order is not stated."
+  },
+  "pool_navd88_m": {
+   "value": 3.57,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the Fairmount Dam pool beside the bridge on the 2022 flight: median of the north_lidar DSM cells below 4 m within 90 m of the deck (open water returns almost nothing; these are the water's edge and scattered water returns). The research notes read 3.2-3.5 m (scripts/50_landmark_measure.py, output/landmarks/measure/strawberry_mansion_bridge.json)."
+  },
+  "deck_west_navd88_m": {
+   "value": 22.41,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: deck top at the west end: the two sidewalk ways' 10 m bin medians, averaged (scripts/50_landmark_measure.py, output/landmarks/measure/strawberry_mansion_bridge.json)."
+  },
+  "deck_east_navd88_m": {
+   "value": 28.34,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: deck top at the east end, as above. The 6.2 m rise matches HAER's grades (2.56% x 123.4 m + 1.20% x 253.6 m = 6.20 m) (scripts/50_landmark_measure.py, output/landmarks/measure/strawberry_mansion_bridge.json)."
+  }
+ },
+ "colors": {
+  "asphalt": {
+   "rgb": [
+    74,
+    74,
+    78
+   ],
+   "estimate": true,
+   "method": "none",
+   "reason": "Same as the v18 bridges' deck (config/bridge_structures.json, Ben Franklin dims): Asphalt gray."
+  },
+  "lane_paint": {
+   "rgb": [
+    230,
+    230,
+    225
+   ],
+   "estimate": true,
+   "method": "none",
+   "reason": "Same as the v18 bridges' deck (config/bridge_structures.json, Ben Franklin dims): Worn white paint."
+  },
+  "steel": {
+   "rgb": [
+    72,
+    82,
+    64
+   ],
+   "estimate": true,
+   "method": "none",
+   "reason": "Dark olive green: 'cleaned and repainted in its original dark olive green color' (https://www.workshopoftheworld.com/fairmount_park/strawberry.html); the 2010 and 2024 photos read dark gray-green. Our pick; no photo of this bridge is on file to sample."
+  },
+  "granite": {
+   "rgb": [
+    170,
+    160,
+    142
+   ],
+   "estimate": true,
+   "method": "none",
+   "reason": "Germantown granite piers and abutments (HAER p. 5), buff to light gray-brown in the 2010 and 2024 photos. Our pick; no photo on file to sample."
+  }
+ },
+ "kit_params": {
+  "path": {
+   "value": [
+    [
+     -75.1957533,
+     39.996128
+    ],
+    [
+     -75.1918943,
+     39.9944599
+    ]
+   ],
+   "unit": "lon, lat (west, east)",
+   "source": "https://www.openstreetmap.org/way/49887262",
+   "note": "The deck's centerline: midpoints of the ends of the two sidewalk ways (https://www.openstreetmap.org/way/49887262, https://www.openstreetmap.org/way/145818797, ODbL), west to east; 378.0 m long. s = 0 at the west end."
+  },
+  "datum_navd88_m": "pool_navd88_m",
+  "ground_knots": {
+   "value": [
+    [
+     0.0,
+     22.41
+    ],
+    [
+     3.0,
+     19.23
+    ],
+    [
+     13.0,
+     10.78
+    ],
+    [
+     23.0,
+     10.31
+    ],
+    [
+     33.0,
+     10.23
+    ],
+    [
+     43.0,
+     9.59
+    ],
+    [
+     53.0,
+     8.3
+    ],
+    [
+     63.0,
+     6.38
+    ],
+    [
+     73.0,
+     3.96
+    ],
+    [
+     83.0,
+     3.57
+    ],
+    [
+     93.0,
+     3.57
+    ],
+    [
+     103.0,
+     3.57
+    ],
+    [
+     113.0,
+     3.57
+    ],
+    [
+     123.0,
+     3.57
+    ],
+    [
+     133.0,
+     3.57
+    ],
+    [
+     143.0,
+     3.57
+    ],
+    [
+     153.0,
+     3.57
+    ],
+    [
+     163.0,
+     3.57
+    ],
+    [
+     173.0,
+     3.57
+    ],
+    [
+     183.0,
+     3.57
+    ],
+    [
+     193.0,
+     3.57
+    ],
+    [
+     203.0,
+     3.57
+    ],
+    [
+     213.0,
+     3.57
+    ],
+    [
+     223.0,
+     3.57
+    ],
+    [
+     233.0,
+     3.57
+    ],
+    [
+     243.0,
+     3.57
+    ],
+    [
+     253.0,
+     3.57
+    ],
+    [
+     263.0,
+     3.57
+    ],
+    [
+     273.0,
+     3.57
+    ],
+    [
+     283.0,
+     3.57
+    ],
+    [
+     293.0,
+     3.57
+    ],
+    [
+     303.0,
+     3.69
+    ],
+    [
+     313.0,
+     6.82
+    ],
+    [
+     323.0,
+     7.37
+    ],
+    [
+     333.0,
+     7.97
+    ],
+    [
+     343.0,
+     8.29
+    ],
+    [
+     353.0,
+     11.94
+    ],
+    [
+     363.0,
+     13.74
+    ],
+    [
+     373.0,
+     21.08
+    ],
+    [
+     378.0,
+     28.34
+    ]
+   ],
+   "unit": "[s m along path, ground m NAVD88]",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified ground per 10 m bin along each sidewalk way (profiles[].path ground_m), the two averaged, s flipped west to east; bins over the river (no ground) take the pool, so bank ground isn't carried across the water. Both approaches end on roads at grade (research notes: approach ground 21.5-21.9 m west and 28.1-28.9 m east against the deck's 22.3 and 28.1-28.5 m), so the ground at each end is the deck top there (scripts/50_landmark_measure.py, output/landmarks/measure/strawberry_mansion_bridge.json)."
+  },
+  "deck": {
+   "s0_m": {
+    "value": 0.0,
+    "unit": "m along path",
+    "estimate": true,
+    "reason": "The west end of the sidewalk ways."
+   },
+   "s1_m": {
+    "value": 378.0,
+    "unit": "m along path",
+    "estimate": true,
+    "reason": "The east end of the sidewalk ways."
+   },
+   "width_m": "deck_width_m",
+   "thickness_m": {
+    "value": 1.28,
+    "unit": "m",
+    "estimate": true,
+    "reason": "36 in floor beams (HAER p. 6) plus about 1.2 ft of stringers and deck plate (assumed; the 1960 deck is steel plate on a grid, HAER p. 7)."
+   },
+   "step_m": {
+    "value": 10.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Deck boxes one LiDAR bin long, so each follows its bin's height."
+   },
+   "color": "steel",
+   "top_color": "asphalt",
+   "smooth_top": true,
+   "lanes": {
+    "count": {
+     "value": 2,
+     "unit": "lanes",
+     "estimate": true,
+     "reason": "Two lanes: no source counts them; the 32.2 ft roadway fits two (Wikipedia: 'now 32.2 ft (9.8 m)'). Drawn centered on the deck; the real roadway sits north of the 27 ft promenade."
+    },
+    "roadway_width_m": {
+     "value": 9.81,
+     "unit": "m",
+     "source": "https://en.wikipedia.org/wiki/Strawberry_Mansion_Bridge",
+     "note": "'now 32.2 ft (9.8 m)', narrowed from the original 40 ft."
+    },
+    "line_width_m": {
+     "value": 0.4,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Stylized: real lines are ~0.1-0.15 m; wider so they survive at map scale."
+    },
+    "line_height_m": {
+     "value": 0.1,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Raised just above the deck top so the lines draw over the asphalt."
+    },
+    "dash_m": {
+     "value": 3.05,
+     "unit": "m",
+     "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm",
+     "note": "MUTCD 3A.06: broken lines are 10 ft segments with 30 ft gaps."
+    },
+    "gap_m": {
+     "value": 9.14,
+     "unit": "m",
+     "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm"
+    },
+    "color": "lane_paint"
+   },
+   "knots": {
+    "value": [
+     [
+      3.0,
+      22.41
+     ],
+     [
+      13.0,
+      22.55
+     ],
+     [
+      23.0,
+      22.73
+     ],
+     [
+      33.0,
+      23.2
+     ],
+     [
+      43.0,
+      23.2
+     ],
+     [
+      53.0,
+      23.43
+     ],
+     [
+      63.0,
+      23.58
+     ],
+     [
+      73.0,
+      23.7
+     ],
+     [
+      83.0,
+      23.84
+     ],
+     [
+      93.0,
+      23.95
+     ],
+     [
+      103.0,
+      24.09
+     ],
+     [
+      113.0,
+      24.19
+     ],
+     [
+      123.0,
+      24.3
+     ],
+     [
+      133.0,
+      24.41
+     ],
+     [
+      143.0,
+      24.52
+     ],
+     [
+      153.0,
+      24.64
+     ],
+     [
+      163.0,
+      24.77
+     ],
+     [
+      173.0,
+      24.91
+     ],
+     [
+      183.0,
+      25.02
+     ],
+     [
+      193.0,
+      25.14
+     ],
+     [
+      203.0,
+      25.23
+     ],
+     [
+      213.0,
+      25.35
+     ],
+     [
+      223.0,
+      25.48
+     ],
+     [
+      233.0,
+      25.63
+     ],
+     [
+      243.0,
+      25.75
+     ],
+     [
+      253.0,
+      25.88
+     ],
+     [
+      263.0,
+      26.0
+     ],
+     [
+      273.0,
+      26.14
+     ],
+     [
+      283.0,
+      26.25
+     ],
+     [
+      293.0,
+      26.36
+     ],
+     [
+      303.0,
+      26.48
+     ],
+     [
+      313.0,
+      26.65
+     ],
+     [
+      323.0,
+      26.88
+     ],
+     [
+      333.0,
+      27.14
+     ],
+     [
+      343.0,
+      27.47
+     ],
+     [
+      353.0,
+      27.71
+     ],
+     [
+      363.0,
+      28.0
+     ],
+     [
+      373.0,
+      28.34
+     ]
+    ],
+    "unit": "[s m along path, deck top m NAVD88]",
+    "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+    "note": "Measured: median surface per 10 m bin along each sidewalk way (profiles[].path), the two sidewalks averaged, s flipped to run west to east (scripts/50_landmark_measure.py, output/landmarks/measure/strawberry_mansion_bridge.json)."
+   }
+  },
+  "boxes": [
+   {
+    "s_m": {
+     "value": 118.26,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "HAER's spans chained from the west end: a river pier at the boundary of two 208 ft arch modules."
+    },
+    "offset_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Centered on the deck."
+    },
+    "along_m": {
+     "value": 7.5,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Not published. About 6-9 m along the deck, scaled by eye against the 5.08 m panel in the 2010 photos (research notes); low confidence."
+    },
+    "across_m": {
+     "value": 20.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Not published. About 19-21 m, wider than the 17.07 m spread of the outer ribs plus pedestals (research notes); low confidence."
+    },
+    "z0_navd88_m": "pool_navd88_m",
+    "z1_navd88_m": "springing_navd88_m",
+    "color": "granite",
+    "roof_color": "granite"
+   },
+   {
+    "s_m": {
+     "value": 181.66,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "HAER's spans chained from the west end: a river pier at the boundary of two 208 ft arch modules."
+    },
+    "offset_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Centered on the deck."
+    },
+    "along_m": {
+     "value": 7.5,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Not published. About 6-9 m along the deck, scaled by eye against the 5.08 m panel in the 2010 photos (research notes); low confidence."
+    },
+    "across_m": {
+     "value": 20.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Not published. About 19-21 m, wider than the 17.07 m spread of the outer ribs plus pedestals (research notes); low confidence."
+    },
+    "z0_navd88_m": "pool_navd88_m",
+    "z1_navd88_m": "springing_navd88_m",
+    "color": "granite",
+    "roof_color": "granite"
+   },
+   {
+    "s_m": {
+     "value": 245.06,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "HAER's spans chained from the west end: a river pier at the boundary of two 208 ft arch modules."
+    },
+    "offset_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Centered on the deck."
+    },
+    "along_m": {
+     "value": 7.5,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Not published. About 6-9 m along the deck, scaled by eye against the 5.08 m panel in the 2010 photos (research notes); low confidence."
+    },
+    "across_m": {
+     "value": 20.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Not published. About 19-21 m, wider than the 17.07 m spread of the outer ribs plus pedestals (research notes); low confidence."
+    },
+    "z0_navd88_m": "pool_navd88_m",
+    "z1_navd88_m": "springing_navd88_m",
+    "color": "granite",
+    "roof_color": "granite"
+   },
+   {
+    "s_m": {
+     "value": 54.86,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "HAER's spans chained from the west end: an arch abutment on the bank."
+    },
+    "offset_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Centered on the deck."
+    },
+    "along_m": {
+     "value": 7.5,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Not published; drawn like the piers (research notes)."
+    },
+    "across_m": {
+     "value": 20.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Not published; drawn like the piers (research notes)."
+    },
+    "z0_navd88_m": "pool_navd88_m",
+    "z1_navd88_m": "springing_navd88_m",
+    "color": "granite",
+    "roof_color": "granite"
+   },
+   {
+    "s_m": {
+     "value": 308.46,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "HAER's spans chained from the west end: an arch abutment on the bank."
+    },
+    "offset_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Centered on the deck."
+    },
+    "along_m": {
+     "value": 7.5,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Not published; drawn like the piers (research notes)."
+    },
+    "across_m": {
+     "value": 20.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Not published; drawn like the piers (research notes)."
+    },
+    "z0_navd88_m": "pool_navd88_m",
+    "z1_navd88_m": "springing_navd88_m",
+    "color": "granite",
+    "roof_color": "granite"
+   }
+  ],
+  "spans": [
+   {
+    "type": "deck_arch",
+    "s0_m": {
+     "value": 56.08,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Arch hinge: 4 ft inside its 208 ft module, HAER's spans chained from the west end."
+    },
+    "s1_m": {
+     "value": 117.04,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Arch hinge: 4 ft inside its 208 ft module, HAER's spans chained from the west end."
+    },
+    "rib_offsets_m": {
+     "value": [
+      -8.534,
+      0.0,
+      8.534
+     ],
+     "unit": "m from the centerline",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+     "note": "Three ribs on 28 ft centers (p. 6)."
+    },
+    "spring_navd88_m": "springing_navd88_m",
+    "rise_m": "arch_rise_west_m",
+    "rib_depth_m": "rib_crown_depth_m",
+    "post_spacing_m": "panel_m",
+    "color": "steel",
+    "rib_r_m": {
+     "value": 0.45,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Tube radius for the curved lower chord: the rib's chords read about 0.9 m deep in the 2010 photos; modeling resolution."
+    }
+   },
+   {
+    "type": "deck_arch",
+    "s0_m": {
+     "value": 119.48,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Arch hinge: 4 ft inside its 208 ft module, HAER's spans chained from the west end."
+    },
+    "s1_m": {
+     "value": 180.44,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Arch hinge: 4 ft inside its 208 ft module, HAER's spans chained from the west end."
+    },
+    "rib_offsets_m": {
+     "value": [
+      -8.534,
+      0.0,
+      8.534
+     ],
+     "unit": "m from the centerline",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+     "note": "Three ribs on 28 ft centers (p. 6)."
+    },
+    "spring_navd88_m": "springing_navd88_m",
+    "rise_m": "arch_rise_2_m",
+    "rib_depth_m": "rib_crown_depth_m",
+    "post_spacing_m": "panel_m",
+    "color": "steel",
+    "rib_r_m": {
+     "value": 0.45,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Tube radius for the curved lower chord: the rib's chords read about 0.9 m deep in the 2010 photos; modeling resolution."
+    }
+   },
+   {
+    "type": "deck_arch",
+    "s0_m": {
+     "value": 182.88,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Arch hinge: 4 ft inside its 208 ft module, HAER's spans chained from the west end."
+    },
+    "s1_m": {
+     "value": 243.84,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Arch hinge: 4 ft inside its 208 ft module, HAER's spans chained from the west end."
+    },
+    "rib_offsets_m": {
+     "value": [
+      -8.534,
+      0.0,
+      8.534
+     ],
+     "unit": "m from the centerline",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+     "note": "Three ribs on 28 ft centers (p. 6)."
+    },
+    "spring_navd88_m": "springing_navd88_m",
+    "rise_m": "arch_rise_3_m",
+    "rib_depth_m": "rib_crown_depth_m",
+    "post_spacing_m": "panel_m",
+    "color": "steel",
+    "rib_r_m": {
+     "value": 0.45,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Tube radius for the curved lower chord: the rib's chords read about 0.9 m deep in the 2010 photos; modeling resolution."
+    }
+   },
+   {
+    "type": "deck_arch",
+    "s0_m": {
+     "value": 246.28,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Arch hinge: 4 ft inside its 208 ft module, HAER's spans chained from the west end."
+    },
+    "s1_m": {
+     "value": 307.24,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Arch hinge: 4 ft inside its 208 ft module, HAER's spans chained from the west end."
+    },
+    "rib_offsets_m": {
+     "value": [
+      -8.534,
+      0.0,
+      8.534
+     ],
+     "unit": "m from the centerline",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+     "note": "Three ribs on 28 ft centers (p. 6)."
+    },
+    "spring_navd88_m": "springing_navd88_m",
+    "rise_m": "arch_rise_east_m",
+    "rib_depth_m": "rib_crown_depth_m",
+    "post_spacing_m": "panel_m",
+    "color": "steel",
+    "rib_r_m": {
+     "value": 0.45,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Tube radius for the curved lower chord: the rib's chords read about 0.9 m deep in the 2010 photos; modeling resolution."
+    }
+   },
+   {
+    "type": "truss",
+    "s0_m": {
+     "value": 0.0,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Approach span; HAER gives 70, 70 and 40 ft on the west and 70, 70 and 85 ft on the east without their order, so they are placed in the listed order from the west end and from the east arch abutment."
+    },
+    "s1_m": {
+     "value": 21.34,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Approach span end, as s0_m."
+    },
+    "panels": {
+     "value": 6,
+     "unit": "panels",
+     "estimate": true,
+     "reason": "Warren deck truss panels about 12 ft long (about twice the 6 ft depth), as the approaches read in the 2024 photo; not published."
+    },
+    "pattern": "warren",
+    "offset_m": {
+     "value": 8.534,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Deck trusses under the outer rib lines (28 ft off the centerline), as the arches' ribs; not published."
+    },
+    "top_knots": {
+     "value": [
+      [
+       0.0,
+       -1.28
+      ],
+      [
+       21.34,
+       -1.28
+      ]
+     ],
+     "unit": "m above the deck top",
+     "estimate": true,
+     "reason": "Top chord under the deck's floor (the deck thickness)."
+    },
+    "bottom_knots": {
+     "value": [
+      [
+       0.0,
+       -3.11
+      ],
+      [
+       21.34,
+       -3.11
+      ]
+     ],
+     "unit": "m above the deck top",
+     "estimate": true,
+     "reason": "Bottom chord the truss's 6 ft depth (HAER p. 6) lower."
+    },
+    "color": "steel",
+    "chord_r_m": {
+     "value": 0.25,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Approach truss chords; modeling resolution."
+    },
+    "web_r_m": {
+     "value": 0.15,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Approach truss web; modeling resolution."
+    }
+   },
+   {
+    "type": "truss",
+    "s0_m": {
+     "value": 21.34,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Approach span; HAER gives 70, 70 and 40 ft on the west and 70, 70 and 85 ft on the east without their order, so they are placed in the listed order from the west end and from the east arch abutment."
+    },
+    "s1_m": {
+     "value": 42.67,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Approach span end, as s0_m."
+    },
+    "panels": {
+     "value": 6,
+     "unit": "panels",
+     "estimate": true,
+     "reason": "Warren deck truss panels about 12 ft long (about twice the 6 ft depth), as the approaches read in the 2024 photo; not published."
+    },
+    "pattern": "warren",
+    "offset_m": {
+     "value": 8.534,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Deck trusses under the outer rib lines (28 ft off the centerline), as the arches' ribs; not published."
+    },
+    "top_knots": {
+     "value": [
+      [
+       21.34,
+       -1.28
+      ],
+      [
+       42.67,
+       -1.28
+      ]
+     ],
+     "unit": "m above the deck top",
+     "estimate": true,
+     "reason": "Top chord under the deck's floor (the deck thickness)."
+    },
+    "bottom_knots": {
+     "value": [
+      [
+       21.34,
+       -3.11
+      ],
+      [
+       42.67,
+       -3.11
+      ]
+     ],
+     "unit": "m above the deck top",
+     "estimate": true,
+     "reason": "Bottom chord the truss's 6 ft depth (HAER p. 6) lower."
+    },
+    "color": "steel",
+    "chord_r_m": {
+     "value": 0.25,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Approach truss chords; modeling resolution."
+    },
+    "web_r_m": {
+     "value": 0.15,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Approach truss web; modeling resolution."
+    }
+   },
+   {
+    "type": "truss",
+    "s0_m": {
+     "value": 42.67,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Approach span; HAER gives 70, 70 and 40 ft on the west and 70, 70 and 85 ft on the east without their order, so they are placed in the listed order from the west end and from the east arch abutment."
+    },
+    "s1_m": {
+     "value": 54.86,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Approach span end, as s0_m."
+    },
+    "panels": {
+     "value": 3,
+     "unit": "panels",
+     "estimate": true,
+     "reason": "Warren deck truss panels about 12 ft long (about twice the 6 ft depth), as the approaches read in the 2024 photo; not published."
+    },
+    "pattern": "warren",
+    "offset_m": {
+     "value": 8.534,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Deck trusses under the outer rib lines (28 ft off the centerline), as the arches' ribs; not published."
+    },
+    "top_knots": {
+     "value": [
+      [
+       42.67,
+       -1.28
+      ],
+      [
+       54.86,
+       -1.28
+      ]
+     ],
+     "unit": "m above the deck top",
+     "estimate": true,
+     "reason": "Top chord under the deck's floor (the deck thickness)."
+    },
+    "bottom_knots": {
+     "value": [
+      [
+       42.67,
+       -3.11
+      ],
+      [
+       54.86,
+       -3.11
+      ]
+     ],
+     "unit": "m above the deck top",
+     "estimate": true,
+     "reason": "Bottom chord the truss's 6 ft depth (HAER p. 6) lower."
+    },
+    "color": "steel",
+    "chord_r_m": {
+     "value": 0.25,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Approach truss chords; modeling resolution."
+    },
+    "web_r_m": {
+     "value": 0.15,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Approach truss web; modeling resolution."
+    }
+   },
+   {
+    "type": "truss",
+    "s0_m": {
+     "value": 308.46,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Approach span; HAER gives 70, 70 and 40 ft on the west and 70, 70 and 85 ft on the east without their order, so they are placed in the listed order from the west end and from the east arch abutment."
+    },
+    "s1_m": {
+     "value": 329.79,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Approach span end, as s0_m."
+    },
+    "panels": {
+     "value": 6,
+     "unit": "panels",
+     "estimate": true,
+     "reason": "Warren deck truss panels about 12 ft long (about twice the 6 ft depth), as the approaches read in the 2024 photo; not published."
+    },
+    "pattern": "warren",
+    "offset_m": {
+     "value": 8.534,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Deck trusses under the outer rib lines (28 ft off the centerline), as the arches' ribs; not published."
+    },
+    "top_knots": {
+     "value": [
+      [
+       308.46,
+       -1.28
+      ],
+      [
+       329.79,
+       -1.28
+      ]
+     ],
+     "unit": "m above the deck top",
+     "estimate": true,
+     "reason": "Top chord under the deck's floor (the deck thickness)."
+    },
+    "bottom_knots": {
+     "value": [
+      [
+       308.46,
+       -3.11
+      ],
+      [
+       329.79,
+       -3.11
+      ]
+     ],
+     "unit": "m above the deck top",
+     "estimate": true,
+     "reason": "Bottom chord the truss's 6 ft depth (HAER p. 6) lower."
+    },
+    "color": "steel",
+    "chord_r_m": {
+     "value": 0.25,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Approach truss chords; modeling resolution."
+    },
+    "web_r_m": {
+     "value": 0.15,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Approach truss web; modeling resolution."
+    }
+   },
+   {
+    "type": "truss",
+    "s0_m": {
+     "value": 329.79,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Approach span; HAER gives 70, 70 and 40 ft on the west and 70, 70 and 85 ft on the east without their order, so they are placed in the listed order from the west end and from the east arch abutment."
+    },
+    "s1_m": {
+     "value": 351.13,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Approach span end, as s0_m."
+    },
+    "panels": {
+     "value": 6,
+     "unit": "panels",
+     "estimate": true,
+     "reason": "Warren deck truss panels about 12 ft long (about twice the 6 ft depth), as the approaches read in the 2024 photo; not published."
+    },
+    "pattern": "warren",
+    "offset_m": {
+     "value": 8.534,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Deck trusses under the outer rib lines (28 ft off the centerline), as the arches' ribs; not published."
+    },
+    "top_knots": {
+     "value": [
+      [
+       329.79,
+       -1.28
+      ],
+      [
+       351.13,
+       -1.28
+      ]
+     ],
+     "unit": "m above the deck top",
+     "estimate": true,
+     "reason": "Top chord under the deck's floor (the deck thickness)."
+    },
+    "bottom_knots": {
+     "value": [
+      [
+       329.79,
+       -3.11
+      ],
+      [
+       351.13,
+       -3.11
+      ]
+     ],
+     "unit": "m above the deck top",
+     "estimate": true,
+     "reason": "Bottom chord the truss's 6 ft depth (HAER p. 6) lower."
+    },
+    "color": "steel",
+    "chord_r_m": {
+     "value": 0.25,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Approach truss chords; modeling resolution."
+    },
+    "web_r_m": {
+     "value": 0.15,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Approach truss web; modeling resolution."
+    }
+   },
+   {
+    "type": "truss",
+    "s0_m": {
+     "value": 351.13,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Approach span; HAER gives 70, 70 and 40 ft on the west and 70, 70 and 85 ft on the east without their order, so they are placed in the listed order from the west end and from the east arch abutment."
+    },
+    "s1_m": {
+     "value": 377.04,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Approach span end, as s0_m."
+    },
+    "panels": {
+     "value": 7,
+     "unit": "panels",
+     "estimate": true,
+     "reason": "Warren deck truss panels about 12 ft long (about twice the 6 ft depth), as the approaches read in the 2024 photo; not published."
+    },
+    "pattern": "warren",
+    "offset_m": {
+     "value": 8.534,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Deck trusses under the outer rib lines (28 ft off the centerline), as the arches' ribs; not published."
+    },
+    "top_knots": {
+     "value": [
+      [
+       351.13,
+       -1.28
+      ],
+      [
+       377.04,
+       -1.28
+      ]
+     ],
+     "unit": "m above the deck top",
+     "estimate": true,
+     "reason": "Top chord under the deck's floor (the deck thickness)."
+    },
+    "bottom_knots": {
+     "value": [
+      [
+       351.13,
+       -3.11
+      ],
+      [
+       377.04,
+       -3.11
+      ]
+     ],
+     "unit": "m above the deck top",
+     "estimate": true,
+     "reason": "Bottom chord the truss's 6 ft depth (HAER p. 6) lower."
+    },
+    "color": "steel",
+    "chord_r_m": {
+     "value": 0.25,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Approach truss chords; modeling resolution."
+    },
+    "web_r_m": {
+     "value": 0.15,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Approach truss web; modeling resolution."
+    }
+   }
+  ]
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154), north_lidar grid",
+  "Dimensions: Historic American Engineering Record PA-92, Library of Congress, public domain (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf)",
+  "Reference photo: Ii2nmd, Nov. 3, 2024, CC0, https://commons.wikimedia.org/wiki/File:Strawberry_Mansion_Bridge_2024.jpg"
+ ],
+ "review": {
+  "photo_picks": [
+   {
+    "rank": 1,
+    "url": "https://commons.wikimedia.org/wiki/File:Strawberry_Mansion_Bridge_2024.jpg",
+    "license": "CC0",
+    "author": "Ii2nmd",
+    "date": "Nov. 3, 2024",
+    "shows": "the south face from the east bank: all four arches, the three piers, the east approach bents, today's paint"
+   },
+   {
+    "rank": 2,
+    "url": "https://commons.wikimedia.org/wiki/File:Phila_Strawberry_Mansion_Bridge02.png",
+    "license": "Public domain",
+    "author": "Davidt8",
+    "date": "July 8, 2010",
+    "shows": "close oblique of the south face: ribs, spandrel bracing, floor-beam cantilevers, pier masonry"
+   },
+   {
+    "rank": 3,
+    "url": "https://commons.wikimedia.org/wiki/File:Phila_Strawberry_Mansion_Bridge01.png",
+    "license": "Public domain",
+    "author": "Davidt8",
+    "date": "July 8, 2010",
+    "shows": "near side elevation of the south face; good for proportions"
+   },
+   {
+    "rank": 4,
+    "url": "https://commons.wikimedia.org/wiki/File:View_from_west_bank_of_Schuylkill_River,_looking_78_degrees_NE._-_Strawberry_Mansion_Bridge,_Spanning_Schuylkill_River_at_Strawberry_Drive,_Philadelphia,_Philadelphia_County,_PA_HAER_PA,51-PHILA,729-1.tif",
+    "license": "Public domain",
+    "author": "Jet Lowe (HAER PA-92-1)",
+    "date": "1999",
+    "shows": "black and white, the whole bridge from the west bank"
+   }
+  ],
+  "open_questions": [
+   "Pier and abutment sizes are photo-scaled estimates; no written dimensions found.",
+   "Springing (8.5 m NAVD88) is back-figured from the LiDAR deck and HAER's rises.",
+   "Approach span order (70/70/40 west, 70/70/85 east) is not published; the steel column bents under the approaches aren't modeled.",
+   "The approach decks sit on the pool datum (bridge_spans has no blend to the local ground on land), so over the riverside drives and at the abutments they stand higher than the land around them in the scene.",
+   "Arch material: medium steel (HAER) vs. wrought iron (HABS captions, Workshop of the World); HAER followed."
+  ]
+ }
+}

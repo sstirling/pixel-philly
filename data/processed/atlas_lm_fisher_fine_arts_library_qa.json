@@ -1,0 +1,158 @@
+{
+  "buildings_downloaded": 195,
+  "buildings_in_scene": 1778,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "max_hgt": 9,
+    "approx_hgt": 186
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 6619,
+      "address": "5501-35 E WISTER ST",
+      "approx_hgt_ft": 44,
+      "max_hgt_ft": 181.00016092
+    },
+    {
+      "objectid": 8926,
+      "address": "5501-35 E WISTER ST",
+      "approx_hgt_ft": 44,
+      "max_hgt_ft": 219.39987308
+    },
+    {
+      "objectid": 10648,
+      "address": null,
+      "approx_hgt_ft": 1,
+      "max_hgt_ft": 3.50994275
+    },
+    {
+      "objectid": 19311,
+      "address": "3600 PINE ST",
+      "approx_hgt_ft": 29,
+      "max_hgt_ft": 121.45014867
+    },
+    {
+      "objectid": 20372,
+      "address": "500 OSLER CIR",
+      "approx_hgt_ft": 29,
+      "max_hgt_ft": 232.03994475
+    },
+    {
+      "objectid": 422044,
+      "address": "3700 CURIE BLVD",
+      "approx_hgt_ft": 76,
+      "max_hgt_ft": 232.96303282
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": "9366-26",
+      "h": 101.94
+    },
+    {
+      "id": "9366-27",
+      "h": 101.94
+    },
+    {
+      "id": "9366-24",
+      "h": 99.7
+    },
+    {
+      "id": "9366-25",
+      "h": 95.35
+    },
+    {
+      "id": "9366-23",
+      "h": 91.94
+    },
+    {
+      "id": "9366-22",
+      "h": 91.49
+    },
+    {
+      "id": 421592,
+      "h": 89.92
+    },
+    {
+      "id": "9366-11",
+      "h": 88.44
+    },
+    {
+      "id": "9366-12",
+      "h": 88.32
+    },
+    {
+      "id": "9366-18",
+      "h": 88.18
+    }
+  ],
+  "trees_in_scene": 585,
+  "ground_texture_px": [
+    5632,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5632,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.21312427467802e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 94,
+  "lidar_fallback_single_height": 5,
+  "lidar_parts": 1546,
+  "lidar_terrace_parts": 31,
+  "lidar_stadiums": [
+    6543
+  ],
+  "lidar_structures": 24,
+  "lidar_structure_parts": 157,
+  "lidar_structure_area_m2": 13190.6,
+  "lidar_structures_dropped_photo": 2,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 0.0,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "fisher_fine_arts_library": {
+      "kit": "steeple_block",
+      "prisms": 6,
+      "tubes": 0,
+      "facet_groups": 9,
+      "replaced_parts": 32,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 6,
+        "rms_m": 3.12,
+        "worst_m": -6.42
+      }
+    }
+  },
+  "facade_join": {
+    "address": 28,
+    "unmatched": 28,
+    "point": 3,
+    "parcel": 136
+  },
+  "facade_match_rate": 0.856,
+  "facade_styles": {
+    "institutional": 124,
+    "other": 25,
+    "mixed_storefront": 11,
+    "apartment_low": 4,
+    "row_typical": 2,
+    "office_tower": 1
+  },
+  "facade_materials": {
+    "brick": 167
+  },
+  "facade_colour_source": {
+    "palette": 85,
+    "aerial": 80,
+    "osm_material": 2
+  },
+  "facade_osm_footprints": 2,
+  "facade_osm_items": 5,
+  "facade_street_fronts": 11,
+  "facade_unmatched": "plain walls (no facade)"
+}

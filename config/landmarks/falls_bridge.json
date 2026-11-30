@@ -1,0 +1,663 @@
+{
+ "slug": "falls_bridge",
+ "name": "Falls Bridge",
+ "wikidata": "Q5432461",
+ "kit": "bridge_spans",
+ "about": "Calumet Street (East Falls) to the west bank of the Schuylkill (George S. Webster, chief engineer; Edge Moor Iron Co. steel; 1894-95): three pin-connected Petit through-truss spans of 180 ft on two granite piers, the trusses 30 ft deep with straight, parallel chords and 43 ft apart, carrying a 26 ft roadway and two 7 ft sidewalks on a 1.5% grade, the west end higher. It was designed for a second deck that was never built; the upper floor beams sit on the top chords anyway. Painted Starlight Blue, a very pale gray-green. The camera looks nearly along it, at the southwest portal.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1979363,
+    40.0076956
+   ],
+   [
+    -75.1979103,
+    40.007686
+   ],
+   [
+    -75.1978596,
+    40.0076684
+   ],
+   [
+    -75.1978032,
+    40.0076477
+   ],
+   [
+    -75.1977802,
+    40.0076395
+   ],
+   [
+    -75.1969306,
+    40.009037
+   ],
+   [
+    -75.1969541,
+    40.0090453
+   ],
+   [
+    -75.1969992,
+    40.0090613
+   ],
+   [
+    -75.1970556,
+    40.0090816
+   ],
+   [
+    -75.1970823,
+    40.0090912
+   ],
+   [
+    -75.1979363,
+    40.0076956
+   ]
+  ],
+  "source": "https://www.openstreetmap.org/way/658583390",
+  "note": "OSM way 658583390 (man_made=bridge, bridge:structure=truss, ODbL): the bridge outline.",
+  "replaces": {
+   "li_footprint_ids": [],
+   "osm_ways": [
+    658583390,
+    62201377,
+    658583394
+   ]
+  }
+ },
+ "dims": {
+  "span_count": {
+   "value": 3,
+   "unit": "spans",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+   "note": "HAER PA-35 addendum (Helen P. Ross, 1998; rev. Justin M. Spivey, 2001), p. 5: 'It consists of three through truss spans, each 180'-0\"-long'."
+  },
+  "span_m": {
+   "value": 54.864,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+   "note": "Published as 180 ft. p. 5, center to center of end bearings. Wikipedia's 191.9 ft longest span (https://en.wikipedia.org/wiki/Falls_Bridge) is likely out to out."
+  },
+  "pier_gap_m": {
+   "value": 2.134,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+   "note": "Published as 7 ft. p. 5: '7'-0\" gaps between bearings on the piers'."
+  },
+  "overall_length_m": {
+   "value": 169.57,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+   "note": "Published as 556 ft 4 in. p. 5: 'the structure's overall length is 556'-4\"'. Other figures: 540 ft (HAER 1986 form), 554 ft 3 in (2025 open-house board, https://www.phila.gov/media/20260402125346/4268-Ridge-Ave-Falls-Bridge-submission.pdf), 564 and 566 ft (city documents), likely including the abutment backwalls."
+  },
+  "truss_depth_m": {
+   "value": 9.144,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+   "note": "Published as 30 ft. p. 5: 'With 30'-0\" between the centers of upper and lower chords'. The LiDAR's top grid stands about 9.3 m over the roadway, the upper floor beams riding on the top chord (research notes)."
+  },
+  "truss_spacing_m": {
+   "value": 13.106,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+   "note": "Published as 43 ft. p. 5: 'The trusses are spaced 43'-0\" on center transversely.'"
+  },
+  "panel_m": {
+   "value": 3.429,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+   "note": "Published as 11 ft 3 in. p. 5: eight 22 ft 6 in panels per span, 'each ... divided in half', 16 half-panels of 11 ft 3 in."
+  },
+  "deck_width_m": {
+   "value": 12.192,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+   "note": "Published as 40 ft. p. 6: 'a 26'-0\"-wide roadway, with 7'-0\" sidewalks on either side, for a total width of 40'-0\"'. The 2025 survey gives 39 ft 9 in edge to edge (https://www.phila.gov/media/20260402125346/4268-Ridge-Ave-Falls-Bridge-submission.pdf). The sidewalks run inside the trusses."
+  },
+  "floor_beam_depth_m": {
+   "value": 1.537,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+   "note": "Published as 5 ft 0.5 in. p. 6: 'Transverse floor beams are 5'-0-1/2\" deep under the roadway'."
+  },
+  "grade_pct": {
+   "value": 1.5,
+   "unit": "%",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+   "note": "p. 5: 'The trusses are installed on a 1.5 percent grade, so the west end of each span is approximately 2'-8\" higher than the east.'"
+  },
+  "roadway_west_navd88_m": {
+   "value": 14.5,
+   "unit": "m NAVD88",
+   "estimate": true,
+   "reason": "The roadway at the west-bank end: the 10th percentile of the upper_north_lidar DSM within 6 m of the axis, which sees through the top grid, plus the approach ground (14.4-14.7 m), research notes. The 2.1 m drop over about 140 m to the east end is HAER's 1.5% grade."
+  },
+  "roadway_east_navd88_m": {
+   "value": 12.4,
+   "unit": "m NAVD88",
+   "estimate": true,
+   "reason": "The roadway at the Kelly Drive end, measured as roadway_west_navd88_m (approach ground 11.7-12.0 m), research notes."
+  },
+  "pool_navd88_m": {
+   "value": 3.53,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: the Fairmount Dam pool beside the bridge on the 2022 flight: median of the upper_north_lidar DSM cells below 4 m within 90 m of the deck (open water returns almost nothing; these are the water's edge and scattered water returns). The research notes read 3.3-3.5 m (scripts/50_landmark_measure.py, output/landmarks/measure/falls_bridge.json)."
+  }
+ },
+ "colors": {
+  "asphalt": {
+   "rgb": [
+    74,
+    74,
+    78
+   ],
+   "estimate": true,
+   "method": "none",
+   "reason": "Same as the v18 bridges' deck (config/bridge_structures.json, Ben Franklin dims): Asphalt gray."
+  },
+  "lane_paint": {
+   "rgb": [
+    230,
+    230,
+    225
+   ],
+   "estimate": true,
+   "method": "none",
+   "reason": "Same as the v18 bridges' deck (config/bridge_structures.json, Ben Franklin dims): Worn white paint."
+  },
+  "steel": {
+   "rgb": [
+    196,
+    210,
+    202
+   ],
+   "estimate": true,
+   "method": "none",
+   "reason": "Starlight Blue, Pantone 12-4609, a very pale gray-green: 'repaint it the same color as the existing bridge - Starlight Blue' (https://www.phila.gov/media/20220228133627/Falls-Bridge-FAQ_032Sub_2022.02.28.pdf). No source gives an RGB and the photos mix light and rust; our pick for the named color."
+  },
+  "granite": {
+   "rgb": [
+    112,
+    104,
+    96
+   ],
+   "estimate": true,
+   "method": "none",
+   "reason": "Rough-pointed Port Deposit granite piers (HAER p. 5), dark brown-gray in the 1972, 2010 and 2024 photos. Our pick; no photo on file to sample."
+  }
+ },
+ "kit_params": {
+  "path": {
+   "value": [
+    [
+     -75.1978596,
+     40.0076684
+    ],
+    [
+     -75.1969992,
+     40.0090613
+    ]
+   ],
+   "unit": "lon, lat (southwest, northeast)",
+   "source": "https://www.openstreetmap.org/way/62201377",
+   "note": "The roadway way's two ends (ODbL), from the west-bank end to the Kelly Drive end; 171.2 m long. s = 0 at the west-bank end."
+  },
+  "datum_navd88_m": "pool_navd88_m",
+  "ground_knots": {
+   "value": [
+    [
+     0.0,
+     14.5
+    ],
+    [
+     6.2,
+     5.3
+    ],
+    [
+     16.2,
+     3.53
+    ],
+    [
+     26.2,
+     3.53
+    ],
+    [
+     36.2,
+     3.53
+    ],
+    [
+     46.2,
+     3.53
+    ],
+    [
+     56.2,
+     3.53
+    ],
+    [
+     66.2,
+     3.53
+    ],
+    [
+     76.2,
+     3.53
+    ],
+    [
+     86.2,
+     3.53
+    ],
+    [
+     96.2,
+     3.53
+    ],
+    [
+     106.2,
+     3.53
+    ],
+    [
+     116.2,
+     3.53
+    ],
+    [
+     126.2,
+     3.53
+    ],
+    [
+     136.2,
+     3.53
+    ],
+    [
+     146.2,
+     3.53
+    ],
+    [
+     156.2,
+     3.53
+    ],
+    [
+     166.2,
+     6.28
+    ],
+    [
+     171.2,
+     12.4
+    ]
+   ],
+   "unit": "[s m along path, ground m NAVD88]",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified ground per 10 m bin along the roadway way (profiles[].path ground_m), s flipped to run from the west bank; bins over the river (no ground) take the pool, so bank ground isn't carried across the water. Both portals meet their roads at grade (the 2024 photo shows the signalized Kelly Drive portal; HAER PA-35-14 the west portal at road level), so the ground at each end is the deck top there (scripts/50_landmark_measure.py, output/landmarks/measure/falls_bridge.json)."
+  },
+  "deck": {
+   "s0_m": {
+    "value": 0.0,
+    "unit": "m along path",
+    "estimate": true,
+    "reason": "The west-bank end of the roadway way."
+   },
+   "s1_m": {
+    "value": 171.2,
+    "unit": "m along path",
+    "estimate": true,
+    "reason": "The Kelly Drive end of the roadway way."
+   },
+   "width_m": "deck_width_m",
+   "thickness_m": {
+    "value": 1.79,
+    "unit": "m",
+    "estimate": true,
+    "reason": "5 ft 0.5 in floor beams under the roadway (HAER p. 6) plus about 0.25 m of deck slab (assumed)."
+   },
+   "step_m": {
+    "value": 10.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Deck boxes about 10 m long, so the 1.5% grade steps gently."
+   },
+   "color": "steel",
+   "top_color": "asphalt",
+   "lanes": {
+    "count": {
+     "value": 2,
+     "unit": "lanes",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+     "note": "Two lanes on the 26 ft roadway (HAER p. 6; the 2025 survey: 'two 13 ft lanes')."
+    },
+    "roadway_width_m": {
+     "value": 7.925,
+     "unit": "m",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+     "note": "'a 26'-0\"-wide roadway' (HAER p. 6)."
+    },
+    "line_width_m": {
+     "value": 0.4,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Stylized: real lines are ~0.1-0.15 m; wider so they survive at map scale."
+    },
+    "line_height_m": {
+     "value": 0.1,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Raised just above the deck top so the lines draw over the asphalt."
+    },
+    "dash_m": {
+     "value": 3.05,
+     "unit": "m",
+     "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm",
+     "note": "MUTCD 3A.06: broken lines are 10 ft segments with 30 ft gaps."
+    },
+    "gap_m": {
+     "value": 9.14,
+     "unit": "m",
+     "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm"
+    },
+    "color": "lane_paint"
+   },
+   "knots": {
+    "value": [
+     [
+      0.0,
+      14.5
+     ],
+     [
+      171.2,
+      12.4
+     ]
+    ],
+    "unit": "[s m along path, deck top m NAVD88]",
+    "estimate": true,
+    "reason": "A straight grade between the two roadway readings (roadway_west_navd88_m, roadway_east_navd88_m), HAER's 1.5%."
+   }
+  },
+  "piers": [
+   {
+    "s_m": {
+     "value": [
+      57.11,
+      114.11
+     ],
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Midway between the bearings of adjacent spans, HAER's layout centered on the roadway way."
+    },
+    "along_m": {
+     "value": 6.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Not published. At least the 5.18 m bridge-seat blocks (HAER p. 5); about 5.5-7 m scaled from the photos (research notes)."
+    },
+    "across_m": {
+     "value": 16.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Not published. Wider than the 13.1 m truss spacing; about 15-17 m scaled from the photos (research notes). The rounded ends are drawn square."
+    },
+    "color": "granite"
+   }
+  ],
+  "spans": [
+   {
+    "type": "truss",
+    "s0_m": {
+     "value": 1.18,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "End bearing: HAER's three 180 ft spans with 7 ft gaps, centered on the roadway way."
+    },
+    "s1_m": {
+     "value": 56.05,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "End bearing, as s0_m."
+    },
+    "panels": {
+     "value": 16,
+     "unit": "panels",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+     "note": "Eight 22 ft 6 in main panels each split in half (p. 5): drawn as 16 Pratt panels with verticals, which gives the Petit truss's subdivided look at this scale; the half-diagonals aren't drawn separately."
+    },
+    "pattern": "pratt",
+    "offset_m": {
+     "value": 6.553,
+     "unit": "m from the centerline",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+     "note": "Half the 43 ft truss spacing (p. 5)."
+    },
+    "top_knots": {
+     "value": [
+      [
+       1.18,
+       9.144
+      ],
+      [
+       56.05,
+       9.144
+      ]
+     ],
+     "unit": "m above the deck top",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+     "note": "Straight top chord 30 ft over the lower chord (p. 5); the lower chord is drawn at the roadway."
+    },
+    "bottom_knots": {
+     "value": [
+      [
+       1.18,
+       0.0
+      ],
+      [
+       56.05,
+       0.0
+      ]
+     ],
+     "unit": "m above the deck top",
+     "estimate": true,
+     "reason": "Lower chord at roadway level; the pins sit about there in the photos."
+    },
+    "color": "steel",
+    "chord_r_m": {
+     "value": 0.4,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Chord tube radius; the built-up chords read about 0.8 m deep in the 2010 photos."
+    },
+    "web_r_m": {
+     "value": 0.22,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Web tube radius; modeling resolution."
+    },
+    "top_struts": true
+   },
+   {
+    "type": "truss",
+    "s0_m": {
+     "value": 58.18,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "End bearing: HAER's three 180 ft spans with 7 ft gaps, centered on the roadway way."
+    },
+    "s1_m": {
+     "value": 113.04,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "End bearing, as s0_m."
+    },
+    "panels": {
+     "value": 16,
+     "unit": "panels",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+     "note": "Eight 22 ft 6 in main panels each split in half (p. 5): drawn as 16 Pratt panels with verticals, which gives the Petit truss's subdivided look at this scale; the half-diagonals aren't drawn separately."
+    },
+    "pattern": "pratt",
+    "offset_m": {
+     "value": 6.553,
+     "unit": "m from the centerline",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+     "note": "Half the 43 ft truss spacing (p. 5)."
+    },
+    "top_knots": {
+     "value": [
+      [
+       58.18,
+       9.144
+      ],
+      [
+       113.04,
+       9.144
+      ]
+     ],
+     "unit": "m above the deck top",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+     "note": "Straight top chord 30 ft over the lower chord (p. 5); the lower chord is drawn at the roadway."
+    },
+    "bottom_knots": {
+     "value": [
+      [
+       58.18,
+       0.0
+      ],
+      [
+       113.04,
+       0.0
+      ]
+     ],
+     "unit": "m above the deck top",
+     "estimate": true,
+     "reason": "Lower chord at roadway level; the pins sit about there in the photos."
+    },
+    "color": "steel",
+    "chord_r_m": {
+     "value": 0.4,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Chord tube radius; the built-up chords read about 0.8 m deep in the 2010 photos."
+    },
+    "web_r_m": {
+     "value": 0.22,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Web tube radius; modeling resolution."
+    },
+    "top_struts": true
+   },
+   {
+    "type": "truss",
+    "s0_m": {
+     "value": 115.18,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "End bearing: HAER's three 180 ft spans with 7 ft gaps, centered on the roadway way."
+    },
+    "s1_m": {
+     "value": 170.04,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "End bearing, as s0_m."
+    },
+    "panels": {
+     "value": 16,
+     "unit": "panels",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+     "note": "Eight 22 ft 6 in main panels each split in half (p. 5): drawn as 16 Pratt panels with verticals, which gives the Petit truss's subdivided look at this scale; the half-diagonals aren't drawn separately."
+    },
+    "pattern": "pratt",
+    "offset_m": {
+     "value": 6.553,
+     "unit": "m from the centerline",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+     "note": "Half the 43 ft truss spacing (p. 5)."
+    },
+    "top_knots": {
+     "value": [
+      [
+       115.18,
+       9.144
+      ],
+      [
+       170.04,
+       9.144
+      ]
+     ],
+     "unit": "m above the deck top",
+     "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf",
+     "note": "Straight top chord 30 ft over the lower chord (p. 5); the lower chord is drawn at the roadway."
+    },
+    "bottom_knots": {
+     "value": [
+      [
+       115.18,
+       0.0
+      ],
+      [
+       170.04,
+       0.0
+      ]
+     ],
+     "unit": "m above the deck top",
+     "estimate": true,
+     "reason": "Lower chord at roadway level; the pins sit about there in the photos."
+    },
+    "color": "steel",
+    "chord_r_m": {
+     "value": 0.4,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Chord tube radius; the built-up chords read about 0.8 m deep in the 2010 photos."
+    },
+    "web_r_m": {
+     "value": 0.22,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Web tube radius; modeling resolution."
+    },
+    "top_struts": true
+   }
+  ]
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154), upper_north_lidar grid",
+  "Dimensions: Historic American Engineering Record PA-35, Library of Congress, public domain (https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0840/data/pa0840data.pdf)",
+  "Reference photo: Ii2nmd, Feb. 18, 2024, CC0, https://commons.wikimedia.org/wiki/File:Falls_Bridge_2024.jpg"
+ ],
+ "review": {
+  "photo_picks": [
+   {
+    "rank": 1,
+    "url": "https://commons.wikimedia.org/wiki/File:Falls_Bridge_2024.jpg",
+    "license": "CC0",
+    "author": "Ii2nmd",
+    "date": "Feb. 18, 2024",
+    "shows": "a portal and one full side with today's pale paint, the upper floor-beam teeth and the railing"
+   },
+   {
+    "rank": 2,
+    "url": "https://commons.wikimedia.org/wiki/File:GENERAL_VIEW_-_Falls_Bridge,_Spanning_Schuylkill_River,_connecting_East_and_West_River_Drives,_Philadelphia,_Philadelphia_County,_PA_HAER_PA,_51-PHILA,_701-13_(CT).tif",
+    "license": "Public domain",
+    "author": "Jack Boucher (HAER PA-35-13 CT)",
+    "date": "1972",
+    "shows": "color oblique from the bank: both piers, a full span, the teeth on top"
+   },
+   {
+    "rank": 3,
+    "url": "https://commons.wikimedia.org/wiki/File:Phila_Falls_Bridge01.png",
+    "license": "Public domain",
+    "author": "Davidt8",
+    "date": "July 8, 2010",
+    "shows": "close oblique along one side: the Petit diagonals, pins, rounded-end piers"
+   },
+   {
+    "rank": 4,
+    "url": "https://commons.wikimedia.org/wiki/File:Phila_Falls_Bridge04.png",
+    "license": "Public domain",
+    "author": "Davidt8",
+    "date": "July 8, 2010",
+    "shows": "near side elevation of the whole bridge; proportions"
+   }
+  ],
+  "open_questions": [
+   "Overall length conflicts (540, 554 ft 3 in, 556 ft 4 in, 564, 566 ft); HAER's spans used.",
+   "Truss name: Petit (HAER 2001), Baltimore (Petit) (Historical Commission), Pratt (HAER 1986, Wikipedia). Drawn as a 16-panel Pratt with verticals.",
+   "Pier sizes are photo-scaled estimates; the rounded ends are drawn square.",
+   "Not modeled: the row of upper-deck floor beams on the top chords, the lattice sway bracing and portal frames (top struts at every main panel point stand in), the railing.",
+   "The deck sits on the pool datum (bridge_spans has no blend to the local ground on land), so at the abutments it stands about 9-11 m over the flat scene ground."
+  ]
+ }
+}

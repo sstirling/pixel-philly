@@ -1,0 +1,126 @@
+{
+  "buildings_downloaded": 1147,
+  "buildings_in_scene": 2029,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 1138,
+    "default": 1,
+    "max_hgt": 8
+  },
+  "height_outliers_max_gt_ratio_x_approx": [],
+  "tallest_buildings_m": [
+    {
+      "id": 488157,
+      "h": 95.1
+    },
+    {
+      "id": "487530-23",
+      "h": 68.41
+    },
+    {
+      "id": "487530-24",
+      "h": 66.14
+    },
+    {
+      "id": "487530-14",
+      "h": 65.54
+    },
+    {
+      "id": "487530-15",
+      "h": 64.7
+    },
+    {
+      "id": "487530-20",
+      "h": 64.61
+    },
+    {
+      "id": "487530-17",
+      "h": 64.51
+    },
+    {
+      "id": "487530-22",
+      "h": 63.95
+    },
+    {
+      "id": "487530-18",
+      "h": 63.76
+    },
+    {
+      "id": "487530-16",
+      "h": 63.67
+    }
+  ],
+  "trees_in_scene": 671,
+  "ground_texture_px": [
+    5888,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5888,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.302207969707684e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 373,
+  "lidar_fallback_single_height": 8,
+  "lidar_parts": 1258,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 10,
+  "lidar_structure_parts": 18,
+  "lidar_structure_area_m2": 1174.4,
+  "lidar_structures_dropped_photo": 3,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 0.0,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "baptist_temple": {
+      "kit": "church",
+      "prisms": 7,
+      "tubes": 0,
+      "facet_groups": 12,
+      "replaced_parts": 28,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 7,
+        "rms_m": 5.21,
+        "worst_m": -6.96
+      }
+    }
+  },
+  "facade_join": {
+    "address": 8,
+    "unmatched": 11,
+    "point": 7,
+    "parcel": 1121
+  },
+  "facade_match_rate": 0.99,
+  "facade_styles": {
+    "row_typical": 435,
+    "row_modern": 173,
+    "row_postwar": 153,
+    "apartment_low": 124,
+    "institutional": 66,
+    "mixed_storefront": 60,
+    "twin": 54,
+    "row_porch": 33,
+    "other": 32,
+    "detached": 3,
+    "office_tower": 2,
+    "river_row": 1
+  },
+  "facade_materials": {
+    "brick": 1134,
+    "frame": 2
+  },
+  "facade_colour_source": {
+    "palette": 1106,
+    "aerial": 30
+  },
+  "facade_osm_footprints": 0,
+  "facade_osm_items": 0,
+  "facade_street_fronts": 91,
+  "facade_unmatched": "plain walls (no facade)"
+}

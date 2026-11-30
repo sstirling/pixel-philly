@@ -1,0 +1,232 @@
+{
+  "buildings_downloaded": 1242,
+  "buildings_in_scene": 2838,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 1231,
+    "max_hgt": 10,
+    "default": 1
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 366,
+      "address": "35 S 4TH ST",
+      "approx_hgt_ft": 53,
+      "max_hgt_ft": 164.03998625
+    },
+    {
+      "objectid": 9849,
+      "address": "517 DELANCEY ST",
+      "approx_hgt_ft": 9,
+      "max_hgt_ft": 40.740012
+    },
+    {
+      "objectid": 312431,
+      "address": "730 MARKET ST",
+      "approx_hgt_ft": 37,
+      "max_hgt_ft": 151.18007783000002
+    },
+    {
+      "objectid": 314034,
+      "address": "722-24 MARKET ST",
+      "approx_hgt_ft": 42,
+      "max_hgt_ft": 158.48012925
+    },
+    {
+      "objectid": 323235,
+      "address": "256-66 S 6TH ST",
+      "approx_hgt_ft": 21,
+      "max_hgt_ft": 90.15993008
+    },
+    {
+      "objectid": 323524,
+      "address": "512 SPRUCE ST",
+      "approx_hgt_ft": 10,
+      "max_hgt_ft": 32.09016233
+    },
+    {
+      "objectid": 323592,
+      "address": "514 SPRUCE ST",
+      "approx_hgt_ft": 11,
+      "max_hgt_ft": 46.45988425
+    },
+    {
+      "objectid": 324050,
+      "address": "320-28 S 4TH ST",
+      "approx_hgt_ft": 13,
+      "max_hgt_ft": 60.43006808
+    },
+    {
+      "objectid": 324879,
+      "address": "631-33 PINE ST",
+      "approx_hgt_ft": 10,
+      "max_hgt_ft": 40.08994508
+    },
+    {
+      "objectid": 327070,
+      "address": "1 LOXLEY CT",
+      "approx_hgt_ft": 23,
+      "max_hgt_ft": 100.73005450000001
+    },
+    {
+      "objectid": 328434,
+      "address": "226 MARKET ST",
+      "approx_hgt_ft": 14,
+      "max_hgt_ft": 49.08008858
+    },
+    {
+      "objectid": 329166,
+      "address": "425 SPRUCE ST",
+      "approx_hgt_ft": 10,
+      "max_hgt_ft": 31.85014217
+    },
+    {
+      "objectid": 421436,
+      "address": "22-34 N 2ND ST",
+      "approx_hgt_ft": 55,
+      "max_hgt_ft": 182.5700355
+    },
+    {
+      "objectid": 425518,
+      "address": "200 W WASHINGTON SQ",
+      "approx_hgt_ft": 53,
+      "max_hgt_ft": 399.93005683
+    },
+    {
+      "objectid": 493835,
+      "address": "1 DOCK ST",
+      "approx_hgt_ft": 50,
+      "max_hgt_ft": 368.63014825000005
+    },
+    {
+      "objectid": 500857,
+      "address": "338 SPRUCE ST",
+      "approx_hgt_ft": 9,
+      "max_hgt_ft": 48.05004375
+    },
+    {
+      "objectid": 544732,
+      "address": "14 S FRONT ST",
+      "approx_hgt_ft": 27,
+      "max_hgt_ft": 85.41996725
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": 320503,
+      "h": 147.83
+    },
+    {
+      "id": "544871-8",
+      "h": 109.15
+    },
+    {
+      "id": "544871-7",
+      "h": 105.75
+    },
+    {
+      "id": "495214-27",
+      "h": 105.0
+    },
+    {
+      "id": "495214-24",
+      "h": 101.31
+    },
+    {
+      "id": "493626-10",
+      "h": 100.98
+    },
+    {
+      "id": "544871-6",
+      "h": 99.44
+    },
+    {
+      "id": "544871-5",
+      "h": 99.41
+    },
+    {
+      "id": "495214-25",
+      "h": 99.06
+    },
+    {
+      "id": "495214-26",
+      "h": 99.06
+    }
+  ],
+  "trees_in_scene": 1448,
+  "ground_texture_px": [
+    5888,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5888,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.28854037884335e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 385,
+  "lidar_fallback_single_height": 8,
+  "lidar_parts": 1925,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 7,
+  "lidar_structure_parts": 38,
+  "lidar_structure_area_m2": 1774.0,
+  "lidar_structures_dropped_photo": 4,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 0.0,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "second_bank": {
+      "kit": "colonnade_portico",
+      "prisms": 22,
+      "tubes": 0,
+      "facet_groups": 10,
+      "replaced_parts": 4,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 4,
+        "rms_m": 3.1,
+        "worst_m": -3.37
+      }
+    }
+  },
+  "facade_join": {
+    "unmatched": 12,
+    "address": 26,
+    "point": 6,
+    "parcel": 1198
+  },
+  "facade_match_rate": 0.99,
+  "facade_styles": {
+    "row_typical": 327,
+    "apartment_low": 250,
+    "mixed_storefront": 228,
+    "row_postwar": 166,
+    "other": 84,
+    "institutional": 72,
+    "row_modern": 60,
+    "office_tower": 25,
+    "warehouse": 9,
+    "detached": 4,
+    "twin": 4,
+    "row_porch": 1
+  },
+  "facade_materials": {
+    "brick": 1225,
+    "stone": 4,
+    "frame": 1
+  },
+  "facade_colour_source": {
+    "aerial": 115,
+    "palette": 1009,
+    "osm_material": 104,
+    "osm": 2
+  },
+  "facade_osm_footprints": 106,
+  "facade_osm_items": 240,
+  "facade_street_fronts": 228,
+  "facade_unmatched": "plain walls (no facade)"
+}

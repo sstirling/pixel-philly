@@ -1,0 +1,1069 @@
+{
+ "slug": "christ_church",
+ "name": "Christ Church",
+ "wikidata": "Q979481",
+ "kit": "church",
+ "about": "Christ Church, Second Street above Market (1727-44; steeple 1754): a Georgian brick hall church, eight bays of round-arched windows in two tiers between superimposed pilasters, a white balustrade with urns hiding the lean-to aisle roofs, a copper clerestory roof, and at the west end a brick tower with a white wooden steeple: clock stage, open octagonal belfry, ogee cap and spire. Sizes from the 1933 HABS measured drawings and the NHL nomination; the top checked against the 2022 LiDAR.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1439181,
+    39.9508207
+   ],
+   [
+    -75.1436562,
+    39.9507857
+   ],
+   [
+    -75.1436539,
+    39.9507854
+   ],
+   [
+    -75.1436615,
+    39.9507518
+   ],
+   [
+    -75.1436627,
+    39.9507465
+   ],
+   [
+    -75.1436455,
+    39.9507442
+   ],
+   [
+    -75.1436401,
+    39.9507434
+   ],
+   [
+    -75.1436613,
+    39.9506497
+   ],
+   [
+    -75.1436829,
+    39.9506526
+   ],
+   [
+    -75.1436911,
+    39.950616
+   ],
+   [
+    -75.143695,
+    39.9506165
+   ],
+   [
+    -75.1440004,
+    39.9506573
+   ],
+   [
+    -75.1439926,
+    39.9506919
+   ],
+   [
+    -75.1441047,
+    39.9507068
+   ],
+   [
+    -75.1440846,
+    39.9507957
+   ],
+   [
+    -75.1439706,
+    39.9507804
+   ],
+   [
+    -75.1439603,
+    39.9508264
+   ],
+   [
+    -75.1439181,
+    39.9508207
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 413545 (body and tower); OSM ways 340937482 (body) and 340937481 (tower) are its parts.",
+  "replaces": {
+   "li_footprint_ids": [
+    413545
+   ],
+   "osm_ways": [
+    332757057,
+    340937482,
+    340937481,
+    340952525,
+    340937483,
+    340937484,
+    340937485
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 10.71,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 413545 (scripts/50_landmark_measure.py, output/landmarks/measure/christ_church.json)."
+  },
+  "body_length_m": {
+   "value": 26.53,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/sheet/000NNa.tif",
+   "note": "Published as 87 ft 0.5 in. HABS PA-1071, Christ Church, measured drawings (1933, Library of Congress, public domain; sheets 000NNa.tif, NN = 01 to 21), sheet 2: the body along the south wall, without the tower."
+  },
+  "body_width_m": {
+   "value": 18.745,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/sheet/000NNa.tif",
+   "note": "Published as 61 ft 6 in. HABS PA-1071, Christ Church, measured drawings (1933, Library of Congress, public domain; sheets 000NNa.tif, NN = 01 to 21), sheet 2: the east end overall."
+  },
+  "floor_m": {
+   "value": 0.305,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The church floor about 1 ft above grade: the south elevation's cornice scales to about 32.9 ft above grade (sheet 7), against the written 31 ft 11 in above the floor (sheet 11); Scaled from the HABS PA-1071 sheets at their 1/4 in. = 1 ft scale (about 50 px/ft on the scans, checked against written dimensions; research notes)."
+  },
+  "cornice_m": {
+   "value": 10.033,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The main cornice, 31 ft 11 in above the floor (sheet 11: the balustrade's 37 ft 8 1/2 in pedestal tops less the 2 ft 7 3/4 in pedestals and 3 ft 1 3/4 in balustrade), plus the floor."
+  },
+  "balustrade_m": {
+   "value": 0.959,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/sheet/000NNa.tif",
+   "note": "Published as 3 ft 1.75 in. HABS PA-1071, Christ Church, measured drawings (1933, Library of Congress, public domain; sheets 000NNa.tif, NN = 01 to 21), sheet 11: the balustrade above the cornice; 'This balustrade serves to conceal the slope of the separate gallery roofs' (NHL)."
+  },
+  "clerestory_width_m": {
+   "value": 8.23,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The clerestory about 27 ft wide outside to outside, sheet 11; Scaled from the HABS PA-1071 sheets at their 1/4 in. = 1 ft scale (about 50 px/ft on the scans, checked against written dimensions; research notes)."
+  },
+  "aisle_ridge_m": {
+   "value": 12.129,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The lean-to aisle roofs at the written 21 deg 44 min (sheet 11) from the cornice across the aisle's 17 ft 3 in (body less clerestory, halved), against the clerestory wall; the sheet scales to about 38.3 ft above the floor, within 0.2 m."
+  },
+  "clerestory_eave_m": {
+   "value": 13.35,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The clerestory eave about 42.8 ft above the floor, sheet 11; Scaled from the HABS PA-1071 sheets at their 1/4 in. = 1 ft scale (about 50 px/ft on the scans, checked against written dimensions; research notes); plus the floor."
+  },
+  "clerestory_ridge_m": {
+   "value": 16.594,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The clerestory roof at the written 38 deg 15 min (sheet 11) over half its width from the eave; the sheet scales to about 54.3 ft above the floor and the LiDAR's 90th percentile over the body is 16.95 m."
+  },
+  "tower_side_m": {
+   "value": 9.144,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/sheet/000NNa.tif",
+   "note": "Published as 30 ft. HABS PA-1071, Christ Church, measured drawings (1933, Library of Congress, public domain; sheets 000NNa.tif, NN = 01 to 21), sheet 2: 30 ft 0 in and 30 ft 1 7/8 in east-west, 29 ft 11 in north-south, outside the pilaster strips. The NHL: 'The 28 foot square tower at the west end has stone walls four feet thick, which are faced by brick'."
+  },
+  "tower_top_m": {
+   "value": 24.755,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/sheet/000NNa.tif",
+   "note": "Published as 81 ft 2.625 in. HABS PA-1071, Christ Church, measured drawings (1933, Library of Congress, public domain; sheets 000NNa.tif, NN = 01 to 21), sheet 7: grade at the tower to the top of the cornice."
+  },
+  "deck_m": {
+   "value": 25.727,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The steeple's base step, 3 ft 2 1/4 in above the tower cornice (sheet 8, written 2 ft 9 1/4 in plus 5 in)."
+  },
+  "clock_stage_top_m": {
+   "value": 33.652,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The clock stage, written 26 ft 0 in (sheet 8), on the base step. As the stage chain (HABS PA-1071 sheet 8, written stage heights; research notes)."
+  },
+  "belfry_top_m": {
+   "value": 38.173,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The open arched belfry, written 14 ft 10 in (sheet 8). As the stage chain (HABS PA-1071 sheet 8, written stage heights; research notes)."
+  },
+  "cap_top_m": {
+   "value": 40.307,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The bell-shaped (ogee) cap, written 7 ft 0 in (sheet 8). As the stage chain (HABS PA-1071 sheet 8, written stage heights; research notes)."
+  },
+  "finial_top_m": {
+   "value": 55.026,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The spire, written 40 ft 3 1/2 in, and its finial, 8 ft 0 in (sheet 8). As the stage chain (HABS PA-1071 sheet 8, written stage heights; research notes)."
+  },
+  "height_total_m": {
+   "value": 59.741,
+   "unit": "m",
+   "source": "https://commons.wikimedia.org/wiki/File:Christ_Church,_22-26_North_Second_Street,_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,7-_(sheet_1_of_19).png",
+   "note": "Published as 196 ft. HABS PA-1071, Christ Church, measured drawings (1933, Library of Congress, public domain; sheets 000NNa.tif, NN = 01 to 21), sheet 1: 'THE 196' STEEPLE WAS ADDED IN 1754'; the NHL: 'rises to a height of 196 feet'. The LiDAR's top is 60.25 m (197.7 ft); the written chain with the 24 ft 3 1/8 in ball, vane and mitre sums to about 204.8 ft (see the builder's docstring)."
+  },
+  "lidar_top_m": {
+   "value": 60.25,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: highest surface return inside L&I 413545 (the steeple) (scripts/50_landmark_measure.py, output/landmarks/measure/christ_church.json)."
+  },
+  "clock_stage_flats_m": {
+   "value": 7.468,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/sheet/000NNa.tif",
+   "note": "Published as 24 ft 6 in. HABS PA-1071, Christ Church, measured drawings (1933, Library of Congress, public domain; sheets 000NNa.tif, NN = 01 to 21), sheet 8, 'Plan at A': the chamfered octagon 24 ft 6 in across both ways."
+  },
+  "belfry_flats_m": {
+   "value": 6.096,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The belfry octagon about 20 ft across, scaled from the sheet 8 elevation (about 50 px/ft). Plan B's written half-width, 12 ft 3/4 in, would give about 24 ft; the elevation is what the camera sees (research notes, open)."
+  },
+  "spire_base_m": {
+   "value": 3.048,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The spire about 10 ft across at its paneled base, scaled from the sheet 8 elevation (about 43.5 px/ft)."
+  },
+  "bay_m": {
+   "value": 3.226,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/sheet/000NNa.tif",
+   "note": "Published as 10 ft 7 in. HABS PA-1071, Christ Church, measured drawings (1933, Library of Congress, public domain; sheets 000NNa.tif, NN = 01 to 21), sheet 2: pilaster centers about 10 ft 7 in (10 ft 5 3/4 in to 10 ft 9 1/4 in)."
+  }
+ },
+ "colors": {
+  "brick": {
+   "rgb": [
+    128,
+    109,
+    100
+   ],
+   "source": "https://www.loc.gov/resource/hhh.pa1152.color.572378c",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/christ_church/0_loc_habs.jpg",
+    "box": [
+     225,
+     580,
+     247,
+     630
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The tower's lit brick, Flemish bond with glazed headers (NHL): median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "trim": {
+   "rgb": [
+    221,
+    221,
+    229
+   ],
+   "source": "https://www.loc.gov/resource/hhh.pa1152.color.572378c",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/christ_church/0_loc_habs.jpg",
+    "box": [
+     178,
+     480,
+     235,
+     505
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The white-painted wooden steeple's clock stage; 'the contrasting white trim' (NHL): median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "balustrade": {
+   "rgb": [
+    154,
+    147,
+    137
+   ],
+   "source": "https://www.loc.gov/resource/hhh.pa1152.color.572378c",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/christ_church/0_loc_habs.jpg",
+    "box": [
+     260,
+     665,
+     600,
+     680
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The balustrade along the south side, white in partial shade: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "roof": {
+   "rgb": [
+    175,
+    195,
+    193
+   ],
+   "source": "https://www.loc.gov/resource/hhh.pa1152.color.572378c",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/christ_church/0_loc_habs.jpg",
+    "box": [
+     290,
+     632,
+     480,
+     650
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The copper clerestory roof's patina (NHL: the copper roof replaced in 1964-68). The 2024 aerial reads a very light (229, 236, 213), unexplained (research notes): median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "window": {
+   "rgb": [
+    84,
+    80,
+    84
+   ],
+   "source": "https://www.loc.gov/resource/hhh.pa1152.color.572378c",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/christ_church/0_loc_habs.jpg",
+    "box": [
+     405,
+     722,
+     420,
+     742
+    ],
+    "drop_dark": 0.0
+   },
+   "note": "A lower south window, glass and sash: median of the box (pixels x0, y0, x1, y1), darkest 0% dropped. Reference photo, a modeling reference only."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1439638,
+       39.9508331
+      ],
+      [
+       -75.143972,
+       39.9507983
+      ],
+      [
+       -75.1439941,
+       39.9506992
+      ],
+      [
+       -75.1440033,
+       39.9506598
+      ],
+      [
+       -75.1436991,
+       39.950618
+      ],
+      [
+       -75.1436899,
+       39.9506574
+      ],
+      [
+       -75.143668,
+       39.9507476
+      ],
+      [
+       -75.1436583,
+       39.9507911
+      ],
+      [
+       -75.1439638,
+       39.9508331
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/340937482",
+     "note": "OSM way 340937482, the body (about 26.5 x 19.5 m; HABS 87 ft 1/2 in x 61 ft 6 in), ODbL."
+    },
+    "eave_m": "cornice_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.6,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The wooden cornice of Roman modillions (NHL); drawn as a slab for its shadow line."
+     },
+     "thick_m": {
+      "value": 0.8,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "trim"
+    },
+    "parapet": {
+     "height_m": "balustrade_m",
+     "color": "balustrade"
+    },
+    "facade": {
+     "bay_m": "bay_m",
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 1.156,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Lower windows: sills 2 ft 9 1/2 in above the floor (sheet 7)."
+       },
+       "t1_m": {
+        "value": 4.242,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Sill to spring 7 ft 1 1/2 in (sheet 7) plus a semicircular head about 3 ft in radius (scaled)."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.854,
+        "unit": "m",
+        "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/sheet/000NNa.tif",
+        "note": "Published as 6 ft 1 in. HABS PA-1071, Christ Church, measured drawings (1933, Library of Congress, public domain; sheets 000NNa.tif, NN = 01 to 21), sheet 2: the lower openings 5 ft 11 3/4 in to 6 ft 3 1/2 in."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 5.486,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Upper windows' sills about 17 ft above the floor (sheet 7); Scaled from the HABS PA-1071 sheets at their 1/4 in. = 1 ft scale (about 50 px/ft on the scans, checked against written dimensions; research notes)."
+       },
+       "t1_m": {
+        "value": 7.811,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Sill to spring 4 ft 7 1/2 in (sheet 7) plus a head about 3 ft in radius (scaled)."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.829,
+        "unit": "m",
+        "estimate": true,
+        "reason": "About as wide as the lower windows (sheet 7)."
+       }
+      }
+     ],
+     "pilaster": {
+      "width_m": {
+       "value": 1.0,
+       "unit": "m",
+       "estimate": true,
+       "reason": "Superimposed orders of pilasters between the bays (NHL); about 2 ft wide, drawn at the 1 m minimum."
+      },
+      "color": "brick"
+     },
+     "shadow_color": "window",
+     "min_len_m": {
+      "value": 20.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The long south wall; the west aisle ends are short and carry other windows."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1439997,
+       39.9507109
+      ],
+      [
+       -75.1436788,
+       39.9506667
+      ],
+      [
+       -75.1436619,
+       39.95074
+      ],
+      [
+       -75.1439828,
+       39.9507842
+      ],
+      [
+       -75.1439997,
+       39.9507109
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The clerestory: clerestory_width_m centered on the body's long axis, its full length."
+    },
+    "eave_m": "clerestory_eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "clerestory_ridge_m",
+     "axis": "long",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1439828,
+       39.9507842
+      ],
+      [
+       -75.1436619,
+       39.95074
+      ],
+      [
+       -75.1436511,
+       39.9507869
+      ],
+      [
+       -75.143972,
+       39.950831
+      ],
+      [
+       -75.1439828,
+       39.9507842
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A lean-to aisle roof: the strip between the clerestory and the side wall, the body's length."
+    },
+    "eave_m": "cornice_m",
+    "roof": {
+     "form": "shed",
+     "ridge_m": "aisle_ridge_m",
+     "color": "roof",
+     "rise_deg": {
+      "value": 190.1,
+      "unit": "degrees",
+      "estimate": true,
+      "reason": "Up toward the clerestory (scripts/dossiers/dossier_lib.py bearing_across)."
+     }
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.1440105,
+       39.950664
+      ],
+      [
+       -75.1436896,
+       39.9506199
+      ],
+      [
+       -75.1436788,
+       39.9506667
+      ],
+      [
+       -75.1439997,
+       39.9507109
+      ],
+      [
+       -75.1440105,
+       39.950664
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "A lean-to aisle roof: the strip between the clerestory and the side wall, the body's length."
+    },
+    "eave_m": "cornice_m",
+    "roof": {
+     "form": "shed",
+     "ridge_m": "aisle_ridge_m",
+     "color": "roof",
+     "rise_deg": {
+      "value": 10.1,
+      "unit": "degrees",
+      "estimate": true,
+      "reason": "Up toward the clerestory (scripts/dossiers/dossier_lib.py bearing_across)."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1439786,
+       39.9507901
+      ],
+      [
+       -75.1440841,
+       39.9508046
+      ],
+      [
+       -75.1441028,
+       39.9507231
+      ],
+      [
+       -75.1439973,
+       39.9507086
+      ],
+      [
+       -75.1439786,
+       39.9507901
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The tower: tower_side_m square, centered on OSM way 340937481 (whose outline includes the cornice's overhang), square to the body."
+    },
+    "z0_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The tower from the ground."
+    },
+    "eave_m": "tower_top_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "brick"
+    },
+    "facade": {
+     "bay_m": "tower_side_m",
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 5.791,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Stage 2's tall round-arched window (stage 15.6-37.2 ft, sheet 7); size scaled."
+       },
+       "t1_m": {
+        "value": 10.058,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value (scaled from sheet 7)."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value (scaled from sheet 7)."
+       }
+      },
+      {
+       "t0_m": {
+        "value": 17.374,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Stage 4's tall round-arched louvered opening (stage 52.3-77.8 ft, sheet 7); size scaled."
+       },
+       "t1_m": {
+        "value": 22.555,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value (scaled from sheet 7)."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.8,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value (scaled from sheet 7)."
+       }
+      }
+     ],
+     "clock": [
+      {
+       "d_m": {
+        "value": 1.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Stage 3's oculus (sheet 7), about 5 ft across, scaled."
+       },
+       "t_m": {
+        "value": 13.625,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Mid stage 3 (37.2-52.3 ft)."
+       },
+       "color": "window"
+      }
+     ],
+     "min_len_m": {
+      "value": 8.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The tower's faces."
+     }
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The tower's modillion cornice; drawn as a slab."
+     },
+     "thick_m": {
+      "value": 0.864,
+      "unit": "m",
+      "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/sheet/000NNa.tif",
+      "note": "Published as 2 ft 10 in. HABS PA-1071, Christ Church, measured drawings (1933, Library of Congress, public domain; sheets 000NNa.tif, NN = 01 to 21), sheet 7: the cornice's depth."
+     },
+     "color": "trim"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1439786,
+       39.9507901
+      ],
+      [
+       -75.1440841,
+       39.9508046
+      ],
+      [
+       -75.1441028,
+       39.9507231
+      ],
+      [
+       -75.1439973,
+       39.9507086
+      ],
+      [
+       -75.1439786,
+       39.9507901
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The steeple's square base deck on the tower top, the tower's size."
+    },
+    "z0_m": "tower_top_m",
+    "eave_m": "deck_m",
+    "wall_color": "trim",
+    "roof": {
+     "form": "flat",
+     "color": "trim"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1440152,
+       39.9507874
+      ],
+      [
+       -75.1440509,
+       39.9507923
+      ],
+      [
+       -75.1440806,
+       39.9507763
+      ],
+      [
+       -75.144087,
+       39.9507487
+      ],
+      [
+       -75.1440662,
+       39.9507258
+      ],
+      [
+       -75.1440305,
+       39.9507209
+      ],
+      [
+       -75.1440008,
+       39.9507369
+      ],
+      [
+       -75.1439944,
+       39.9507645
+      ],
+      [
+       -75.1440152,
+       39.9507874
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The clock stage: an octagon clock_stage_flats_m across its flats, centered on the tower (sheet 8 draws it chamfered: 13 ft 7 in cardinal faces)."
+    },
+    "z0_m": "deck_m",
+    "eave_m": "clock_stage_top_m",
+    "wall_color": "trim",
+    "roof": {
+     "form": "flat",
+     "color": "trim"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 3.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One dial per face."
+     },
+     "window_color": "window",
+     "rows": [],
+     "clock": [
+      {
+       "d_m": {
+        "value": 2.0,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The clock dials under small pediments (sheet 8), about 6.5 ft across, scaled from HABS color photo 37."
+       },
+       "t_m": {
+        "value": 5.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The dial's center about 70% up the stage, same photo."
+       },
+       "color": "window"
+      }
+     ],
+     "min_len_m": {
+      "value": 2.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Each octagon face."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1440199,
+       39.9507817
+      ],
+      [
+       -75.144049,
+       39.9507857
+      ],
+      [
+       -75.1440733,
+       39.9507727
+      ],
+      [
+       -75.1440785,
+       39.9507502
+      ],
+      [
+       -75.1440615,
+       39.9507315
+      ],
+      [
+       -75.1440324,
+       39.9507275
+      ],
+      [
+       -75.1440081,
+       39.9507405
+      ],
+      [
+       -75.1440029,
+       39.950763
+      ],
+      [
+       -75.1440199,
+       39.9507817
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The open belfry: an octagon belfry_flats_m across its flats."
+    },
+    "z0_m": "clock_stage_top_m",
+    "eave_m": "belfry_top_m",
+    "wall_color": "trim",
+    "roof": {
+     "form": "flat",
+     "color": "trim"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 2.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One arched opening per face."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 0.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The belfry's open round-arched bays (sheet 8; HABS photos), scaled."
+       },
+       "t1_m": {
+        "value": 3.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value (scaled from sheet 7)."
+       },
+       "shape": "arch",
+       "width_m": {
+        "value": 1.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "As the row's first value (scaled from sheet 7)."
+       }
+      }
+     ],
+     "min_len_m": {
+      "value": 2.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Each octagon face."
+     }
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1440407,
+      39.9507566
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The tower's center."
+    },
+    "z0_m": "belfry_top_m",
+    "base_d_m": {
+     "value": 6.598,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The belfry's octagon, across its corners."
+    },
+    "top_d_m": "spire_base_m",
+    "top_m": "cap_top_m",
+    "color": "trim",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/70000553_text",
+     "note": "National Historic Landmark nomination, Christ Church (70000553, 1974): 'The great octagonal wooden spire'."
+    },
+    "face_deg": {
+     "value": 10.097430481499373,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Square to the tower."
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1440407,
+      39.9507566
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The tower's center."
+    },
+    "z0_m": "cap_top_m",
+    "base_d_m": "spire_base_m",
+    "top_d_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The spire's point (the finial drawn as its tip)."
+    },
+    "top_m": "finial_top_m",
+    "color": "trim",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/70000553_text",
+     "note": "National Historic Landmark nomination, Christ Church (70000553, 1974): 'The great octagonal wooden spire'."
+    },
+    "face_deg": {
+     "value": 10.097430481499373,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Square to the tower."
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1440407,
+      39.9507566
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The tower's center."
+    },
+    "z0_m": "finial_top_m",
+    "base_d_m": {
+     "value": 0.6,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The ball, vane and mitre as one thin mast (the ball and the 2 1/2 ft mitre are under the 1 m drawing rule)."
+    },
+    "top_d_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The mast ends in a point at the published top."
+    },
+    "top_m": "height_total_m",
+    "color": "trim",
+    "sides": {
+     "value": 4,
+     "unit": "count",
+     "estimate": true,
+     "reason": "A thin four-sided mast stands in for the rod."
+    },
+    "face_deg": {
+     "value": 10.097430481499373,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "Square to the tower."
+    }
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): two tiers of arched windows between pilasters on the south wall; the tower's arched window, oculus and louvered opening; clock dials and belfry openings on the steeple's octagons"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Measured drawings: HABS PA-1071, Christ Church, measured drawings (1933, Library of Congress, public domain; sheets 000NNa.tif, NN = 01 to 21), https://www.loc.gov/item/pa1152/",
+  "Reference photo: HABS PA-1071 color view 37, public domain, https://www.loc.gov/resource/hhh.pa1152.color.572378c"
+ ],
+ "review": {
+  "open_questions": [
+   "The steeple's written chain (about 204.8 ft) against the published 196 ft: the model takes the chain to the finial and a mast to 196 ft (see the builder).",
+   "The belfry octagon's width: Plan B's written half-width gives about 24 ft, the elevation about 20 ft; the model uses 20 ft.",
+   "The roof today: copper per the 1974 NHL form, but the 2024 aerial reads very light; the color is the HABS photo's patina.",
+   "The urns, the east pediment's scrolls and the clock pediments are under the 1 m rule and aren't drawn; the church floor's height above grade is scaled, not written."
+  ]
+ }
+}

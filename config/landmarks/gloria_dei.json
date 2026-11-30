@@ -1,0 +1,1018 @@
+{
+ "slug": "gloria_dei",
+ "name": "Gloria Dei (Old Swedes') Church",
+ "wikidata": "Q4352333",
+ "kit": "church",
+ "about": "Gloria Dei (Old Swedes') Church, 1698-1700, the oldest church in Pennsylvania: one story of red brick in Flemish bond with black glazed headers under a steep tin gable, hipped over the three-sided east apse; the 1703 vestry (north) and porch (south) under north-south gables; and the c. 1733 square brick tower at the west end, carrying a white wooden belfry with arched louvers, a bell-cast cap and a shingled spire to about 73.5 ft. Sizes from the 1936 HABS drawings.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1434439,
+    39.9345743
+   ],
+   [
+    -75.143444,
+    39.9345536
+   ],
+   [
+    -75.143381,
+    39.9345533
+   ],
+   [
+    -75.1433393,
+    39.9345198
+   ],
+   [
+    -75.1433396,
+    39.9344756
+   ],
+   [
+    -75.1433807,
+    39.9344418
+   ],
+   [
+    -75.143442,
+    39.934442
+   ],
+   [
+    -75.1434421,
+    39.9344262
+   ],
+   [
+    -75.1434837,
+    39.9344263
+   ],
+   [
+    -75.143501,
+    39.9344264
+   ],
+   [
+    -75.1435152,
+    39.9344264
+   ],
+   [
+    -75.1435151,
+    39.9344438
+   ],
+   [
+    -75.1435774,
+    39.934444
+   ],
+   [
+    -75.1435773,
+    39.9344708
+   ],
+   [
+    -75.1436237,
+    39.934471
+   ],
+   [
+    -75.1436384,
+    39.934471
+   ],
+   [
+    -75.1436382,
+    39.9345072
+   ],
+   [
+    -75.143638,
+    39.934528
+   ],
+   [
+    -75.1435752,
+    39.9345278
+   ],
+   [
+    -75.1435751,
+    39.9345529
+   ],
+   [
+    -75.1435163,
+    39.9345527
+   ],
+   [
+    -75.1435161,
+    39.9345852
+   ],
+   [
+    -75.1434438,
+    39.9345849
+   ],
+   [
+    -75.1434439,
+    39.9345743
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 494161 (Gloria Dei church), about 25.5 x 17.6 m including the eaves; OSM way 352696202 outlines the same church.",
+  "replaces": {
+   "li_footprint_ids": [
+    494161
+   ],
+   "osm_ways": [
+    352696202
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 4.34,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 494161 (scripts/50_landmark_measure.py, output/landmarks/measure/gloria_dei.json)."
+  },
+  "nave_width_m": {
+   "value": 10.382,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00002a.tif",
+   "note": "Published as 34 ft 0.75 in. HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheet 2, the west wall '34'-0 3/4\"'."
+  },
+  "tower_depth_m": {
+   "value": 4.648,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00002a.tif",
+   "note": "Published as 15 ft 3 in. HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheet 2, the tower's projection '15'-3\"'."
+  },
+  "tower_width_m": {
+   "value": 5.15,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00002a.tif",
+   "note": "HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheet 2: 3'7 1/2\" + 1'2\" + 7'2 1/2\" + 1'2\" + 3'8 3/4\" = 16'10 3/4\"."
+  },
+  "chain_m": {
+   "value": 21.069,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00002a.tif",
+   "note": "HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheet 2, north side '34'-1 1/4\"' + '15'-10 1/2\"' + '19'-1 1/2\"' = 69'1 1/4\", tower west face to the apse's start."
+  },
+  "apse_depth_m": {
+   "value": 3.099,
+   "unit": "m",
+   "estimate": true,
+   "reason": "From the apse's written sides (sheet 2: east face 14'4\", diagonals 14'2\"): the 9.83 ft half-width offset over the diagonal gives about 10.2 ft (research notes)."
+  },
+  "tower_west_s_m": {
+   "value": -13.3,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The tower's west face in the outline's axes: the LiDAR belfry's center (cells above 13.5 m, s = -10.97 m) less half the tower's depth; it agrees with the LiDAR's west edge."
+  },
+  "nave_center_t_m": {
+   "value": -1.28,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The nave's centerline in the outline's axes: the LiDAR ridge's position across the roof (t = -1.28 m at s = -6 m)."
+  },
+  "eave_m": {
+   "value": 5.486,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00005a.tif",
+   "note": "HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheets 4-5: 3'2\" + 11'0\" + 3'10\" = 18'0\" (sheet 6 also '18'-0\"'). Above the base course (HABS's datum, within about 0.5 m of grade)."
+  },
+  "cornice_m": {
+   "value": 0.673,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00010a.tif",
+   "note": "Published as 2 ft 2.5 in. HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheet 10, '2'-2 1/2\" Main Cornice' (projection); the roof is drawn out to it."
+  },
+  "ridge_m": {
+   "value": 12.414,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00005a.tif",
+   "note": "Published as 40 ft 8.75 in. HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheets 4-5, '40'-8 3/4\"'. Above the base course (HABS's datum, within about 0.5 m of grade). The LiDAR ridge: 12.9 m above its ground ring."
+  },
+  "tower_top_m": {
+   "value": 9.004,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00005a.tif",
+   "note": "Published as 29 ft 6.5 in. HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheets 4-5, '29'-6 1/2\"' (the brick tower's cornice). Above the base course (HABS's datum, within about 0.5 m of grade)."
+  },
+  "belfry_base_m": {
+   "value": 13.049,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Sheet 6 section: the belfry base 13'10 1/4\" above the 3rd floor at 28'11 1/2\" (research notes); within 0.2 m of the ridge plus sheet 6's '2'-8\"'."
+  },
+  "belfry_cornice_m": {
+   "value": 15.97,
+   "unit": "m",
+   "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00005a.tif",
+   "note": "HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheets 4-5: tower top plus '22'-10 1/4\"' = 52'4 3/4\". Above the base course (HABS's datum, within about 0.5 m of grade)."
+  },
+  "cap_top_m": {
+   "value": 16.942,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The bell-cast cap's top about 55.6 ft, scaled from HABS sheet 5 (south elevation, 1/4 in = 1 ft, calibrated on the written 29'6 1/2\" tower height; research notes), about +-1 ft."
+  },
+  "height_total_m": {
+   "value": 22.403,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The spire's tip under the ball about 73.5 ft, scaled from HABS sheet 5 (south elevation, 1/4 in = 1 ft, calibrated on the written 29'6 1/2\" tower height; research notes), about +-1 ft; the LiDAR's maximum, 22.6 m above its ground ring, agrees."
+  },
+  "plinth_w_m": {
+   "value": 2.3,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The belfry's wooden plinth about 7.4 ft wide, scaled from HABS sheet 5 (south elevation, 1/4 in = 1 ft, calibrated on the written 29'6 1/2\" tower height; research notes), about +-1 ft."
+  },
+  "belfry_w_m": {
+   "value": 2.4,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The louvered belfry about 7.8 ft wide, scaled from HABS sheet 5 (south elevation, 1/4 in = 1 ft, calibrated on the written 29'6 1/2\" tower height; research notes), about +-1 ft."
+  },
+  "belfry_cornice_w_m": {
+   "value": 3.4,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The bracketed belfry cornice about 11 ft across, scaled from HABS sheet 5 (south elevation, 1/4 in = 1 ft, calibrated on the written 29'6 1/2\" tower height; research notes), about +-1 ft."
+  },
+  "spire_base_d_m": {
+   "value": 1.6,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The spire's base about 5.2 ft wide, scaled from HABS sheet 5 (south elevation, 1/4 in = 1 ft, calibrated on the written 29'6 1/2\" tower height; research notes), about +-1 ft."
+  },
+  "wing_apex_m": {
+   "value": 9.144,
+   "unit": "m",
+   "estimate": true,
+   "reason": "The porch and vestry gables' apex about 30 ft, scaled from HABS sheet 5 (south elevation, 1/4 in = 1 ft, calibrated on the written 29'6 1/2\" tower height; research notes), about +-1 ft; the LiDAR's vestry apex, 9.6 m above its ring, agrees."
+  },
+  "wing_eave_m": {
+   "value": 5.486,
+   "unit": "m",
+   "estimate": true,
+   "reason": "No written height for the wings' eaves (their cornices are smaller, '1'-0\"', sheet 10); set at the main eave, which with the 30 ft apex gives about the main roof's pitch."
+  }
+ },
+ "colors": {
+  "brick": {
+   "rgb": [
+    136,
+    121,
+    114
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Gloria_Dei_(Old_Swedes%27)_Church_(98f12e1c-1dd8-b71b-0b45-2f32645b97cd).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/gloria_dei/3_wikimedia_commons.jpg",
+    "box": [
+     830,
+     620,
+     1010,
+     700
+    ],
+    "drop_dark": 0.0
+   },
+   "note": "The tower's west face, red brick with its black glazed headers, in sun (headers kept): median of the box (pixels x0, y0, x1, y1), darkest 0% dropped. Reference photo, a modeling reference only."
+  },
+  "white": {
+   "rgb": [
+    230,
+    219,
+    200
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Gloria_Dei_(Old_Swedes%27)_Church_(98f12e1c-1dd8-b71b-0b45-2f32645b97cd).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/gloria_dei/3_wikimedia_commons.jpg",
+    "box": [
+     905,
+     190,
+     935,
+     290
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The white-painted wooden spire and trim: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "belfry": {
+   "rgb": [
+    222,
+    211,
+    187
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Gloria_Dei_(Old_Swedes%27)_Church_(98f12e1c-1dd8-b71b-0b45-2f32645b97cd).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/gloria_dei/3_wikimedia_commons.jpg",
+    "box": [
+     882,
+     380,
+     902,
+     440
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The white wooden belfry's face beside its louver: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "roof": {
+   "rgb": [
+    132,
+    123,
+    95
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:494161"
+   },
+   "note": "The tin roofs seen from above: median of the lit pixels (darkest 25% dropped) inside li 494161 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/gloria_dei.json)."
+  },
+  "door": {
+   "rgb": [
+    99,
+    30,
+    25
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Gloria_Dei_(Old_Swedes%27)_Church_(98f12e1c-1dd8-b71b-0b45-2f32645b97cd).jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/gloria_dei/3_wikimedia_commons.jpg",
+    "box": [
+     890,
+     860,
+     960,
+     940
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The red west door: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "window": {
+   "rgb": [
+    44,
+    46,
+    52
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Dark multi-pane sash openings; our pick."
+  },
+  "louver": {
+   "rgb": [
+    96,
+    96,
+    92
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The belfry's louvered arches in shade (photo), our pick."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1435906,
+       39.9344476
+      ],
+      [
+       -75.1433982,
+       39.9344468
+      ],
+      [
+       -75.1433975,
+       39.9345407
+      ],
+      [
+       -75.1435899,
+       39.9345415
+      ],
+      [
+       -75.1435906,
+       39.9344476
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Placed from HABS sheet 2's written sizes along the L&I outline's axes (see the builder); our placement. The nave: west wall to the apse's start, nave_width_m wide."
+    },
+    "eave_m": "eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "ridge_m",
+     "axis": "long",
+     "extend_m": "cornice_m",
+     "color": "roof",
+     "gable_color": "brick"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 5.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Three bays of 5.4 m put the south wall's two windows either side of the porch, as sheet 5 shows; the middle one falls behind the porch."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 0.965,
+        "unit": "m",
+        "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00005a.tif",
+        "note": "HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheets 4-5: base course to sill '3'-2\"'."
+       },
+       "t1_m": {
+        "value": 4.318,
+        "unit": "m",
+        "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00005a.tif",
+        "note": "HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheets 4-5: sill plus the '11'-0\"' window."
+       },
+       "width_m": {
+        "value": 1.702,
+        "unit": "m",
+        "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00008a.tif",
+        "note": "HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheet 8, 'Typical Window', '5'-7\"' wide (the trimmed width; research notes)."
+       },
+       "shape": "rect"
+      }
+     ],
+     "min_len_m": {
+      "value": 12.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The long side walls only; the west wall's windows sit beside the tower (not drawn)."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1433982,
+       39.9344468
+      ],
+      [
+       -75.1433617,
+       39.9344738
+      ],
+      [
+       -75.1433614,
+       39.9345133
+      ],
+      [
+       -75.1433975,
+       39.9345407
+      ],
+      [
+       -75.1433982,
+       39.9344468
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Placed from HABS sheet 2's written sizes along the L&I outline's axes (see the builder); our placement. The three-sided apse: east face 14'4\", diagonals 14'2\" (sheet 2)."
+    },
+    "eave_m": "eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 5.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One window centered on each apse side (sheet 5: one on the southeast diagonal)."
+     },
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 0.965,
+        "unit": "m",
+        "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00005a.tif",
+        "note": "HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheets 4-5: base course to sill '3'-2\"'."
+       },
+       "t1_m": {
+        "value": 4.318,
+        "unit": "m",
+        "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00005a.tif",
+        "note": "HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheets 4-5: sill plus the '11'-0\"' window."
+       },
+       "width_m": {
+        "value": 1.702,
+        "unit": "m",
+        "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00008a.tif",
+        "note": "HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheet 8, 'Typical Window', '5'-7\"' wide (the trimmed width; research notes)."
+       },
+       "shape": "rect"
+      }
+     ],
+     "min_len_m": {
+      "value": 4.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The apse's 4.3 m sides."
+     }
+    }
+   },
+   {
+    "type": "roof",
+    "outline": {
+     "value": [
+      [
+       -75.143459,
+       39.934447
+      ],
+      [
+       -75.1433982,
+       39.9344468
+      ],
+      [
+       -75.1433617,
+       39.9344738
+      ],
+      [
+       -75.1433614,
+       39.9345133
+      ],
+      [
+       -75.1433975,
+       39.9345407
+      ],
+      [
+       -75.1434584,
+       39.9345409
+      ],
+      [
+       -75.143459,
+       39.934447
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Placed from HABS sheet 2's written sizes along the L&I outline's axes (see the builder); our placement. The hip over the apse, reaching back under the nave roof by half the nave's width so its west slope stays inside it."
+    },
+    "eave_m": "eave_m",
+    "roof": {
+     "form": "hip",
+     "ridge_m": "ridge_m",
+     "extend_m": "cornice_m",
+     "color": "roof",
+     "run_m": {
+      "value": 5.864,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Half the nave's width plus the cornice: the same pitch as the nave's gable (sheet 2's roof lines converge over the apse)."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1435226,
+       39.9345412
+      ],
+      [
+       -75.1434659,
+       39.934541
+      ],
+      [
+       -75.1434657,
+       39.9345738
+      ],
+      [
+       -75.1435224,
+       39.9345741
+      ],
+      [
+       -75.1435226,
+       39.9345412
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Placed from HABS sheet 2's written sizes along the L&I outline's axes (see the builder); our placement. The north vestry, 15'10 1/2\" by 11'11\" (sheet 2)."
+    },
+    "eave_m": "wing_eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "wing_apex_m",
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1435235,
+       39.9344143
+      ],
+      [
+       -75.143466,
+       39.9344141
+      ],
+      [
+       -75.1434658,
+       39.9344471
+      ],
+      [
+       -75.1435233,
+       39.9344473
+      ],
+      [
+       -75.1435235,
+       39.9344143
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Placed from HABS sheet 2's written sizes along the L&I outline's axes (see the builder); our placement. The south porch, 16'1 1/4\" by 11'11 1/2\" (sheet 2)."
+    },
+    "eave_m": "wing_eave_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "gable",
+     "ridge_m": "wing_apex_m",
+     "axis": "short",
+     "color": "roof",
+     "gable_color": "brick"
+    },
+    "facade": {
+     "bay_m": {
+      "value": 4.9,
+      "unit": "m",
+      "estimate": true,
+      "reason": "One door centered on the porch's south face."
+     },
+     "window_color": "door",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 0.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The stone steps' top (sheet 2: 'stone' steps)."
+       },
+       "t1_m": {
+        "value": 3.157,
+        "unit": "m",
+        "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00009a.tif",
+        "note": "HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheet 9, the door opening '9'-4 1/2\"' tall."
+       },
+       "width_m": {
+        "value": 2.159,
+        "unit": "m",
+        "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/sheet/00002a.tif",
+        "note": "HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), sheet 2, the porch's outer door opening '7'-1\"'."
+       },
+       "shape": "rect"
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.5,
+       "unit": "m",
+       "estimate": true,
+       "reason": "The pedimented wood doorway (sheet 9, pediment 6'1 7/16\" wide), drawn as a white frame."
+      },
+      "color": "white"
+     },
+     "min_len_m": {
+      "value": 4.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The porch's 4.9 m south face only."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1436449,
+       39.9344715
+      ],
+      [
+       -75.1435904,
+       39.9344712
+      ],
+      [
+       -75.1435901,
+       39.9345178
+      ],
+      [
+       -75.1436445,
+       39.934518
+      ],
+      [
+       -75.1436449,
+       39.9344715
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Placed from HABS sheet 2's written sizes along the L&I outline's axes (see the builder); our placement. The tower, tower_depth_m by tower_width_m, on the nave's centerline."
+    },
+    "eave_m": "tower_top_m",
+    "wall_color": "brick",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The tower's wood cornice (sheet 3), drawn as a slab."
+     },
+     "thick_m": {
+      "value": 0.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "white"
+    },
+    "facade": {
+     "bay_m": "tower_width_m",
+     "window_color": "window",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 0.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The west door's sill over its step (sheet 8, 'West Entrance Door')."
+       },
+       "t1_m": {
+        "value": 3.2,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The door about 9.5 ft tall, scaled from HABS sheet 3 (west elevation) against the written 29'6 1/2\" tower height; about +-1 ft."
+       },
+       "width_m": {
+        "value": 1.6,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The paneled double door about 5 ft wide, same scaling."
+       },
+       "shape": "rect"
+      },
+      {
+       "t0_m": {
+        "value": 4.1,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The window over the door (sheet 3), same scaling."
+       },
+       "t1_m": {
+        "value": 5.9,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 1.1,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "shape": "rect"
+      }
+     ],
+     "surround": {
+      "width_m": {
+       "value": 0.3,
+       "unit": "m",
+       "estimate": true,
+       "reason": "White wood surrounds (sheet 3: 'all trim is wood'), a drawing cue."
+      },
+      "color": "white"
+     },
+     "min_len_m": {
+      "value": 5.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The 5.1 m west face only; the tower's south face is plain brick (sheet 5)."
+     }
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.143631,
+       39.9344842
+      ],
+      [
+       -75.143604,
+       39.9344842
+      ],
+      [
+       -75.143604,
+       39.934505
+      ],
+      [
+       -75.143631,
+       39.934505
+      ],
+      [
+       -75.143631,
+       39.9344842
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The belfry's wooden plinth, plinth_w_m square, on the tower's center."
+    },
+    "z0_m": "tower_top_m",
+    "eave_m": "belfry_base_m",
+    "wall_color": "white",
+    "roof": {
+     "form": "flat",
+     "color": "white"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1436316,
+       39.9344837
+      ],
+      [
+       -75.1436034,
+       39.9344837
+      ],
+      [
+       -75.1436034,
+       39.9345055
+      ],
+      [
+       -75.1436316,
+       39.9345055
+      ],
+      [
+       -75.1436316,
+       39.9344837
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The louvered belfry, belfry_w_m square."
+    },
+    "z0_m": "belfry_base_m",
+    "eave_m": "belfry_cornice_m",
+    "wall_color": "belfry",
+    "roof": {
+     "form": "flat",
+     "color": "white"
+    },
+    "cornice": {
+     "depth_m": {
+      "value": 0.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Half of belfry_cornice_w_m less belfry_w_m: the bracketed cornice's projection."
+     },
+     "thick_m": {
+      "value": 0.5,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Drawn thickness."
+     },
+     "color": "white"
+    },
+    "facade": {
+     "bay_m": "belfry_w_m",
+     "window_color": "louver",
+     "rows": [
+      {
+       "t0_m": {
+        "value": 0.4,
+        "unit": "m",
+        "estimate": true,
+        "reason": "The round-arched louvered opening with its fanlight on each face, scaled from HABS sheet 5 (south elevation, 1/4 in = 1 ft, calibrated on the written 29'6 1/2\" tower height; research notes), about +-1 ft."
+       },
+       "t1_m": {
+        "value": 2.5,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "width_m": {
+        "value": 1.3,
+        "unit": "m",
+        "estimate": true,
+        "reason": "Same scaling."
+       },
+       "shape": "arch"
+      }
+     ],
+     "min_len_m": {
+      "value": 2.0,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Each 2.4 m face."
+     }
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1436175,
+      39.9344946
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The tower's center."
+    },
+    "z0_m": "belfry_cornice_m",
+    "base_d_m": {
+     "value": 2.6,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The bell-cast cap's base inside the cornice (sheet 5), across its corners; same scaling."
+    },
+    "top_d_m": "spire_base_d_m",
+    "top_m": "cap_top_m",
+    "color": "white",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "estimate": true,
+     "reason": "An octagonal cap and spire (sheet 5; research notes: 'octagonal-looking')."
+    },
+    "face_deg": {
+     "value": 180.0,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "One face toward the south, square to the tower."
+    }
+   },
+   {
+    "type": "cone",
+    "center": {
+     "value": [
+      -75.1436175,
+      39.9344946
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "The tower's center."
+    },
+    "z0_m": "cap_top_m",
+    "base_d_m": "spire_base_d_m",
+    "top_d_m": {
+     "value": 0.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The spire's point."
+    },
+    "top_m": "height_total_m",
+    "color": "white",
+    "sides": {
+     "value": 8,
+     "unit": "count",
+     "estimate": true,
+     "reason": "As the cap."
+    },
+    "face_deg": {
+     "value": 180.0,
+     "unit": "degrees",
+     "estimate": true,
+     "reason": "As the cap."
+    }
+   }
+  ],
+  "windows": "detail paint (kit_params.parts facade): the long walls' flat-headed sash windows, the porch's pedimented door, the tower's west door and window, the belfry's arched louvers"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Measured drawings and data pages: HABS PA-120, Gloria Dei (Church), measured drawings 1936 (Library of Congress, public domain), https://www.loc.gov/item/pa0760/?fo=json (data pages https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/data/pa0760data.pdf)",
+  "Reference photo: National Park Service / Wikimedia Commons, public domain, https://commons.wikimedia.org/wiki/File:Gloria_Dei_(Old_Swedes%27)_Church_(98f12e1c-1dd8-b71b-0b45-2f32645b97cd).jpg"
+ ],
+ "review": {
+  "open_questions": [
+   "The wings' eave height isn't written; it is set at the main eave.",
+   "The spire, cap and belfry widths are scaled from HABS sheet 5, not written.",
+   "The roof's color today: the NPS photo shows dark-painted tin; the 2024 aerial reads lighter (trees and the steeple affect it).",
+   "Reference photo picks: the NPS photo (west front) is used for colors; HABS PA-120-1 (1937, from the southwest, the camera's view) is in the research notes for Stephen's pick."
+  ]
+ }
+}

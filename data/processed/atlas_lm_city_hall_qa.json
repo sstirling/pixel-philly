@@ -1,0 +1,339 @@
+{
+  "buildings_downloaded": 771,
+  "buildings_in_scene": 2583,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 769,
+    "max_hgt": 2
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 14852,
+      "address": "1312 CHESTNUT ST",
+      "approx_hgt_ft": 21,
+      "max_hgt_ft": 210.4699585
+    },
+    {
+      "objectid": 15052,
+      "address": "1425 LOCUST ST",
+      "approx_hgt_ft": 55,
+      "max_hgt_ft": 367.95987541999995
+    },
+    {
+      "objectid": 283087,
+      "address": "1625 CHESTNUT ST",
+      "approx_hgt_ft": 56,
+      "max_hgt_ft": 699.959931
+    },
+    {
+      "objectid": 298666,
+      "address": "214 N 13TH ST",
+      "approx_hgt_ft": 36,
+      "max_hgt_ft": 118.44002925
+    },
+    {
+      "objectid": 300414,
+      "address": "1419A-27 ARCH ST",
+      "approx_hgt_ft": 31,
+      "max_hgt_ft": 128.58005442
+    },
+    {
+      "objectid": 306846,
+      "address": "930 ARCH ST",
+      "approx_hgt_ft": 36,
+      "max_hgt_ft": 116.51011425
+    },
+    {
+      "objectid": 308207,
+      "address": "1221-23 RACE ST",
+      "approx_hgt_ft": 16,
+      "max_hgt_ft": 49.339969
+    },
+    {
+      "objectid": 314151,
+      "address": "1607-09 WALNUT ST",
+      "approx_hgt_ft": 38,
+      "max_hgt_ft": 183.61010607999998
+    },
+    {
+      "objectid": 314298,
+      "address": "122-24 S 13TH ST",
+      "approx_hgt_ft": 16,
+      "max_hgt_ft": 62.26993342
+    },
+    {
+      "objectid": 314361,
+      "address": "1606 WALNUT ST",
+      "approx_hgt_ft": 68,
+      "max_hgt_ft": 243.27993825
+    },
+    {
+      "objectid": 316091,
+      "address": "123-29 S 17TH ST",
+      "approx_hgt_ft": 79,
+      "max_hgt_ft": 308.200081
+    },
+    {
+      "objectid": 316141,
+      "address": "1217-19 CHESTNUT ST",
+      "approx_hgt_ft": 45,
+      "max_hgt_ft": 186.52014183
+    },
+    {
+      "objectid": 318078,
+      "address": "1520 WALNUT ST",
+      "approx_hgt_ft": 41,
+      "max_hgt_ft": 282.10000117000004
+    },
+    {
+      "objectid": 319038,
+      "address": "1424-26 CHESTNUT ST",
+      "approx_hgt_ft": 85,
+      "max_hgt_ft": 333.31997467
+    },
+    {
+      "objectid": 319113,
+      "address": "1221 WALNUT ST",
+      "approx_hgt_ft": 51,
+      "max_hgt_ft": 256.16994292
+    },
+    {
+      "objectid": 319271,
+      "address": "121 S 18TH ST",
+      "approx_hgt_ft": 42,
+      "max_hgt_ft": 183.679856
+    },
+    {
+      "objectid": 319290,
+      "address": "1412-14 CHESTNUT ST",
+      "approx_hgt_ft": 81,
+      "max_hgt_ft": 323.33016325
+    },
+    {
+      "objectid": 320641,
+      "address": "1508-10 WALNUT ST",
+      "approx_hgt_ft": 36,
+      "max_hgt_ft": 294.17996508
+    },
+    {
+      "objectid": 322619,
+      "address": "123 S 18TH ST",
+      "approx_hgt_ft": 41,
+      "max_hgt_ft": 184.02014483000002
+    },
+    {
+      "objectid": 325017,
+      "address": "1716 WALNUT ST",
+      "approx_hgt_ft": 64,
+      "max_hgt_ft": 257.17998566999995
+    },
+    {
+      "objectid": 326267,
+      "address": "113-15 S 16TH ST",
+      "approx_hgt_ft": 39,
+      "max_hgt_ft": 131.9000375
+    },
+    {
+      "objectid": 328321,
+      "address": "1421 WALNUT ST",
+      "approx_hgt_ft": 50,
+      "max_hgt_ft": 166.96985024999998
+    },
+    {
+      "objectid": 329913,
+      "address": "1507 LOCUST ST",
+      "approx_hgt_ft": 24,
+      "max_hgt_ft": 120.32985967
+    },
+    {
+      "objectid": 330494,
+      "address": "227-29 S BROAD ST",
+      "approx_hgt_ft": 37,
+      "max_hgt_ft": 189.14014992
+    },
+    {
+      "objectid": 331769,
+      "address": "1214 SANSOM ST",
+      "approx_hgt_ft": 33,
+      "max_hgt_ft": 284.089898
+    },
+    {
+      "objectid": 331945,
+      "address": "1616-26 WALNUT ST",
+      "approx_hgt_ft": 77,
+      "max_hgt_ft": 278.81989242
+    },
+    {
+      "objectid": 332614,
+      "address": "126 S 16TH ST",
+      "approx_hgt_ft": 55,
+      "max_hgt_ft": 292.58016333
+    },
+    {
+      "objectid": 332855,
+      "address": "1627-29 WALNUT ST",
+      "approx_hgt_ft": 50,
+      "max_hgt_ft": 151.25013283
+    },
+    {
+      "objectid": 413460,
+      "address": "1710-12 SANSOM ST",
+      "approx_hgt_ft": 33,
+      "max_hgt_ft": 167.339889
+    },
+    {
+      "objectid": 485747,
+      "address": "1605-27 SANSOM ST",
+      "approx_hgt_ft": 89,
+      "max_hgt_ft": 310.959915
+    },
+    {
+      "objectid": 492359,
+      "address": "1400 JOHN F KENNEDY BLVD",
+      "approx_hgt_ft": 170,
+      "max_hgt_ft": 558.2099034199999
+    },
+    {
+      "objectid": 493648,
+      "address": "1300-02 WALNUT ST",
+      "approx_hgt_ft": 28,
+      "max_hgt_ft": 258.69014625
+    },
+    {
+      "objectid": 493885,
+      "address": "1607-27 LOCUST ST",
+      "approx_hgt_ft": 50,
+      "max_hgt_ft": 160.41009467
+    },
+    {
+      "objectid": 499448,
+      "address": "124 S 16TH ST",
+      "approx_hgt_ft": 55,
+      "max_hgt_ft": 318.34984917
+    },
+    {
+      "objectid": 544730,
+      "address": "1531-33 LOCUST ST",
+      "approx_hgt_ft": 66,
+      "max_hgt_ft": 267.21989475000004
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": 916,
+      "h": 297.48
+    },
+    {
+      "id": "283024-24",
+      "h": 236.5
+    },
+    {
+      "id": "283024-23",
+      "h": 227.07
+    },
+    {
+      "id": 493161,
+      "h": 226.77
+    },
+    {
+      "id": "283024-22",
+      "h": 213.62
+    },
+    {
+      "id": 316655,
+      "h": 206.35
+    },
+    {
+      "id": "283024-17",
+      "h": 205.31
+    },
+    {
+      "id": "283024-18",
+      "h": 204.87
+    },
+    {
+      "id": "283024-21",
+      "h": 204.78
+    },
+    {
+      "id": "283024-20",
+      "h": 204.69
+    }
+  ],
+  "trees_in_scene": 984,
+  "ground_texture_px": [
+    6400,
+    5888
+  ],
+  "ground_texture_source_px": [
+    6400,
+    5888
+  ],
+  "uv_fit_max_residual_m": 6.007976560128545e-06,
+  "ground_median_filter_px": 5,
+  "frames": 14,
+  "lidar_buildings_shaped": 224,
+  "lidar_fallback_single_height": 0,
+  "lidar_parts": 1834,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 16,
+  "lidar_structure_parts": 108,
+  "lidar_structure_area_m2": 20334.4,
+  "lidar_structures_dropped_photo": 11,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 0.0,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "city_hall": {
+      "kit": "mansard_tower",
+      "prisms": 158,
+      "tubes": 0,
+      "facet_groups": 43,
+      "replaced_parts": 64,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 31,
+        "rms_m": 22.97,
+        "worst_m": -59.56
+      }
+    }
+  },
+  "facade_join": {
+    "address": 21,
+    "unmatched": 16,
+    "point": 6,
+    "parcel": 728
+  },
+  "facade_match_rate": 0.979,
+  "facade_styles": {
+    "other": 207,
+    "mixed_storefront": 170,
+    "row_typical": 121,
+    "office_tower": 103,
+    "apartment_low": 99,
+    "institutional": 34,
+    "warehouse": 9,
+    "detached": 7,
+    "river_row": 3,
+    "twin": 1,
+    "row_postwar": 1
+  },
+  "facade_materials": {
+    "brick": 738,
+    "glass": 14,
+    "stone": 2,
+    "metal": 1
+  },
+  "facade_colour_source": {
+    "aerial": 256,
+    "palette": 477,
+    "osm": 13,
+    "osm_material": 9
+  },
+  "facade_osm_footprints": 22,
+  "facade_osm_items": 185,
+  "facade_street_fronts": 168,
+  "facade_unmatched": "plain walls (no facade)"
+}

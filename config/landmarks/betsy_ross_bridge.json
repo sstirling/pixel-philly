@@ -1,0 +1,4633 @@
+{
+ "slug": "betsy_ross_bridge",
+ "name": "Betsy Ross Bridge",
+ "wikidata": "Q3396470",
+ "kit": "bridge_spans",
+ "about": "NJ Route 90 across the Delaware from Bridesburg to Pennsauken, N.J. (built 1969-74, opened April 30, 1976; Delaware River Port Authority): a continuous steel through truss of three spans, 364 ft 6 in, 729 ft and 364 ft 6 in, with deck-truss and girder approaches, 8,485 ft in all and 105 ft wide. The top chord humps over the middle; the bottom chord drops in curved haunches to the two river piers, reinforced concrete portal frames. The model covers the through truss and the deck along the carriageways out to 450 m from the index point each way (the approaches don't reach grade that close); the rest of the approaches stay as the v18 map draws them. The New Jersey end lies outside the City's LiDAR.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.078647,
+    39.9932034
+   ],
+   [
+    -75.0786285,
+    39.9932129
+   ],
+   [
+    -75.0790999,
+    39.9937732
+   ],
+   [
+    -75.0793487,
+    39.9941279
+   ],
+   [
+    -75.0795441,
+    39.9944202
+   ],
+   [
+    -75.079805,
+    39.9948734
+   ],
+   [
+    -75.0799131,
+    39.9951034
+   ],
+   [
+    -75.0797809,
+    39.9951404
+   ],
+   [
+    -75.0796744,
+    39.994914
+   ],
+   [
+    -75.0794171,
+    39.9944672
+   ],
+   [
+    -75.0792243,
+    39.9941787
+   ],
+   [
+    -75.0789789,
+    39.9938286
+   ],
+   [
+    -75.0780512,
+    39.9927261
+   ],
+   [
+    -75.0776664,
+    39.9922677
+   ],
+   [
+    -75.0769503,
+    39.9914608
+   ],
+   [
+    -75.076934,
+    39.9914689
+   ],
+   [
+    -75.0772914,
+    39.9919384
+   ],
+   [
+    -75.0775007,
+    39.992254
+   ],
+   [
+    -75.077957,
+    39.9928833
+   ],
+   [
+    -75.0790177,
+    39.9942325
+   ],
+   [
+    -75.0791329,
+    39.9943711
+   ],
+   [
+    -75.0790145,
+    39.9944297
+   ],
+   [
+    -75.0788983,
+    39.9942899
+   ],
+   [
+    -75.0778354,
+    39.9929379
+   ],
+   [
+    -75.0773767,
+    39.9923052
+   ],
+   [
+    -75.077168,
+    39.9919906
+   ],
+   [
+    -75.076184,
+    39.990698
+   ],
+   [
+    -75.0761524,
+    39.9907173
+   ],
+   [
+    -75.0757697,
+    39.9903453
+   ],
+   [
+    -75.0752107,
+    39.9898282
+   ],
+   [
+    -75.0746094,
+    39.989343
+   ],
+   [
+    -75.073914,
+    39.9888251
+   ],
+   [
+    -75.0732641,
+    39.9883869
+   ],
+   [
+    -75.0725488,
+    39.9879645
+   ],
+   [
+    -75.0718098,
+    39.9875354
+   ],
+   [
+    -75.0716211,
+    39.9874394
+   ],
+   [
+    -75.0715918,
+    39.9874724
+   ],
+   [
+    -75.0715382,
+    39.9874441
+   ],
+   [
+    -75.0713069,
+    39.9873232
+   ],
+   [
+    -75.0710719,
+    39.9872058
+   ],
+   [
+    -75.0708391,
+    39.9870916
+   ],
+   [
+    -75.0705943,
+    39.9869759
+   ],
+   [
+    -75.0703514,
+    39.986864
+   ],
+   [
+    -75.070114,
+    39.9867589
+   ],
+   [
+    -75.0698622,
+    39.986651
+   ],
+   [
+    -75.0696096,
+    39.9865436
+   ],
+   [
+    -75.0655492,
+    39.9848303
+   ],
+   [
+    -75.0644846,
+    39.9843782
+   ],
+   [
+    -75.0617471,
+    39.9832409
+   ],
+   [
+    -75.0617608,
+    39.9832215
+   ],
+   [
+    -75.0582516,
+    39.9817312
+   ],
+   [
+    -75.0578785,
+    39.9815706
+   ],
+   [
+    -75.0574973,
+    39.9814079
+   ],
+   [
+    -75.0571401,
+    39.9812515
+   ],
+   [
+    -75.0567748,
+    39.9810887
+   ],
+   [
+    -75.0564132,
+    39.9809237
+   ],
+   [
+    -75.0560457,
+    39.9807522
+   ],
+   [
+    -75.055694,
+    39.9805855
+   ],
+   [
+    -75.0553234,
+    39.9804101
+   ],
+   [
+    -75.0549578,
+    39.9802331
+   ],
+   [
+    -75.0545897,
+    39.9800544
+   ],
+   [
+    -75.0542147,
+    39.9798676
+   ],
+   [
+    -75.0536993,
+    39.9796075
+   ],
+   [
+    -75.0493833,
+    39.9774302
+   ],
+   [
+    -75.0496143,
+    39.9771576
+   ],
+   [
+    -75.0539205,
+    39.9793299
+   ],
+   [
+    -75.0539303,
+    39.9793349
+   ],
+   [
+    -75.0544447,
+    39.9795944
+   ],
+   [
+    -75.0548165,
+    39.9797798
+   ],
+   [
+    -75.0551824,
+    39.9799573
+   ],
+   [
+    -75.055546,
+    39.9801333
+   ],
+   [
+    -75.0559148,
+    39.9803079
+   ],
+   [
+    -75.0562653,
+    39.980474
+   ],
+   [
+    -75.0566298,
+    39.9806441
+   ],
+   [
+    -75.0569878,
+    39.9808075
+   ],
+   [
+    -75.0573499,
+    39.9809689
+   ],
+   [
+    -75.0577035,
+    39.9811237
+   ],
+   [
+    -75.0580835,
+    39.9812858
+   ],
+   [
+    -75.0584562,
+    39.9814464
+   ],
+   [
+    -75.062737,
+    39.9832643
+   ],
+   [
+    -75.0657522,
+    39.9845447
+   ],
+   [
+    -75.0677823,
+    39.9854013
+   ],
+   [
+    -75.0700596,
+    39.9863474
+   ],
+   [
+    -75.0700511,
+    39.9863594
+   ],
+   [
+    -75.0700666,
+    39.986366
+   ],
+   [
+    -75.0703214,
+    39.9864753
+   ],
+   [
+    -75.0705646,
+    39.9865828
+   ],
+   [
+    -75.0708127,
+    39.9866971
+   ],
+   [
+    -75.0710625,
+    39.9868152
+   ],
+   [
+    -75.0712999,
+    39.9869316
+   ],
+   [
+    -75.0715401,
+    39.9870516
+   ],
+   [
+    -75.0717758,
+    39.9871749
+   ],
+   [
+    -75.0718302,
+    39.9872036
+   ],
+   [
+    -75.0718211,
+    39.9872138
+   ],
+   [
+    -75.0726571,
+    39.9876808
+   ],
+   [
+    -75.0734418,
+    39.9881517
+   ],
+   [
+    -75.0740838,
+    39.9885945
+   ],
+   [
+    -75.0748873,
+    39.9891567
+   ],
+   [
+    -75.0752537,
+    39.9894524
+   ],
+   [
+    -75.0752618,
+    39.9894589
+   ],
+   [
+    -75.0755054,
+    39.9896555
+   ],
+   [
+    -75.0755384,
+    39.9896855
+   ],
+   [
+    -75.0765896,
+    39.9903894
+   ],
+   [
+    -75.0802779,
+    39.9937966
+   ],
+   [
+    -75.0801699,
+    39.9938662
+   ],
+   [
+    -75.0764888,
+    39.9904656
+   ],
+   [
+    -75.0761741,
+    39.9902549
+   ],
+   [
+    -75.0761647,
+    39.9902619
+   ],
+   [
+    -75.0772692,
+    39.9913193
+   ],
+   [
+    -75.0779103,
+    39.9919827
+   ],
+   [
+    -75.0785702,
+    39.9927102
+   ],
+   [
+    -75.0789751,
+    39.9931435
+   ],
+   [
+    -75.0788337,
+    39.9932222
+   ],
+   [
+    -75.0801486,
+    39.994714
+   ],
+   [
+    -75.0816604,
+    39.9964457
+   ],
+   [
+    -75.0835409,
+    39.9983344
+   ],
+   [
+    -75.0839329,
+    39.9987035
+   ],
+   [
+    -75.08458,
+    39.9994092
+   ],
+   [
+    -75.0849127,
+    39.999708
+   ],
+   [
+    -75.0849246,
+    39.9997201
+   ],
+   [
+    -75.0850155,
+    39.9998014
+   ],
+   [
+    -75.0854493,
+    40.0001874
+   ],
+   [
+    -75.0856665,
+    40.0003797
+   ],
+   [
+    -75.0857493,
+    40.0004573
+   ],
+   [
+    -75.0858886,
+    40.0006154
+   ],
+   [
+    -75.0859175,
+    40.0007717
+   ],
+   [
+    -75.0859122,
+    40.0009065
+   ],
+   [
+    -75.085868,
+    40.0010588
+   ],
+   [
+    -75.0857769,
+    40.0012498
+   ],
+   [
+    -75.0856179,
+    40.0013731
+   ],
+   [
+    -75.0855181,
+    40.0012965
+   ],
+   [
+    -75.0856555,
+    40.00119
+   ],
+   [
+    -75.0857328,
+    40.001028
+   ],
+   [
+    -75.085772,
+    40.0008929
+   ],
+   [
+    -75.0857765,
+    40.0007777
+   ],
+   [
+    -75.085754,
+    40.0006556
+   ],
+   [
+    -75.0856365,
+    40.0005225
+   ],
+   [
+    -75.0855591,
+    40.0004499
+   ],
+   [
+    -75.0853431,
+    40.0002586
+   ],
+   [
+    -75.0849091,
+    39.9998724
+   ],
+   [
+    -75.0848154,
+    39.9997885
+   ],
+   [
+    -75.0848033,
+    39.9997764
+   ],
+   [
+    -75.084469,
+    39.999476
+   ],
+   [
+    -75.0838209,
+    39.9987693
+   ],
+   [
+    -75.0834307,
+    39.9984018
+   ],
+   [
+    -75.0815462,
+    39.9965091
+   ],
+   [
+    -75.080032,
+    39.9947748
+   ],
+   [
+    -75.078647,
+    39.9932034
+   ]
+  ],
+  "source": "https://www.openstreetmap.org/way/575988418",
+  "note": "With the approach decks' corridors (each path buffered by half its width plus 2 m, dossier_lib.with_approaches). OSM way 575988418 (man_made=bridge outline, ODbL), the bridge over the river and the Pennsylvania shore, joined with the modeled deck's corridor (the path buffered by half the 105 ft width plus 2 m) along the approaches.",
+  "replaces": {
+   "li_footprint_ids": [],
+   "osm_ways": [
+    575988418,
+    11595932,
+    11595934,
+    12155721,
+    122747095
+   ]
+  }
+ },
+ "dims": {
+  "total_length_m": {
+   "value": 2586.228,
+   "unit": "m",
+   "source": "https://en.wikipedia.org/wiki/Betsy_Ross_Bridge",
+   "note": "Published as 8485 ft. Wikipedia infobox; Waymarking agrees; Monash gives 2585 (no units)."
+  },
+  "main_span_m": {
+   "value": 222.199,
+   "unit": "m",
+   "source": "https://www.waymarking.com/waymarks/WMHV0G_Betsy_Ross_Bridge_Philadelphia_PA",
+   "note": "Published as 729 ft. Waymarking 'Important Particulars' (reads like a DRPA fact sheet but is unattributed): 'Length of main span: 729 feet'. Wikipedia and Monash ('222') agree."
+  },
+  "side_span_m": {
+   "value": 111.1,
+   "unit": "m",
+   "source": "https://www.waymarking.com/waymarks/WMHV0G_Betsy_Ross_Bridge_Philadelphia_PA",
+   "note": "Published as 364 ft 6 in. Waymarking 'Important Particulars' (reads like a DRPA fact sheet but is unattributed): 'Length of each side span: 364 feet, 6 inches'."
+  },
+  "truss_unit_m": {
+   "value": 444.398,
+   "unit": "m",
+   "source": "https://www.waymarking.com/waymarks/WMHV0G_Betsy_Ross_Bridge_Philadelphia_PA",
+   "note": "Published as 1458 ft. Waymarking 'Important Particulars' (reads like a DRPA fact sheet but is unattributed): 'Length of main and side spans: 1,458 feet'. The LiDAR's through truss runs about 500 m along the path, longer than 444 m (see review)."
+  },
+  "deck_width_m": {
+   "value": 32.004,
+   "unit": "m",
+   "source": "https://www.waymarking.com/waymarks/WMHV0G_Betsy_Ross_Bridge_Philadelphia_PA",
+   "note": "Published as 105 ft. Waymarking 'Important Particulars' (reads like a DRPA fact sheet but is unattributed): 'Width of bridge: 105 feet'. LiDAR: top chords about 32.0 m apart, center to center."
+  },
+  "roadway_width_m": {
+   "value": 27.432,
+   "unit": "m",
+   "source": "https://www.waymarking.com/waymarks/WMHV0G_Betsy_Ross_Bridge_Philadelphia_PA",
+   "note": "Published as 90 ft. Waymarking 'Important Particulars' (reads like a DRPA fact sheet but is unattributed): 'Width of roadway: 90 feet'."
+  },
+  "clearance_m": {
+   "value": 41.148,
+   "unit": "m",
+   "source": "https://www.waymarking.com/waymarks/WMHV0G_Betsy_Ross_Bridge_Philadelphia_PA",
+   "note": "Published as 135 ft. Waymarking 'Important Particulars' (reads like a DRPA fact sheet but is unattributed): 'Clearance at center above mean high water: 135 feet'; Wikipedia agrees."
+  },
+  "highest_point_m": {
+   "value": 65.532,
+   "unit": "m",
+   "source": "https://www.waymarking.com/waymarks/WMHV0G_Betsy_Ross_Bridge_Philadelphia_PA",
+   "note": "Published as 215 ft. Waymarking 'Important Particulars' (reads like a DRPA fact sheet but is unattributed): 'Highest point of structure above mean high water: 215 feet' (66.5 m NAVD88); the LiDAR truss top reads 66.4-66.5 m."
+  },
+  "deck_crest_navd88_m": {
+   "value": 49.51,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: highest median road surface within 6 m of the outline's long axis (OSM 575988418), at 345.0 m (scripts/50_landmark_measure.py, output/landmarks/measure/betsy_ross_bridge.json)."
+  },
+  "lanes": {
+   "value": 6,
+   "unit": "lanes",
+   "source": "https://en.wikipedia.org/wiki/Betsy_Ross_Bridge",
+   "note": "'six lanes, separated by a concrete median barrier' (eight until 2000)."
+  }
+ },
+ "colors": {
+  "asphalt": {
+   "rgb": [
+    74,
+    74,
+    78
+   ],
+   "estimate": true,
+   "method": "none",
+   "reason": "Same as the v18 bridges' deck (config/bridge_structures.json, Ben Franklin dims): Asphalt gray."
+  },
+  "lane_paint": {
+   "rgb": [
+    230,
+    230,
+    225
+   ],
+   "estimate": true,
+   "method": "none",
+   "reason": "Same as the v18 bridges' deck (config/bridge_structures.json, Ben Franklin dims): Worn white paint."
+  },
+  "steel": {
+   "rgb": [
+    170,
+    178,
+    170
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Betsy_Ross_Bridge,_from_Delair_Bridge,_July_2024_2.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/betsy_ross_bridge/2_wikimedia_commons.jpg",
+    "box": [
+     1150,
+     597,
+     1180,
+     602
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "Sunlit bottom chord of the main span, south face: the very pale gray-green paint (DRPA is repainting through 2027; the new color isn't stated): median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "steel_shade": {
+   "rgb": [
+    118,
+    132,
+    132
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Betsy_Ross_Bridge,_from_Delair_Bridge,_July_2024_2.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/betsy_ross_bridge/2_wikimedia_commons.jpg",
+    "box": [
+     1340,
+     610,
+     1360,
+     625
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The steel under the deck in shade, above the east river pier: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "concrete": {
+   "rgb": [
+    161,
+    147,
+    126
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Betsy_Ross_Bridge,_from_Delair_Bridge,_July_2024_2.jpg",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/betsy_ross_bridge/2_wikimedia_commons.jpg",
+    "box": [
+     1325,
+     655,
+     1350,
+     700
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "Sunlit concrete of the east river pier (Monash: 'Pier: Reinforced Concrete'): median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  }
+ },
+ "kit_params": {
+  "path": {
+   "value": [
+    [
+     -75.071711,
+     39.987338
+    ],
+    [
+     -75.071657,
+     39.9873095
+    ],
+    [
+     -75.0714235,
+     39.9871874
+    ],
+    [
+     -75.0711859,
+     39.9870687
+    ],
+    [
+     -75.0709508,
+     39.9869534
+    ],
+    [
+     -75.0707035,
+     39.9868365
+    ],
+    [
+     -75.070458,
+     39.9867234
+    ],
+    [
+     -75.0702177,
+     39.9866171
+    ],
+    [
+     -75.0699644,
+     39.9865085
+    ],
+    [
+     -75.0697112,
+     39.9864008
+    ],
+    [
+     -75.0656507,
+     39.9846875
+    ],
+    [
+     -75.0626455,
+     39.9834113
+    ]
+   ],
+   "unit": "lon, lat",
+   "source": "https://www.openstreetmap.org/way/122747095",
+   "note": "The carriageway chain OSM 122747095 then 11595932 (west to east), moved 7.13 m sideways onto the long midline of the OSM outline 575988418's minimum rotated rectangle, from 450 m from the index point on the west to 450 m from the index point on the east; s is meters along it."
+  },
+  "datum_navd88_m": {
+   "value": 0.972,
+   "unit": "m NAVD88",
+   "source": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8545240/datums.json?units=metric",
+   "note": "Mean high water, NOAA station 8545240 Philadelphia, epoch 1983-2001: MHW 3.082 m minus NAVD88 2.110 m above station datum, as config/bridge_structures.json; the published clearances are above it. The gauge is about 13 km downstream, so local MHW may differ by a few tenths of a meter."
+  },
+  "ground_knots": {
+   "value": [
+    [
+     -0.5,
+     3.05
+    ],
+    [
+     9.5,
+     3.16
+    ],
+    [
+     29.4,
+     3.29
+    ],
+    [
+     39.2,
+     3.4
+    ],
+    [
+     49.2,
+     3.42
+    ],
+    [
+     69.1,
+     3.49
+    ],
+    [
+     98.9,
+     3.53
+    ],
+    [
+     108.8,
+     3.51
+    ],
+    [
+     118.8,
+     3.62
+    ],
+    [
+     138.6,
+     3.65
+    ],
+    [
+     168.5,
+     3.4
+    ],
+    [
+     178.4,
+     3.24
+    ],
+    [
+     188.4,
+     3.24
+    ],
+    [
+     198.4,
+     3.19
+    ],
+    [
+     208.3,
+     3.1
+    ],
+    [
+     218.3,
+     -0.88
+    ]
+   ],
+   "unit": "[s m along path, ground m NAVD88]",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified ground per 10 m bin within 6 m of the carriageways OSM 122747095 and 11595932 (polyline profile, 'ground_m'), bin centers projected onto the path; bins over the river (no ground returns) left out, so the datum holds there (scripts/50_landmark_measure.py, output/landmarks/measure/betsy_ross_bridge.json)."
+  },
+  "deck": {
+   "s0_m": {
+    "value": 0.0,
+    "unit": "m along path",
+    "estimate": true,
+    "reason": "The path's west end (450 m from the index point); the approach still stands about 34 m above the ground there."
+   },
+   "s1_m": {
+    "value": 887.0,
+    "unit": "m along path",
+    "estimate": true,
+    "reason": "The path's east end (450 m from the index point); about 40 m above the ground or high water there."
+   },
+   "width_m": "deck_width_m",
+   "thickness_m": {
+    "value": 2.5,
+    "unit": "m",
+    "estimate": true,
+    "reason": "Deck slab and stringers, not published; the through truss's bottom chord, 7.3 m under the road, holds the floor beams below it."
+   },
+   "step_m": {
+    "value": 10.0,
+    "unit": "m",
+    "estimate": true,
+    "reason": "One deck box per 10 m profile bin, the LiDAR's resolution along the bridge."
+   },
+   "color": "steel_shade",
+   "top_color": "asphalt",
+   "lanes": {
+    "count": "lanes",
+    "roadway_width_m": "roadway_width_m",
+    "line_width_m": {
+     "value": 0.4,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Stylized: real lines are ~0.1-0.15 m; wider so they survive at map scale."
+    },
+    "line_height_m": {
+     "value": 0.1,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Raised just above the deck top so the lines draw over the asphalt."
+    },
+    "dash_m": {
+     "value": 3.05,
+     "unit": "m",
+     "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm",
+     "note": "MUTCD 3A.06: broken lines are 10 ft segments with 30 ft gaps."
+    },
+    "gap_m": {
+     "value": 9.14,
+     "unit": "m",
+     "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm"
+    },
+    "color": "lane_paint",
+    "median": true
+   },
+   "smooth_top": true,
+   "knots": {
+    "value": [
+     [
+      -0.5,
+      37.36
+     ],
+     [
+      9.5,
+      37.69
+     ],
+     [
+      19.4,
+      37.97
+     ],
+     [
+      29.4,
+      38.3
+     ],
+     [
+      39.2,
+      38.65
+     ],
+     [
+      49.2,
+      38.87
+     ],
+     [
+      59.1,
+      39.26
+     ],
+     [
+      69.1,
+      39.52
+     ],
+     [
+      79.0,
+      39.78
+     ],
+     [
+      88.9,
+      40.06
+     ],
+     [
+      98.9,
+      40.39
+     ],
+     [
+      108.8,
+      40.65
+     ],
+     [
+      118.8,
+      40.96
+     ],
+     [
+      128.6,
+      41.27
+     ],
+     [
+      138.6,
+      41.55
+     ],
+     [
+      148.6,
+      41.86
+     ],
+     [
+      158.5,
+      42.15
+     ],
+     [
+      168.5,
+      42.45
+     ],
+     [
+      178.4,
+      42.76
+     ],
+     [
+      188.4,
+      43.05
+     ],
+     [
+      198.4,
+      43.35
+     ],
+     [
+      208.3,
+      43.65
+     ],
+     [
+      218.3,
+      43.98
+     ],
+     [
+      228.3,
+      44.3
+     ],
+     [
+      238.2,
+      44.72
+     ],
+     [
+      248.2,
+      44.96
+     ],
+     [
+      258.2,
+      45.2
+     ],
+     [
+      268.2,
+      45.5
+     ],
+     [
+      278.1,
+      45.8
+     ],
+     [
+      298.1,
+      46.48
+     ],
+     [
+      308.1,
+      46.73
+     ],
+     [
+      318.1,
+      46.93
+     ],
+     [
+      328.0,
+      47.17
+     ],
+     [
+      338.0,
+      47.48
+     ],
+     [
+      348.0,
+      47.63
+     ],
+     [
+      358.0,
+      47.85
+     ],
+     [
+      367.9,
+      48.05
+     ],
+     [
+      377.9,
+      48.21
+     ],
+     [
+      387.9,
+      48.4
+     ],
+     [
+      397.9,
+      48.58
+     ],
+     [
+      407.8,
+      48.73
+     ],
+     [
+      417.8,
+      48.85
+     ],
+     [
+      427.8,
+      48.93
+     ],
+     [
+      437.8,
+      49.08
+     ],
+     [
+      447.7,
+      49.13
+     ],
+     [
+      457.7,
+      49.21
+     ],
+     [
+      467.7,
+      49.27
+     ],
+     [
+      477.7,
+      49.3
+     ],
+     [
+      487.7,
+      49.36
+     ],
+     [
+      497.6,
+      49.39
+     ],
+     [
+      507.6,
+      49.41
+     ],
+     [
+      517.6,
+      49.4
+     ],
+     [
+      527.6,
+      49.4
+     ],
+     [
+      537.5,
+      49.38
+     ],
+     [
+      547.5,
+      49.36
+     ],
+     [
+      557.5,
+      49.32
+     ],
+     [
+      567.5,
+      49.27
+     ],
+     [
+      577.4,
+      49.21
+     ],
+     [
+      587.4,
+      49.14
+     ],
+     [
+      594.4,
+      49.06
+     ],
+     [
+      599.4,
+      49.01
+     ],
+     [
+      609.4,
+      48.95
+     ],
+     [
+      619.4,
+      48.82
+     ],
+     [
+      629.3,
+      48.72
+     ],
+     [
+      639.3,
+      48.58
+     ],
+     [
+      649.3,
+      48.39
+     ],
+     [
+      659.3,
+      48.24
+     ],
+     [
+      669.3,
+      48.07
+     ],
+     [
+      679.2,
+      47.89
+     ],
+     [
+      689.2,
+      47.7
+     ],
+     [
+      699.2,
+      47.47
+     ],
+     [
+      709.2,
+      47.27
+     ],
+     [
+      719.1,
+      47.11
+     ],
+     [
+      729.1,
+      46.83
+     ],
+     [
+      739.1,
+      46.57
+     ],
+     [
+      749.1,
+      46.28
+     ],
+     [
+      759.1,
+      45.91
+     ],
+     [
+      769.0,
+      45.59
+     ],
+     [
+      779.0,
+      45.3
+     ],
+     [
+      789.0,
+      45.0
+     ],
+     [
+      799.0,
+      44.72
+     ],
+     [
+      808.9,
+      44.42
+     ],
+     [
+      818.9,
+      44.08
+     ],
+     [
+      828.9,
+      43.8
+     ],
+     [
+      838.9,
+      43.49
+     ],
+     [
+      848.9,
+      43.18
+     ],
+     [
+      858.8,
+      42.89
+     ],
+     [
+      868.8,
+      42.58
+     ],
+     [
+      878.8,
+      42.27
+     ],
+     [
+      888.8,
+      41.98
+     ]
+    ],
+    "unit": "[s m along path, road surface m NAVD88]",
+    "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+    "note": "Measured: median surface per 10 m bin within 6 m of the carriageways OSM 122747095 and 11595932 (polyline profile), bin centers projected onto the path; a bin more than 1.5 m off its neighbors' median (a truck or lamp post) dropped. About a 3% grade each way from the crest (scripts/50_landmark_measure.py, output/landmarks/measure/betsy_ross_bridge.json)."
+   }
+  },
+  "approaches": [
+   {
+    "path": {
+     "value": [
+      [
+       -75.0716839,
+       39.9873684
+      ],
+      [
+       -75.071874,
+       39.9874651
+      ],
+      [
+       -75.0726161,
+       39.987896
+      ],
+      [
+       -75.0733347,
+       39.9883203
+      ],
+      [
+       -75.0739894,
+       39.9887618
+      ],
+      [
+       -75.0746884,
+       39.9892824
+      ],
+      [
+       -75.0752938,
+       39.9897709
+      ],
+      [
+       -75.0758561,
+       39.9902911
+      ],
+      [
+       -75.0762396,
+       39.9906639
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Street_Centerline/FeatureServer/0",
+     "note": "Centerline segments 560058 (BETSY ROSS BRG), walked from the deck by scripts/50_landmark_measure.py --approaches (output/landmarks/measure/betsy_ross_bridge.json approaches[0])."
+    },
+    "s0_m": {
+     "value": 0.0,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Where it leaves the deck or approach it continues."
+    },
+    "s1_m": {
+     "value": 540.0,
+     "unit": "m along path",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk stops where it splits (its branches go on as their own approach decks) (output/landmarks/measure/betsy_ross_bridge.json approaches[0])."
+    },
+    "width_m": {
+     "value": 15.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "One direction of an expressway mainline: three 3.66 m lanes (12 ft, FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm) plus shoulders, about 15 m; the City centerline gives the class (1), not the width."
+    },
+    "thickness_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Slab and girder depth for about 50 m approach spans, as the v18 approaches (config/bridge_structures.json, method.approach.deck_thickness_m)."
+    },
+    "step_m": {
+     "value": 10.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Deck boxes 10 m long, one per profile bin; with smooth_top the top is one continuous surface."
+    },
+    "knots": {
+     "value": [
+      [
+       0.0,
+       37.36
+      ],
+      [
+       5.0,
+       37.25
+      ],
+      [
+       15.0,
+       36.94
+      ],
+      [
+       25.0,
+       36.65
+      ],
+      [
+       35.0,
+       36.35
+      ],
+      [
+       45.0,
+       36.05
+      ],
+      [
+       55.0,
+       35.78
+      ],
+      [
+       65.0,
+       35.45
+      ],
+      [
+       75.0,
+       35.15
+      ],
+      [
+       85.0,
+       34.85
+      ],
+      [
+       95.0,
+       34.56
+      ],
+      [
+       105.0,
+       34.28
+      ],
+      [
+       115.0,
+       33.94
+      ],
+      [
+       125.0,
+       33.64
+      ],
+      [
+       135.0,
+       33.34
+      ],
+      [
+       145.0,
+       33.05
+      ],
+      [
+       155.0,
+       32.73
+      ],
+      [
+       165.0,
+       32.42
+      ],
+      [
+       175.0,
+       32.14
+      ],
+      [
+       185.0,
+       31.85
+      ],
+      [
+       195.0,
+       31.55
+      ],
+      [
+       205.0,
+       31.25
+      ],
+      [
+       215.0,
+       30.96
+      ],
+      [
+       225.0,
+       30.66
+      ],
+      [
+       235.0,
+       30.4
+      ],
+      [
+       245.0,
+       30.86
+      ],
+      [
+       255.0,
+       29.74
+      ],
+      [
+       265.0,
+       29.44
+      ],
+      [
+       275.0,
+       29.15
+      ],
+      [
+       285.0,
+       28.84
+      ],
+      [
+       295.0,
+       28.57
+      ],
+      [
+       305.0,
+       28.25
+      ],
+      [
+       315.0,
+       27.96
+      ],
+      [
+       325.0,
+       27.65
+      ],
+      [
+       335.0,
+       27.36
+      ],
+      [
+       345.0,
+       27.05
+      ],
+      [
+       355.0,
+       26.73
+      ],
+      [
+       365.0,
+       26.43
+      ],
+      [
+       375.0,
+       26.13
+      ],
+      [
+       385.0,
+       25.85
+      ],
+      [
+       395.0,
+       25.55
+      ],
+      [
+       405.0,
+       25.25
+      ],
+      [
+       415.0,
+       24.96
+      ],
+      [
+       425.0,
+       24.63
+      ],
+      [
+       435.0,
+       24.33
+      ],
+      [
+       445.0,
+       24.03
+      ],
+      [
+       455.0,
+       23.71
+      ],
+      [
+       465.0,
+       23.4
+      ],
+      [
+       475.0,
+       23.08
+      ],
+      [
+       485.0,
+       22.8
+      ],
+      [
+       495.0,
+       22.52
+      ],
+      [
+       505.0,
+       22.21
+      ],
+      [
+       515.0,
+       21.9
+      ],
+      [
+       525.0,
+       21.61
+      ],
+      [
+       535.0,
+       21.31
+      ]
+     ],
+     "unit": "[s m along path, deck top m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk's 10 m bin medians within 6 m of the centerline (output/landmarks/measure/betsy_ross_bridge.json approaches[0]), outliers over 1.5 m dropped; the first knot is the deck it continues, so they meet without a step."
+    },
+    "ground_knots": {
+     "value": [
+      [
+       15.0,
+       2.83
+      ],
+      [
+       25.0,
+       2.88
+      ],
+      [
+       35.0,
+       2.92
+      ],
+      [
+       45.0,
+       2.99
+      ],
+      [
+       65.0,
+       3.06
+      ],
+      [
+       115.0,
+       2.04
+      ],
+      [
+       125.0,
+       1.87
+      ],
+      [
+       135.0,
+       2.23
+      ],
+      [
+       145.0,
+       2.54
+      ],
+      [
+       185.0,
+       3.2
+      ],
+      [
+       205.0,
+       3.4
+      ],
+      [
+       215.0,
+       3.41
+      ],
+      [
+       245.0,
+       3.55
+      ],
+      [
+       265.0,
+       3.47
+      ],
+      [
+       275.0,
+       3.39
+      ],
+      [
+       285.0,
+       3.32
+      ],
+      [
+       295.0,
+       2.34
+      ],
+      [
+       305.0,
+       2.18
+      ],
+      [
+       315.0,
+       2.77
+      ],
+      [
+       325.0,
+       3.39
+      ],
+      [
+       335.0,
+       3.54
+      ],
+      [
+       345.0,
+       4.69
+      ],
+      [
+       355.0,
+       5.43
+      ],
+      [
+       365.0,
+       5.6
+      ],
+      [
+       375.0,
+       5.8
+      ],
+      [
+       385.0,
+       5.72
+      ],
+      [
+       395.0,
+       5.76
+      ],
+      [
+       405.0,
+       5.81
+      ],
+      [
+       415.0,
+       5.84
+      ],
+      [
+       525.0,
+       6.05
+      ],
+      [
+       535.0,
+       5.98
+      ]
+     ],
+     "unit": "[s m along path, ground m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The bins' median classified ground (output/landmarks/measure/betsy_ross_bridge.json approaches[0]); none under a wide viaduct, where the kit carries the last known ground."
+    },
+    "color": "concrete",
+    "top_color": "asphalt",
+    "smooth_top": true,
+    "lanes": {
+     "count": {
+      "value": 3,
+      "unit": "lanes",
+      "estimate": true,
+      "reason": "One direction of an expressway mainline: three 3.66 m lanes (12 ft, FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm) plus shoulders, about 15 m; the City centerline gives the class (1), not the width."
+     },
+     "roadway_width_m": {
+      "value": 10.98,
+      "unit": "m",
+      "estimate": true,
+      "reason": "3 x 3.66 m lanes (FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm)."
+     },
+     "line_width_m": {
+      "value": 0.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Stylized: real lines are ~0.1-0.15 m; wider so they survive at map scale."
+     },
+     "line_height_m": {
+      "value": 0.1,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Raised just above the deck top so the lines draw over the asphalt."
+     },
+     "dash_m": {
+      "value": 3.05,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm",
+      "note": "MUTCD 3A.06: broken lines are 10 ft segments with 30 ft gaps."
+     },
+     "gap_m": {
+      "value": 9.14,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm"
+     },
+     "color": "lane_paint"
+    },
+    "pier_spacing_m": {
+     "value": 50.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches (config/bridge_structures.json, method.approach.pier_spacing_m): a typical girder approach span; piers aren't mapped."
+    },
+    "pier_along_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches' pier caps (method.approach.pier_length_m)."
+    },
+    "pier_across_m": {
+     "value": 10.5,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A bent most of the deck's width; not mapped."
+    },
+    "pier_color": "concrete"
+   },
+   {
+    "path": {
+     "value": [
+      [
+       -75.0717584,
+       39.9872849
+      ],
+      [
+       -75.0725902,
+       39.9877495
+      ],
+      [
+       -75.0733704,
+       39.9882177
+      ],
+      [
+       -75.0740093,
+       39.9886584
+      ],
+      [
+       -75.0748095,
+       39.9892183
+      ],
+      [
+       -75.0751813,
+       39.9895183
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Street_Centerline/FeatureServer/0",
+     "note": "Centerline segments 560148 (BETSY ROSS BRG), walked from the deck by scripts/50_landmark_measure.py --approaches (output/landmarks/measure/betsy_ross_bridge.json approaches[1])."
+    },
+    "s0_m": {
+     "value": 0.0,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Where it leaves the deck or approach it continues."
+    },
+    "s1_m": {
+     "value": 390.0,
+     "unit": "m along path",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk stops where it splits (its branches go on as their own approach decks) (output/landmarks/measure/betsy_ross_bridge.json approaches[1])."
+    },
+    "width_m": {
+     "value": 15.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "One direction of an expressway mainline: three 3.66 m lanes (12 ft, FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm) plus shoulders, about 15 m; the City centerline gives the class (1), not the width."
+    },
+    "thickness_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Slab and girder depth for about 50 m approach spans, as the v18 approaches (config/bridge_structures.json, method.approach.deck_thickness_m)."
+    },
+    "step_m": {
+     "value": 10.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Deck boxes 10 m long, one per profile bin; with smooth_top the top is one continuous surface."
+    },
+    "knots": {
+     "value": [
+      [
+       0.0,
+       37.36
+      ],
+      [
+       5.0,
+       37.25
+      ],
+      [
+       15.0,
+       36.98
+      ],
+      [
+       25.0,
+       36.66
+      ],
+      [
+       35.0,
+       36.38
+      ],
+      [
+       45.0,
+       36.08
+      ],
+      [
+       55.0,
+       35.79
+      ],
+      [
+       65.0,
+       35.49
+      ],
+      [
+       75.0,
+       35.17
+      ],
+      [
+       85.0,
+       34.93
+      ],
+      [
+       95.0,
+       34.6
+      ],
+      [
+       105.0,
+       34.34
+      ],
+      [
+       115.0,
+       33.98
+      ],
+      [
+       125.0,
+       33.68
+      ],
+      [
+       135.0,
+       33.4
+      ],
+      [
+       145.0,
+       33.09
+      ],
+      [
+       155.0,
+       32.78
+      ],
+      [
+       165.0,
+       32.46
+      ],
+      [
+       175.0,
+       32.16
+      ],
+      [
+       185.0,
+       31.87
+      ],
+      [
+       195.0,
+       31.6
+      ],
+      [
+       205.0,
+       31.32
+      ],
+      [
+       215.0,
+       31.0
+      ],
+      [
+       225.0,
+       30.72
+      ],
+      [
+       235.0,
+       30.41
+      ],
+      [
+       245.0,
+       30.11
+      ],
+      [
+       255.0,
+       29.8
+      ],
+      [
+       265.0,
+       29.49
+      ],
+      [
+       275.0,
+       29.21
+      ],
+      [
+       285.0,
+       28.9
+      ],
+      [
+       295.0,
+       28.61
+      ],
+      [
+       305.0,
+       28.32
+      ],
+      [
+       315.0,
+       28.02
+      ],
+      [
+       325.0,
+       27.72
+      ],
+      [
+       335.0,
+       27.4
+      ],
+      [
+       345.0,
+       27.13
+      ],
+      [
+       355.0,
+       26.81
+      ],
+      [
+       365.0,
+       26.49
+      ],
+      [
+       375.0,
+       26.21
+      ],
+      [
+       385.0,
+       25.91
+      ]
+     ],
+     "unit": "[s m along path, deck top m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk's 10 m bin medians within 6 m of the centerline (output/landmarks/measure/betsy_ross_bridge.json approaches[1]), outliers over 1.5 m dropped; the first knot is the deck it continues, so they meet without a step."
+    },
+    "ground_knots": {
+     "value": [
+      [
+       5.0,
+       3.05
+      ],
+      [
+       15.0,
+       3.09
+      ],
+      [
+       25.0,
+       3.22
+      ],
+      [
+       35.0,
+       3.27
+      ],
+      [
+       45.0,
+       3.24
+      ],
+      [
+       65.0,
+       3.21
+      ],
+      [
+       75.0,
+       3.07
+      ],
+      [
+       85.0,
+       2.99
+      ],
+      [
+       95.0,
+       2.92
+      ],
+      [
+       105.0,
+       2.41
+      ],
+      [
+       115.0,
+       2.14
+      ],
+      [
+       125.0,
+       1.9
+      ],
+      [
+       135.0,
+       1.73
+      ],
+      [
+       145.0,
+       2.07
+      ],
+      [
+       175.0,
+       4.66
+      ],
+      [
+       185.0,
+       3.29
+      ],
+      [
+       195.0,
+       3.3
+      ],
+      [
+       205.0,
+       3.27
+      ],
+      [
+       215.0,
+       3.25
+      ],
+      [
+       225.0,
+       3.25
+      ],
+      [
+       235.0,
+       3.29
+      ],
+      [
+       245.0,
+       3.35
+      ],
+      [
+       255.0,
+       3.4
+      ],
+      [
+       265.0,
+       3.39
+      ],
+      [
+       275.0,
+       3.33
+      ],
+      [
+       285.0,
+       3.27
+      ],
+      [
+       295.0,
+       3.04
+      ],
+      [
+       305.0,
+       2.57
+      ],
+      [
+       315.0,
+       2.69
+      ],
+      [
+       325.0,
+       2.8
+      ],
+      [
+       335.0,
+       2.87
+      ],
+      [
+       345.0,
+       3.11
+      ],
+      [
+       355.0,
+       4.04
+      ],
+      [
+       365.0,
+       5.1
+      ],
+      [
+       375.0,
+       5.68
+      ],
+      [
+       385.0,
+       5.82
+      ]
+     ],
+     "unit": "[s m along path, ground m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The bins' median classified ground (output/landmarks/measure/betsy_ross_bridge.json approaches[1]); none under a wide viaduct, where the kit carries the last known ground."
+    },
+    "color": "concrete",
+    "top_color": "asphalt",
+    "smooth_top": true,
+    "lanes": {
+     "count": {
+      "value": 3,
+      "unit": "lanes",
+      "estimate": true,
+      "reason": "One direction of an expressway mainline: three 3.66 m lanes (12 ft, FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm) plus shoulders, about 15 m; the City centerline gives the class (1), not the width."
+     },
+     "roadway_width_m": {
+      "value": 10.98,
+      "unit": "m",
+      "estimate": true,
+      "reason": "3 x 3.66 m lanes (FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm)."
+     },
+     "line_width_m": {
+      "value": 0.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Stylized: real lines are ~0.1-0.15 m; wider so they survive at map scale."
+     },
+     "line_height_m": {
+      "value": 0.1,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Raised just above the deck top so the lines draw over the asphalt."
+     },
+     "dash_m": {
+      "value": 3.05,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm",
+      "note": "MUTCD 3A.06: broken lines are 10 ft segments with 30 ft gaps."
+     },
+     "gap_m": {
+      "value": 9.14,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm"
+     },
+     "color": "lane_paint"
+    },
+    "pier_spacing_m": {
+     "value": 50.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches (config/bridge_structures.json, method.approach.pier_spacing_m): a typical girder approach span; piers aren't mapped."
+    },
+    "pier_along_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches' pier caps (method.approach.pier_length_m)."
+    },
+    "pier_across_m": {
+     "value": 10.5,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A bent most of the deck's width; not mapped."
+    },
+    "pier_color": "concrete"
+   },
+   {
+    "path": {
+     "value": [
+      [
+       -75.0762396,
+       39.9906639
+      ],
+      [
+       -75.0765989,
+       39.9909688
+      ],
+      [
+       -75.077725,
+       39.9922376
+      ],
+      [
+       -75.0781102,
+       39.9926966
+      ],
+      [
+       -75.0790394,
+       39.9938009
+      ],
+      [
+       -75.0792865,
+       39.9941533
+      ],
+      [
+       -75.0794806,
+       39.9944437
+      ],
+      [
+       -75.0797397,
+       39.9948937
+      ],
+      [
+       -75.079847,
+       39.9951219
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Street_Centerline/FeatureServer/0",
+     "note": "Centerline segments 660859 (BETSY ROSS BRIDGE RAMP RN), walked from the approach it continues by scripts/50_landmark_measure.py --approaches (output/landmarks/measure/betsy_ross_bridge.json approaches[2])."
+    },
+    "s0_m": {
+     "value": 0.0,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Where it leaves the deck or approach it continues."
+    },
+    "s1_m": {
+     "value": 95.0,
+     "unit": "m along path",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk stops where the road is back within 1 m of the ground (output/landmarks/measure/betsy_ross_bridge.json approaches[2])."
+    },
+    "width_m": {
+     "value": 8.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A one-lane ramp: a 3.66 m lane (12 ft, FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm) plus shoulders, about 8 m; the City centerline gives the class (9 or 10, ramp), not the width."
+    },
+    "thickness_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Slab and girder depth for about 50 m approach spans, as the v18 approaches (config/bridge_structures.json, method.approach.deck_thickness_m)."
+    },
+    "step_m": {
+     "value": 10.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Deck boxes 10 m long, one per profile bin; with smooth_top the top is one continuous surface."
+    },
+    "knots": {
+     "value": [
+      [
+       0.0,
+       21.31
+      ],
+      [
+       5.0,
+       21.11
+      ],
+      [
+       15.0,
+       20.81
+      ],
+      [
+       25.0,
+       20.52
+      ],
+      [
+       35.0,
+       20.26
+      ],
+      [
+       45.0,
+       19.94
+      ],
+      [
+       55.0,
+       19.62
+      ],
+      [
+       65.0,
+       19.31
+      ],
+      [
+       75.0,
+       19.01
+      ],
+      [
+       85.0,
+       18.7
+      ],
+      [
+       95.0,
+       18.34
+      ]
+     ],
+     "unit": "[s m along path, deck top m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk's 10 m bin medians within 6 m of the centerline (output/landmarks/measure/betsy_ross_bridge.json approaches[2]), outliers over 1.5 m dropped; the first knot is the deck it continues, so they meet without a step."
+    },
+    "ground_knots": {
+     "value": [
+      [
+       5.0,
+       5.94
+      ],
+      [
+       95.0,
+       18.23
+      ]
+     ],
+     "unit": "[s m along path, ground m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The bins' median classified ground (output/landmarks/measure/betsy_ross_bridge.json approaches[2]); none under a wide viaduct, where the kit carries the last known ground."
+    },
+    "color": "concrete",
+    "top_color": "asphalt",
+    "smooth_top": true,
+    "lanes": {
+     "count": {
+      "value": 1,
+      "unit": "lanes",
+      "estimate": true,
+      "reason": "A one-lane ramp: a 3.66 m lane (12 ft, FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm) plus shoulders, about 8 m; the City centerline gives the class (9 or 10, ramp), not the width."
+     },
+     "roadway_width_m": {
+      "value": 3.66,
+      "unit": "m",
+      "estimate": true,
+      "reason": "1 x 3.66 m lanes (FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm)."
+     },
+     "line_width_m": {
+      "value": 0.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Stylized: real lines are ~0.1-0.15 m; wider so they survive at map scale."
+     },
+     "line_height_m": {
+      "value": 0.1,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Raised just above the deck top so the lines draw over the asphalt."
+     },
+     "dash_m": {
+      "value": 3.05,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm",
+      "note": "MUTCD 3A.06: broken lines are 10 ft segments with 30 ft gaps."
+     },
+     "gap_m": {
+      "value": 9.14,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm"
+     },
+     "color": "lane_paint"
+    },
+    "pier_spacing_m": {
+     "value": 50.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches (config/bridge_structures.json, method.approach.pier_spacing_m): a typical girder approach span; piers aren't mapped."
+    },
+    "pier_along_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches' pier caps (method.approach.pier_length_m)."
+    },
+    "pier_across_m": {
+     "value": 5.6,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A bent most of the deck's width; not mapped."
+    },
+    "pier_color": "concrete"
+   },
+   {
+    "path": {
+     "value": [
+      [
+       -75.0762396,
+       39.9906639
+      ],
+      [
+       -75.0772297,
+       39.9919645
+      ],
+      [
+       -75.0774387,
+       39.9922796
+      ],
+      [
+       -75.0778962,
+       39.9929106
+      ],
+      [
+       -75.078958,
+       39.9942612
+      ],
+      [
+       -75.0790737,
+       39.9944004
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Street_Centerline/FeatureServer/0",
+     "note": "Centerline segments 660940 (BETSY ROSS BRIDGE RAMP RS), walked from the approach it continues by scripts/50_landmark_measure.py --approaches (output/landmarks/measure/betsy_ross_bridge.json approaches[3])."
+    },
+    "s0_m": {
+     "value": 0.0,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Where it leaves the deck or approach it continues."
+    },
+    "s1_m": {
+     "value": 95.0,
+     "unit": "m along path",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk stops where the road is back within 1 m of the ground (output/landmarks/measure/betsy_ross_bridge.json approaches[3])."
+    },
+    "width_m": {
+     "value": 8.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A one-lane ramp: a 3.66 m lane (12 ft, FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm) plus shoulders, about 8 m; the City centerline gives the class (9 or 10, ramp), not the width."
+    },
+    "thickness_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Slab and girder depth for about 50 m approach spans, as the v18 approaches (config/bridge_structures.json, method.approach.deck_thickness_m)."
+    },
+    "step_m": {
+     "value": 10.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Deck boxes 10 m long, one per profile bin; with smooth_top the top is one continuous surface."
+    },
+    "knots": {
+     "value": [
+      [
+       0.0,
+       21.31
+      ],
+      [
+       5.0,
+       21.1
+      ],
+      [
+       15.0,
+       20.76
+      ],
+      [
+       25.0,
+       20.46
+      ],
+      [
+       35.0,
+       20.31
+      ],
+      [
+       45.0,
+       19.94
+      ],
+      [
+       55.0,
+       19.56
+      ],
+      [
+       65.0,
+       19.18
+      ],
+      [
+       75.0,
+       18.86
+      ],
+      [
+       85.0,
+       18.55
+      ],
+      [
+       95.0,
+       18.26
+      ]
+     ],
+     "unit": "[s m along path, deck top m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk's 10 m bin medians within 6 m of the centerline (output/landmarks/measure/betsy_ross_bridge.json approaches[3]), outliers over 1.5 m dropped; the first knot is the deck it continues, so they meet without a step."
+    },
+    "ground_knots": {
+     "value": [
+      [
+       5.0,
+       5.95
+      ],
+      [
+       15.0,
+       5.89
+      ],
+      [
+       25.0,
+       5.84
+      ],
+      [
+       35.0,
+       5.78
+      ],
+      [
+       45.0,
+       5.76
+      ],
+      [
+       55.0,
+       5.73
+      ],
+      [
+       65.0,
+       5.76
+      ],
+      [
+       75.0,
+       10.18
+      ],
+      [
+       85.0,
+       14.79
+      ],
+      [
+       95.0,
+       17.98
+      ]
+     ],
+     "unit": "[s m along path, ground m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The bins' median classified ground (output/landmarks/measure/betsy_ross_bridge.json approaches[3]); none under a wide viaduct, where the kit carries the last known ground."
+    },
+    "color": "concrete",
+    "top_color": "asphalt",
+    "smooth_top": true,
+    "lanes": {
+     "count": {
+      "value": 1,
+      "unit": "lanes",
+      "estimate": true,
+      "reason": "A one-lane ramp: a 3.66 m lane (12 ft, FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm) plus shoulders, about 8 m; the City centerline gives the class (9 or 10, ramp), not the width."
+     },
+     "roadway_width_m": {
+      "value": 3.66,
+      "unit": "m",
+      "estimate": true,
+      "reason": "1 x 3.66 m lanes (FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm)."
+     },
+     "line_width_m": {
+      "value": 0.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Stylized: real lines are ~0.1-0.15 m; wider so they survive at map scale."
+     },
+     "line_height_m": {
+      "value": 0.1,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Raised just above the deck top so the lines draw over the asphalt."
+     },
+     "dash_m": {
+      "value": 3.05,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm",
+      "note": "MUTCD 3A.06: broken lines are 10 ft segments with 30 ft gaps."
+     },
+     "gap_m": {
+      "value": 9.14,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm"
+     },
+     "color": "lane_paint"
+    },
+    "pier_spacing_m": {
+     "value": 50.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches (config/bridge_structures.json, method.approach.pier_spacing_m): a typical girder approach span; piers aren't mapped."
+    },
+    "pier_along_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches' pier caps (method.approach.pier_length_m)."
+    },
+    "pier_across_m": {
+     "value": 5.6,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A bent most of the deck's width; not mapped."
+    },
+    "pier_color": "concrete"
+   },
+   {
+    "path": {
+     "value": [
+      [
+       -75.0762396,
+       39.9906639
+      ],
+      [
+       -75.0767389,
+       39.9910289
+      ],
+      [
+       -75.0775216,
+       39.9918301
+      ],
+      [
+       -75.0800903,
+       39.9947444
+      ],
+      [
+       -75.0816033,
+       39.9964774
+      ],
+      [
+       -75.0834858,
+       39.9983681
+      ],
+      [
+       -75.0838769,
+       39.9987364
+      ],
+      [
+       -75.0845245,
+       39.9994426
+      ],
+      [
+       -75.084858,
+       39.9997422
+      ],
+      [
+       -75.08487,
+       39.9997543
+      ],
+      [
+       -75.0849623,
+       39.9998369
+      ],
+      [
+       -75.0853962,
+       40.000223
+      ],
+      [
+       -75.0856128,
+       40.0004148
+      ],
+      [
+       -75.0856929,
+       40.0004899
+      ],
+      [
+       -75.0858213,
+       40.0006355
+      ],
+      [
+       -75.085847,
+       40.0007747
+      ],
+      [
+       -75.0858421,
+       40.0008997
+      ],
+      [
+       -75.0858004,
+       40.0010434
+      ],
+      [
+       -75.0857162,
+       40.0012199
+      ],
+      [
+       -75.085568,
+       40.0013348
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Street_Centerline/FeatureServer/0",
+     "note": "Centerline segments 661249, 661053, 661066 (DELAWARE EXPY RAMP F, DELAWARE EXPY RAMP I, DELAWARE EXPY RAMP XY), walked from the approach it continues by scripts/50_landmark_measure.py --approaches (output/landmarks/measure/betsy_ross_bridge.json approaches[4])."
+    },
+    "s0_m": {
+     "value": 0.0,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Where it leaves the deck or approach it continues."
+    },
+    "s1_m": {
+     "value": 95.0,
+     "unit": "m along path",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk stops where the road is back within 1 m of the ground (output/landmarks/measure/betsy_ross_bridge.json approaches[4])."
+    },
+    "width_m": {
+     "value": 8.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A one-lane ramp: a 3.66 m lane (12 ft, FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm) plus shoulders, about 8 m; the City centerline gives the class (9 or 10, ramp), not the width."
+    },
+    "thickness_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Slab and girder depth for about 50 m approach spans, as the v18 approaches (config/bridge_structures.json, method.approach.deck_thickness_m)."
+    },
+    "step_m": {
+     "value": 10.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Deck boxes 10 m long, one per profile bin; with smooth_top the top is one continuous surface."
+    },
+    "knots": {
+     "value": [
+      [
+       0.0,
+       21.31
+      ],
+      [
+       5.0,
+       21.12
+      ],
+      [
+       15.0,
+       20.82
+      ],
+      [
+       25.0,
+       20.55
+      ],
+      [
+       35.0,
+       20.35
+      ],
+      [
+       45.0,
+       19.98
+      ],
+      [
+       55.0,
+       19.7
+      ],
+      [
+       65.0,
+       19.4
+      ],
+      [
+       75.0,
+       19.11
+      ],
+      [
+       85.0,
+       18.81
+      ],
+      [
+       95.0,
+       18.45
+      ]
+     ],
+     "unit": "[s m along path, deck top m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk's 10 m bin medians within 6 m of the centerline (output/landmarks/measure/betsy_ross_bridge.json approaches[4]), outliers over 1.5 m dropped; the first knot is the deck it continues, so they meet without a step."
+    },
+    "ground_knots": {
+     "value": [
+      [
+       5.0,
+       5.95
+      ],
+      [
+       95.0,
+       18.32
+      ]
+     ],
+     "unit": "[s m along path, ground m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The bins' median classified ground (output/landmarks/measure/betsy_ross_bridge.json approaches[4]); none under a wide viaduct, where the kit carries the last known ground."
+    },
+    "color": "concrete",
+    "top_color": "asphalt",
+    "smooth_top": true,
+    "lanes": {
+     "count": {
+      "value": 1,
+      "unit": "lanes",
+      "estimate": true,
+      "reason": "A one-lane ramp: a 3.66 m lane (12 ft, FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm) plus shoulders, about 8 m; the City centerline gives the class (9 or 10, ramp), not the width."
+     },
+     "roadway_width_m": {
+      "value": 3.66,
+      "unit": "m",
+      "estimate": true,
+      "reason": "1 x 3.66 m lanes (FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm)."
+     },
+     "line_width_m": {
+      "value": 0.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Stylized: real lines are ~0.1-0.15 m; wider so they survive at map scale."
+     },
+     "line_height_m": {
+      "value": 0.1,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Raised just above the deck top so the lines draw over the asphalt."
+     },
+     "dash_m": {
+      "value": 3.05,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm",
+      "note": "MUTCD 3A.06: broken lines are 10 ft segments with 30 ft gaps."
+     },
+     "gap_m": {
+      "value": 9.14,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm"
+     },
+     "color": "lane_paint"
+    },
+    "pier_spacing_m": {
+     "value": 50.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches (config/bridge_structures.json, method.approach.pier_spacing_m): a typical girder approach span; piers aren't mapped."
+    },
+    "pier_along_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches' pier caps (method.approach.pier_length_m)."
+    },
+    "pier_across_m": {
+     "value": 5.6,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A bent most of the deck's width; not mapped."
+    },
+    "pier_color": "concrete"
+   },
+   {
+    "path": {
+     "value": [
+      [
+       -75.0751813,
+       39.9895183
+      ],
+      [
+       -75.0754226,
+       39.9897131
+      ],
+      [
+       -75.0759235,
+       39.990168
+      ],
+      [
+       -75.0771812,
+       39.991372
+      ],
+      [
+       -75.07782,
+       39.992033
+      ],
+      [
+       -75.0784794,
+       39.99276
+      ],
+      [
+       -75.0788848,
+       39.9931938
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Street_Centerline/FeatureServer/0",
+     "note": "Centerline segments 560149 (BETSY ROSS BRG), walked from the approach it continues by scripts/50_landmark_measure.py --approaches (output/landmarks/measure/betsy_ross_bridge.json approaches[5])."
+    },
+    "s0_m": {
+     "value": 0.0,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Where it leaves the deck or approach it continues."
+    },
+    "s1_m": {
+     "value": 245.0,
+     "unit": "m along path",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk stops where the road is back within 1 m of the ground (output/landmarks/measure/betsy_ross_bridge.json approaches[5])."
+    },
+    "width_m": {
+     "value": 15.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "One direction of an expressway mainline: three 3.66 m lanes (12 ft, FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm) plus shoulders, about 15 m; the City centerline gives the class (1), not the width."
+    },
+    "thickness_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Slab and girder depth for about 50 m approach spans, as the v18 approaches (config/bridge_structures.json, method.approach.deck_thickness_m)."
+    },
+    "step_m": {
+     "value": 10.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Deck boxes 10 m long, one per profile bin; with smooth_top the top is one continuous surface."
+    },
+    "knots": {
+     "value": [
+      [
+       0.0,
+       25.91
+      ],
+      [
+       5.0,
+       25.8
+      ],
+      [
+       15.0,
+       25.5
+      ],
+      [
+       25.0,
+       25.2
+      ],
+      [
+       35.0,
+       24.91
+      ],
+      [
+       45.0,
+       24.61
+      ],
+      [
+       55.0,
+       24.31
+      ],
+      [
+       65.0,
+       24.02
+      ],
+      [
+       75.0,
+       23.71
+      ],
+      [
+       85.0,
+       23.41
+      ],
+      [
+       95.0,
+       23.11
+      ],
+      [
+       105.0,
+       22.81
+      ],
+      [
+       115.0,
+       22.54
+      ],
+      [
+       125.0,
+       22.24
+      ],
+      [
+       135.0,
+       21.96
+      ],
+      [
+       145.0,
+       21.67
+      ],
+      [
+       155.0,
+       21.37
+      ],
+      [
+       165.0,
+       21.06
+      ],
+      [
+       175.0,
+       20.76
+      ],
+      [
+       185.0,
+       20.52
+      ],
+      [
+       195.0,
+       20.14
+      ],
+      [
+       205.0,
+       19.84
+      ],
+      [
+       215.0,
+       19.53
+      ],
+      [
+       225.0,
+       19.28
+      ],
+      [
+       235.0,
+       18.93
+      ],
+      [
+       245.0,
+       18.67
+      ]
+     ],
+     "unit": "[s m along path, deck top m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk's 10 m bin medians within 6 m of the centerline (output/landmarks/measure/betsy_ross_bridge.json approaches[5]), outliers over 1.5 m dropped; the first knot is the deck it continues, so they meet without a step."
+    },
+    "ground_knots": {
+     "value": [
+      [
+       5.0,
+       5.83
+      ],
+      [
+       15.0,
+       5.89
+      ],
+      [
+       25.0,
+       5.92
+      ],
+      [
+       35.0,
+       5.91
+      ],
+      [
+       245.0,
+       18.36
+      ]
+     ],
+     "unit": "[s m along path, ground m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The bins' median classified ground (output/landmarks/measure/betsy_ross_bridge.json approaches[5]); none under a wide viaduct, where the kit carries the last known ground."
+    },
+    "color": "concrete",
+    "top_color": "asphalt",
+    "smooth_top": true,
+    "lanes": {
+     "count": {
+      "value": 3,
+      "unit": "lanes",
+      "estimate": true,
+      "reason": "One direction of an expressway mainline: three 3.66 m lanes (12 ft, FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm) plus shoulders, about 15 m; the City centerline gives the class (1), not the width."
+     },
+     "roadway_width_m": {
+      "value": 10.98,
+      "unit": "m",
+      "estimate": true,
+      "reason": "3 x 3.66 m lanes (FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm)."
+     },
+     "line_width_m": {
+      "value": 0.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Stylized: real lines are ~0.1-0.15 m; wider so they survive at map scale."
+     },
+     "line_height_m": {
+      "value": 0.1,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Raised just above the deck top so the lines draw over the asphalt."
+     },
+     "dash_m": {
+      "value": 3.05,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm",
+      "note": "MUTCD 3A.06: broken lines are 10 ft segments with 30 ft gaps."
+     },
+     "gap_m": {
+      "value": 9.14,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm"
+     },
+     "color": "lane_paint"
+    },
+    "pier_spacing_m": {
+     "value": 50.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches (config/bridge_structures.json, method.approach.pier_spacing_m): a typical girder approach span; piers aren't mapped."
+    },
+    "pier_along_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches' pier caps (method.approach.pier_length_m)."
+    },
+    "pier_across_m": {
+     "value": 10.5,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A bent most of the deck's width; not mapped."
+    },
+    "pier_color": "concrete"
+   },
+   {
+    "path": {
+     "value": [
+      [
+       -75.0751813,
+       39.9895183
+      ],
+      [
+       -75.0765392,
+       39.9904275
+      ],
+      [
+       -75.0802239,
+       39.9938314
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Street_Centerline/FeatureServer/0",
+     "note": "Centerline segments 560150 (BETSY ROSS BRIDGE RAMP RS), walked from the approach it continues by scripts/50_landmark_measure.py --approaches (output/landmarks/measure/betsy_ross_bridge.json approaches[6])."
+    },
+    "s0_m": {
+     "value": 0.0,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Where it leaves the deck or approach it continues."
+    },
+    "s1_m": {
+     "value": 105.0,
+     "unit": "m along path",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk stops where the road is back within 1 m of the ground (output/landmarks/measure/betsy_ross_bridge.json approaches[6])."
+    },
+    "width_m": {
+     "value": 8.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A one-lane ramp: a 3.66 m lane (12 ft, FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm) plus shoulders, about 8 m; the City centerline gives the class (9 or 10, ramp), not the width."
+    },
+    "thickness_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Slab and girder depth for about 50 m approach spans, as the v18 approaches (config/bridge_structures.json, method.approach.deck_thickness_m)."
+    },
+    "step_m": {
+     "value": 10.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Deck boxes 10 m long, one per profile bin; with smooth_top the top is one continuous surface."
+    },
+    "knots": {
+     "value": [
+      [
+       0.0,
+       25.91
+      ],
+      [
+       105.0,
+       6.25
+      ]
+     ],
+     "unit": "[s m along path, deck top m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk's 10 m bin medians within 6 m of the centerline (output/landmarks/measure/betsy_ross_bridge.json approaches[6]), outliers over 1.5 m dropped; the first knot is the deck it continues, so they meet without a step. The first 100 m of bins read a deck overhead (a drop of 15.6 m at 105.0 m) and are skipped: the deck runs straight from its start to the first bin past it."
+    },
+    "ground_knots": {
+     "value": [
+      [
+       5.0,
+       5.83
+      ],
+      [
+       15.0,
+       5.89
+      ],
+      [
+       25.0,
+       5.92
+      ],
+      [
+       35.0,
+       5.96
+      ],
+      [
+       45.0,
+       6.02
+      ],
+      [
+       55.0,
+       6.06
+      ],
+      [
+       65.0,
+       6.08
+      ],
+      [
+       75.0,
+       6.08
+      ],
+      [
+       85.0,
+       6.1
+      ],
+      [
+       95.0,
+       6.15
+      ],
+      [
+       105.0,
+       6.16
+      ]
+     ],
+     "unit": "[s m along path, ground m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The bins' median classified ground (output/landmarks/measure/betsy_ross_bridge.json approaches[6]); none under a wide viaduct, where the kit carries the last known ground."
+    },
+    "color": "concrete",
+    "top_color": "asphalt",
+    "smooth_top": true,
+    "lanes": {
+     "count": {
+      "value": 1,
+      "unit": "lanes",
+      "estimate": true,
+      "reason": "A one-lane ramp: a 3.66 m lane (12 ft, FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm) plus shoulders, about 8 m; the City centerline gives the class (9 or 10, ramp), not the width."
+     },
+     "roadway_width_m": {
+      "value": 3.66,
+      "unit": "m",
+      "estimate": true,
+      "reason": "1 x 3.66 m lanes (FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm)."
+     },
+     "line_width_m": {
+      "value": 0.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Stylized: real lines are ~0.1-0.15 m; wider so they survive at map scale."
+     },
+     "line_height_m": {
+      "value": 0.1,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Raised just above the deck top so the lines draw over the asphalt."
+     },
+     "dash_m": {
+      "value": 3.05,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm",
+      "note": "MUTCD 3A.06: broken lines are 10 ft segments with 30 ft gaps."
+     },
+     "gap_m": {
+      "value": 9.14,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm"
+     },
+     "color": "lane_paint"
+    },
+    "pier_spacing_m": {
+     "value": 50.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches (config/bridge_structures.json, method.approach.pier_spacing_m): a typical girder approach span; piers aren't mapped."
+    },
+    "pier_along_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches' pier caps (method.approach.pier_length_m)."
+    },
+    "pier_across_m": {
+     "value": 5.6,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A bent most of the deck's width; not mapped."
+    },
+    "pier_color": "concrete"
+   },
+   {
+    "path": {
+     "value": [
+      [
+       -75.0626455,
+       39.9834113
+      ],
+      [
+       -75.0583539,
+       39.9815888
+      ],
+      [
+       -75.057981,
+       39.9814282
+      ],
+      [
+       -75.0576004,
+       39.9812658
+      ],
+      [
+       -75.057245,
+       39.9811102
+      ],
+      [
+       -75.0568813,
+       39.9809481
+      ],
+      [
+       -75.0565215,
+       39.9807839
+      ],
+      [
+       -75.0561555,
+       39.9806131
+      ],
+      [
+       -75.0558044,
+       39.9804467
+      ],
+      [
+       -75.0554347,
+       39.9802717
+      ],
+      [
+       -75.0550701,
+       39.9800952
+      ],
+      [
+       -75.0547031,
+       39.9799171
+      ],
+      [
+       -75.0543297,
+       39.979731
+      ],
+      [
+       -75.0538148,
+       39.9794712
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/11595932",
+     "note": "The carriageway chain past the deck's east end (moved onto the midline as the deck), to the last LiDAR bin at 870 m: New Jersey has no City street centerlines."
+    },
+    "s0_m": {
+     "value": 0.0,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "The deck's east end."
+    },
+    "s1_m": {
+     "value": 870.4,
+     "unit": "m along path",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: where the chain's LiDAR bins end (scripts/50_landmark_measure.py, output/landmarks/measure/betsy_ross_bridge.json)."
+    },
+    "thickness_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches (config/bridge_structures.json, method.approach.deck_thickness_m)."
+    },
+    "step_m": {
+     "value": 10.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "One box per profile bin."
+    },
+    "knots": {
+     "value": [
+      [
+       0.0,
+       41.98
+      ],
+      [
+       1.8,
+       41.98
+      ],
+      [
+       11.7,
+       41.68
+      ],
+      [
+       21.7,
+       41.4
+      ],
+      [
+       31.7,
+       41.07
+      ],
+      [
+       41.7,
+       40.77
+      ],
+      [
+       51.7,
+       40.47
+      ],
+      [
+       61.6,
+       40.16
+      ],
+      [
+       71.6,
+       39.95
+      ],
+      [
+       81.6,
+       39.56
+      ],
+      [
+       91.6,
+       39.27
+      ],
+      [
+       101.5,
+       38.97
+      ],
+      [
+       111.5,
+       38.68
+      ],
+      [
+       121.5,
+       38.37
+      ],
+      [
+       131.5,
+       38.07
+      ],
+      [
+       141.5,
+       37.77
+      ],
+      [
+       151.4,
+       37.47
+      ],
+      [
+       161.4,
+       37.16
+      ],
+      [
+       171.4,
+       36.86
+      ],
+      [
+       181.4,
+       36.57
+      ],
+      [
+       191.3,
+       36.27
+      ],
+      [
+       201.3,
+       35.97
+      ],
+      [
+       211.3,
+       35.68
+      ],
+      [
+       221.3,
+       35.37
+      ],
+      [
+       231.3,
+       35.07
+      ],
+      [
+       241.2,
+       34.77
+      ],
+      [
+       251.2,
+       34.48
+      ],
+      [
+       261.2,
+       34.16
+      ],
+      [
+       271.2,
+       33.87
+      ],
+      [
+       281.1,
+       33.58
+      ],
+      [
+       291.1,
+       33.28
+      ],
+      [
+       301.1,
+       32.99
+      ],
+      [
+       311.1,
+       32.68
+      ],
+      [
+       321.1,
+       32.37
+      ],
+      [
+       331.0,
+       32.06
+      ],
+      [
+       341.0,
+       31.76
+      ],
+      [
+       351.0,
+       31.47
+      ],
+      [
+       361.0,
+       31.18
+      ],
+      [
+       370.9,
+       30.87
+      ],
+      [
+       380.9,
+       30.57
+      ],
+      [
+       390.9,
+       30.33
+      ],
+      [
+       400.9,
+       29.96
+      ],
+      [
+       410.9,
+       29.66
+      ],
+      [
+       420.9,
+       29.36
+      ],
+      [
+       430.9,
+       29.07
+      ],
+      [
+       440.8,
+       28.76
+      ],
+      [
+       450.8,
+       28.47
+      ],
+      [
+       460.8,
+       28.16
+      ],
+      [
+       470.7,
+       27.87
+      ],
+      [
+       480.7,
+       27.57
+      ],
+      [
+       490.7,
+       27.27
+      ],
+      [
+       500.8,
+       26.96
+      ],
+      [
+       510.7,
+       26.67
+      ],
+      [
+       520.7,
+       26.37
+      ],
+      [
+       530.7,
+       26.06
+      ],
+      [
+       540.7,
+       25.75
+      ],
+      [
+       550.7,
+       25.45
+      ],
+      [
+       560.7,
+       25.13
+      ],
+      [
+       570.7,
+       24.84
+      ],
+      [
+       580.7,
+       24.55
+      ],
+      [
+       590.7,
+       24.24
+      ],
+      [
+       600.7,
+       23.95
+      ],
+      [
+       610.7,
+       23.64
+      ],
+      [
+       620.7,
+       23.35
+      ],
+      [
+       630.7,
+       23.04
+      ],
+      [
+       640.7,
+       22.73
+      ],
+      [
+       650.7,
+       22.48
+      ],
+      [
+       660.6,
+       22.18
+      ],
+      [
+       670.6,
+       21.88
+      ],
+      [
+       680.6,
+       21.57
+      ],
+      [
+       690.6,
+       21.27
+      ],
+      [
+       700.6,
+       20.99
+      ],
+      [
+       710.6,
+       20.66
+      ],
+      [
+       720.6,
+       20.37
+      ],
+      [
+       730.6,
+       20.05
+      ],
+      [
+       740.5,
+       19.76
+      ],
+      [
+       750.5,
+       19.5
+      ],
+      [
+       760.5,
+       19.17
+      ],
+      [
+       770.5,
+       18.89
+      ],
+      [
+       780.5,
+       18.55
+      ],
+      [
+       790.5,
+       18.26
+      ],
+      [
+       800.5,
+       17.94
+      ],
+      [
+       810.5,
+       17.64
+      ],
+      [
+       820.5,
+       17.33
+      ],
+      [
+       830.5,
+       17.07
+      ],
+      [
+       840.4,
+       16.78
+      ],
+      [
+       850.4,
+       16.43
+      ],
+      [
+       860.4,
+       16.14
+      ],
+      [
+       870.4,
+       15.9
+      ]
+     ],
+     "unit": "[s m along path, road surface m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median surface per 10 m bin along OSM 11595932 past the deck's east end; the first knot is the deck's end (scripts/50_landmark_measure.py, output/landmarks/measure/betsy_ross_bridge.json)."
+    },
+    "ground_knots": {
+     "value": [
+      [
+       71.6,
+       2.86
+      ],
+      [
+       91.6,
+       3.26
+      ],
+      [
+       101.5,
+       3.31
+      ],
+      [
+       111.5,
+       3.53
+      ],
+      [
+       131.5,
+       3.74
+      ],
+      [
+       141.5,
+       3.72
+      ],
+      [
+       151.4,
+       3.9
+      ],
+      [
+       161.4,
+       3.99
+      ],
+      [
+       171.4,
+       3.99
+      ],
+      [
+       191.3,
+       3.98
+      ],
+      [
+       201.3,
+       3.98
+      ],
+      [
+       211.3,
+       3.93
+      ],
+      [
+       221.3,
+       3.83
+      ],
+      [
+       251.2,
+       3.85
+      ],
+      [
+       261.2,
+       3.62
+      ],
+      [
+       281.1,
+       3.44
+      ],
+      [
+       291.1,
+       3.38
+      ],
+      [
+       301.1,
+       3.44
+      ],
+      [
+       331.0,
+       3.1
+      ],
+      [
+       361.0,
+       3.33
+      ],
+      [
+       370.9,
+       3.48
+      ],
+      [
+       380.9,
+       3.52
+      ],
+      [
+       400.9,
+       3.82
+      ],
+      [
+       410.9,
+       3.79
+      ],
+      [
+       430.9,
+       3.99
+      ],
+      [
+       440.8,
+       4.19
+      ],
+      [
+       460.8,
+       4.35
+      ],
+      [
+       470.7,
+       4.26
+      ],
+      [
+       480.7,
+       4.38
+      ],
+      [
+       500.8,
+       4.41
+      ],
+      [
+       510.7,
+       4.19
+      ],
+      [
+       520.7,
+       3.93
+      ],
+      [
+       530.7,
+       3.78
+      ],
+      [
+       540.7,
+       3.57
+      ],
+      [
+       550.7,
+       3.6
+      ],
+      [
+       560.7,
+       3.67
+      ],
+      [
+       570.7,
+       3.71
+      ],
+      [
+       580.7,
+       3.74
+      ],
+      [
+       590.7,
+       3.85
+      ],
+      [
+       600.7,
+       4.02
+      ],
+      [
+       610.7,
+       4.24
+      ],
+      [
+       620.7,
+       4.06
+      ],
+      [
+       630.7,
+       4.11
+      ],
+      [
+       640.7,
+       4.16
+      ],
+      [
+       650.7,
+       4.25
+      ],
+      [
+       660.6,
+       4.86
+      ],
+      [
+       670.6,
+       7.81
+      ],
+      [
+       680.6,
+       7.89
+      ],
+      [
+       690.6,
+       6.29
+      ],
+      [
+       700.6,
+       4.53
+      ],
+      [
+       710.6,
+       3.27
+      ],
+      [
+       720.6,
+       3.12
+      ],
+      [
+       740.5,
+       3.01
+      ],
+      [
+       760.5,
+       3.01
+      ],
+      [
+       770.5,
+       3.07
+      ],
+      [
+       780.5,
+       2.99
+      ],
+      [
+       790.5,
+       2.99
+      ],
+      [
+       800.5,
+       3.02
+      ],
+      [
+       810.5,
+       2.97
+      ],
+      [
+       820.5,
+       2.91
+      ],
+      [
+       840.4,
+       2.75
+      ],
+      [
+       850.4,
+       2.78
+      ],
+      [
+       860.4,
+       2.93
+      ],
+      [
+       870.4,
+       2.78
+      ]
+     ],
+     "unit": "[s m along path, ground m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median classified ground per bin; none where the deck hides it (scripts/50_landmark_measure.py, output/landmarks/measure/betsy_ross_bridge.json)."
+    },
+    "pier_spacing_m": {
+     "value": 50.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches (method.approach.pier_spacing_m); piers aren't mapped."
+    },
+    "pier_along_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches' pier caps."
+    },
+    "pier_across_m": {
+     "value": 22.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Most of the 32 m deck; not mapped."
+    },
+    "color": "concrete",
+    "top_color": "asphalt",
+    "smooth_top": true,
+    "lanes": {
+     "count": "lanes",
+     "roadway_width_m": "roadway_width_m",
+     "line_width_m": {
+      "value": 0.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Stylized: real lines are ~0.1-0.15 m; wider so they survive at map scale."
+     },
+     "line_height_m": {
+      "value": 0.1,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Raised just above the deck top so the lines draw over the asphalt."
+     },
+     "dash_m": {
+      "value": 3.05,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm",
+      "note": "MUTCD 3A.06: broken lines are 10 ft segments with 30 ft gaps."
+     },
+     "gap_m": {
+      "value": 9.14,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm"
+     },
+     "color": "lane_paint",
+     "median": true
+    },
+    "width_m": "deck_width_m",
+    "pier_color": "concrete"
+   },
+   {
+    "path": {
+     "value": [
+      [
+       -75.0538148,
+       39.9794712
+      ],
+      [
+       -75.0494988,
+       39.9772939
+      ]
+     ],
+     "unit": "lon, lat",
+     "estimate": true,
+     "reason": "Past the LiDAR's end, straight on along the chain's last bearing for 440 m: the road's real line there isn't measured (New Jersey)."
+    },
+    "s0_m": {
+     "value": 0.0,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Where the LiDAR ends."
+    },
+    "s1_m": {
+     "value": 439.8,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Where the measured 3.0% grade (the last 300 m of LiDAR) meets the last measured ground, 2.78 m."
+    },
+    "thickness_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches (config/bridge_structures.json, method.approach.deck_thickness_m)."
+    },
+    "step_m": {
+     "value": 10.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "One box per 10 m, as the measured part."
+    },
+    "knots": {
+     "value": [
+      [
+       0.0,
+       15.9
+      ],
+      [
+       439.8,
+       2.78
+      ]
+     ],
+     "unit": "[s m along path, road surface m NAVD88]",
+     "estimate": true,
+     "reason": "The measured 3.0% grade carried on from the last LiDAR bin down to the ground."
+    },
+    "ground_knots": {
+     "value": [
+      [
+       0.0,
+       2.78
+      ],
+      [
+       439.8,
+       2.78
+      ]
+     ],
+     "unit": "[s m along path, ground m NAVD88]",
+     "estimate": true,
+     "reason": "The last measured ground, held level: New Jersey's ground past the LiDAR isn't measured."
+    },
+    "pier_spacing_m": {
+     "value": 50.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches (method.approach.pier_spacing_m); piers aren't mapped."
+    },
+    "pier_along_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches' pier caps."
+    },
+    "pier_across_m": {
+     "value": 22.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Most of the 32 m deck; not mapped."
+    },
+    "color": "concrete",
+    "top_color": "asphalt",
+    "smooth_top": true,
+    "lanes": {
+     "count": "lanes",
+     "roadway_width_m": "roadway_width_m",
+     "line_width_m": {
+      "value": 0.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Stylized: real lines are ~0.1-0.15 m; wider so they survive at map scale."
+     },
+     "line_height_m": {
+      "value": 0.1,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Raised just above the deck top so the lines draw over the asphalt."
+     },
+     "dash_m": {
+      "value": 3.05,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm",
+      "note": "MUTCD 3A.06: broken lines are 10 ft segments with 30 ft gaps."
+     },
+     "gap_m": {
+      "value": 9.14,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm"
+     },
+     "color": "lane_paint",
+     "median": true
+    },
+    "width_m": "deck_width_m",
+    "pier_color": "concrete"
+   }
+  ],
+  "piers": [
+   {
+    "s_m": {
+     "value": [
+      404.9,
+      627.1,
+      293.8,
+      738.2
+     ],
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "The two river piers and the two end piers of the three-span unit, from the published 364 ft 6 in + 729 ft + 364 ft 6 in spans centered on the middle of the LiDAR's through truss (its top-chord returns, which also crest there)."
+    },
+    "along_m": {
+     "value": 5.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Portal-frame columns about 5 m thick along the bridge, scaled from the July 2024 side view (main span 222 m = about 950 px)."
+    },
+    "across_m": {
+     "value": 34.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The 32 m truss width plus the columns' overhang, from the same photo; drawn as one solid pier (the kit has no portal opening)."
+    },
+    "color": "concrete"
+   },
+   {
+    "s_m": {
+     "value": [
+      266.2,
+      765.8
+     ],
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Approach piers under the ends of the LiDAR's through truss, which runs past the published end piers (see review)."
+    },
+    "along_m": {
+     "value": 5.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the unit's piers, scaled from the July 2024 side view."
+    },
+    "across_m": {
+     "value": 34.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the unit's piers: the truss width plus the columns."
+    },
+    "color": "concrete"
+   },
+   {
+    "s_m": {
+     "value": [
+      211.2,
+      156.2,
+      101.2,
+      46.2,
+      820.8,
+      875.8
+     ],
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Approach bents every 55 m out from the truss ends: the first approach bay beyond the east end pier is about half the 111 m side span in the July 2024 oblique (https://commons.wikimedia.org/wiki/File:Betsy_Ross_Bridge,_from_Delair_Bridge,_July_2024.jpg; about 90 px against 170 px at a similar distance). Not published."
+    },
+    "along_m": {
+     "value": 3.5,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Approach bents' columns read thinner than the river piers' in the July 2024 oblique."
+    },
+    "across_m": {
+     "value": 32.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "About the deck width; drawn as one solid bent (the kit has no portal opening)."
+    },
+    "color": "concrete"
+   }
+  ],
+  "spans": [
+   {
+    "type": "truss",
+    "s0_m": {
+     "value": 266.2,
+     "unit": "m along path",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the west end of the through truss: the first bin whose maximum stands over 6 m above the road (diagonal s 90.0), on the path (scripts/50_landmark_measure.py, output/landmarks/measure/betsy_ross_bridge.json)."
+    },
+    "s1_m": {
+     "value": 765.8,
+     "unit": "m along path",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: the east end of the through truss (diagonal s 590.0), on the path (scripts/50_landmark_measure.py, output/landmarks/measure/betsy_ross_bridge.json)."
+    },
+    "pattern": "warren_v",
+    "panels": {
+     "value": 41,
+     "unit": "panels",
+     "estimate": true,
+     "reason": "About 18 panels of about 12.3 m (40.5 ft) in the 729 ft main span, counted between the river piers in the July 2024 side view (17-18 with perspective); the same panel along the whole truss."
+    },
+    "top_knots": {
+     "value": [
+      [
+       271.2,
+       8.9
+      ],
+      [
+       281.2,
+       11.28
+      ],
+      [
+       291.2,
+       12.07
+      ],
+      [
+       301.2,
+       12.5
+      ],
+      [
+       311.2,
+       12.95
+      ],
+      [
+       321.2,
+       13.44
+      ],
+      [
+       331.2,
+       13.77
+      ],
+      [
+       341.2,
+       14.18
+      ],
+      [
+       351.2,
+       14.4
+      ],
+      [
+       361.2,
+       14.69
+      ],
+      [
+       371.1,
+       14.98
+      ],
+      [
+       381.1,
+       15.35
+      ],
+      [
+       391.1,
+       15.48
+      ],
+      [
+       401.1,
+       15.78
+      ],
+      [
+       411.1,
+       16.64
+      ],
+      [
+       421.1,
+       16.15
+      ],
+      [
+       431.1,
+       16.16
+      ],
+      [
+       441.1,
+       16.49
+      ],
+      [
+       451.1,
+       16.63
+      ],
+      [
+       471.0,
+       16.8
+      ],
+      [
+       481.0,
+       16.94
+      ],
+      [
+       491.0,
+       17.0
+      ],
+      [
+       501.0,
+       17.04
+      ],
+      [
+       511.0,
+       17.04
+      ],
+      [
+       521.0,
+       17.0
+      ],
+      [
+       531.0,
+       17.11
+      ],
+      [
+       541.0,
+       17.04
+      ],
+      [
+       551.0,
+       16.98
+      ],
+      [
+       561.0,
+       16.96
+      ],
+      [
+       580.9,
+       16.72
+      ],
+      [
+       590.9,
+       16.59
+      ],
+      [
+       600.9,
+       16.55
+      ],
+      [
+       610.9,
+       16.45
+      ],
+      [
+       620.9,
+       16.16
+      ],
+      [
+       630.9,
+       16.63
+      ],
+      [
+       640.9,
+       15.76
+      ],
+      [
+       650.9,
+       15.5
+      ],
+      [
+       660.9,
+       15.37
+      ],
+      [
+       670.9,
+       14.98
+      ],
+      [
+       680.8,
+       14.73
+      ],
+      [
+       690.8,
+       14.4
+      ],
+      [
+       700.8,
+       14.13
+      ],
+      [
+       710.8,
+       13.78
+      ],
+      [
+       720.8,
+       13.34
+      ],
+      [
+       730.8,
+       12.9
+      ],
+      [
+       740.8,
+       12.51
+      ],
+      [
+       750.8,
+       11.53
+      ],
+      [
+       760.8,
+       11.76
+      ]
+     ],
+     "unit": "[s m along path, top chord m above the road]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: maximum minus median per 10 m bin (top-chord returns): about 11.4 m at the truss ends rising to 17.0 m at the crest; single 130-150 m noise spikes dropped (scripts/50_landmark_measure.py, output/landmarks/measure/betsy_ross_bridge.json)."
+    },
+    "bottom_knots": {
+     "value": [
+      [
+       266.2,
+       -7.3
+      ],
+      [
+       384.9,
+       -7.3
+      ],
+      [
+       404.9,
+       -17.0
+      ],
+      [
+       424.9,
+       -7.3
+      ],
+      [
+       607.1,
+       -7.3
+      ],
+      [
+       627.1,
+       -17.0
+      ],
+      [
+       647.1,
+       -7.3
+      ],
+      [
+       765.8,
+       -7.3
+      ]
+     ],
+     "unit": "[s m along path, bottom chord m above the road]",
+     "estimate": true,
+     "reason": "7.3 m under the road at midspan (the 135 ft clearance plus MHW, 42.1 m NAVD88, under the LiDAR road crest); curved haunches 17 m deep at the river piers, 20 m long each way, scaled from the July 2024 side view (pier cap about 73 px under the road at about 0.234 m/px)."
+    },
+    "offset_m": {
+     "value": 16.0,
+     "unit": "m from the centerline",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: half the 32.0 m between the top chords' LiDAR returns at the crest (cross-section, research notes), matching the 105 ft width (scripts/50_landmark_measure.py, output/landmarks/measure/betsy_ross_bridge.json)."
+    },
+    "chord_r_m": {
+     "value": 0.6,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Chord half-depth for the tube: the chords read about 1.2-1.5 m deep in the side view and the LiDAR (1.5 m wide returns)."
+    },
+    "web_r_m": {
+     "value": 0.35,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Diagonals and verticals about 0.7 m across in the side view."
+    },
+    "top_struts": true,
+    "color": "steel"
+   }
+  ]
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154), east_riverfront grid",
+  "Reference photo: SnowFire, 'Betsy Ross Bridge, from Delair Bridge, July 2024 2', CC BY 4.0, https://commons.wikimedia.org/wiki/File:Betsy_Ross_Bridge,_from_Delair_Bridge,_July_2024_2.jpg",
+  "Reference photos: SnowFire, July 2024, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Betsy_Ross_Bridge,_from_Delair_Bridge,_July_2024.jpg; Ottseetotsee, 2007, CC0, https://commons.wikimedia.org/wiki/File:BetsyRossBridge.jpg"
+ ],
+ "review": {
+  "open_questions": [
+   "The New Jersey approach past the LiDAR's end (440 m) is an estimate: straight on the chain's last bearing, on the measured 3.0% grade, down to the last measured ground. Approach widths, lanes and piers are estimates (dossier_lib.approach_decks).",
+   "Through-truss length: the LiDAR's top-chord returns run about 500 m along the path (research: about 470 m along its rim); the published three spans total 1,458 ft (444 m, Waymarking, unattributed). The model draws the truss where the LiDAR sees it and puts the published piers inside it, plus approach piers under its ends.",
+   "Haunch depth and pier sizes are scaled from one side photo; no drawings or published sizes were found.",
+   "Steel color: DRPA's 2023-27 repaint doesn't name the finish color; the July 2024 photo shows the old paint and containment shrouds.",
+   "HAER: none found (loc.gov blocked automated searches); check in a browser.",
+   "The deck stops 450 m from the index point each way, still well above grade; the approaches beyond, and the deck-truss approach spans' own trusses, are not modeled.",
+   "Approach bent spacing (55 m) is a photo estimate."
+  ]
+ }
+}

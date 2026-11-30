@@ -35,12 +35,13 @@ KIT_REQUIRED = {
     "colonnade_portico": ["main_height_m", "column_count"],
     "gabled_row": ["houses"],
     "arch_bascule": ["arch_span_m", "arch_rise_m", "bascule_span_m", "clearance_m"],
+    "bridge_spans": ["path", "datum_navd88_m", "deck", "spans"],
 }
 
 # Kits for bridges: scripts 04s (wider OSM radius, bridge ways), 49 (wider
 # review crop) and 50 (LiDAR profiles) treat these as bridges. bridge_tbd
 # marks a bridge whose type the sources haven't settled yet.
-BRIDGE_KITS = ("bridge_tbd", "suspension", "arch_bascule")
+BRIDGE_KITS = ("bridge_tbd", "suspension", "arch_bascule", "bridge_spans")
 
 # Bridges are long; their footprint may lie far from the index point
 NEAR_M = 150.0
@@ -114,6 +115,23 @@ def _ref_errors(path: str, x, dims: dict) -> list[str]:
     return []
 
 
+def _color_ref_errors(path: str, x, colors: dict) -> list[str]:
+    """A string under a key ending in "color" names one of the dossier's
+    colors (parts: "wall_color": "marble")."""
+    if isinstance(x, dict):
+        if "value" in x:
+            return []
+        errs = []
+        for k, v in x.items():
+            if isinstance(v, str) and k.endswith("color") and v not in colors:
+                errs.append(f"{path}.{k}: '{v}' is not a color")
+            errs += _color_ref_errors(f"{path}.{k}", v, colors)
+        return errs
+    if isinstance(x, list):
+        return [e for i, v in enumerate(x) for e in _color_ref_errors(f"{path}[{i}]", v, colors)]
+    return []
+
+
 def _footprint_errors(fp: dict, entry: dict, bridge: bool) -> list[str]:
     from shapely.geometry import Point, Polygon
 
@@ -178,9 +196,13 @@ def check(d: dict, entry: dict) -> list[str]:
         errs += _color_errors(name, c)
     bridge = d["kit"] in BRIDGE_KITS
     errs += _footprint_errors(d["footprint"], entry, bridge)
-    for key in KIT_REQUIRED.get(d["kit"], []):
+    # A "parts" list (Phase 3: pixelphilly.landmarks3d.build_parts) describes
+    # the structure itself, so the kit's fixed keys don't apply
+    required = ["parts"] if "parts" in d["kit_params"] else KIT_REQUIRED.get(d["kit"], [])
+    for key in required:
         if key not in d["dims"] and key not in d["kit_params"]:
             errs.append(f"kit {d['kit']} needs {key}")
+    errs += _color_ref_errors("kit_params", d["kit_params"], d["colors"])
     if not (isinstance(d["credits"], list) and d["credits"]):
         errs.append("credits: empty")
     return errs
@@ -306,6 +328,17 @@ def aerial_rgb_of(measure: dict, outline: str):
     return None
 
 
+STAND_BAND_M = 4.0   # stand table: band width outward from the field outline
+STAND_SECTORS = 24   # and compass sectors around the field center
+STAND_MIN_CELLS = 8  # fewer 0.5 m cells than this: no height for that band and sector
+
+
+def _toward_bearing(u):
+    """The axis vector pointing to a compass bearing in [0, 180): east of
+    north. Profiles and kits then agree that "pos" is the bearing's end."""
+    return u if 0.0 <= np.degrees(np.arctan2(u[0], u[1])) % 360.0 < 180.0 else -u
+
+
 def bowl_stats(grid, poly_local, ground_m: float, field_max_m: float = 2.0, n_sectors: int = 12,
                bin_m: float = 2.0, half_m: float = 3.0, reach_m: float = 200.0) -> dict:
     """The shape of a stadium bowl on a LiDAR grid window, for stadium_bowl
@@ -321,8 +354,11 @@ def bowl_stats(grid, poly_local, ground_m: float, field_max_m: float = 2.0, n_se
     sectors: n_sectors compass sectors around the field center, each with
     the 50th and 95th percentile height above ground of the stands inside
     the outline (canopies show as high sectors, open end zones as low ones).
-    profiles: the maximum height per bin_m along the field's four half-axes,
-    within half_m of each, out to reach_m (the seating rake)."""
+    profiles: the 95th-percentile height per bin_m along the field's four
+    half-axes, within half_m of each, out to reach_m (the seating rake); the
+    percentile, not the maximum, so lone LiDAR spikes (birds, multipath;
+    150 m at Citizens Bank Park) don't become stands. long_pos runs
+    toward bearing_deg; short_pos is 90 degrees counterclockwise from it."""
     from shapely.geometry import MultiPoint, Point, Polygon
 
     dsm = grid["dsm"].astype(float)
@@ -358,7 +394,7 @@ def bowl_stats(grid, poly_local, ground_m: float, field_max_m: float = 2.0, n_se
     # The hull runs through cell centers; add a cell to each side
     l1, l2 = np.linalg.norm(e1) + res, np.linalg.norm(e2) + res
     along = e1 if l1 >= l2 else e2
-    u = along / np.linalg.norm(along)
+    u = _toward_bearing(along / np.linalg.norm(along))
     bearing = float(np.degrees(np.arctan2(u[0], u[1])) % 180.0)
     center = np.array(rect.centroid.coords[0])
     field = {"length_m": float(max(l1, l2)), "width_m": float(min(l1, l2)), "bearing_deg": bearing,
@@ -393,9 +429,35 @@ def bowl_stats(grid, poly_local, ground_m: float, field_max_m: float = 2.0, n_se
         prof = []
         for b in range(int(reach_m // bin_m)):
             zb = z[bins == b]
-            prof.append(round(float(zb.max()), 2) if zb.size else None)
-        profiles[name] = {"bin_m": bin_m, "max_m": prof}
-    return {"field": field, "sectors": sectors, "profiles": profiles, "floor_p5_m": floor}
+            zb = zb[np.isfinite(zb)]
+            prof.append(round(float(np.percentile(zb, 95)), 2) if zb.size else None)
+        profiles[name] = {"bin_m": bin_m, "p95_m": prof}
+    # The field's own outline (a baseball field isn't a rectangle) and the
+    # stands as a table: 90th-percentile height per STAND_BAND_M band of
+    # distance from that outline and per compass sector around the field
+    # center (sector j covers bearings j*360/n to (j+1)*360/n)
+    import shapely
+
+    outline = shapely.concave_hull(MultiPoint(pts), ratio=0.02).buffer(res / 2, join_style=2).simplify(res)
+    if outline.geom_type != "Polygon":
+        outline = max(getattr(outline, "geoms", [outline]), key=lambda g: g.area)
+    cells = shapely.points(np.column_stack([west + (xx + 0.5) * res, north - (yy + 0.5) * res]))
+    dist = shapely.distance(cells, outline)
+    band = (dist // STAND_BAND_M).astype(int)
+    sec = (ang // (360.0 / STAND_SECTORS)).astype(int) % STAND_SECTORS
+    nb = int(band.max()) + 1 if band.size else 0
+    table = []
+    for k in range(nb):
+        row = []
+        for j in range(STAND_SECTORS):
+            z = hs[(band == k) & (sec == j)]
+            z = z[np.isfinite(z)]
+            row.append(round(float(np.percentile(z, 90)), 2) if z.size >= STAND_MIN_CELLS else None)
+        table.append(row)
+    return {"field": field, "sectors": sectors, "profiles": profiles, "floor_p5_m": floor,
+            "field_outline_local": [[round(float(x), 2), round(float(y), 2)] for x, y in outline.exterior.coords],
+            "stands": {"band_m": STAND_BAND_M, "sectors": STAND_SECTORS, "p90_m": table,
+                       "center_local": field["center_local"]}}
 
 
 def dome_stats(grid, poly_local, ground_m: float, roof_share: float = 0.7, bin_m: float = 2.0) -> dict:
@@ -407,8 +469,8 @@ def dome_stats(grid, poly_local, ground_m: float, roof_share: float = 0.7, bin_m
     minimum rotated rectangle (length, width, compass bearing of the long
     axis, center), the crown (99th percentile) and the eave (the 2nd
     percentile of the roof cells on the rectangle's outer edge band, 3 m
-    wide), all in meters above ground_m, plus the maximum height per bin_m
-    along both axes through the center (the roof's curve)."""
+    wide), all in meters above ground_m, plus the 95th-percentile height per
+    bin_m along both axes through the center (the roof's curve)."""
     from shapely.geometry import MultiPoint
 
     dsm = grid["dsm"].astype(float)
@@ -439,7 +501,7 @@ def dome_stats(grid, poly_local, ground_m: float, roof_share: float = 0.7, bin_m
     e1, e2 = c[1] - c[0], c[2] - c[1]
     l1, l2 = np.linalg.norm(e1) + res, np.linalg.norm(e2) + res
     along = e1 if l1 >= l2 else e2
-    u = along / np.linalg.norm(along)
+    u = _toward_bearing(along / np.linalg.norm(along))
     v = np.array([-u[1], u[0]])
     center = np.array(rect.centroid.coords[0])
     L, Wd = max(l1, l2), min(l1, l2)
@@ -454,9 +516,18 @@ def dome_stats(grid, poly_local, ground_m: float, roof_share: float = 0.7, bin_m
         prof = []
         for k in range(int(np.ceil(span / bin_m))):
             zb = z[sel][bins == k]
-            prof.append(round(float(zb.max()), 2) if zb.size else None)
-        profiles[name] = {"bin_m": bin_m, "from_m": -span / 2, "max_m": prof}
-    return {"roof": {"length_m": float(L), "width_m": float(Wd),
+            prof.append(round(float(np.percentile(zb, 95)), 2) if zb.size else None)
+        profiles[name] = {"bin_m": bin_m, "from_m": -span / 2, "p95_m": prof}
+    # The roof's own outline (rounded corners; the arena kit builds on it),
+    # the same concave hull as a bowl's field outline
+    import shapely
+
+    outline = shapely.concave_hull(MultiPoint(np.column_stack([ex, ny])), ratio=0.02).buffer(
+        res / 2, join_style=2).simplify(res)
+    if outline.geom_type != "Polygon":
+        outline = max(outline.geoms, key=lambda g: g.area)
+    return {"outline_local": [[round(float(x), 2), round(float(y), 2)] for x, y in outline.exterior.coords],
+            "roof": {"length_m": float(L), "width_m": float(Wd),
                      "bearing_deg": float(np.degrees(np.arctan2(u[0], u[1])) % 180.0),
                      "center_local": [float(center[0]), float(center[1])], "cells": int(comp.sum())},
             "crown_m": float(np.percentile(z, 99)), "eave_m": float(np.percentile(z[edge], 2)),

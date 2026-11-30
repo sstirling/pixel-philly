@@ -1,0 +1,132 @@
+{
+  "buildings_downloaded": 2375,
+  "buildings_in_scene": 3907,
+  "buildings_dropped": [],
+  "height_source_counts": {
+    "approx_hgt": 2373,
+    "max_hgt": 2
+  },
+  "height_outliers_max_gt_ratio_x_approx": [
+    {
+      "objectid": 487131,
+      "address": "1909 W OXFORD ST",
+      "approx_hgt_ft": 19,
+      "max_hgt_ft": 62.3598875
+    }
+  ],
+  "tallest_buildings_m": [
+    {
+      "id": 2868,
+      "h": 36.88
+    },
+    {
+      "id": "488327-27",
+      "h": 32.16
+    },
+    {
+      "id": "488327-28",
+      "h": 32.14
+    },
+    {
+      "id": "489548-6",
+      "h": 32.12
+    },
+    {
+      "id": "489548-5",
+      "h": 29.95
+    },
+    {
+      "id": "488327-26",
+      "h": 29.29
+    },
+    {
+      "id": "488327-25",
+      "h": 28.57
+    },
+    {
+      "id": "338922-15",
+      "h": 27.96
+    },
+    {
+      "id": "489548-4",
+      "h": 27.95
+    },
+    {
+      "id": "488327-23",
+      "h": 27.9
+    }
+  ],
+  "trees_in_scene": 1144,
+  "ground_texture_px": [
+    5888,
+    5120
+  ],
+  "ground_texture_source_px": [
+    5888,
+    5120
+  ],
+  "uv_fit_max_residual_m": 4.328135240900706e-06,
+  "ground_median_filter_px": 5,
+  "frames": 12,
+  "lidar_buildings_shaped": 980,
+  "lidar_fallback_single_height": 8,
+  "lidar_parts": 2427,
+  "lidar_terrace_parts": 0,
+  "lidar_stadiums": [],
+  "lidar_structures": 26,
+  "lidar_structure_parts": 55,
+  "lidar_structure_area_m2": 3570.6,
+  "lidar_structures_dropped_photo": 6,
+  "lidar_highway_mask": true,
+  "lidar_highway_masked_m2": 0.0,
+  "lidar_rail_mask": true,
+  "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "girard_college": {
+      "kit": "colonnade_portico",
+      "prisms": 37,
+      "tubes": 0,
+      "facet_groups": 5,
+      "replaced_parts": 7,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 2,
+        "rms_m": 1.84,
+        "worst_m": -2.17
+      }
+    }
+  },
+  "facade_join": {
+    "address": 19,
+    "point": 8,
+    "unmatched": 13,
+    "parcel": 2335
+  },
+  "facade_match_rate": 0.995,
+  "facade_styles": {
+    "row_typical": 1164,
+    "apartment_low": 284,
+    "twin": 282,
+    "row_modern": 222,
+    "row_porch": 218,
+    "institutional": 55,
+    "other": 47,
+    "mixed_storefront": 45,
+    "row_postwar": 34,
+    "detached": 6,
+    "warehouse": 5
+  },
+  "facade_materials": {
+    "brick": 2349,
+    "frame": 7,
+    "stone": 6
+  },
+  "facade_colour_source": {
+    "palette": 2347,
+    "aerial": 15
+  },
+  "facade_osm_footprints": 0,
+  "facade_osm_items": 0,
+  "facade_street_fronts": 262,
+  "facade_unmatched": "plain walls (no facade)"
+}

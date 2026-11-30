@@ -1,0 +1,899 @@
+{
+ "slug": "comcast_center",
+ "name": "Comcast Center",
+ "wikidata": "Q1113808",
+ "kit": "tower_stages",
+ "about": "Robert A.M. Stern's 58-story tower (2008) on JFK Boulevard, 975 ft: a shaft of silvery, lightly tinted glass with no projecting frames, its long side east-west, the corners pleated in clear glass; near the top the north and south faces step back (the 'cutouts') to the highest occupied floor (266.7 m) and the east and west faces to 269.7 m, around the central crown, a glass-clad steel box to 296.7 m. The 120 ft Winter Garden faces the plaza on JFK; low lobby wings stand on the west. Plan and heights from the OpenStreetMap parts, checked on the LiDAR.",
+ "footprint": {
+  "polygon": [
+   [
+    -75.1690485,
+    39.9549516
+   ],
+   [
+    -75.1690267,
+    39.9550418
+   ],
+   [
+    -75.168806,
+    39.9550118
+   ],
+   [
+    -75.168804,
+    39.9550207
+   ],
+   [
+    -75.1687441,
+    39.9550125
+   ],
+   [
+    -75.1687366,
+    39.9550451
+   ],
+   [
+    -75.1681774,
+    39.9549691
+   ],
+   [
+    -75.1681849,
+    39.9549365
+   ],
+   [
+    -75.1681268,
+    39.9549286
+   ],
+   [
+    -75.1681394,
+    39.9548737
+   ],
+   [
+    -75.1680884,
+    39.9548668
+   ],
+   [
+    -75.1681419,
+    39.9546334
+   ],
+   [
+    -75.1681875,
+    39.9546396
+   ],
+   [
+    -75.1682131,
+    39.954528
+   ],
+   [
+    -75.1683028,
+    39.9545402
+   ],
+   [
+    -75.168307,
+    39.9545218
+   ],
+   [
+    -75.1683121,
+    39.9544996
+   ],
+   [
+    -75.1683182,
+    39.9545004
+   ],
+   [
+    -75.168325,
+    39.9544708
+   ],
+   [
+    -75.1683319,
+    39.9544406
+   ],
+   [
+    -75.168339,
+    39.9544096
+   ],
+   [
+    -75.1683446,
+    39.9544103
+   ],
+   [
+    -75.1683564,
+    39.954359
+   ],
+   [
+    -75.1688038,
+    39.9544198
+   ],
+   [
+    -75.1687929,
+    39.9544671
+   ],
+   [
+    -75.1688054,
+    39.9544688
+   ],
+   [
+    -75.1687988,
+    39.9544976
+   ],
+   [
+    -75.1687926,
+    39.9545247
+   ],
+   [
+    -75.1687843,
+    39.9545609
+   ],
+   [
+    -75.1687904,
+    39.9545625
+   ],
+   [
+    -75.1687864,
+    39.9545798
+   ],
+   [
+    -75.1687821,
+    39.9545988
+   ],
+   [
+    -75.1688291,
+    39.9546052
+   ],
+   [
+    -75.1688278,
+    39.9546107
+   ],
+   [
+    -75.1688821,
+    39.9546181
+   ],
+   [
+    -75.1688735,
+    39.9546557
+   ],
+   [
+    -75.1688735,
+    39.9546558
+   ],
+   [
+    -75.168879,
+    39.9546566
+   ],
+   [
+    -75.1688735,
+    39.9546805
+   ],
+   [
+    -75.1690205,
+    39.9547004
+   ],
+   [
+    -75.169037,
+    39.9546289
+   ],
+   [
+    -75.1690579,
+    39.9546318
+   ],
+   [
+    -75.169165,
+    39.9546463
+   ],
+   [
+    -75.1691956,
+    39.9546505
+   ],
+   [
+    -75.1691932,
+    39.954661
+   ],
+   [
+    -75.1691919,
+    39.9546666
+   ],
+   [
+    -75.169173,
+    39.9547547
+   ],
+   [
+    -75.1691209,
+    39.9547482
+   ],
+   [
+    -75.1690921,
+    39.9547446
+   ],
+   [
+    -75.1690898,
+    39.9547555
+   ],
+   [
+    -75.1690485,
+    39.9549516
+   ]
+  ],
+  "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0",
+  "note": "L&I footprint objectid 115025 (1701 JOHN F KENNEDY BLVD # 1): the tower, Winter Garden and lobbies. OSM way 42785026 outlines the same building; its parts are listed below.",
+  "replaces": {
+   "li_footprint_ids": [
+    115025
+   ],
+   "osm_ways": [
+    42785026,
+    333339072,
+    336855442,
+    336855440,
+    336855449,
+    336855450,
+    336855451,
+    336855441,
+    336875908,
+    336855448,
+    336875907,
+    336875906
+   ]
+  }
+ },
+ "dims": {
+  "ground_navd88_m": {
+   "value": 10.44,
+   "unit": "m NAVD88",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median classified-ground return in a 3-15 m ring around L&I 115025 (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_center.json)."
+  },
+  "height_total_m": {
+   "value": 297.18,
+   "unit": "m",
+   "source": "https://www.inquirer.com/philly/news/year-in-review/20080530_Comcast_Center__Phila_s_tallest_building__is_clean-lined_and_dignified.html",
+   "note": "Published as 975 ft. Inga Saffron, Inquirer, May 30, 2008: 'The 975-foot Comcast Center'; Enclos (https://enclos.com/?p=2480) agrees. The LiDAR's top: 298.1 m (L&I 115025)."
+  },
+  "crown_m": {
+   "value": 296.726,
+   "unit": "m",
+   "source": "https://www.openstreetmap.org/way/333339072",
+   "note": "The central crown, OSM height=296.726 (CTBUH's 974 ft architectural top, from a search snippet); the LiDAR's median inside it is 295.8 m."
+  },
+  "occupied_m": {
+   "value": 266.703,
+   "unit": "m",
+   "source": "https://www.openstreetmap.org/way/336855442",
+   "note": "The north and south faces' step, OSM height=266.703 (CTBUH's highest occupied floor, 875 ft, from a search snippet); LiDAR median 267.1 m on the north part."
+  },
+  "east_west_m": {
+   "value": 269.748,
+   "unit": "m",
+   "source": "https://www.openstreetmap.org/way/336855449",
+   "note": "The east and west faces' step, OSM height=269.748; the LiDAR's median there (about 251 m) is pulled down by the pleated corners inside the parts."
+  },
+  "south_band_m": {
+   "value": 69.0,
+   "unit": "m",
+   "source": "https://www.openstreetmap.org/way/336855451",
+   "note": "The strip between the shaft and the Winter Garden, OSM height=69; the LiDAR there catches the tower's south wall (median 154 m), so OSM's figure is used."
+  },
+  "winter_garden_m": {
+   "value": 36.576,
+   "unit": "m",
+   "source": "https://enclos.com/?p=2480",
+   "note": "Published as 120 ft. Enclos: 'A 120' tall public winter garden clad entirely by glass sits at the base of the tower'; Saffron: '120-foot-high Winter Garden'. LiDAR median 36.8 m inside OSM way 336855441."
+  },
+  "lobby_nw_m": {
+   "value": 16.57,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height inside OSM way 336875908 (the northwest lobby wing) (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_center.json)."
+  },
+  "lobby_w_m": {
+   "value": 12.08,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height inside OSM way 336855448 (the west lobby wing) (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_center.json)."
+  },
+  "lobby_sw_m": {
+   "value": 9.61,
+   "unit": "m above ground",
+   "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+   "note": "Measured: median surface height inside OSM way 336875907 (the southwest lobby wing) (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_center.json)."
+  },
+  "floor_height_m": {
+   "value": 4.877,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Enclos gives '15' to 17' floor heights'; the middle, 16 ft."
+  },
+  "module_m": {
+   "value": 1.5,
+   "unit": "m",
+   "estimate": true,
+   "reason": "Mullion spacing not published (research notes); drawn at 1.5 m like One Liberty's, near the smallest mark the drawing keeps."
+  }
+ },
+ "colors": {
+  "glass": {
+   "rgb": [
+    167,
+    185,
+    200
+   ],
+   "source": "https://commons.wikimedia.org/wiki/File:Comcast_Philly.JPG",
+   "method": "photo",
+   "photo": {
+    "file": "data/landmarks/refs/comcast_center/0_wikimedia_commons.jpg",
+    "box": [
+     800,
+     450,
+     1100,
+     900
+    ],
+    "drop_dark": 0.25
+   },
+   "note": "The shaft's glass high on the south face, sky reflection included: median of the box (pixels x0, y0, x1, y1), darkest 25% dropped. Reference photo, a modeling reference only."
+  },
+  "glass_clear": {
+   "rgb": [
+    196,
+    214,
+    222
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "The crown and corners in ultra-clear low-iron (Starphire) glass (Saffron; Enclos); lighter than the shaft, our pick."
+  },
+  "mullion": {
+   "rgb": [
+    168,
+    176,
+    184
+   ],
+   "estimate": true,
+   "method": "report",
+   "reason": "Silvery glass with no projecting frames (Saffron); thin light lines so the floors show, our pick."
+  },
+  "roof": {
+   "rgb": [
+    174,
+    173,
+    160
+   ],
+   "source": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2024_3in/MapServer",
+   "method": "aerial",
+   "aerial": {
+    "outline": "li:115025"
+   },
+   "note": "The roofs seen from above: median of the lit pixels (darkest 25% dropped) inside li 115025 in the 2024 aerial (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_center.json)."
+  }
+ },
+ "kit_params": {
+  "parts": [
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1682599,
+       39.9548831
+      ],
+      [
+       -75.1682469,
+       39.9549458
+      ],
+      [
+       -75.1685015,
+       39.9549766
+      ],
+      [
+       -75.1686976,
+       39.9550004
+      ],
+      [
+       -75.1687004,
+       39.954987
+      ],
+      [
+       -75.1687105,
+       39.9549386
+      ],
+      [
+       -75.1684813,
+       39.9549106
+      ],
+      [
+       -75.1682599,
+       39.9548831
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/336855442",
+     "note": "OSM way 336855442, the north face to the step (ODbL)."
+    },
+    "eave_m": "occupied_m",
+    "wall_color": "glass",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "curtain": {
+     "glass_color": "glass",
+     "mullion_color": "mullion",
+     "floor_m": "floor_height_m",
+     "module_m": "module_m"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.16876,
+       39.9547094
+      ],
+      [
+       -75.1685341,
+       39.9546815
+      ],
+      [
+       -75.1683104,
+       39.9546539
+      ],
+      [
+       -75.168322,
+       39.9545941
+      ],
+      [
+       -75.1687729,
+       39.9546486
+      ],
+      [
+       -75.16876,
+       39.9547094
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/336855440",
+     "note": "OSM way 336855440, the south face to the step (ODbL)."
+    },
+    "eave_m": "occupied_m",
+    "wall_color": "glass",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "curtain": {
+     "glass_color": "glass",
+     "mullion_color": "mullion",
+     "floor_m": "floor_height_m",
+     "module_m": "module_m"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.168235,
+       39.9548633
+      ],
+      [
+       -75.1681393,
+       39.9548517
+      ],
+      [
+       -75.1681784,
+       39.9546614
+      ],
+      [
+       -75.168226,
+       39.9546671
+      ],
+      [
+       -75.168274,
+       39.9546729
+      ],
+      [
+       -75.168254,
+       39.9547703
+      ],
+      [
+       -75.168235,
+       39.9548633
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/336855449",
+     "note": "OSM way 336855449, the east face (ODbL)."
+    },
+    "eave_m": "east_west_m",
+    "wall_color": "glass",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "curtain": {
+     "glass_color": "glass",
+     "mullion_color": "mullion",
+     "floor_m": "floor_height_m",
+     "module_m": "module_m"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1687832,
+       39.9547267
+      ],
+      [
+       -75.1688291,
+       39.9547323
+      ],
+      [
+       -75.1688788,
+       39.9547384
+      ],
+      [
+       -75.1688469,
+       39.9548923
+      ],
+      [
+       -75.168838,
+       39.9549351
+      ],
+      [
+       -75.1687425,
+       39.9549234
+      ],
+      [
+       -75.1687832,
+       39.9547267
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/336855450",
+     "note": "OSM way 336855450, the west face (ODbL)."
+    },
+    "eave_m": "east_west_m",
+    "wall_color": "glass",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "curtain": {
+     "glass_color": "glass",
+     "mullion_color": "mullion",
+     "floor_m": "floor_height_m",
+     "module_m": "module_m"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1687386,
+       39.9549421
+      ],
+      [
+       -75.1687425,
+       39.9549234
+      ],
+      [
+       -75.1687832,
+       39.9547267
+      ],
+      [
+       -75.1687861,
+       39.9547121
+      ],
+      [
+       -75.16876,
+       39.9547094
+      ],
+      [
+       -75.1685341,
+       39.9546815
+      ],
+      [
+       -75.1683104,
+       39.9546539
+      ],
+      [
+       -75.1682783,
+       39.9546506
+      ],
+      [
+       -75.168274,
+       39.9546729
+      ],
+      [
+       -75.168254,
+       39.9547703
+      ],
+      [
+       -75.168235,
+       39.9548633
+      ],
+      [
+       -75.1682317,
+       39.9548796
+      ],
+      [
+       -75.1682599,
+       39.9548831
+      ],
+      [
+       -75.1684813,
+       39.9549106
+      ],
+      [
+       -75.1687105,
+       39.9549386
+      ],
+      [
+       -75.1687386,
+       39.9549421
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/333339072",
+     "note": "OSM way 333339072, the central shaft and crown (ODbL)."
+    },
+    "eave_m": "crown_m",
+    "wall_color": "glass",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "curtain": {
+     "glass_color": "glass_clear",
+     "mullion_color": "mullion",
+     "floor_m": "floor_height_m",
+     "module_m": "module_m"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1687729,
+       39.9546486
+      ],
+      [
+       -75.1687821,
+       39.9546044
+      ],
+      [
+       -75.1683305,
+       39.9545498
+      ],
+      [
+       -75.168322,
+       39.9545941
+      ],
+      [
+       -75.1687729,
+       39.9546486
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/336855451",
+     "note": "OSM way 336855451, between the shaft and the Winter Garden (ODbL)."
+    },
+    "eave_m": "south_band_m",
+    "wall_color": "glass",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "curtain": {
+     "glass_color": "glass",
+     "mullion_color": "mullion",
+     "floor_m": "floor_height_m",
+     "module_m": "module_m"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1687821,
+       39.9546044
+      ],
+      [
+       -75.1683305,
+       39.9545498
+      ],
+      [
+       -75.1683531,
+       39.9544402
+      ],
+      [
+       -75.1688047,
+       39.954495
+      ],
+      [
+       -75.1687821,
+       39.9546044
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/336855441",
+     "note": "OSM way 336855441, the Winter Garden (ODbL)."
+    },
+    "eave_m": "winter_garden_m",
+    "wall_color": "glass_clear",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    },
+    "curtain": {
+     "glass_color": "glass_clear",
+     "mullion_color": "mullion",
+     "floor_m": {
+      "value": 4.064,
+      "unit": "m",
+      "estimate": true,
+      "reason": "The Winter Garden's glass in nine bands ('nine-story glass winter garden', Thornton Tomasetti)."
+     },
+     "module_m": "module_m"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1690612,
+       39.9549187
+      ],
+      [
+       -75.1690389,
+       39.9550287
+      ],
+      [
+       -75.1687004,
+       39.954987
+      ],
+      [
+       -75.1687105,
+       39.9549386
+      ],
+      [
+       -75.1687386,
+       39.9549421
+      ],
+      [
+       -75.1687425,
+       39.9549234
+      ],
+      [
+       -75.168838,
+       39.9549351
+      ],
+      [
+       -75.1688469,
+       39.9548923
+      ],
+      [
+       -75.1690612,
+       39.9549187
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/336875908",
+     "note": "OSM way 336875908, a low lobby wing (ODbL)."
+    },
+    "eave_m": "lobby_nw_m",
+    "wall_color": "glass",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1688469,
+       39.9548923
+      ],
+      [
+       -75.1690612,
+       39.9549187
+      ],
+      [
+       -75.1690843,
+       39.9548057
+      ],
+      [
+       -75.1688703,
+       39.9547797
+      ],
+      [
+       -75.1688469,
+       39.9548923
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/336855448",
+     "note": "OSM way 336855448, a low lobby wing (ODbL)."
+    },
+    "eave_m": "lobby_w_m",
+    "wall_color": "glass",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   },
+   {
+    "type": "block",
+    "outline": {
+     "value": [
+      [
+       -75.1691201,
+       39.9546317
+      ],
+      [
+       -75.1690987,
+       39.9547366
+      ],
+      [
+       -75.1690843,
+       39.9548057
+      ],
+      [
+       -75.1688703,
+       39.9547797
+      ],
+      [
+       -75.1688788,
+       39.9547384
+      ],
+      [
+       -75.1688906,
+       39.9546817
+      ],
+      [
+       -75.1690335,
+       39.954699
+      ],
+      [
+       -75.1690492,
+       39.954623
+      ],
+      [
+       -75.1691201,
+       39.9546317
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://www.openstreetmap.org/way/336875907",
+     "note": "OSM way 336875907, a low lobby wing (ODbL)."
+    },
+    "eave_m": "lobby_sw_m",
+    "wall_color": "glass",
+    "roof": {
+     "form": "flat",
+     "color": "roof"
+    }
+   }
+  ],
+  "windows": "the glass curtain-wall shader (curtain) on the shaft, crown and Winter Garden, as One Liberty's"
+ },
+ "credits": [
+  "OpenStreetMap data (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "LiDAR: City of Philadelphia 2022 classified LiDAR via PASDA (https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154)",
+  "Aerial: City of Philadelphia 2024 3-inch imagery (CityImagery_2024_3in)",
+  "Footprints: City of Philadelphia L&I building footprints (OpenDataPhilly)",
+  "Reference photo: Smallbones / Wikimedia Commons, public domain, https://commons.wikimedia.org/wiki/File:Comcast_Philly.JPG"
+ ],
+ "review": {
+  "open_questions": [
+   "The pleated corners and the cutouts' floor range aren't published; the OSM parts' steps stand in.",
+   "OSM's 69 m for the strip south of the shaft can't be checked on the LiDAR (the tower's wall spills into it).",
+   "The plaza canopy (OSM way 336875906, 10 m) isn't modeled."
+  ]
+ }
+}
