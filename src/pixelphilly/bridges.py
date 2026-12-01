@@ -273,8 +273,27 @@ def lines_for(cfg, frame):
     # Bridges modeled in 3D (config/bridge_structures.json, "bridge_structures":
     # true) get structure_protect instead: their band and water-level deck
     # mask assume a deck at y = 0. Every line on them is clipped out, City
-    # centerlines and rail included
-    return clip_lines(out, structure_corridor_for(cfg, frame))
+    # centerlines and rail included. The hand-modeled landmark bridges
+    # ("landmarks3d") too, where their photo deck is painted out to river
+    # (Phase 4, Nov. 30): a water-level deck mask there kept that river from
+    # the repaint
+    from shapely.ops import unary_union
+
+    return clip_lines(out, unary_union([structure_corridor_for(cfg, frame), landmark_corridor_for(cfg, frame)]))
+
+
+def landmark_corridor_for(cfg, frame):
+    """Local-m plan where the config's landmark bridges paint the photo deck
+    out (landmarks3d.bridge_deck_plan); empty without "landmarks3d" or
+    without raised decks."""
+    from shapely.geometry import Polygon
+
+    if not cfg.get("landmarks3d"):
+        return Polygon()
+    from . import landmarks3d
+
+    built = landmarks3d.built_for(cfg, frame)
+    return landmarks3d.bridge_deck_plan(built) if built else Polygon()
 
 
 def water_local(cfg, frame):

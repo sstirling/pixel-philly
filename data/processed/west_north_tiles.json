@@ -5,7 +5,7 @@
     "frames": [
       "frame_11_11"
     ],
-    "buildings": 1897,
+    "buildings": 1943,
     "trees": 200,
     "texture_px": [
       5632,
@@ -61,7 +61,7 @@
       "frame_14_03",
       "frame_15_03"
     ],
-    "buildings": 3040,
+    "buildings": 3107,
     "trees": 9419,
     "texture_px": [
       10752,
@@ -89,7 +89,7 @@
       "frame_14_07",
       "frame_15_07"
     ],
-    "buildings": 10452,
+    "buildings": 10483,
     "trees": 10061,
     "texture_px": [
       12544,
@@ -117,7 +117,7 @@
       "frame_14_11",
       "frame_15_11"
     ],
-    "buildings": 22760,
+    "buildings": 22906,
     "trees": 3870,
     "texture_px": [
       12288,

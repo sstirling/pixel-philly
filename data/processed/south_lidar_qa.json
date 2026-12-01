@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 115885,
-  "buildings_in_scene": 257206,
+  "buildings_in_scene": 258927,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 115358,
@@ -1793,47 +1793,47 @@
   ],
   "tallest_buildings_m": [
     {
-      "id": "418347-14",
-      "h": 345.32
+      "id": "lm-comcast_technology_center-block-5",
+      "h": 341.68
     },
     {
-      "id": "418347-12",
-      "h": 341.96
+      "id": "lm-comcast_technology_center-block-4",
+      "h": 303.28
     },
     {
-      "id": "418347-13",
-      "h": 341.96
+      "id": "lm-comcast_center-block-4",
+      "h": 296.73
     },
     {
-      "id": "418347-11",
-      "h": 303.45
+      "id": "lm-comcast_technology_center-block-3",
+      "h": 277.67
     },
     {
-      "id": "115025-22",
-      "h": 296.62
+      "id": "lm-comcast_center-block-2",
+      "h": 269.75
     },
     {
-      "id": "418347-9",
-      "h": 294.24
+      "id": "lm-comcast_center-block-3",
+      "h": 269.75
     },
     {
-      "id": "115025-19",
-      "h": 290.25
+      "id": "lm-comcast_center-block-0",
+      "h": 266.7
     },
     {
-      "id": "115025-18",
-      "h": 290.2
+      "id": "lm-comcast_center-block-1",
+      "h": 266.7
     },
     {
-      "id": "115025-20",
-      "h": 290.2
+      "id": "lm-liberty_place-stage-10",
+      "h": 243.04
     },
     {
-      "id": "115025-17",
-      "h": 290.19
+      "id": "lm-liberty_place-stage-9",
+      "h": 243.0
     }
   ],
-  "trees_in_scene": 56570,
+  "trees_in_scene": 56569,
   "render_tiles": 58,
   "max_ground_texture_px": 12544,
   "uv_fit_max_residual_m": 9.871967517281085e-05,
@@ -2360,6 +2360,528 @@
       }
     }
   },
+  "landmarks3d": {
+    "30th_street_station": {
+      "kit": "colonnade_portico",
+      "prisms": 17,
+      "tubes": 0,
+      "facet_groups": 2,
+      "replaced_parts": 54,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 5,
+        "rms_m": 17.35,
+        "worst_m": 27.88
+      }
+    },
+    "academy_natural_sciences": {
+      "kit": "block_detail",
+      "prisms": 7,
+      "tubes": 0,
+      "facet_groups": 5,
+      "replaced_parts": 37,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 7,
+        "rms_m": 3.92,
+        "worst_m": -9.15
+      }
+    },
+    "art_museum": {
+      "kit": "colonnade_portico",
+      "prisms": 11,
+      "tubes": 0,
+      "facet_groups": 6,
+      "replaced_parts": 26,
+      "notes": [
+        "portico not placed: west",
+        "portico not placed: north and south wings"
+      ],
+      "landmark_fit": {
+        "parts": 3,
+        "rms_m": 6.97,
+        "worst_m": -8.82
+      }
+    },
+    "boathouse_row": {
+      "kit": "gabled_row",
+      "prisms": 24,
+      "tubes": 0,
+      "facet_groups": 15,
+      "replaced_parts": 106,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 12,
+        "rms_m": 6.16,
+        "worst_m": -10.24
+      }
+    },
+    "carpenters_hall": {
+      "kit": "steeple_block",
+      "prisms": 7,
+      "tubes": 0,
+      "facet_groups": 10,
+      "replaced_parts": 8,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 5,
+        "rms_m": 2.48,
+        "worst_m": -3.73
+      }
+    },
+    "cathedral_basilica": {
+      "kit": "church",
+      "prisms": 14,
+      "tubes": 0,
+      "facet_groups": 21,
+      "replaced_parts": 31,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 9,
+        "rms_m": 7.2,
+        "worst_m": -20.18
+      }
+    },
+    "christ_church": {
+      "kit": "church",
+      "prisms": 9,
+      "tubes": 0,
+      "facet_groups": 11,
+      "replaced_parts": 10,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 7,
+        "rms_m": 9.5,
+        "worst_m": -16.56
+      }
+    },
+    "citizens_bank_park": {
+      "kit": "stadium_bowl",
+      "prisms": 220,
+      "tubes": 0,
+      "facet_groups": 7,
+      "replaced_parts": 187,
+      "notes": [
+        "video boards, light towers and scoreboards are not placed (positions not in the dossier)"
+      ],
+      "landmark_fit": {
+        "parts": 219,
+        "rms_m": 6.65,
+        "worst_m": 26.74
+      }
+    },
+    "city_hall": {
+      "kit": "mansard_tower",
+      "prisms": 158,
+      "tubes": 0,
+      "facet_groups": 43,
+      "replaced_parts": 68,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 31,
+        "rms_m": 22.94,
+        "worst_m": -59.56
+      }
+    },
+    "college_hall": {
+      "kit": "steeple_block",
+      "prisms": 7,
+      "tubes": 0,
+      "facet_groups": 18,
+      "replaced_parts": 28,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 7,
+        "rms_m": 7.95,
+        "worst_m": -8.47
+      }
+    },
+    "comcast_center": {
+      "kit": "tower_stages",
+      "prisms": 10,
+      "tubes": 0,
+      "facet_groups": 0,
+      "replaced_parts": 23,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 10,
+        "rms_m": 87.88,
+        "worst_m": -197.41
+      }
+    },
+    "comcast_technology_center": {
+      "kit": "tower_stages",
+      "prisms": 6,
+      "tubes": 0,
+      "facet_groups": 1,
+      "replaced_parts": 15,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 6,
+        "rms_m": 61.66,
+        "worst_m": -129.55
+      }
+    },
+    "connecting_railroad_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 317,
+      "tubes": 20,
+      "facet_groups": 5,
+      "replaced_parts": 0,
+      "notes": []
+    },
+    "convention_center": {
+      "kit": "shed",
+      "prisms": 32,
+      "tubes": 0,
+      "facet_groups": 107,
+      "replaced_parts": 160,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 32,
+        "rms_m": 2.61,
+        "worst_m": -7.15
+      }
+    },
+    "divine_lorraine": {
+      "kit": "tower_stages",
+      "prisms": 6,
+      "tubes": 0,
+      "facet_groups": 8,
+      "replaced_parts": 13,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 6,
+        "rms_m": 3.54,
+        "worst_m": 6.73
+      }
+    },
+    "eastern_state": {
+      "kit": "walled_complex",
+      "prisms": 80,
+      "tubes": 0,
+      "facet_groups": 24,
+      "replaced_parts": 128,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 15,
+        "rms_m": 1.19,
+        "worst_m": 3.11
+      }
+    },
+    "elfreths_alley": {
+      "kit": "gabled_row",
+      "prisms": 31,
+      "tubes": 0,
+      "facet_groups": 59,
+      "replaced_parts": 84,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 31,
+        "rms_m": 6.89,
+        "worst_m": -18.34
+      }
+    },
+    "fairmount_water_works": {
+      "kit": "colonnade_portico",
+      "prisms": 52,
+      "tubes": 0,
+      "facet_groups": 10,
+      "replaced_parts": 24,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 9,
+        "rms_m": 3.38,
+        "worst_m": -8.92
+      }
+    },
+    "fisher_fine_arts_library": {
+      "kit": "steeple_block",
+      "prisms": 6,
+      "tubes": 0,
+      "facet_groups": 9,
+      "replaced_parts": 38,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 6,
+        "rms_m": 3.12,
+        "worst_m": -6.42
+      }
+    },
+    "franklin_institute": {
+      "kit": "colonnade_portico",
+      "prisms": 20,
+      "tubes": 0,
+      "facet_groups": 8,
+      "replaced_parts": 74,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 5,
+        "rms_m": 14.04,
+        "worst_m": 21.77
+      }
+    },
+    "girard_college": {
+      "kit": "colonnade_portico",
+      "prisms": 37,
+      "tubes": 0,
+      "facet_groups": 5,
+      "replaced_parts": 9,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 2,
+        "rms_m": 1.84,
+        "worst_m": -2.18
+      }
+    },
+    "girard_point_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 2391,
+      "tubes": 179,
+      "facet_groups": 4,
+      "replaced_parts": 0,
+      "notes": []
+    },
+    "gloria_dei": {
+      "kit": "church",
+      "prisms": 9,
+      "tubes": 0,
+      "facet_groups": 13,
+      "replaced_parts": 10,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 8,
+        "rms_m": 7.82,
+        "worst_m": -14.77
+      }
+    },
+    "independence_hall": {
+      "kit": "steeple_block",
+      "prisms": 20,
+      "tubes": 0,
+      "facet_groups": 16,
+      "replaced_parts": 17,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 19,
+        "rms_m": 5.73,
+        "worst_m": -15.15
+      }
+    },
+    "liberty_place": {
+      "kit": "tower_stages",
+      "prisms": 11,
+      "tubes": 1,
+      "facet_groups": 9,
+      "replaced_parts": 49,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 9,
+        "rms_m": 56.65,
+        "worst_m": -166.87
+      }
+    },
+    "lincoln_financial_field": {
+      "kit": "stadium_bowl",
+      "prisms": 134,
+      "tubes": 0,
+      "facet_groups": 8,
+      "replaced_parts": 202,
+      "notes": [
+        "video boards, light towers and scoreboards are not placed (positions not in the dossier)"
+      ],
+      "landmark_fit": {
+        "parts": 129,
+        "rms_m": 13.22,
+        "worst_m": 49.67
+      }
+    },
+    "lit_brothers": {
+      "kit": "block_detail",
+      "prisms": 7,
+      "tubes": 0,
+      "facet_groups": 3,
+      "replaced_parts": 75,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 7,
+        "rms_m": 17.48,
+        "worst_m": 30.25
+      }
+    },
+    "merchants_exchange": {
+      "kit": "colonnade_portico",
+      "prisms": 23,
+      "tubes": 0,
+      "facet_groups": 9,
+      "replaced_parts": 5,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 4,
+        "rms_m": 7.64,
+        "worst_m": 13.6
+      }
+    },
+    "old_st_josephs": {
+      "kit": "church",
+      "prisms": 3,
+      "tubes": 0,
+      "facet_groups": 4,
+      "replaced_parts": 8,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 3,
+        "rms_m": 4.79,
+        "worst_m": -6.64
+      }
+    },
+    "pafa": {
+      "kit": "block_detail",
+      "prisms": 4,
+      "tubes": 0,
+      "facet_groups": 6,
+      "replaced_parts": 15,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 4,
+        "rms_m": 5.59,
+        "worst_m": -8.03
+      }
+    },
+    "parkway_central_library": {
+      "kit": "colonnade_portico",
+      "prisms": 29,
+      "tubes": 0,
+      "facet_groups": 8,
+      "replaced_parts": 32,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 5,
+        "rms_m": 13.58,
+        "worst_m": 22.15
+      }
+    },
+    "penn_museum": {
+      "kit": "block_detail",
+      "prisms": 17,
+      "tubes": 0,
+      "facet_groups": 17,
+      "replaced_parts": 67,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 17,
+        "rms_m": 3.19,
+        "worst_m": -7.81
+      }
+    },
+    "platt_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 558,
+      "tubes": 154,
+      "facet_groups": 4,
+      "replaced_parts": 50,
+      "notes": []
+    },
+    "psfs": {
+      "kit": "tower_stages",
+      "prisms": 11,
+      "tubes": 0,
+      "facet_groups": 3,
+      "replaced_parts": 19,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 10,
+        "rms_m": 35.34,
+        "worst_m": -110.79
+      }
+    },
+    "reading_terminal": {
+      "kit": "shed",
+      "prisms": 11,
+      "tubes": 0,
+      "facet_groups": 5,
+      "replaced_parts": 62,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 11,
+        "rms_m": 22.39,
+        "worst_m": -70.95
+      }
+    },
+    "rodin_museum": {
+      "kit": "colonnade_portico",
+      "prisms": 7,
+      "tubes": 0,
+      "facet_groups": 0,
+      "replaced_parts": 4,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 3,
+        "rms_m": 2.65,
+        "worst_m": -3.29
+      }
+    },
+    "second_bank": {
+      "kit": "colonnade_portico",
+      "prisms": 22,
+      "tubes": 0,
+      "facet_groups": 10,
+      "replaced_parts": 4,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 4,
+        "rms_m": 3.1,
+        "worst_m": -3.34
+      }
+    },
+    "union_league": {
+      "kit": "mansard",
+      "prisms": 6,
+      "tubes": 0,
+      "facet_groups": 8,
+      "replaced_parts": 33,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 5,
+        "rms_m": 10.21,
+        "worst_m": -18.84
+      }
+    },
+    "university_ave_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 32,
+      "tubes": 0,
+      "facet_groups": 3,
+      "replaced_parts": 0,
+      "notes": []
+    },
+    "wanamakers": {
+      "kit": "block_detail",
+      "prisms": 4,
+      "tubes": 0,
+      "facet_groups": 3,
+      "replaced_parts": 24,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 4,
+        "rms_m": 2.66,
+        "worst_m": -4.96
+      }
+    },
+    "xfinity_mobile_arena": {
+      "kit": "arena_dome",
+      "prisms": 1,
+      "tubes": 0,
+      "facet_groups": 2,
+      "replaced_parts": 20,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 1,
+        "rms_m": 8.89,
+        "worst_m": -8.89
+      }
+    }
+  },
   "facade_join": {
     "parcel": 114589,
     "unmatched": 491,
@@ -2399,9 +2921,11 @@
   "facade_osm_items": 867,
   "facade_street_fronts": 15626,
   "facade_unmatched": "plain walls (no facade)",
-  "lawn_corrected_px": 175739283,
-  "lawn_park_px": 325006208,
-  "lawn_woods_px": 13234845,
-  "bridge_shadow_px": 26404294,
-  "bridge_deck_ground_px": 17694516
+  "lawn_corrected_px": 175635243,
+  "lawn_park_px": 321313979,
+  "lawn_woods_px": 13053613,
+  "bridge_shadow_px": 20391438,
+  "bridge_deck_ground_px": 39054836,
+  "bridge_deck_shadow_kept_px": 1948823,
+  "landmark_field_px": 64941
 }

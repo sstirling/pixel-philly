@@ -1,5 +1,37 @@
 # Changelog
 
+## 2026-11-30: v19 landmarks, Phase 4 (wired into the regions, renders only)
+
+- **Decision (Stephen, Nov. 30):** wire the 47 models into the region configs and check them at the regions' 0.293 m/px; merge nothing. The landmarks reach the public map in the 0.2 m/px v19 rebuild, which has its own plan.
+- **Ownership:** new `src/pixelphilly/landmark_regions.py` reads which regions draw each landmark off the kept frame lattices, not the bboxes. `scripts/49_landmark_index.py` writes it to the index as `regions`. Eight landmarks are in more than one region: Girard College, the Penn Museum, Tacony-Palmyra, Girard Point, Platt, University Avenue, the Connecting Railway and Falls (four regions).
+- **Configs:** `"landmarks3d"` lists in eight regions: south_lidar 41, north_lidar 5, southwest 4, east_riverfront 2, west_north 2, lower_northeast 1, upper_north_lidar 1, roxborough 1.
+- **Flag fixes:**
+  - `bridge_shadows` skips the landmark bridges' spans and their painted-out decks (`05_build_scene.shadow_zone`).
+  - `bridges.lines_for` clips the landmark decks (`bridges.landmark_corridor_for`) out of the water-level bands.
+  - `landmarks3d.landmark_zones` unions each facet triangle instead of one convex hull, which had left a tan band at Betsy Ross's New Jersey end.
+- **Approach decks:** ground is now read beside the road (16–60 m out), so embankment ends land on grade; an overhead deck is skipped on a rise as well as a drop; the walk cap is 6 km; `dossier_lib.ease_ground` caps the change in deck height over the ground at 10%, or the grade the ends require.
+- **Tools:** `scripts/54_landmark_frames.py` (frames each region's landmarks change, plus a control ring; `output/landmarks/phase4/frames.json`); `06_render.py --only` takes a comma list; `51_landmark_review.py --regions` (sheet `output/landmarks/review_regions/index.html`; the spot crop is now clipped to the spot's image, since a 6 km approach made it hundreds of megapixels).
+- **Rebuilt (CPU only):** each region's 05, then 06 (color and mask) on its listed and control frames, then 09. All eight pass 09. The v18 renders and masks of those frames are backed up in `renders_pre_landmarks/` and `masks_pre_landmarks/`. Runner: `output/landmarks/phase4/run_regions.py`, log `run_regions.log`.
+
+  | Region | Landmark frames (changed ≥ 5,000 px) | Control frames changed |
+  |---|---|---|
+  | roxborough | 1 (1) | 0 of 5 |
+  | upper_north_lidar | 2 (1) | 0 of 9 |
+  | west_north | 2 (1) | 0 of 9 |
+  | lower_northeast | 5 (3) | 0 of 9 |
+  | north_lidar | 8 (8) | 10 of 37 (tree tints) |
+  | east_riverfront | 13 (12) | 1 of 25 (11 px) |
+  | southwest | 33 (29) | 3 of 64 (one tree tints, 11,018 px; two under 2,200 px, not checked) |
+  | south_lidar | 79 (65) | 12 of 154 (bridge-shadow fill, the largest 43,873 px) |
+
+  Listed frames under 5,000 px are ones a landmark only clips.
+- **Control frames that changed:**
+  - **Tree tints (accepted by Stephen):** `render/render.js` tints trees from one random sequence in list order, so a landmark that drops a woods tree retints every later tree in its render tile. Positions and masks are unchanged.
+  - **Bridge-shadow fill:** around Girard Point, the old `bridge_shadows` fill had smoothed over the photo's shoreline shadows; with the landmark spans skipped, the photo shows through (e.g. south_lidar `frame_25_26`). The fill zone reaches past the model, so the frame list missed it. The smaller south_lidar changes, about 1–2 color levels at river edges, are probably the same fill; not checked one by one.
+- **Tests:** `tests/test_occlusion.py` compares the v18 occlusion tiles against `masks_pre_landmarks/` when a frame has one, since those are the masks the tiles were built from. Full suite: 1,222 passed, 92 skipped.
+- **Test drawings (Gate 2, Stephen's go, Nov. 30):** south_lidar, 10 frames (City Hall ×2, Wanamaker's, the Art Museum, Boathouse Row, Girard Point's river span, Lincoln Financial Field, the Connecting Railway, Eastern State ×2, Cathedral Basilica's block), `--redraw ... --context 1` holding the v18 drawings around them; run `qwen_joint_light8_fac_lm_test`, 16.1 min, about $1.06 (estimate), log `output/landmarks/phase4/draw_test_south.log`. Not merged. Sheet: `output/landmarks/phase4/test_drawings/index.html`. All 10: max shift 0 px, invented color at most 0.12%. The painted models hold at 0.293 m/px; a plain model (Wanamaker's flat roof with two cubes) draws as plainly as it renders. Then east_riverfront, 2 frames (Betsy Ross `frame_17_09`, Tacony-Palmyra `frame_13_01`), same run name, 3.4 min, about $0.22 (estimate), log `draw_test_east.log`: max shift 0 and 1 px, invented color 0.01% and 0.04%. Both bridges keep their piers, trusses and Tacony-Palmyra's arch; the water is the raw drawing's, before any repaint. Gate 2 total: 12 frames, about $1.28 (estimate).
+- **Not touched:** the regions' drawings and `postprocessed/`, the frozen v18 tiles, `viewer/`, `render/render.js`. No tile build, version or upload.
+
 ## 2026-11-28: v19 landmarks, roads on the water under three modeled bridges
 
 - **Problem (Stephen):** the Falls, Girard Point and Betsy Ross drawings had roads drawn on the water. The cause: the ground texture still carried the 2024 aerial's flat photo of each deck. The model's deck stands 10–60 m higher and projects elsewhere on screen, so the photo deck read as a second road on the river: the white ribbon beside Girard Point and the roadway under Betsy Ross.

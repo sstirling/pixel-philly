@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 71986,
-  "buildings_in_scene": 119789,
+  "buildings_in_scene": 120233,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 71650,
@@ -471,7 +471,7 @@
       "h": 74.94
     }
   ],
-  "trees_in_scene": 35395,
+  "trees_in_scene": 35393,
   "height_overrides": [
     {
       "id": 478499,
@@ -499,6 +499,58 @@
   "lidar_highway_masked_m2": 206914.0,
   "lidar_rail_mask": true,
   "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "baptist_temple": {
+      "kit": "church",
+      "prisms": 7,
+      "tubes": 0,
+      "facet_groups": 12,
+      "replaced_parts": 26,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 7,
+        "rms_m": 5.22,
+        "worst_m": -7.08
+      }
+    },
+    "connecting_railroad_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 317,
+      "tubes": 20,
+      "facet_groups": 5,
+      "replaced_parts": 0,
+      "notes": []
+    },
+    "falls_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 67,
+      "tubes": 237,
+      "facet_groups": 0,
+      "replaced_parts": 0,
+      "notes": []
+    },
+    "girard_college": {
+      "kit": "colonnade_portico",
+      "prisms": 37,
+      "tubes": 0,
+      "facet_groups": 5,
+      "replaced_parts": 1,
+      "notes": [],
+      "landmark_fit": {
+        "parts": 2,
+        "rms_m": 1.86,
+        "worst_m": -2.16
+      }
+    },
+    "strawberry_mansion_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 43,
+      "tubes": 239,
+      "facet_groups": 3,
+      "replaced_parts": 0,
+      "notes": []
+    }
+  },
   "facade_join": {
     "parcel": 71467,
     "address": 283,
@@ -536,7 +588,9 @@
   "facade_osm_items": 157,
   "facade_street_fronts": 16856,
   "facade_unmatched": "plain walls (no facade)",
-  "lawn_corrected_px": 217293610,
-  "lawn_park_px": 396648495,
-  "lawn_woods_px": 42986343
+  "lawn_corrected_px": 217181319,
+  "lawn_park_px": 396087875,
+  "lawn_woods_px": 42960279,
+  "bridge_deck_ground_px": 1741264,
+  "bridge_deck_shadow_kept_px": 138359
 }

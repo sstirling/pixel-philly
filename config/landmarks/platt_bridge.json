@@ -7,6 +7,30 @@
  "footprint": {
   "polygon": [
    [
+    -75.2245498,
+    39.8921062
+   ],
+   [
+    -75.224393,
+    39.8921631
+   ],
+   [
+    -75.2239065,
+    39.8923901
+   ],
+   [
+    -75.2229515,
+    39.8928153
+   ],
+   [
+    -75.2222748,
+    39.8931184
+   ],
+   [
+    -75.2222818,
+    39.8931294
+   ],
+   [
     -75.2227522,
     39.8929775
    ],
@@ -131,12 +155,92 @@
     39.8918968
    ],
    [
-    -75.2377621,
-    39.8917534
+    -75.2380445,
+    39.8916087
    ],
    [
-    -75.2378397,
-    39.8918438
+    -75.2385952,
+    39.8913109
+   ],
+   [
+    -75.2390217,
+    39.8910483
+   ],
+   [
+    -75.2394325,
+    39.8907859
+   ],
+   [
+    -75.2399066,
+    39.890484
+   ],
+   [
+    -75.2405926,
+    39.8899199
+   ],
+   [
+    -75.2412386,
+    39.8893028
+   ],
+   [
+    -75.2418053,
+    39.8886994
+   ],
+   [
+    -75.2422632,
+    39.8881127
+   ],
+   [
+    -75.2426213,
+    39.8875981
+   ],
+   [
+    -75.2432654,
+    39.886646
+   ],
+   [
+    -75.24339,
+    39.8866962
+   ],
+   [
+    -75.2427455,
+    39.8876489
+   ],
+   [
+    -75.2423854,
+    39.8881665
+   ],
+   [
+    -75.2419225,
+    39.8887594
+   ],
+   [
+    -75.2413502,
+    39.8893688
+   ],
+   [
+    -75.2406986,
+    39.8899913
+   ],
+   [
+    -75.2400028,
+    39.8905634
+   ],
+   [
+    -75.2395219,
+    39.8908697
+   ],
+   [
+    -75.2391103,
+    39.8911325
+   ],
+   [
+    -75.2386794,
+    39.8913979
+   ],
+   [
+    -75.2381237,
+    39.8916985
    ],
    [
     -75.2375562,
@@ -839,36 +943,272 @@
     39.8920033
    ],
    [
-    -75.2244477,
-    39.8919433
+    -75.2244391,
+    39.8919465
    ],
    [
-    -75.2245473,
-    39.8921071
+    -75.22499,
+    39.8916542
    ],
    [
-    -75.224393,
-    39.8921631
+    -75.2255769,
+    39.8913956
    ],
    [
-    -75.2239065,
-    39.8923901
+    -75.2262554,
+    39.8910791
    ],
    [
-    -75.2229515,
-    39.8928153
+    -75.2266708,
+    39.8909327
    ],
    [
-    -75.2222748,
-    39.8931184
+    -75.2270992,
+    39.8908215
    ],
    [
-    -75.2222818,
-    39.8931294
+    -75.2274599,
+    39.890768
    ],
    [
-    -75.2227522,
-    39.8929775
+    -75.2275041,
+    39.8909456
+   ],
+   [
+    -75.2271588,
+    39.8909969
+   ],
+   [
+    -75.226757,
+    39.8911013
+   ],
+   [
+    -75.2263648,
+    39.8912393
+   ],
+   [
+    -75.2259942,
+    39.8914123
+   ],
+   [
+    -75.2259953,
+    39.8914146
+   ],
+   [
+    -75.2261541,
+    39.8913903
+   ],
+   [
+    -75.2263607,
+    39.8913738
+   ],
+   [
+    -75.2266694,
+    39.8913702
+   ],
+   [
+    -75.2272402,
+    39.8913899
+   ],
+   [
+    -75.22755,
+    39.8913982
+   ],
+   [
+    -75.2277403,
+    39.8914024
+   ],
+   [
+    -75.2278965,
+    39.8913973
+   ],
+   [
+    -75.2280537,
+    39.8913811
+   ],
+   [
+    -75.2282071,
+    39.8913495
+   ],
+   [
+    -75.2283436,
+    39.8913089
+   ],
+   [
+    -75.2284917,
+    39.8912525
+   ],
+   [
+    -75.228721,
+    39.8911248
+   ],
+   [
+    -75.228987,
+    39.8909505
+   ],
+   [
+    -75.2304288,
+    39.8899576
+   ],
+   [
+    -75.230645,
+    39.8898139
+   ],
+   [
+    -75.2308716,
+    39.8896908
+   ],
+   [
+    -75.2310021,
+    39.8896347
+   ],
+   [
+    -75.2311143,
+    39.8896057
+   ],
+   [
+    -75.2313576,
+    39.8895488
+   ],
+   [
+    -75.2316142,
+    39.8895162
+   ],
+   [
+    -75.2318568,
+    39.8895186
+   ],
+   [
+    -75.2320883,
+    39.8895482
+   ],
+   [
+    -75.232475,
+    39.8896048
+   ],
+   [
+    -75.2339216,
+    39.8898428
+   ],
+   [
+    -75.2338728,
+    39.8900198
+   ],
+   [
+    -75.2324288,
+    39.8897822
+   ],
+   [
+    -75.2320473,
+    39.8897264
+   ],
+   [
+    -75.231836,
+    39.8896994
+   ],
+   [
+    -75.2316318,
+    39.8896974
+   ],
+   [
+    -75.2314108,
+    39.8897254
+   ],
+   [
+    -75.2311853,
+    39.8897781
+   ],
+   [
+    -75.2310969,
+    39.8898009
+   ],
+   [
+    -75.2309962,
+    39.8898442
+   ],
+   [
+    -75.230789,
+    39.8899569
+   ],
+   [
+    -75.230583,
+    39.8900938
+   ],
+   [
+    -75.2291406,
+    39.8910871
+   ],
+   [
+    -75.2288654,
+    39.8912674
+   ],
+   [
+    -75.2286129,
+    39.8914081
+   ],
+   [
+    -75.2284376,
+    39.8914749
+   ],
+   [
+    -75.2282795,
+    39.8915219
+   ],
+   [
+    -75.2280995,
+    39.8915589
+   ],
+   [
+    -75.2279169,
+    39.8915777
+   ],
+   [
+    -75.2277419,
+    39.8915834
+   ],
+   [
+    -75.2275426,
+    39.891579
+   ],
+   [
+    -75.227231,
+    39.8915707
+   ],
+   [
+    -75.226666,
+    39.8915512
+   ],
+   [
+    -75.2263745,
+    39.8915546
+   ],
+   [
+    -75.2261889,
+    39.8915695
+   ],
+   [
+    -75.2259393,
+    39.8916075
+   ],
+   [
+    -75.2257426,
+    39.8916491
+   ],
+   [
+    -75.2255621,
+    39.8917063
+   ],
+   [
+    -75.2252222,
+    39.8918346
+   ],
+   [
+    -75.224957,
+    39.8919395
+   ],
+   [
+    -75.2245498,
+    39.8921062
    ]
   ],
   "source": "https://www.openstreetmap.org/way/657689360",
@@ -2278,7 +2618,7 @@
       ],
       [
        55.0,
-       4.98
+       5.13
       ],
       [
        65.0,
@@ -2286,11 +2626,11 @@
       ],
       [
        75.0,
-       6.13
+       4.97
       ],
       [
        85.0,
-       6.01
+       4.97
       ],
       [
        95.0,
@@ -2451,7 +2791,7 @@
      ],
      "unit": "[s m along path, ground m NAVD88]",
      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
-     "note": "The bins' median classified ground (output/landmarks/measure/platt_bridge.json approaches[0]); none under a wide viaduct, where the kit carries the last known ground."
+     "note": "The bins' median classified ground (output/landmarks/measure/platt_bridge.json approaches[0]); none under a wide viaduct, where the kit carries the last known ground. On an embankment, the last true ground before it (the bins' ground_ref_m), since the classified ground there is the top of the fill. 1 knots are lowered (an estimate) so the deck's height over the flat scene ground changes no faster than 10% (ease_ground): the measured ground steps 2-4 m at fill edges and beside ramps."
     },
     "color": "concrete",
     "top_color": "asphalt",
@@ -2654,13 +2994,53 @@
        39.8919429
       ],
       [
-       -75.2378009,
-       39.8917986
+       -75.2380841,
+       39.8916536
+      ],
+      [
+       -75.2386373,
+       39.8913544
+      ],
+      [
+       -75.239066,
+       39.8910904
+      ],
+      [
+       -75.2394772,
+       39.8908278
+      ],
+      [
+       -75.2399547,
+       39.8905237
+      ],
+      [
+       -75.2406456,
+       39.8899556
+      ],
+      [
+       -75.2412944,
+       39.8893358
+      ],
+      [
+       -75.2418639,
+       39.8887294
+      ],
+      [
+       -75.2423243,
+       39.8881396
+      ],
+      [
+       -75.2426834,
+       39.8876235
+      ],
+      [
+       -75.2433277,
+       39.8866711
       ]
      ],
      "unit": "lon, lat",
      "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Street_Centerline/FeatureServer/0",
-     "note": "Centerline segments 120028, 120031 (DELAWARE EXPY RAMP), walked from the approach it continues by scripts/50_landmark_measure.py --approaches (output/landmarks/measure/platt_bridge.json approaches[1])."
+     "note": "Centerline segments 120028, 120031, 100120 (DELAWARE EXPY RAMP), walked from the approach it continues by scripts/50_landmark_measure.py --approaches (output/landmarks/measure/platt_bridge.json approaches[1])."
     },
     "s0_m": {
      "value": 0.0,
@@ -2669,7 +3049,7 @@
      "reason": "Where it leaves the deck or approach it continues."
     },
     "s1_m": {
-     "value": 515.0,
+     "value": 1735.0,
      "unit": "m along path",
      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
      "note": "The walk stops where the road is back within 1 m of the ground (output/landmarks/measure/platt_bridge.json approaches[1])."
@@ -2905,6 +3285,494 @@
       [
        515.0,
        13.04
+      ],
+      [
+       525.0,
+       12.8
+      ],
+      [
+       535.0,
+       12.57
+      ],
+      [
+       545.0,
+       12.36
+      ],
+      [
+       555.0,
+       12.14
+      ],
+      [
+       565.0,
+       11.92
+      ],
+      [
+       575.0,
+       11.69
+      ],
+      [
+       585.0,
+       11.49
+      ],
+      [
+       595.0,
+       11.27
+      ],
+      [
+       605.0,
+       11.06
+      ],
+      [
+       615.0,
+       10.86
+      ],
+      [
+       625.0,
+       10.63
+      ],
+      [
+       635.0,
+       10.43
+      ],
+      [
+       645.0,
+       10.22
+      ],
+      [
+       655.0,
+       10.02
+      ],
+      [
+       665.0,
+       9.82
+      ],
+      [
+       675.0,
+       9.63
+      ],
+      [
+       685.0,
+       9.45
+      ],
+      [
+       695.0,
+       9.27
+      ],
+      [
+       705.0,
+       9.12
+      ],
+      [
+       715.0,
+       8.96
+      ],
+      [
+       725.0,
+       8.83
+      ],
+      [
+       735.0,
+       8.71
+      ],
+      [
+       745.0,
+       8.61
+      ],
+      [
+       755.0,
+       8.52
+      ],
+      [
+       765.0,
+       8.45
+      ],
+      [
+       775.0,
+       8.4
+      ],
+      [
+       785.0,
+       8.35
+      ],
+      [
+       795.0,
+       8.31
+      ],
+      [
+       805.0,
+       8.29
+      ],
+      [
+       815.0,
+       8.25
+      ],
+      [
+       825.0,
+       8.25
+      ],
+      [
+       835.0,
+       8.28
+      ],
+      [
+       845.0,
+       8.35
+      ],
+      [
+       855.0,
+       8.34
+      ],
+      [
+       865.0,
+       8.41
+      ],
+      [
+       875.0,
+       8.47
+      ],
+      [
+       885.0,
+       8.56
+      ],
+      [
+       895.0,
+       8.64
+      ],
+      [
+       905.0,
+       8.74
+      ],
+      [
+       915.0,
+       8.83
+      ],
+      [
+       925.0,
+       8.92
+      ],
+      [
+       935.0,
+       9.0
+      ],
+      [
+       945.0,
+       9.09
+      ],
+      [
+       955.0,
+       9.18
+      ],
+      [
+       965.0,
+       9.26
+      ],
+      [
+       975.0,
+       9.35
+      ],
+      [
+       985.0,
+       9.44
+      ],
+      [
+       995.0,
+       9.53
+      ],
+      [
+       1005.0,
+       9.62
+      ],
+      [
+       1015.0,
+       9.74
+      ],
+      [
+       1025.0,
+       9.88
+      ],
+      [
+       1035.0,
+       9.98
+      ],
+      [
+       1045.0,
+       10.08
+      ],
+      [
+       1055.0,
+       10.16
+      ],
+      [
+       1065.0,
+       10.25
+      ],
+      [
+       1075.0,
+       10.34
+      ],
+      [
+       1085.0,
+       10.39
+      ],
+      [
+       1095.0,
+       10.46
+      ],
+      [
+       1105.0,
+       10.52
+      ],
+      [
+       1115.0,
+       10.55
+      ],
+      [
+       1125.0,
+       10.6
+      ],
+      [
+       1135.0,
+       10.62
+      ],
+      [
+       1145.0,
+       10.63
+      ],
+      [
+       1155.0,
+       10.63
+      ],
+      [
+       1165.0,
+       10.63
+      ],
+      [
+       1175.0,
+       10.63
+      ],
+      [
+       1185.0,
+       10.6
+      ],
+      [
+       1195.0,
+       10.57
+      ],
+      [
+       1205.0,
+       10.55
+      ],
+      [
+       1215.0,
+       10.51
+      ],
+      [
+       1225.0,
+       10.44
+      ],
+      [
+       1235.0,
+       10.36
+      ],
+      [
+       1245.0,
+       10.28
+      ],
+      [
+       1255.0,
+       10.19
+      ],
+      [
+       1265.0,
+       10.09
+      ],
+      [
+       1275.0,
+       10.01
+      ],
+      [
+       1285.0,
+       9.89
+      ],
+      [
+       1295.0,
+       9.78
+      ],
+      [
+       1305.0,
+       9.66
+      ],
+      [
+       1315.0,
+       9.56
+      ],
+      [
+       1325.0,
+       9.47
+      ],
+      [
+       1335.0,
+       9.32
+      ],
+      [
+       1345.0,
+       9.21
+      ],
+      [
+       1355.0,
+       9.09
+      ],
+      [
+       1365.0,
+       8.96
+      ],
+      [
+       1375.0,
+       8.86
+      ],
+      [
+       1385.0,
+       8.73
+      ],
+      [
+       1395.0,
+       8.6
+      ],
+      [
+       1405.0,
+       8.46
+      ],
+      [
+       1415.0,
+       8.28
+      ],
+      [
+       1425.0,
+       8.1
+      ],
+      [
+       1435.0,
+       7.9
+      ],
+      [
+       1445.0,
+       7.71
+      ],
+      [
+       1455.0,
+       7.51
+      ],
+      [
+       1465.0,
+       7.32
+      ],
+      [
+       1475.0,
+       7.14
+      ],
+      [
+       1485.0,
+       6.94
+      ],
+      [
+       1495.0,
+       6.78
+      ],
+      [
+       1505.0,
+       6.62
+      ],
+      [
+       1515.0,
+       6.42
+      ],
+      [
+       1525.0,
+       6.26
+      ],
+      [
+       1535.0,
+       6.12
+      ],
+      [
+       1545.0,
+       5.99
+      ],
+      [
+       1555.0,
+       5.86
+      ],
+      [
+       1565.0,
+       5.73
+      ],
+      [
+       1575.0,
+       5.62
+      ],
+      [
+       1585.0,
+       5.52
+      ],
+      [
+       1595.0,
+       5.44
+      ],
+      [
+       1605.0,
+       5.37
+      ],
+      [
+       1615.0,
+       5.3
+      ],
+      [
+       1625.0,
+       5.22
+      ],
+      [
+       1635.0,
+       5.18
+      ],
+      [
+       1645.0,
+       5.13
+      ],
+      [
+       1655.0,
+       5.1
+      ],
+      [
+       1665.0,
+       5.07
+      ],
+      [
+       1675.0,
+       5.06
+      ],
+      [
+       1685.0,
+       5.05
+      ],
+      [
+       1695.0,
+       5.05
+      ],
+      [
+       1705.0,
+       5.07
+      ],
+      [
+       1715.0,
+       5.1
+      ],
+      [
+       1725.0,
+       5.16
+      ],
+      [
+       1735.0,
+       5.21
       ]
      ],
      "unit": "[s m along path, deck top m NAVD88]",
@@ -3051,7 +3919,7 @@
       ],
       [
        345.0,
-       0.2
+       1.06
       ],
       [
        355.0,
@@ -3079,52 +3947,516 @@
       ],
       [
        415.0,
-       1.48
+       1.82
       ],
       [
        425.0,
-       1.6
+       2.95
       ],
       [
        435.0,
-       1.89
+       4.06
       ],
       [
        445.0,
-       2.64
+       5.14
       ],
       [
        455.0,
-       2.92
+       6.21
       ],
       [
        465.0,
-       3.25
+       7.23
       ],
       [
        475.0,
-       3.58
+       8.21
       ],
       [
        485.0,
-       3.24
+       9.14
       ],
       [
        495.0,
-       4.78
+       10.04
       ],
       [
        505.0,
-       7.78
+       10.9
       ],
       [
        515.0,
-       12.98
+       11.71
+      ],
+      [
+       525.0,
+       11.46
+      ],
+      [
+       535.0,
+       11.24
+      ],
+      [
+       545.0,
+       11.02
+      ],
+      [
+       555.0,
+       10.85
+      ],
+      [
+       565.0,
+       10.58
+      ],
+      [
+       575.0,
+       10.36
+      ],
+      [
+       585.0,
+       10.12
+      ],
+      [
+       595.0,
+       9.88
+      ],
+      [
+       605.0,
+       9.64
+      ],
+      [
+       615.0,
+       9.44
+      ],
+      [
+       625.0,
+       9.2
+      ],
+      [
+       635.0,
+       8.95
+      ],
+      [
+       645.0,
+       8.7
+      ],
+      [
+       655.0,
+       8.47
+      ],
+      [
+       665.0,
+       8.28
+      ],
+      [
+       675.0,
+       8.09
+      ],
+      [
+       685.0,
+       7.94
+      ],
+      [
+       695.0,
+       7.79
+      ],
+      [
+       705.0,
+       7.67
+      ],
+      [
+       715.0,
+       7.52
+      ],
+      [
+       725.0,
+       7.39
+      ],
+      [
+       735.0,
+       7.3
+      ],
+      [
+       745.0,
+       7.22
+      ],
+      [
+       755.0,
+       7.14
+      ],
+      [
+       765.0,
+       7.07
+      ],
+      [
+       775.0,
+       7.04
+      ],
+      [
+       785.0,
+       6.99
+      ],
+      [
+       795.0,
+       6.93
+      ],
+      [
+       805.0,
+       6.92
+      ],
+      [
+       815.0,
+       6.89
+      ],
+      [
+       825.0,
+       6.95
+      ],
+      [
+       835.0,
+       6.95
+      ],
+      [
+       845.0,
+       6.96
+      ],
+      [
+       855.0,
+       7.01
+      ],
+      [
+       865.0,
+       7.07
+      ],
+      [
+       875.0,
+       7.16
+      ],
+      [
+       885.0,
+       7.24
+      ],
+      [
+       895.0,
+       7.34
+      ],
+      [
+       905.0,
+       7.45
+      ],
+      [
+       915.0,
+       7.54
+      ],
+      [
+       925.0,
+       7.6
+      ],
+      [
+       935.0,
+       7.67
+      ],
+      [
+       945.0,
+       7.77
+      ],
+      [
+       955.0,
+       7.85
+      ],
+      [
+       965.0,
+       7.95
+      ],
+      [
+       975.0,
+       8.02
+      ],
+      [
+       985.0,
+       8.08
+      ],
+      [
+       995.0,
+       8.18
+      ],
+      [
+       1005.0,
+       8.28
+      ],
+      [
+       1015.0,
+       8.36
+      ],
+      [
+       1025.0,
+       8.44
+      ],
+      [
+       1035.0,
+       8.53
+      ],
+      [
+       1045.0,
+       8.61
+      ],
+      [
+       1055.0,
+       8.72
+      ],
+      [
+       1065.0,
+       8.79
+      ],
+      [
+       1075.0,
+       8.86
+      ],
+      [
+       1085.0,
+       8.94
+      ],
+      [
+       1095.0,
+       8.98
+      ],
+      [
+       1105.0,
+       9.05
+      ],
+      [
+       1115.0,
+       9.08
+      ],
+      [
+       1125.0,
+       9.15
+      ],
+      [
+       1135.0,
+       9.18
+      ],
+      [
+       1145.0,
+       9.21
+      ],
+      [
+       1155.0,
+       9.24
+      ],
+      [
+       1165.0,
+       9.26
+      ],
+      [
+       1175.0,
+       9.25
+      ],
+      [
+       1185.0,
+       9.25
+      ],
+      [
+       1195.0,
+       9.22
+      ],
+      [
+       1205.0,
+       9.2
+      ],
+      [
+       1215.0,
+       9.14
+      ],
+      [
+       1225.0,
+       9.08
+      ],
+      [
+       1235.0,
+       9.04
+      ],
+      [
+       1245.0,
+       8.93
+      ],
+      [
+       1255.0,
+       8.86
+      ],
+      [
+       1265.0,
+       8.79
+      ],
+      [
+       1275.0,
+       8.78
+      ],
+      [
+       1345.0,
+       8.02
+      ],
+      [
+       1355.0,
+       7.93
+      ],
+      [
+       1365.0,
+       7.74
+      ],
+      [
+       1375.0,
+       7.56
+      ],
+      [
+       1385.0,
+       7.41
+      ],
+      [
+       1395.0,
+       7.32
+      ],
+      [
+       1405.0,
+       7.16
+      ],
+      [
+       1415.0,
+       7.01
+      ],
+      [
+       1425.0,
+       6.81
+      ],
+      [
+       1435.0,
+       6.62
+      ],
+      [
+       1445.0,
+       6.43
+      ],
+      [
+       1455.0,
+       6.25
+      ],
+      [
+       1465.0,
+       6.03
+      ],
+      [
+       1475.0,
+       5.83
+      ],
+      [
+       1485.0,
+       5.67
+      ],
+      [
+       1495.0,
+       5.52
+      ],
+      [
+       1505.0,
+       5.35
+      ],
+      [
+       1515.0,
+       5.18
+      ],
+      [
+       1525.0,
+       5.01
+      ],
+      [
+       1535.0,
+       4.86
+      ],
+      [
+       1545.0,
+       4.71
+      ],
+      [
+       1555.0,
+       4.58
+      ],
+      [
+       1565.0,
+       4.48
+      ],
+      [
+       1575.0,
+       4.37
+      ],
+      [
+       1585.0,
+       4.27
+      ],
+      [
+       1595.0,
+       4.19
+      ],
+      [
+       1605.0,
+       4.15
+      ],
+      [
+       1615.0,
+       4.11
+      ],
+      [
+       1625.0,
+       4.04
+      ],
+      [
+       1635.0,
+       3.98
+      ],
+      [
+       1645.0,
+       3.95
+      ],
+      [
+       1655.0,
+       3.93
+      ],
+      [
+       1665.0,
+       3.91
+      ],
+      [
+       1675.0,
+       3.89
+      ],
+      [
+       1685.0,
+       3.87
+      ],
+      [
+       1695.0,
+       3.92
+      ],
+      [
+       1705.0,
+       3.96
+      ],
+      [
+       1715.0,
+       4.0
+      ],
+      [
+       1725.0,
+       4.08
+      ],
+      [
+       1735.0,
+       5.13
       ]
      ],
      "unit": "[s m along path, ground m NAVD88]",
      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
-     "note": "The bins' median classified ground (output/landmarks/measure/platt_bridge.json approaches[1]); none under a wide viaduct, where the kit carries the last known ground."
+     "note": "The bins' median classified ground (output/landmarks/measure/platt_bridge.json approaches[1]); none under a wide viaduct, where the kit carries the last known ground. On an embankment, the last true ground before it (the bins' ground_ref_m), since the classified ground there is the top of the fill. 12 knots are lowered (an estimate) so the deck's height over the flat scene ground changes no faster than 10% (ease_ground): the measured ground steps 2-4 m at fill edges and beside ramps."
     },
     "color": "concrete",
     "top_color": "asphalt",
@@ -3226,10 +4558,10 @@
      "reason": "Where it leaves the deck or approach it continues."
     },
     "s1_m": {
-     "value": 295.0,
+     "value": 370.0,
      "unit": "m along path",
      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
-     "note": "The walk stops where the road is back within 1 m of the ground (output/landmarks/measure/platt_bridge.json approaches[2])."
+     "note": "The walk stops where it splits (its branches go on as their own approach decks) (output/landmarks/measure/platt_bridge.json approaches[2])."
     },
     "width_m": {
      "value": 16.0,
@@ -3374,11 +4706,15 @@
       [
        295.0,
        9.75
+      ],
+      [
+       370.0,
+       7.47
       ]
      ],
      "unit": "[s m along path, deck top m NAVD88]",
      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
-     "note": "The walk's 10 m bin medians within 6 m of the centerline (output/landmarks/measure/platt_bridge.json approaches[2]), outliers over 1.5 m dropped; the first knot is the deck it continues, so they meet without a step."
+     "note": "The walk's 10 m bin medians within 6 m of the centerline (output/landmarks/measure/platt_bridge.json approaches[2]), outliers over 1.5 m dropped; the first knot is the deck it continues, so they meet without a step. 7 bins read a deck overhead (a rise or drop of more than 3 m between bins, which a road can't make) and are skipped: the deck runs straight across them, ending at the height of the approaches it splits into."
     },
     "ground_knots": {
      "value": [
@@ -3408,12 +4744,626 @@
       ],
       [
        295.0,
-       9.58
+       3.43
+      ],
+      [
+       305.0,
+       3.67
+      ],
+      [
+       325.0,
+       3.41
+      ],
+      [
+       335.0,
+       3.45
+      ],
+      [
+       345.0,
+       3.2
+      ],
+      [
+       355.0,
+       2.93
+      ],
+      [
+       365.0,
+       2.88
       ]
      ],
      "unit": "[s m along path, ground m NAVD88]",
      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
-     "note": "The bins' median classified ground (output/landmarks/measure/platt_bridge.json approaches[2]); none under a wide viaduct, where the kit carries the last known ground."
+     "note": "The bins' median classified ground (output/landmarks/measure/platt_bridge.json approaches[2]); none under a wide viaduct, where the kit carries the last known ground. On an embankment, the last true ground before it (the bins' ground_ref_m), since the classified ground there is the top of the fill."
+    },
+    "color": "concrete",
+    "top_color": "asphalt",
+    "smooth_top": true,
+    "lanes": {
+     "count": {
+      "value": 4,
+      "unit": "lanes",
+      "estimate": true,
+      "reason": "The deck it continues: the City centerline gives no width."
+     },
+     "roadway_width_m": {
+      "value": 14.64,
+      "unit": "m",
+      "estimate": true,
+      "reason": "4 x 3.66 m lanes (FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm)."
+     },
+     "line_width_m": {
+      "value": 0.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Stylized: real lines are ~0.1-0.15 m; wider so they survive at map scale."
+     },
+     "line_height_m": {
+      "value": 0.1,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Raised just above the deck top so the lines draw over the asphalt."
+     },
+     "dash_m": {
+      "value": 3.05,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm",
+      "note": "MUTCD 3A.06: broken lines are 10 ft segments with 30 ft gaps."
+     },
+     "gap_m": {
+      "value": 9.14,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm"
+     },
+     "color": "lane_paint"
+    },
+    "pier_spacing_m": {
+     "value": 50.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches (config/bridge_structures.json, method.approach.pier_spacing_m): a typical girder approach span; piers aren't mapped."
+    },
+    "pier_along_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches' pier caps (method.approach.pier_length_m)."
+    },
+    "pier_across_m": {
+     "value": 11.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A bent most of the deck's width; not mapped."
+    },
+    "pier_color": "concrete"
+   },
+   {
+    "path": {
+     "value": [
+      [
+       -75.2244975,
+       39.8920252
+      ],
+      [
+       -75.2249029,
+       39.8918593
+      ],
+      [
+       -75.2251698,
+       39.8917537
+      ],
+      [
+       -75.2255141,
+       39.8916237
+      ],
+      [
+       -75.2257048,
+       39.8915633
+      ],
+      [
+       -75.2259125,
+       39.8915194
+      ],
+      [
+       -75.2261715,
+       39.8914799
+      ],
+      [
+       -75.2263676,
+       39.8914642
+      ],
+      [
+       -75.2266677,
+       39.8914607
+      ],
+      [
+       -75.2272356,
+       39.8914803
+      ],
+      [
+       -75.2275463,
+       39.8914886
+      ],
+      [
+       -75.2277411,
+       39.8914929
+      ],
+      [
+       -75.2279067,
+       39.8914875
+      ],
+      [
+       -75.2280766,
+       39.89147
+      ],
+      [
+       -75.2282433,
+       39.8914357
+      ],
+      [
+       -75.2283906,
+       39.8913919
+      ],
+      [
+       -75.2285523,
+       39.8913303
+      ],
+      [
+       -75.2287932,
+       39.8911961
+      ],
+      [
+       -75.2290638,
+       39.8910188
+      ],
+      [
+       -75.2305059,
+       39.8900257
+      ],
+      [
+       -75.230717,
+       39.8898854
+      ],
+      [
+       -75.2309339,
+       39.8897675
+      ],
+      [
+       -75.2310495,
+       39.8897178
+      ],
+      [
+       -75.2311498,
+       39.8896919
+      ],
+      [
+       -75.2313842,
+       39.8896371
+      ],
+      [
+       -75.231623,
+       39.8896068
+      ],
+      [
+       -75.2318464,
+       39.889609
+      ],
+      [
+       -75.2320678,
+       39.8896373
+      ],
+      [
+       -75.2324519,
+       39.8896935
+      ],
+      [
+       -75.2338972,
+       39.8899313
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Street_Centerline/FeatureServer/0",
+     "note": "Centerline segments 120013, 120105 (PENROSE AVE), walked from the approach it continues by scripts/50_landmark_measure.py --approaches (output/landmarks/measure/platt_bridge.json approaches[3])."
+    },
+    "s0_m": {
+     "value": 0.0,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Where it leaves the deck or approach it continues."
+    },
+    "s1_m": {
+     "value": 125.0,
+     "unit": "m along path",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk stops where the road is back within 1 m of the ground (output/landmarks/measure/platt_bridge.json approaches[3])."
+    },
+    "width_m": {
+     "value": 16.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The deck it continues: the City centerline gives no width."
+    },
+    "thickness_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Slab and girder depth for about 50 m approach spans, as the v18 approaches (config/bridge_structures.json, method.approach.deck_thickness_m)."
+    },
+    "step_m": {
+     "value": 10.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Deck boxes 10 m long, one per profile bin; with smooth_top the top is one continuous surface."
+    },
+    "knots": {
+     "value": [
+      [
+       0.0,
+       7.47
+      ],
+      [
+       5.0,
+       7.47
+      ],
+      [
+       15.0,
+       7.17
+      ],
+      [
+       25.0,
+       6.87
+      ],
+      [
+       35.0,
+       6.58
+      ],
+      [
+       45.0,
+       6.27
+      ],
+      [
+       55.0,
+       5.98
+      ],
+      [
+       65.0,
+       5.72
+      ],
+      [
+       75.0,
+       5.42
+      ],
+      [
+       85.0,
+       5.07
+      ],
+      [
+       95.0,
+       4.85
+      ],
+      [
+       105.0,
+       4.65
+      ],
+      [
+       115.0,
+       4.48
+      ],
+      [
+       125.0,
+       4.4
+      ]
+     ],
+     "unit": "[s m along path, deck top m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk's 10 m bin medians within 6 m of the centerline (output/landmarks/measure/platt_bridge.json approaches[3]), outliers over 1.5 m dropped; the first knot is the deck it continues, so they meet without a step."
+    },
+    "ground_knots": {
+     "value": [
+      [
+       5.0,
+       2.83
+      ],
+      [
+       15.0,
+       2.67
+      ],
+      [
+       25.0,
+       2.21
+      ],
+      [
+       35.0,
+       1.94
+      ],
+      [
+       45.0,
+       2.14
+      ],
+      [
+       55.0,
+       2.48
+      ],
+      [
+       65.0,
+       2.75
+      ],
+      [
+       75.0,
+       2.79
+      ],
+      [
+       85.0,
+       2.74
+      ],
+      [
+       95.0,
+       2.9
+      ],
+      [
+       105.0,
+       3.1
+      ],
+      [
+       115.0,
+       3.39
+      ],
+      [
+       125.0,
+       4.31
+      ]
+     ],
+     "unit": "[s m along path, ground m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The bins' median classified ground (output/landmarks/measure/platt_bridge.json approaches[3]); none under a wide viaduct, where the kit carries the last known ground. On an embankment, the last true ground before it (the bins' ground_ref_m), since the classified ground there is the top of the fill. 1 knots are lowered (an estimate) so the deck's height over the flat scene ground changes no faster than 10% (ease_ground): the measured ground steps 2-4 m at fill edges and beside ramps."
+    },
+    "color": "concrete",
+    "top_color": "asphalt",
+    "smooth_top": true,
+    "lanes": {
+     "count": {
+      "value": 4,
+      "unit": "lanes",
+      "estimate": true,
+      "reason": "The deck it continues: the City centerline gives no width."
+     },
+     "roadway_width_m": {
+      "value": 14.64,
+      "unit": "m",
+      "estimate": true,
+      "reason": "4 x 3.66 m lanes (FHWA: https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm)."
+     },
+     "line_width_m": {
+      "value": 0.4,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Stylized: real lines are ~0.1-0.15 m; wider so they survive at map scale."
+     },
+     "line_height_m": {
+      "value": 0.1,
+      "unit": "m",
+      "estimate": true,
+      "reason": "Raised just above the deck top so the lines draw over the asphalt."
+     },
+     "dash_m": {
+      "value": 3.05,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm",
+      "note": "MUTCD 3A.06: broken lines are 10 ft segments with 30 ft gaps."
+     },
+     "gap_m": {
+      "value": 9.14,
+      "unit": "m",
+      "source": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3a.htm"
+     },
+     "color": "lane_paint"
+    },
+    "pier_spacing_m": {
+     "value": 50.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches (config/bridge_structures.json, method.approach.pier_spacing_m): a typical girder approach span; piers aren't mapped."
+    },
+    "pier_along_m": {
+     "value": 3.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "As the v18 approaches' pier caps (method.approach.pier_length_m)."
+    },
+    "pier_across_m": {
+     "value": 11.2,
+     "unit": "m",
+     "estimate": true,
+     "reason": "A bent most of the deck's width; not mapped."
+    },
+    "pier_color": "concrete"
+   },
+   {
+    "path": {
+     "value": [
+      [
+       -75.2244975,
+       39.8920252
+      ],
+      [
+       -75.2250523,
+       39.8917309
+      ],
+      [
+       -75.2256362,
+       39.8914736
+      ],
+      [
+       -75.2263101,
+       39.8911592
+      ],
+      [
+       -75.2267139,
+       39.891017
+      ],
+      [
+       -75.227129,
+       39.8909092
+      ],
+      [
+       -75.227482,
+       39.8908568
+      ]
+     ],
+     "unit": "lon, lat",
+     "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Street_Centerline/FeatureServer/0",
+     "note": "Centerline segments 120048 (PENROSE AVE), walked from the approach it continues by scripts/50_landmark_measure.py --approaches (output/landmarks/measure/platt_bridge.json approaches[4])."
+    },
+    "s0_m": {
+     "value": 0.0,
+     "unit": "m along path",
+     "estimate": true,
+     "reason": "Where it leaves the deck or approach it continues."
+    },
+    "s1_m": {
+     "value": 125.0,
+     "unit": "m along path",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk stops where the road is back within 1 m of the ground (output/landmarks/measure/platt_bridge.json approaches[4])."
+    },
+    "width_m": {
+     "value": 16.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "The deck it continues: the City centerline gives no width."
+    },
+    "thickness_m": {
+     "value": 2.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Slab and girder depth for about 50 m approach spans, as the v18 approaches (config/bridge_structures.json, method.approach.deck_thickness_m)."
+    },
+    "step_m": {
+     "value": 10.0,
+     "unit": "m",
+     "estimate": true,
+     "reason": "Deck boxes 10 m long, one per profile bin; with smooth_top the top is one continuous surface."
+    },
+    "knots": {
+     "value": [
+      [
+       0.0,
+       7.47
+      ],
+      [
+       5.0,
+       7.47
+      ],
+      [
+       15.0,
+       7.16
+      ],
+      [
+       25.0,
+       6.86
+      ],
+      [
+       35.0,
+       6.57
+      ],
+      [
+       45.0,
+       6.28
+      ],
+      [
+       55.0,
+       5.98
+      ],
+      [
+       65.0,
+       5.71
+      ],
+      [
+       75.0,
+       5.48
+      ],
+      [
+       85.0,
+       5.1
+      ],
+      [
+       95.0,
+       4.86
+      ],
+      [
+       105.0,
+       4.59
+      ],
+      [
+       115.0,
+       4.38
+      ],
+      [
+       125.0,
+       4.18
+      ]
+     ],
+     "unit": "[s m along path, deck top m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The walk's 10 m bin medians within 6 m of the centerline (output/landmarks/measure/platt_bridge.json approaches[4]), outliers over 1.5 m dropped; the first knot is the deck it continues, so they meet without a step."
+    },
+    "ground_knots": {
+     "value": [
+      [
+       5.0,
+       2.88
+      ],
+      [
+       15.0,
+       2.73
+      ],
+      [
+       25.0,
+       2.39
+      ],
+      [
+       35.0,
+       1.92
+      ],
+      [
+       45.0,
+       2.15
+      ],
+      [
+       55.0,
+       2.44
+      ],
+      [
+       65.0,
+       2.69
+      ],
+      [
+       75.0,
+       2.8
+      ],
+      [
+       85.0,
+       2.75
+      ],
+      [
+       95.0,
+       2.84
+      ],
+      [
+       105.0,
+       2.95
+      ],
+      [
+       115.0,
+       3.29
+      ],
+      [
+       125.0,
+       4.09
+      ]
+     ],
+     "unit": "[s m along path, ground m NAVD88]",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "The bins' median classified ground (output/landmarks/measure/platt_bridge.json approaches[4]); none under a wide viaduct, where the kit carries the last known ground. On an embankment, the last true ground before it (the bins' ground_ref_m), since the classified ground there is the top of the fill. 1 knots are lowered (an estimate) so the deck's height over the flat scene ground changes no faster than 10% (ease_ground): the measured ground steps 2-4 m at fill edges and beside ramps."
     },
     "color": "concrete",
     "top_color": "asphalt",
@@ -3526,7 +5476,7 @@
      ],
      "unit": "lon, lat",
      "source": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Street_Centerline/FeatureServer/0",
-     "note": "Centerline segments 221257, 221155, 220044, 220285 (PENROSE AVE), walked from the deck by scripts/50_landmark_measure.py --approaches (output/landmarks/measure/platt_bridge.json approaches[3])."
+     "note": "Centerline segments 221257, 221155, 220044, 220285 (PENROSE AVE), walked from the deck by scripts/50_landmark_measure.py --approaches (output/landmarks/measure/platt_bridge.json approaches[5])."
     },
     "s0_m": {
      "value": 0.0,
@@ -3535,10 +5485,10 @@
      "reason": "Where it leaves the deck or approach it continues."
     },
     "s1_m": {
-     "value": 875.0,
+     "value": 915.0,
      "unit": "m along path",
      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
-     "note": "The walk stops where the road is back within 1 m of the ground (output/landmarks/measure/platt_bridge.json approaches[3])."
+     "note": "The walk stops where the road is back within 1 m of the ground (output/landmarks/measure/platt_bridge.json approaches[5])."
     },
     "width_m": {
      "value": 16.0,
@@ -3915,11 +5865,27 @@
       [
        875.0,
        5.76
+      ],
+      [
+       885.0,
+       5.47
+      ],
+      [
+       895.0,
+       5.2
+      ],
+      [
+       905.0,
+       4.9
+      ],
+      [
+       915.0,
+       4.64
       ]
      ],
      "unit": "[s m along path, deck top m NAVD88]",
      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
-     "note": "The walk's 10 m bin medians within 6 m of the centerline (output/landmarks/measure/platt_bridge.json approaches[3]), outliers over 1.5 m dropped; the first knot is the deck it continues, so they meet without a step."
+     "note": "The walk's 10 m bin medians within 6 m of the centerline (output/landmarks/measure/platt_bridge.json approaches[5]), outliers over 1.5 m dropped; the first knot is the deck it continues, so they meet without a step."
     },
     "ground_knots": {
      "value": [
@@ -4253,12 +6219,28 @@
       ],
       [
        875.0,
-       5.58
+       3.06
+      ],
+      [
+       885.0,
+       3.14
+      ],
+      [
+       895.0,
+       3.34
+      ],
+      [
+       905.0,
+       3.86
+      ],
+      [
+       915.0,
+       4.6
       ]
      ],
      "unit": "[s m along path, ground m NAVD88]",
      "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
-     "note": "The bins' median classified ground (output/landmarks/measure/platt_bridge.json approaches[3]); none under a wide viaduct, where the kit carries the last known ground."
+     "note": "The bins' median classified ground (output/landmarks/measure/platt_bridge.json approaches[5]); none under a wide viaduct, where the kit carries the last known ground. On an embankment, the last true ground before it (the bins' ground_ref_m), since the classified ground there is the top of the fill. 1 knots are lowered (an estimate) so the deck's height over the flat scene ground changes no faster than 10% (ease_ground): the measured ground steps 2-4 m at fill edges and beside ramps."
     },
     "color": "concrete",
     "top_color": "asphalt",

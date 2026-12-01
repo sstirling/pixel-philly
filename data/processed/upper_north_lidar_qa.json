@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 51946,
-  "buildings_in_scene": 98056,
+  "buildings_in_scene": 98123,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 51597,
@@ -967,6 +967,16 @@
   "lidar_highway_masked_m2": 449932.5,
   "lidar_rail_mask": true,
   "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "falls_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 67,
+      "tubes": 237,
+      "facet_groups": 0,
+      "replaced_parts": 0,
+      "notes": []
+    }
+  },
   "facade_join": {
     "parcel": 51528,
     "address": 286,
@@ -1004,8 +1014,10 @@
   "facade_osm_items": 1019,
   "facade_street_fronts": 26412,
   "facade_unmatched": "plain walls (no facade)",
-  "lawn_corrected_px": 114348832,
-  "lawn_park_px": 250158284,
+  "lawn_corrected_px": 114348286,
+  "lawn_park_px": 250138775,
   "lawn_woods_px": 82039575,
-  "golf_turf_px": 10272066
+  "golf_turf_px": 10272066,
+  "bridge_deck_ground_px": 208614,
+  "bridge_deck_shadow_kept_px": 24150
 }

@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 45039,
-  "buildings_in_scene": 79989,
+  "buildings_in_scene": 80752,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 44561,
@@ -305,11 +305,11 @@
       "h": 48.94
     },
     {
-      "id": "484245-14",
-      "h": 47.91
+      "id": "lm-betsy_ross_bridge-deck-51",
+      "h": 48.43
     }
   ],
-  "trees_in_scene": 13313,
+  "trees_in_scene": 13315,
   "height_overrides": [
     {
       "id": 478499,
@@ -334,10 +334,10 @@
     7097,
     9075
   ],
-  "lidar_structures": 833,
-  "lidar_structure_parts": 1903,
-  "lidar_structure_area_m2": 115498.5,
-  "lidar_structures_dropped_photo": 1376,
+  "lidar_structures": 884,
+  "lidar_structure_parts": 2043,
+  "lidar_structure_area_m2": 119593.5,
+  "lidar_structures_dropped_photo": 1325,
   "lidar_highway_mask": true,
   "lidar_highway_masked_m2": 598124.9,
   "lidar_rail_mask": true,
@@ -372,6 +372,26 @@
     }
   ],
   "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "betsy_ross_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 635,
+      "tubes": 191,
+      "facet_groups": 4,
+      "replaced_parts": 10,
+      "notes": []
+    },
+    "tacony_palmyra_bridge": {
+      "kit": "arch_bascule",
+      "prisms": 77,
+      "tubes": 150,
+      "facet_groups": 0,
+      "replaced_parts": 0,
+      "notes": [
+        "bascule drawn closed as deck; approach piers past the placed spans not modeled"
+      ]
+    }
+  },
   "facade_join": {
     "address": 284,
     "parcel": 44507,
@@ -410,5 +430,7 @@
   "lawn_corrected_px": 41530169,
   "lawn_park_px": 43994768,
   "lawn_woods_px": 65640,
-  "golf_turf_px": 12209495
+  "golf_turf_px": 12209495,
+  "bridge_deck_ground_px": 6064057,
+  "bridge_deck_shadow_kept_px": 623299
 }

@@ -8,7 +8,7 @@ Writes:
 
 (--mode mask writes building silhouettes to output/masks/ instead.)
 
-Usage: uv run python scripts/06_render.py [--mode mask] [--only frame_02_01]
+Usage: uv run python scripts/06_render.py [--mode mask] [--only frame_02_01[,frame_02_02,...]]
 """
 
 import argparse
@@ -24,8 +24,10 @@ from pixelphilly.scenes import scene_paths
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", default="color", choices=["color", "mask"])
-    ap.add_argument("--only", help="render just this frame name")
+    ap.add_argument("--only", help="render just this frame name, or a comma list of them "
+                                   "(each render tile's frames in one browser session)")
     args = ap.parse_args()
+    only = set(args.only.split(",")) if args.only else None
 
     cfg = load_config()
     out_dir = area_dir(cfg, "renders" if args.mode == "color" else "masks")
@@ -37,7 +39,7 @@ def main():
     for scene_rel in scene_paths(cfg):
         scene = json.loads((REPO_ROOT / scene_rel).read_text())
         size = scene["frame_px"]
-        todo = [(i, f) for i, f in enumerate(scene["frames"]) if not args.only or f["name"] == args.only]
+        todo = [(i, f) for i, f in enumerate(scene["frames"]) if not only or f["name"] in only]
         if not todo:
             continue
         with Renderer(scene_rel, size) as r:

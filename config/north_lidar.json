@@ -41,5 +41,12 @@
   "lawn_correct": true,
   "golf_correct": true,
   "woods_trees": true,
-  "lawn_skip_woods": true
+  "lawn_skip_woods": true,
+  "landmarks3d": [
+    "baptist_temple",
+    "connecting_railroad_bridge",
+    "falls_bridge",
+    "girard_college",
+    "strawberry_mansion_bridge"
+  ]
 }

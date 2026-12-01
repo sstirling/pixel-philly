@@ -24,7 +24,13 @@ def test_full_resolution_tiles_match_the_mask_frames():
     checked = 0
     for i in rng.choice(len(cells), 6, replace=False):
         (c, r), (area, frame) = cells[i]
-        src = np.asarray(Image.open(REPO_ROOT / "output" / area / "masks" / f"{frame.name}.png").convert("L")) > 127
+        # The pyramid was built from the v18 masks. v19 landmarks Phase 4
+        # (Nov. 30) re-rendered some frames' masks with the landmarks and kept
+        # the v18 ones in masks_pre_landmarks/, so compare against those.
+        path = REPO_ROOT / "output" / area / "masks_pre_landmarks" / f"{frame.name}.png"
+        if not path.exists():
+            path = REPO_ROOT / "output" / area / "masks" / f"{frame.name}.png"
+        src = np.asarray(Image.open(path).convert("L")) > 127
         if not src.any():
             continue
         size = src.shape[0]

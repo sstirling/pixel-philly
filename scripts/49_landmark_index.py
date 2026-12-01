@@ -106,7 +106,10 @@ class Owner:
         return None
 
 
-def build_index(selection, manifest, wikidata, inventory, owner):
+def build_index(selection, manifest, wikidata, inventory, owner, regions_of=None):
+    """regions_of(slug): every region whose frames the landmark's model
+    reaches (pixelphilly.landmark_regions), or None for an unmodeled entry;
+    "region" stays the v18 point owner."""
     entries = []
     by_slug = {lm["slug"]: lm for lm in manifest["landmarks"]}
     missing = sorted(set(by_slug) - set(selection["manifest"]))
@@ -149,6 +152,9 @@ def build_index(selection, manifest, wikidata, inventory, owner):
         entries.append(e)
     for e in entries:
         e["region"] = owner(e["lon"], e["lat"]) if e["lon"] is not None else None
+        regs = regions_of(e["slug"]) if regions_of else None
+        if regs:
+            e["regions"] = list(regs)
     return entries
 
 
@@ -267,7 +273,14 @@ def main():
     wikidata = json.loads(WIKIDATA_RAW.read_text())
     inventory = json.loads(INVENTORY.read_text())
     owner = Owner(json.loads(FROZEN.read_text())["regions_in_precedence_order"])
-    entries = build_index(selection, manifest, wikidata, inventory, owner)
+    # Phase 4 (Nov. 30): the regions that must list each modeled landmark
+    # (config/landmarks/batches.json is the list of the 47 modeled)
+    from pixelphilly import landmark_regions
+
+    batches = json.loads((REPO_ROOT / "config" / "landmarks" / "batches.json").read_text())["batches"]
+    modeled = {s for b in batches.values() for s in b}
+    entries = build_index(selection, manifest, wikidata, inventory, owner,
+                          regions_of=lambda slug: list(landmark_regions.regions_for(slug)) if slug in modeled else None)
     INDEX.write_text(json.dumps({"about": "Built by scripts/49_landmark_index.py from config/landmarks/selection.json, "
                                           "data/landmarks/manifest.json and Wikidata; do not edit by hand.",
                                  "entries": entries}, indent=2) + "\n")
@@ -276,7 +289,8 @@ def main():
     for e in entries:
         flag = "" if e["region"] else "  NO REGION"
         inv = f"  inventory {e['inventory_match']['distance_m']} m" if e.get("inventory_match") else ""
-        print(f"  {e['slug']:28s} {e['kit']:18s} {str(e['region']):16s}{inv}{flag}")
+        regs = f"  regions {','.join(e['regions'])}" if len(e.get("regions") or []) > 1 else ""
+        print(f"  {e['slug']:28s} {e['kit']:18s} {str(e['region']):16s}{inv}{regs}{flag}")
     if not args.no_page:
         write_page(entries, manifest)
         print("->", OUT / "index.html")

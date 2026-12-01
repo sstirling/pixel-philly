@@ -94,6 +94,18 @@ The remaining structures go in batches by kit type: classical buildings, towers,
 
 Turn on `"landmarks3d"` in the owning region configs (mostly `south_lidar`). The final drawing happens in the v19 rebuild at 0.2 m/px, which gets its own plan covering cost (about $280, estimate), freezing and hosting. Until then nothing changes in the regions.
 
+**Status (Nov. 30):** wired in, renders only.
+- **Configs:** eight region configs list their landmarks in `"landmarks3d"`, from the index's `regions` (`pixelphilly.landmark_regions`).
+- **Flags:** the region-only flags are made safe for the landmark bridges.
+- **Renders:** the frames the landmarks change are rendered at 0.293 m/px for review.
+- **Drawings:** the regions' drawings and the frozen v18 tiles are untouched.
+- **What the 0.2 m/px rebuild inherits:**
+  - the region lists;
+  - `scripts/54_landmark_frames.py`, for review crops;
+  - the flag fixes;
+  - the approaches carried to grade, now measured past embankments and overhead decks.
+- **Details:** `docs/landmarks.md`, "Phase 4".
+
 ## Verification
 
 - `uv run pytest` passes, excluding `tests/test_inertia.py`.

@@ -120,3 +120,12 @@ def test_additions_can_carry_their_own_reference_photos():
     assert li.ref_entry("a", man, sel)["references"][0]["local_path"] == "y"
     assert li.ref_entry("b", man, sel) is None
     assert li.ref_entry("zzz", man, sel) is None
+
+
+def test_regions_are_recorded_for_modeled_landmarks_only():
+    # Phase 4 (Nov. 30): every region whose frames a model reaches, from
+    # pixelphilly.landmark_regions; unmodeled entries get none
+    out = li.build_index(_selection(), _manifest(), {}, [], lambda lon, lat: "south",
+                         regions_of=lambda slug: ["south", "north"] if slug == "a" else None)
+    a, b = (next(e for e in out if e["slug"] == s) for s in ("a", "b"))
+    assert a["regions"] == ["south", "north"] and "regions" not in b

@@ -475,3 +475,84 @@ def test_approach_decks_skip_bins_read_off_a_structure_overhead():
     k = aps[0]["knots"]["value"]
     assert k[0] == [0.0, 22.0] and [x[0] for x in k[1:]] == [35.0, 45.0]
     assert "overhead" in aps[0]["knots"]["note"]
+
+
+def test_approach_decks_use_the_true_ground_on_an_embankment():
+    # bins past an embankment's start carry ground_ref_m (the last true
+    # ground, scripts/50_landmark_measure.py); the deck's ground knots use
+    # it, so the deck descends with the road instead of dropping at the
+    # abutment (Phase 4, Nov. 30)
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("dl_emb", REPO_ROOT / "scripts" / "dossiers" / "dossier_lib.py")
+    dl = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(dl)
+    bins = [{"s_m": 10.0 * (k + 1), "median_m": m, "ground_m": g, "cells": 100, **({"ground_ref_m": 2.0} if k >= 2 else {})}
+            for k, (m, g) in enumerate([(18.0, 2.0), (18.0, 2.0), (18.0, 17.8), (10.0, 9.8), (2.8, 2.7)])]
+    walk = {"end": "s0", "parent": None, "class": 1, "segments": [1], "names": ["X"], "stop": "at_grade",
+            "pts": [[-75.2, 39.9], [-75.199, 39.9]], "bins": bins, "bin_m": 10.0}
+    out = dl.approach_decks("t", {"approaches": [walk]}, {"s0": {"width_m": 20.0, "lanes": 3, "top_navd88_m": 18.0}},
+                            0.0, [1, 2, 3])
+    gk = out[0]["ground_knots"]["value"]
+    assert [g for _, g in gk] == [2.0, 2.0, 2.0, 2.0, 2.0]
+
+
+def test_approach_decks_skip_an_overhead_deck_at_a_walks_end():
+    # Platt's Penrose Avenue walk runs under I-95 just before it splits: its
+    # last bins read the expressway 7 m overhead (a rise of more than 3 m
+    # with no drop after it), and its branches then stepped down 7 m (Phase
+    # 4, Nov. 30). Those bins are skipped and the parent ends at its
+    # branches' first height, so parent and branches meet without a step.
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("dl_ovh", REPO_ROOT / "scripts" / "dossiers" / "dossier_lib.py")
+    dl = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(dl)
+    mk = lambda meds, g=2.0: [{"s_m": 10.0 * k + 5.0, "median_m": m, "ground_m": g, "cells": 100} for k, m in enumerate(meds)]
+    parent = {"end": "s0", "parent": None, "class": 2, "segments": [1], "names": ["P"], "stop": "diverge",
+              "pts": [[-75.2, 39.9], [-75.199, 39.9]], "bins": mk([12.0, 11.6, 11.3, 17.9, 17.8, 17.6]), "bin_m": 10.0}
+    kid = lambda n: {"end": "s0", "parent": 0, "class": 2, "segments": [n], "names": ["K"], "stop": "at_grade",
+                     "pts": [[-75.199, 39.9], [-75.198, 39.9]], "bins": mk([10.4, 9.9, 9.5]), "bin_m": 10.0}
+    out = dl.approach_decks("t", {"approaches": [parent, kid(2), kid(3)]},
+                            {"s0": {"width_m": 20.0, "lanes": 3, "top_navd88_m": 12.3}}, 0.0, [1, 2, 3])
+    pk = out[0]["knots"]["value"]
+    assert all(z < 12.5 for _, z in pk), "the overhead bins are skipped"
+    assert pk[-1] == [60.0, 10.4], "the parent ends at its branches' first height"
+    assert out[1]["knots"]["value"][0][1] == 10.4
+
+
+def test_ease_height_limits_the_deck_height_over_flat_ground_to_a_ramp():
+    # the classified ground under an approach steps 2-4 m within 10 m at
+    # fill edges and beside parallel ramps; the scene's ground is flat, so
+    # the deck's height over it stepped too. ease_ground lowers the ground
+    # knots where the height would change faster than 10%, keeping the ends
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("dl_ease", REPO_ROOT / "scripts" / "dossiers" / "dossier_lib.py")
+    dl = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(dl)
+    knots = [[0.0, 20.0], [100.0, 18.0]]
+    gk = [[s, 2.0 if s < 60 else 8.0] for s in range(0, 101, 10)]   # a 6 m ground step at 60 m
+    out = dl.ease_ground(knots, gk, max_grade=0.10)
+    ss = np.array([s for s, _ in out], float)
+    h = np.interp(ss, [0, 100], [20, 18]) - np.array([g for _, g in out])
+    assert np.all(np.abs(np.diff(h)) / np.diff(ss) <= 0.10 + 1e-9)
+    assert out[0][1] == 2.0 and out[-1][1] == 8.0, "the ends keep their measured ground"
+    # a smooth profile is left alone
+    flat = [[s, 2.0] for s in range(0, 101, 10)]
+    assert dl.ease_ground(knots, flat, max_grade=0.10) == flat
+
+
+def test_ease_height_keeps_the_ends_when_they_need_a_steeper_ramp():
+    # Betsy Ross's ramp RS must fall 19.7 m in 100 m (its bins all read the
+    # deck overhead): no 10% profile joins its ends, so the limit becomes
+    # the grade the ends need and the ends stay where they were measured
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("dl_ease2", REPO_ROOT / "scripts" / "dossiers" / "dossier_lib.py")
+    dl = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(dl)
+    knots = [[0.0, 25.0], [100.0, 6.0]]
+    gk = [[s, 5.0 if s < 50 else 3.0] for s in range(0, 101, 10)]
+    out = dl.ease_ground(knots, gk, max_grade=0.10)
+    assert out[0][1] == 5.0 and out[-1][1] == 3.0

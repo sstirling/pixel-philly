@@ -13,7 +13,10 @@
       "manifest_status": "ok",
       "kit": "mansard_tower",
       "criticism": "Looks like a tiny Empire State Building; no William Penn statue and no yellow clock.",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "independence_hall",
@@ -26,7 +29,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "steeple_block",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "art_museum",
@@ -40,7 +46,10 @@
       "manifest_status": "ok",
       "kit": "colonnade_portico",
       "criticism": "The architecture looks like a mall.",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "30th_street_station",
@@ -53,7 +62,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "colonnade_portico",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "reading_terminal",
@@ -66,7 +78,10 @@
       "from": "manifest",
       "manifest_status": "needs_ref",
       "kit": "shed",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "eastern_state",
@@ -79,7 +94,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "walled_complex",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "psfs",
@@ -92,7 +110,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "tower_stages",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "comcast_center",
@@ -105,7 +126,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "tower_stages",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "comcast_technology_center",
@@ -118,7 +142,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "tower_stages",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "boathouse_row",
@@ -132,7 +159,10 @@
       "manifest_status": "ok",
       "kit": "gabled_row",
       "criticism": "The boathouses look like small brick middle schools.",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "franklin_institute",
@@ -145,7 +175,10 @@
       "from": "manifest",
       "manifest_status": "excluded",
       "kit": "colonnade_portico",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "cathedral_basilica",
@@ -158,7 +191,10 @@
       "from": "manifest",
       "manifest_status": "excluded",
       "kit": "church",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "christ_church",
@@ -171,7 +207,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "church",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "carpenters_hall",
@@ -184,7 +223,10 @@
       "from": "manifest",
       "manifest_status": "excluded",
       "kit": "steeple_block",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "girard_college",
@@ -197,7 +239,11 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "colonnade_portico",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar",
+        "north_lidar"
+      ]
     },
     {
       "slug": "baptist_temple",
@@ -210,7 +256,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "church",
-      "region": "north_lidar"
+      "region": "north_lidar",
+      "regions": [
+        "north_lidar"
+      ]
     },
     {
       "slug": "college_hall",
@@ -223,7 +272,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "steeple_block",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "lincoln_financial_field",
@@ -237,7 +289,10 @@
       "manifest_status": "ok",
       "kit": "stadium_bowl",
       "criticism": "Too many tiny windows outside; the field is marked for soccer, not football.",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "citizens_bank_park",
@@ -251,7 +306,10 @@
       "manifest_status": "excluded",
       "kit": "stadium_bowl",
       "criticism": "Pretty good; would like Phillies colors or the new scoreboard.",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "xfinity_mobile_arena",
@@ -265,7 +323,10 @@
       "manifest_status": "excluded",
       "kit": "arena_dome",
       "criticism": "Too plain: a gray bubble roof.",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "navy_yard",
@@ -292,7 +353,10 @@
       "from": "manifest",
       "manifest_status": "excluded",
       "kit": "tower_stages",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "academy_natural_sciences",
@@ -305,7 +369,10 @@
       "from": "manifest",
       "manifest_status": "excluded",
       "kit": "block_detail",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "parkway_central_library",
@@ -318,7 +385,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "colonnade_portico",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "rodin_museum",
@@ -331,7 +401,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "colonnade_portico",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "pafa",
@@ -344,7 +417,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "block_detail",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "liberty_place",
@@ -358,7 +434,10 @@
       "manifest_status": "excluded",
       "kit": "tower_stages",
       "criticism": "No spire or antenna; the top profile is its defining feature.",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "wanamakers",
@@ -371,7 +450,10 @@
       "from": "manifest",
       "manifest_status": "excluded",
       "kit": "block_detail",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "union_league",
@@ -384,7 +466,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "mansard",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "second_bank",
@@ -397,7 +482,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "colonnade_portico",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "merchants_exchange",
@@ -410,7 +498,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "colonnade_portico",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "elfreths_alley",
@@ -423,7 +514,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "gabled_row",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "ben_franklin_bridge",
@@ -449,7 +543,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "colonnade_portico",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "fisher_fine_arts_library",
@@ -462,7 +559,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "steeple_block",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "penn_museum",
@@ -475,7 +575,11 @@
       "from": "manifest",
       "manifest_status": "needs_ref",
       "kit": "block_detail",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar",
+        "southwest"
+      ]
     },
     {
       "slug": "convention_center",
@@ -488,7 +592,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "shed",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "gloria_dei",
@@ -501,7 +608,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "church",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "old_st_josephs",
@@ -514,7 +624,10 @@
       "from": "manifest",
       "manifest_status": "needs_ref",
       "kit": "church",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "lit_brothers",
@@ -527,7 +640,10 @@
       "from": "manifest",
       "manifest_status": "ok",
       "kit": "block_detail",
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar"
+      ]
     },
     {
       "slug": "betsy_ross_bridge",
@@ -548,7 +664,10 @@
         "area": "east_riverfront",
         "distance_m": 88.3
       },
-      "region": "east_riverfront"
+      "region": "east_riverfront",
+      "regions": [
+        "east_riverfront"
+      ]
     },
     {
       "slug": "tacony_palmyra_bridge",
@@ -570,7 +689,11 @@
         "area": "east_riverfront",
         "distance_m": 96.5
       },
-      "region": "east_riverfront"
+      "region": "east_riverfront",
+      "regions": [
+        "east_riverfront",
+        "lower_northeast"
+      ]
     },
     {
       "slug": "girard_point_bridge",
@@ -591,7 +714,11 @@
         "area": "south_lidar",
         "distance_m": 26.5
       },
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar",
+        "southwest"
+      ]
     },
     {
       "slug": "platt_bridge",
@@ -612,7 +739,11 @@
         "area": "southwest",
         "distance_m": 69.3
       },
-      "region": "southwest"
+      "region": "southwest",
+      "regions": [
+        "south_lidar",
+        "southwest"
+      ]
     },
     {
       "slug": "barbelin_hall",
@@ -626,7 +757,10 @@
       "coord_source": "OpenStreetMap way 599873818 ('Barbelin / Lonergan Hall') center, Overpass Nov. 26, 2026 (ODbL)",
       "from": "addition",
       "wikidata_label": "Barbelin Hall",
-      "region": "west_north"
+      "region": "west_north",
+      "regions": [
+        "west_north"
+      ]
     },
     {
       "slug": "hagan_arena",
@@ -692,7 +826,11 @@
         "area": "south_lidar",
         "distance_m": 36.1
       },
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar",
+        "southwest"
+      ]
     },
     {
       "slug": "strawberry_mansion_bridge",
@@ -732,7 +870,10 @@
         "area": "north_lidar",
         "distance_m": 36.1
       },
-      "region": "north_lidar"
+      "region": "north_lidar",
+      "regions": [
+        "north_lidar"
+      ]
     },
     {
       "slug": "falls_bridge",
@@ -772,7 +913,13 @@
         "area": "north_lidar",
         "distance_m": 64.0
       },
-      "region": "north_lidar"
+      "region": "north_lidar",
+      "regions": [
+        "north_lidar",
+        "upper_north_lidar",
+        "west_north",
+        "roxborough"
+      ]
     },
     {
       "slug": "connecting_railroad_bridge",
@@ -813,7 +960,11 @@
         "area": "south_lidar",
         "distance_m": 0.0
       },
-      "region": "south_lidar"
+      "region": "south_lidar",
+      "regions": [
+        "south_lidar",
+        "north_lidar"
+      ]
     }
   ]
 }

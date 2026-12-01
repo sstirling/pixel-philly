@@ -10,7 +10,7 @@
       "frame_02_11",
       "frame_03_11"
     ],
-    "buildings": 5040,
+    "buildings": 5041,
     "trees": 2056,
     "texture_px": [
       10240,
@@ -38,8 +38,8 @@
       "frame_02_15",
       "frame_03_15"
     ],
-    "buildings": 4619,
-    "trees": 14005,
+    "buildings": 4729,
+    "trees": 14003,
     "texture_px": [
       12288,
       12032
@@ -123,8 +123,8 @@
       "frame_06_15",
       "frame_07_15"
     ],
-    "buildings": 16440,
-    "trees": 14424,
+    "buildings": 16483,
+    "trees": 14422,
     "texture_px": [
       12288,
       12032
@@ -145,8 +145,8 @@
       "frame_06_18",
       "frame_07_18"
     ],
-    "buildings": 449,
-    "trees": 9126,
+    "buildings": 809,
+    "trees": 9124,
     "texture_px": [
       9472,
       10752
@@ -215,7 +215,7 @@
       "frame_10_11",
       "frame_11_11"
     ],
-    "buildings": 39584,
+    "buildings": 39577,
     "trees": 3415,
     "texture_px": [
       12544,
@@ -243,8 +243,8 @@
       "frame_10_15",
       "frame_11_15"
     ],
-    "buildings": 29991,
-    "trees": 7777,
+    "buildings": 30387,
+    "trees": 7775,
     "texture_px": [
       12288,
       12032
@@ -268,7 +268,7 @@
       "frame_08_19",
       "frame_09_19"
     ],
-    "buildings": 7179,
+    "buildings": 7496,
     "trees": 5413,
     "texture_px": [
       12544,
@@ -350,7 +350,7 @@
       "frame_14_11",
       "frame_15_11"
     ],
-    "buildings": 37188,
+    "buildings": 37205,
     "trees": 5184,
     "texture_px": [
       12544,
@@ -375,7 +375,7 @@
       "frame_12_15",
       "frame_13_15"
     ],
-    "buildings": 26444,
+    "buildings": 26480,
     "trees": 4356,
     "texture_px": [
       12288,
@@ -388,7 +388,7 @@
     "frames": [
       "frame_12_16"
     ],
-    "buildings": 3955,
+    "buildings": 4125,
     "trees": 1548,
     "texture_px": [
       5632,
@@ -459,7 +459,7 @@
       "frame_16_11",
       "frame_17_11"
     ],
-    "buildings": 22897,
+    "buildings": 22878,
     "trees": 4439,
     "texture_px": [
       12544,
@@ -472,7 +472,7 @@
     "frames": [
       "frame_16_12"
     ],
-    "buildings": 3866,
+    "buildings": 3883,
     "trees": 846,
     "texture_px": [
       5632,

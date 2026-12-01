@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 46394,
-  "buildings_in_scene": 81846,
+  "buildings_in_scene": 84052,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 46037,
@@ -477,7 +477,7 @@
       "h": 76.51
     }
   ],
-  "trees_in_scene": 25081,
+  "trees_in_scene": 25099,
   "render_tiles": 35,
   "max_ground_texture_px": 12544,
   "uv_fit_max_residual_m": 0.0001027362709968659,
@@ -627,6 +627,40 @@
     }
   ],
   "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "girard_point_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 2391,
+      "tubes": 179,
+      "facet_groups": 4,
+      "replaced_parts": 0,
+      "notes": []
+    },
+    "penn_museum": {
+      "kit": "block_detail",
+      "prisms": 17,
+      "tubes": 0,
+      "facet_groups": 17,
+      "replaced_parts": 1,
+      "notes": []
+    },
+    "platt_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 558,
+      "tubes": 154,
+      "facet_groups": 4,
+      "replaced_parts": 52,
+      "notes": []
+    },
+    "university_ave_bridge": {
+      "kit": "bridge_spans",
+      "prisms": 32,
+      "tubes": 0,
+      "facet_groups": 3,
+      "replaced_parts": 0,
+      "notes": []
+    }
+  },
   "facade_join": {
     "parcel": 45730,
     "address": 279,
@@ -665,8 +699,10 @@
   "facade_osm_items": 196,
   "facade_street_fronts": 24257,
   "facade_unmatched": "plain walls (no facade)",
-  "lawn_corrected_px": 114737369,
-  "lawn_park_px": 195524119,
+  "lawn_corrected_px": 114722178,
+  "lawn_park_px": 193414068,
   "lawn_woods_px": 18748115,
+  "bridge_deck_ground_px": 21969245,
+  "bridge_deck_shadow_kept_px": 1678134,
   "golf_turf_px": 5050823
 }

@@ -85,6 +85,10 @@ def crop_of(style, cfg, folder, box, out):
     img, have = style.mosaic(cfg, folder)
     if not have:
         return False
+    # A bridge's approach decks run up to 6 km (50_landmark_measure.py
+    # APPROACH_MAX_M), far past its 500 m spot, so the model's box can be
+    # hundreds of megapixels; only the part the spot rendered is worth showing.
+    box = (max(box[0], 0), max(box[1], 0), min(box[2], img.width), min(box[3], img.height))
     c = img.crop(box)
     c.thumbnail((SHOW_PX, SHOW_PX))
     c.save(out, quality=88)
@@ -257,6 +261,96 @@ def all_sheet(style, out=REPO_ROOT / "output" / "landmarks" / "review_all"):
     print("->", out / "index.html")
 
 
+def region_crop(cfg, folder, bounds, max_px=1400):
+    """A crop of a region's frames (folder/<frame>.png) covering screen-space
+    bounds (x0, y0, x1, y1; the regions' shared screen space), scaled so its
+    longer side is at most max_px; None if no frame there is rendered.
+    Frames not rendered stay gray."""
+    _, _, frames = area_setup(cfg)
+    x0, y0, x1, y1 = (int(v) for v in bounds)
+    canvas = Image.new("RGB", (x1 - x0, y1 - y0), (128, 128, 128))
+    got = 0
+    for f in frames:
+        if f.x0 + f.size <= x0 or f.x0 >= x1 or f.y0 + f.size <= y0 or f.y0 >= y1:
+            continue
+        path = folder / f"{f.name}.png"
+        if path.exists():
+            canvas.paste(Image.open(path).convert("RGB"), (int(f.x0 - x0), int(f.y0 - y0)))
+            got += 1
+    if not got:
+        return None
+    k = min(1.0, max_px / max(canvas.size))
+    return canvas.resize((max(1, int(canvas.width * k)), max(1, int(canvas.height * k))), Image.LANCZOS) if k < 1 else canvas
+
+
+def region_sheet(style, out=REPO_ROOT / "output" / "landmarks" / "review_regions"):
+    """Phase 4 (Nov. 30): each modeled landmark in every region that draws it
+    (config/landmarks/index.json "regions"), at the regions' 0.293 m/px:
+    the region's render before the landmarks (renders_pre_landmarks/, the
+    v18 renders), its render now, and the landmark's spot render (0.2 m/px)
+    for comparison; plus each region's landmark QA (replaced parts, fit)."""
+    from pixelphilly import landmark_regions as lr
+
+    out.mkdir(parents=True, exist_ok=True)
+    batches = json.loads((REPO_ROOT / "config" / "landmarks" / "batches.json").read_text())["batches"]
+    idx = {e["slug"]: e for e in json.loads((REPO_ROOT / "config/landmarks/index.json").read_text())["entries"]}
+    qa = {}
+    for r in lr.region_names():
+        q = REPO_ROOT / "data" / "processed" / f"{r}_qa.json"
+        if q.exists():
+            qa[r] = json.loads(q.read_text())
+    sections, table = [], []
+    for batch, slugs in batches.items():
+        sec = []
+        for slug in slugs:
+            x0, y0, x1, y1 = lr.screen_shape(slug).bounds
+            pad = 0.15 * max(x1 - x0, y1 - y0) + 60
+            bounds = (x0 - pad, y0 - pad, x1 + pad, y1 + pad)
+            for region in idx[slug].get("regions", []):
+                cfg = load_config(region)
+                cells = []
+                for kind, cap in (("renders_pre_landmarks", f"{region}, before (v18 render)"),
+                                  ("renders", f"{region}, with the landmark")):
+                    im = region_crop(cfg, area_dir(cfg, kind), bounds)
+                    if im is not None:
+                        name = f"{slug}__{region}_{kind}.jpg"
+                        im.save(out / name, quality=85)
+                        cells.append((name, cap))
+                scfg = load_config(f"atlas_lm_{slug}")
+                _, _, sframes = area_setup(scfg)
+                if crop_of(style, scfg, area_dir(scfg, "renders"), landmark_box(slug, scfg, sframes),
+                           out / f"{slug}_spot.jpg"):
+                    cells.append((f"{slug}_spot.jpg", "Spot render (0.2 m/px)"))
+                lq = ((qa.get(region) or {}).get("landmarks3d") or {}).get(slug) or {}
+                fit = lq.get("landmark_fit") or {}
+                table.append((slug, region, lq.get("replaced_parts"), lq.get("prisms"),
+                              json.dumps(fit, separators=(",", ":"))[:120] if fit else ""))
+                sec.append((slug, idx[slug]["name"], region, cells))
+                print(slug, region, len(cells), lq.get("replaced_parts"), flush=True)
+        sections.append((batch, sec))
+    h = ["<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>"
+         f"<title>Landmarks In Regions</title><style>{CSS}.wrap{{overflow-x:auto}}a{{color:inherit}}</style>",
+         "<h1>v19 landmarks in the map regions (Phase 4, renders only)</h1>",
+         "<p>Each modeled landmark in every region that draws it, at the regions' 0.293 m per pixel: the region's "
+         "render before the landmarks (the v18 render), its render now, and the landmark's own spot render at 0.2 m "
+         "per pixel. Gray is ground the region doesn't render. Nothing here is drawn or merged.</p>",
+         "<div class=wrap><table><tr><th>Landmark</th><th>Region</th><th>Replaced parts</th><th>Prisms</th>"
+         "<th>Fit to LiDAR</th></tr>"]
+    for slug, region, rp, pr, fit in table:
+        h.append(f"<tr><td><a href='#{slug}__{region}'>{html.escape(idx[slug]['name'])}</a></td><td>{region}</td>"
+                 f"<td>{'' if rp is None else rp}</td><td>{'' if pr is None else pr}</td><td>{html.escape(fit)}</td></tr>")
+    h.append("</table></div>")
+    for batch, sec in sections:
+        h.append(f"<h2 style='margin-top:40px'>Batch: {html.escape(batch)}</h2>")
+        for slug, name, region, cells in sec:
+            h.append(f"<h3 id='{slug}__{region}'>{html.escape(name)} ({region})</h3><div class=row>")
+            h += [f"<figure><img loading=lazy src='{src}' alt='{html.escape(name)}: {html.escape(cap)}'>"
+                  f"<figcaption>{html.escape(cap)}</figcaption></figure>" for src, cap in cells]
+            h.append("</div>")
+    (out / "index.html").write_text("\n".join(h))
+    print("->", out / "index.html")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("slugs", nargs="*", default=PILOT)
@@ -266,8 +360,12 @@ def main():
     ap.add_argument("--tag", help="with --batch: also show a later round of drawings (52_landmark_pilot.py --tag)")
     ap.add_argument("--all", action="store_true", help="every landmark in batches.json, newest drawing each, in "
                                                        "output/landmarks/review_all/")
+    ap.add_argument("--regions", action="store_true", help="Phase 4: each landmark in the map regions that draw it, "
+                                                           "in output/landmarks/review_regions/")
     a = ap.parse_args()
     style = _load("style_compare", "24_style_compare.py")
+    if a.regions:
+        return region_sheet(style)
     if a.all:
         return all_sheet(style)
     if a.batch:

@@ -42,5 +42,8 @@
   "clip_to_city": true,
   "lawn_skip_woods": true,
   "woods_trees": true,
-  "golf_correct": true
+  "golf_correct": true,
+  "landmarks3d": [
+    "falls_bridge"
+  ]
 }

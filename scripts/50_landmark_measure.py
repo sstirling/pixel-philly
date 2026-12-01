@@ -195,14 +195,20 @@ def profile(grid, a, b):
     return {"length_m": round(L, 1), "bin_m": PROFILE_BIN_M, "half_width_m": PROFILE_HALF_M, "bins": rows}
 
 
-def profile_path(grid, pts, ground=None):
+def profile_path(grid, pts, ground=None, side=False):
     """profile() along a polyline (local m) instead of its chord: each sample
     steps along the way itself, with the cross-section square to the segment
     it falls on. Curved ways (Girard Point's I-95 decks) need this; the chord
     cuts across the river. A two-node way gives profile()'s bins exactly.
     With the classified-ground grid, each bin also gets ground_m, its median
     ground (None where there is none, over water): bridge_spans measures
-    heights over land from it."""
+    heights over land from it.
+
+    side=True (approach walks, Phase 4): each bin also gets side_ground_m,
+    the terrain beside the road: per side, the 25th percentile of the ground
+    SIDE_BAND_M from the centerline; the higher side counts. On fill both
+    sides are below the road; on a hillside only one is, and the uphill side
+    is the terrain the road meets. None where neither side has ground."""
     P = np.asarray(pts, float)
     seg = np.linalg.norm(np.diff(P, axis=0), axis=1)
     keep = seg > 1e-9
@@ -236,8 +242,39 @@ def profile_path(grid, pts, ground=None):
                "max_m": round(float(np.max(zs)), 2) if zs else None, "cells": len(zs)}
         if gd is not None:
             row["ground_m"] = round(float(np.median(gs)), 2) if gs else None
+            if side:
+                row["side_ground_m"] = _side_ground(gd, (gw, gn), res, P, starts, s)
         rows.append(row)
     return {"length_m": round(L, 1), "bin_m": PROFILE_BIN_M, "half_width_m": PROFILE_HALF_M, "bins": rows}
+
+
+SIDE_BAND_M = (16.0, 60.0)  # side_ground_m: past a wide road's edge, within an embankment's reach
+
+
+def _side_ground(gd, origin, res, P, starts, s):
+    """profile_path's side_ground_m for the bin starting s m along P."""
+    gw, gn = origin
+    t = np.arange(s, s + PROFILE_BIN_M, res)
+    t = t[t < starts[-1]]
+    if not t.size:
+        return None
+    i = np.clip(np.searchsorted(starts, t, side="right") - 1, 0, len(P) - 2)
+    a, b = P[i], P[i + 1]
+    u = (b - a) / np.linalg.norm(b - a, axis=1)[:, None]
+    v = np.column_stack([-u[:, 1], u[:, 0]])
+    c = a + u * (t - starts[i])[:, None]
+    off = np.arange(SIDE_BAND_M[0], SIDE_BAND_M[1] + 1e-9, res)
+    sides = []
+    for sign in (1.0, -1.0):
+        q = c[:, None, :] + sign * v[:, None, :] * off[None, :, None]
+        cc = ((q[..., 0] - gw) / res).astype(int).ravel()
+        rr = ((gn - q[..., 1]) / res).astype(int).ravel()
+        ok = (rr >= 0) & (rr < gd.shape[0]) & (cc >= 0) & (cc < gd.shape[1])
+        vals = gd[rr[ok], cc[ok]]
+        vals = vals[np.isfinite(vals)]
+        if vals.size >= 10:
+            sides.append(float(np.percentile(vals, 25)))
+    return round(max(sides), 2) if sides else None
 
 
 # --approaches (Nov. 29): the raised approach roads past a bridge deck's
@@ -246,8 +283,11 @@ def profile_path(grid, pts, ground=None):
 # joined by fnode_/tnode_ node ids) until the road is back at grade. The
 # bridge dossiers stopped their decks 450 m from the index point, 28-41 m
 # up, so the drawn decks ended in midair beside the photo road
-APPROACH_MAX_M = 2000.0     # a safety cap on each walk from the deck end
+APPROACH_MAX_M = 6000.0     # a safety cap on each walk from the deck end
+# (2 km until Nov. 30: Girard Point's I-95 walks stopped at it, still raised;
+# at 6 km every walk ends at grade or at the LiDAR's end)
 APPROACH_GRADE_M = 1.0      # road surface within this of the ground: at grade
+APPROACH_SEG_PAD_M = 1500.0  # deck end to index point, at most (Betsy Ross's main span ends about 1 km out)
 APPROACH_TURN_DEG = 45.0    # a segment more than this off the walk's heading isn't its continuation
 APPROACH_LIDAR_GAP = 3      # bins in a row with no LiDAR cells: the LiDAR has ended (New Jersey)
 APPROACH_START_PAD_M = 6.0  # centerlines this far past the deck's half width still start a walk
@@ -360,9 +400,16 @@ def walk_streets(segs, end_pt, heading, half_w, max_m=APPROACH_MAX_M, turn_deg=A
 
 def cut_at_grade(bins, grade_m=APPROACH_GRADE_M, gap=APPROACH_LIDAR_GAP):
     """(index, reason) of the first bin where the road is back at grade
-    (median surface within grade_m of the median ground) or where the LiDAR
-    ends (gap bins in a row with no cells; the index is the first of them);
-    (None, None) if neither."""
+    (median surface within grade_m of the ground) or where the LiDAR ends
+    (gap bins in a row with no cells; the index is the first of them);
+    (None, None) if neither.
+
+    Where a viaduct lands on an embankment the road stays level but the
+    classified ground is the top of the fill, so the plain test fired at the
+    abutment, 10-19 m up, and the flat scene got a cliff (Phase 4, Nov. 30).
+    The ground is the lower of the bin's ground and the terrain beside the
+    road (side_ground_m); a bin on fill (side more than grade_m below its
+    ground) records that terrain as ground_ref_m, which the dossiers use."""
     empty = 0
     for i, b in enumerate(bins):
         if not b.get("cells"):
@@ -371,8 +418,11 @@ def cut_at_grade(bins, grade_m=APPROACH_GRADE_M, gap=APPROACH_LIDAR_GAP):
                 return i - gap + 1, "lidar_end"
             continue
         empty = 0
-        if b.get("median_m") is not None and b.get("ground_m") is not None \
-                and b["median_m"] - b["ground_m"] <= grade_m:
+        med, g, side = b.get("median_m"), b.get("ground_m"), b.get("side_ground_m")
+        if g is not None and side is not None and side < g - grade_m:
+            b["ground_ref_m"] = side
+            g = side
+        if med is not None and g is not None and med - g <= grade_m:
             return i, "at_grade"
     return None, None
 
@@ -513,12 +563,13 @@ def measure_approaches(slug):
             lon, lat = frame.to_wgs84(P[:, 0], P[:, 1])
             Q = np.column_stack(fr.to_local(lon, lat))
             gp = REPO_ROOT / "data" / "processed" / f"{c['name']}_lidar_grid.npz"
-            x0, y0 = Q.min(axis=0) - 30.0
-            x1, y1 = Q.max(axis=0) + 30.0
+            pad = SIDE_BAND_M[1] + 10.0  # the side terrain reaches 60 m out
+            x0, y0 = Q.min(axis=0) - pad
+            x1, y1 = Q.max(axis=0) + pad
             dsm = npz_window(gp, "dsm", (x0, y0, x1, y1), RES_M)
             if dsm is None:
                 continue
-            bins = profile_path(dsm, Q, ground=npz_window(gp, "ground", (x0, y0, x1, y1), RES_M))["bins"]
+            bins = profile_path(dsm, Q, ground=npz_window(gp, "ground", (x0, y0, x1, y1), RES_M), side=True)["bins"]
             best = bins if best is None else [a if a["cells"] >= b["cells"] else b for a, b in zip(best, bins)]
         return best or []
 
@@ -530,7 +581,10 @@ def measure_approaches(slug):
             c = np.array(c, float)[:, :2]
             x, y = frame.to_local(c[:, 0], c[:, 1])
             pts = np.column_stack([x, y])
-            if np.min(np.hypot(pts[:, 0] - cx, pts[:, 1] - cy)) > 3500.0:
+            # segments a walk can reach: the cap past a deck end, the deck itself
+            # within APPROACH_SEG_PAD_M of the index point (3.5 km until Nov. 30,
+            # sized for the 2 km cap; Girard Point's NB I-95 walk ran off it)
+            if np.min(np.hypot(pts[:, 0] - cx, pts[:, 1] - cy)) > APPROACH_MAX_M + APPROACH_SEG_PAD_M:
                 continue
             pr = f["properties"]
             segs.append({"id": pr["seg_id"] if len(lines) == 1 else f"{pr['seg_id']}.{k}", "fnode": pr["fnode_"],
@@ -551,8 +605,8 @@ def measure_approaches(slug):
                 kept[wi] = len(out)
             lon, lat = frame.to_wgs84(P[:, 0], P[:, 1])
             last = bins_kept[-1] if bins_kept else {}
-            over = (round(last["median_m"] - last["ground_m"], 2)
-                    if last.get("median_m") is not None and last.get("ground_m") is not None else None)
+            gl = last.get("ground_ref_m", last.get("ground_m"))  # the true terrain on fill
+            over = round(last["median_m"] - gl, 2) if last.get("median_m") is not None and gl is not None else None
             first = next(sg for sg in segs if sg["id"] == w["segments"][0])
             out.append({"end": end, "walk": wi, "parent": kept.get(w["parent"]) if w["parent"] is not None else None,
                         "class": first["cls"],

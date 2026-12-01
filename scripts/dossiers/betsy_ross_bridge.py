@@ -212,6 +212,11 @@ nj_pts = [to_ll(pos(cl, S_B)[0])] + [to_ll(q) for q, c in zip(cl[0], cl[1]) if S
 nj_knots = [[0.0, END_TOP["s1"]]] + [[round(sx - S_B, 1), b["median_m"]] for sx, b in nj_bins
                                        if abs(b["median_m"] - deck_at(sx)) <= 1.5 and sx - S_B > 0.5]
 nj_ground = [[round(sx - S_B, 1), b["ground_m"]] for sx, b in on if S_B < sx <= nj_s1 and b.get("ground_m") is not None]
+# the ground under it eased where the deck's height over the flat scene
+# would change faster than 10% (dossier_lib.ease_ground; Phase 4, Nov. 30)
+nj_ground_meas = nj_ground
+nj_ground = ease_ground(nj_knots, nj_ground)
+NJ_EASED = sum(1 for a, b in zip(nj_ground_meas, nj_ground) if abs(a[1] - b[1]) > 0.005)
 # the measured grade over the last 300 m of LiDAR, and the ground it falls to
 _tail = [k for k in nj_knots if k[0] >= nj_knots[-1][0] - 300.0]
 NJ_GRADE = (_tail[0][1] - _tail[-1][1]) / (_tail[-1][0] - _tail[0][0])
@@ -231,7 +236,9 @@ NJ_APPROACHES = [
   "step_m": est(10.0, "m", "One box per profile bin."),
   "knots": lidar(nj_knots, "[s m along path, road surface m NAVD88]", slug,
                  f"median surface per 10 m bin along OSM {CHAIN[1]} past the deck's east end; the first knot is the deck's end"),
-  "ground_knots": lidar(nj_ground, "[s m along path, ground m NAVD88]", slug, "median classified ground per bin; none where the deck hides it"),
+  "ground_knots": lidar(nj_ground, "[s m along path, ground m NAVD88]", slug, "median classified ground per bin; none where the deck hides it"
+                        + (f"; {NJ_EASED} knots lowered (an estimate) so the deck's height over the flat scene ground changes no "
+                           "faster than 10% (dossier_lib.ease_ground)" if NJ_EASED else "")),
   "pier_spacing_m": est(50.0, "m", "As the v18 approaches (method.approach.pier_spacing_m); piers aren't mapped."),
   "pier_along_m": est(3.0, "m", "As the v18 approaches' pier caps."), "pier_across_m": est(22.0, "m", "Most of the 32 m deck; not mapped."),
   **nj_deck},

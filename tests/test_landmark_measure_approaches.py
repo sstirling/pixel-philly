@@ -74,3 +74,42 @@ def test_walks_from_one_end_never_share_a_segment():
     walks = m50.walk_streets(segs, (0.0, 0.0), (1.0, 0.0), 20.0, max_m=2000.0)
     used = [sg for w in walks for sg in w["segments"]]
     assert sorted(used) == [1, 2, 3, 4]
+
+
+def test_a_viaduct_landing_on_an_embankment_walks_on_to_true_grade():
+    # Nov. 30 (Phase 4): where a viaduct lands on fill, the road stays level
+    # but the classified ground is the top of the fill, so "within 1 m of
+    # the ground" fired at the abutment, 10-19 m up, and the flat scene got
+    # a cliff. The terrain beside the road (side_ground_m, profile_path) is
+    # the true ground there; bins on fill record it as ground_ref_m.
+    b = lambda med, g, side: {"median_m": med, "ground_m": g, "side_ground_m": side, "cells": 100}
+    bins = [b(18.0, 2.0, 2.0), b(18.0, 2.1, 2.0),            # viaduct over flat ground
+            b(18.0, 17.8, 2.0), b(15.0, 14.9, 2.1), b(9.0, 8.8, 2.0),   # on the fill, descending
+            b(2.8, 2.7, 2.0), b(2.5, 2.4, 2.0)]              # back on the terrain
+    assert m50.cut_at_grade(bins) == (5, "at_grade")
+    assert [x.get("ground_ref_m") for x in bins[:6]] == [None, None, 2.0, 2.1, 2.0, None]
+
+
+def test_rising_terrain_is_not_an_embankment():
+    # inland the terrain rises with the road: the sides rise too, so the
+    # road reaches grade where it meets them, not where it meets the river
+    # level it started over
+    b = lambda med, g, side: {"median_m": med, "ground_m": g, "side_ground_m": side, "cells": 100}
+    bins = [b(20.0, 2.0, 2.0), b(20.0, 8.0, 8.5), b(20.0, 14.0, 14.2), b(20.0, 19.5, 19.4)]
+    assert m50.cut_at_grade(bins) == (3, "at_grade")
+    assert all(x.get("ground_ref_m") is None for x in bins)
+
+
+def test_side_ground_is_the_higher_side_so_a_hillside_road_is_at_grade():
+    # a synthetic 1 m grid: a road at 10 m along y = 0. On fill both sides
+    # are low; on a hillside only one is, and the higher side is the terrain
+    res = 1.0
+    def grid(left, right):
+        z = np.full((201, 201), 10.0)
+        z[:94, :] = left     # rows above the road: y > 6 (north)
+        z[107:, :] = right   # rows below: y < -6
+        return {"dsm": z, "origin": (-100.0, 100.0), "res": res}
+    pts = [[-50.0, 0.0], [50.0, 0.0]]
+    fill = m50.profile_path(grid(2.0, 2.0), pts, ground=grid(2.0, 2.0), side=True)["bins"][3]
+    hill = m50.profile_path(grid(10.0, 2.0), pts, ground=grid(10.0, 2.0), side=True)["bins"][3]
+    assert fill["side_ground_m"] == 2.0 and hill["side_ground_m"] == 10.0

@@ -43,5 +43,11 @@
   "lawn_skip_woods": true,
   "golf_correct": true,
   "woods_trees": true,
-  "vessels": true
+  "vessels": true,
+  "landmarks3d": [
+    "girard_point_bridge",
+    "penn_museum",
+    "platt_bridge",
+    "university_ave_bridge"
+  ]
 }

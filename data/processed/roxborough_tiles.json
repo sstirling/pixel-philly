@@ -630,7 +630,7 @@
       "frame_30_11",
       "frame_31_11"
     ],
-    "buildings": 9745,
+    "buildings": 9807,
     "trees": 22886,
     "texture_px": [
       11776,
@@ -653,7 +653,7 @@
       "frame_29_14",
       "frame_30_14"
     ],
-    "buildings": 9728,
+    "buildings": 9795,
     "trees": 10684,
     "texture_px": [
       11008,
@@ -670,7 +670,7 @@
       "frame_32_11",
       "frame_33_11"
     ],
-    "buildings": 5626,
+    "buildings": 5693,
     "trees": 3488,
     "texture_px": [
       8704,
@@ -683,7 +683,7 @@
     "frames": [
       "frame_32_12"
     ],
-    "buildings": 3622,
+    "buildings": 3689,
     "trees": 1255,
     "texture_px": [
       5632,

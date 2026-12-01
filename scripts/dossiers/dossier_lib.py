@@ -434,6 +434,37 @@ def _width_for(cls, parent_w, parent_lanes, n_roots):
                   + ": the City centerline gives no width.")
 
 
+APPROACH_MAX_GRADE = 0.10  # deck height over the flat scene ground may change this fast, at most (ease_ground)
+
+
+def ease_ground(knots, gk, max_grade=APPROACH_MAX_GRADE):
+    """Ground knots eased so the deck's height over them (deck top minus
+    ground) changes no faster than max_grade: the classified ground under an
+    approach steps 2-4 m within 10 m at the edges of fill and beside
+    parallel ramps, and the scene's ground is flat, so the deck stepped with
+    it (Phase 4, Nov. 30). The height becomes the largest max_grade-limited
+    profile under it (where it steps, the high side ramps down to meet the
+    low one), raised where needed so both ends keep their measured height
+    (where the ends need a steeper ramp, the limit is that ramp's grade).
+    A profile that's already within the limit comes back unchanged."""
+    if len(gk) < 2:
+        return gk
+    K = np.asarray(knots, float)
+    S = np.array([s for s, _ in gk], float)
+    G = np.array([g for _, g in gk], float)
+    top = np.interp(S, K[:, 0], K[:, 1])
+    h = top - G
+    # ends that need a steeper ramp than the limit get the grade they need
+    # (Betsy Ross's ramp RS falls 19.7 m in 105 m), so they keep their height
+    if S[-1] > S[0]:
+        max_grade = max(max_grade, abs(h[-1] - h[0]) / (S[-1] - S[0]) + 1e-9)
+    lo = np.min(h[None, :] + max_grade * np.abs(S[:, None] - S[None, :]), axis=1)
+    eased = np.maximum.reduce([lo, h[0] - max_grade * (S - S[0]), h[-1] - max_grade * (S[-1] - S)])
+    if np.allclose(eased, h, atol=1e-6):
+        return gk
+    return [[s, r(float(t - e), 2)] for s, t, e in zip(S.tolist(), top, eased)]
+
+
 def approach_decks(slug, m, ends, datum, deck_color, top_color="asphalt", pier_color="concrete"):
     """kit_params.approaches from m["approaches"] (the measure file). ends:
     {"s0"/"s1": {"width_m": w, "lanes": n, "top_navd88_m": deck top at that
@@ -468,31 +499,56 @@ def approach_decks(slug, m, ends, datum, deck_color, top_color="asphalt", pier_c
         cls = a.get("class")
         w, nl, why = _width_for(cls, pw, pl, n_roots)
         med = [b["median_m"] for b in bins]
-        # A drop of more than 3 m from one bin to the next: the bins before
-        # it were read off a deck overhead (the LiDAR surface sees only the
-        # top one: Betsy Ross's ramp RS runs under the main approach, Girard
-        # Point's lower deck under the upper), so they're skipped and the
-        # deck runs straight from its start to the first bin after the drop
-        drops = [k for k in range(1, len(med)) if med[k] is not None and med[k - 1] is not None
-                 and med[k - 1] - med[k] > 3.0]
-        first = drops[-1] if drops else 0
+        # Bins read off a deck overhead (the LiDAR surface sees only the top
+        # one). A drop of more than 3 m with no rise before it: the bins
+        # before it (Betsy Ross's ramp RS starts under the main approach,
+        # Girard Point's lower deck under the upper). A rise of more than 3 m:
+        # the bins from it to the next such drop, or to the walk's end
+        # (Platt's Penrose Avenue passes under I-95 just before it splits,
+        # Phase 4, Nov. 30). A road can't climb or fall 3 m in 10 m.
+        over, start = set(), None
+        for k in range(1, len(med)):
+            if med[k] is None or med[k - 1] is None:
+                continue
+            if med[k] - med[k - 1] > 3.0 and start is None:
+                start = k
+            elif med[k - 1] - med[k] > 3.0:
+                over.update(range(start if start is not None else 0, k))
+                start = None
+        tail = start is not None
+        if tail:
+            over.update(range(start, len(med)))
+        first = min((k for k in range(len(med)) if k not in over), default=len(med))
         knots = [[0.0, r(z0, 2)]]
         for k, b in enumerate(bins):
-            if k < first or b["median_m"] is None or b["s_m"] <= 0.0:
+            if k in over or b["median_m"] is None or b["s_m"] <= 0.0:
                 continue
-            nb = [x for x in med[max(0, k - 2):k + 3] if x is not None]
+            nb = [x for j, x in enumerate(med[max(0, k - 2):k + 3], start=max(0, k - 2)) if x is not None and j not in over]
             if k != first and abs(b["median_m"] - float(np.median(nb))) > 1.5:
                 continue
             knots.append([r(b["s_m"], 1), b["median_m"]])
-        gk = [[r(b["s_m"], 1), b["ground_m"]] for b in bins if b.get("ground_m") is not None]
+        if tail:
+            # the parent ends at its branches' first height, so they meet
+            # without a step (without branches: its last good height)
+            kids = [next((b["median_m"] for b in c["bins"] if b["median_m"] is not None), None)
+                    for c in walks if c["parent"] == i]
+            kids = [z for z in kids if z is not None]
+            knots.append([r(L, 1), r(float(np.median(kids)), 2) if kids else knots[-1][1]])
+        # On an embankment the classified ground is the top of the fill; the
+        # measure records the last true ground there (ground_ref_m), so the
+        # deck descends with the road instead of dropping at the abutment
+        gk = [[r(b["s_m"], 1), b.get("ground_ref_m", b["ground_m"])] for b in bins if b.get("ground_m") is not None]
         if not gk and g0 is not None:
             gk = [[0.0, g0]]
+        eased = ease_ground(knots, gk) if len(gk) > 1 else gk
+        n_eased = sum(1 for a_, b_ in zip(gk, eased) if abs(a_[1] - b_[1]) > 0.005)
+        gk = eased
         end_top[i] = knots[-1][1]
         end_ground[i] = gk[-1][1] if gk else g0
         width_of[i], lanes_of[i] = w, nl
         stop_note = {"at_grade": "where the road is back within 1 m of the ground", "lidar_end": "where the City LiDAR ends",
                      "diverge": "where it splits (its branches go on as their own approach decks)",
-                     "cap": "at the walk's 2 km cap, still raised", "osm_end": "where the centerline ends"}[a["stop"]]
+                     "cap": "at the walk's 6 km cap, still raised", "osm_end": "where the centerline ends"}[a["stop"]]
         meas = f"output/landmarks/measure/{slug}.json approaches[{i}]"
         entry = {
             "path": src(pts, "lon, lat", CENTERLINE,
@@ -507,12 +563,16 @@ def approach_decks(slug, m, ends, datum, deck_color, top_color="asphalt", pier_c
             "knots": src(knots, "[s m along path, deck top m NAVD88]", PASDA,
                          f"The walk's 10 m bin medians within 6 m of the centerline ({meas}), outliers over 1.5 m dropped; "
                          "the first knot is the deck it continues, so they meet without a step."
-                         + (f" The first {bins[first]['s_m'] - bins[0]['s_m']:.0f} m of bins read a deck overhead (a drop of "
-                            f"{med[first - 1] - med[first]:.1f} m at {bins[first]['s_m']} m) and are skipped: the deck runs "
-                            "straight from its start to the first bin past it." if first else "")),
+                         + (f" {len(over)} bins read a deck overhead (a rise or drop of more than 3 m between "
+                            "bins, which a road can't make) and are skipped: the deck runs straight across them"
+                            + (", ending at the height of the approaches it splits into." if tail else ".") if over else "")),
             **({"ground_knots": src(gk, "[s m along path, ground m NAVD88]", PASDA,
                                     f"The bins' median classified ground ({meas}); none under a wide viaduct, where the "
-                                    "kit carries the last known ground.")} if gk else {}),
+                                    "kit carries the last known ground. On an embankment, the last true ground before it "
+                                    "(the bins' ground_ref_m), since the classified ground there is the top of the fill."
+                                    + (f" {n_eased} knots are lowered (an estimate) so the deck's height over the flat "
+                                       f"scene ground changes no faster than {APPROACH_MAX_GRADE:.0%} (ease_ground): the "
+                                       "measured ground steps 2-4 m at fill edges and beside ramps." if n_eased else ""))} if gk else {}),
             "color": deck_color, "top_color": top_color, "smooth_top": True,
             "lanes": road_lanes(est(nl, "lanes", why), est(r(nl * LANE_M, 2), "m", f"{nl} x {LANE_M} m lanes (FHWA: {LANE_SRC}).")),
             "pier_spacing_m": est(50.0, "m", "As the v18 approaches (config/bridge_structures.json, method.approach.pier_spacing_m): a typical girder approach span; piers aren't mapped."),

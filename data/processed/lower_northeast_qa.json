@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 112888,
-  "buildings_in_scene": 193662,
+  "buildings_in_scene": 193907,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 112231,
@@ -1550,14 +1550,26 @@
   "lidar_stadiums_excluded": [
     53213
   ],
-  "lidar_structures": 2056,
-  "lidar_structure_parts": 5926,
-  "lidar_structure_area_m2": 378755.0,
-  "lidar_structures_dropped_photo": 2011,
+  "lidar_structures": 2084,
+  "lidar_structure_parts": 6094,
+  "lidar_structure_area_m2": 389292.2,
+  "lidar_structures_dropped_photo": 1983,
   "lidar_highway_mask": true,
   "lidar_highway_masked_m2": 1099941.3,
   "lidar_rail_mask": true,
   "lidar_margin_m": 100.0,
+  "landmarks3d": {
+    "tacony_palmyra_bridge": {
+      "kit": "arch_bascule",
+      "prisms": 77,
+      "tubes": 150,
+      "facet_groups": 0,
+      "replaced_parts": 0,
+      "notes": [
+        "bascule drawn closed as deck; approach piers past the placed spans not modeled"
+      ]
+    }
+  },
   "facade_join": {
     "parcel": 111979,
     "address": 323,
@@ -1596,5 +1608,6 @@
   "lawn_corrected_px": 374852475,
   "lawn_park_px": 462139558,
   "lawn_woods_px": 75128170,
-  "golf_turf_px": 92432156
+  "golf_turf_px": 92432156,
+  "bridge_deck_ground_px": 0
 }

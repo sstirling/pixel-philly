@@ -643,6 +643,23 @@ SHADOW_KEEP_PAD_M = 2.0
 SHADOW_KEEP_CLOSE_M = 10.0
 
 
+def shadow_zone(spans, water, corr, skip=None):
+    """Mapped water within BRIDGE_SHADOW_REACH_M of the spans, minus the deck
+    corridors, or None without spans. skip: the modeled landmark bridges'
+    painted-out decks (bridges.landmark_corridor_for). Their spans are left
+    out and the zone kept off them: the landmark paint-out keeps the photo's
+    shadow beside those decks on purpose (bridges.photo_shadow), and the
+    landmark spots were tuned without this fill (Phase 4, Nov. 30)."""
+    from shapely.ops import unary_union
+
+    has_skip = skip is not None and not skip.is_empty
+    keep = [s for s in spans if not (has_skip and s.intersects(skip))]
+    if not keep:
+        return None
+    zone = unary_union(keep).buffer(BRIDGE_SHADOW_REACH_M).intersection(water).difference(corr)
+    return zone.difference(skip) if has_skip else zone
+
+
 def _bridge_shadow_zones(cfg, frame):
     """[(zone, protect)] local-m geometry, one per connected zone: mapped
     water within BRIDGE_SHADOW_REACH_M of a deck's over-water span, minus
@@ -671,10 +688,11 @@ def _bridge_shadow_zones(cfg, frame):
         over = LineString(np.column_stack([e, n])).intersection(water)
         if over.length >= BRIDGE_SPAN_MIN_M:
             spans.append(over)
-    if not spans:
+    skip = bridges.landmark_corridor_for(cfg, frame)
+    zone = shadow_zone(spans, water, corr, skip)
+    if zone is None:
         return []
-    zone = unary_union(spans).buffer(BRIDGE_SHADOW_REACH_M).intersection(water).difference(corr)
-    prot = [v["polygon"] for v in vessels.load()]
+    prot =[v["polygon"] for v in vessels.load()]
     pp = RAW / f"{cfg['name']}_piers.json"
     if pp.exists():
         prot += vessels.pier_polygons(json.loads(pp.read_text())["elements"])

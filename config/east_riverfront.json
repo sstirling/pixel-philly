@@ -43,5 +43,9 @@
   "lawn_skip_woods": true,
   "golf_correct": true,
   "woods_trees": true,
-  "vessels": true
+  "vessels": true,
+  "landmarks3d": [
+    "betsy_ross_bridge",
+    "tacony_palmyra_bridge"
+  ]
 }
