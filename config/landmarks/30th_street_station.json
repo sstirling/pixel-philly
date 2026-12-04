@@ -477,5 +477,374 @@
    "Overall sizes rest on SkyscraperPage (secondary) and photo scaling; the NRHP nomination isn't digitized.",
    "The concourse block's exact width, and how far each portico projects."
   ]
+ },
+ "rooftops": {
+  "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+  "method": "LiDAR-placed (scripts/55_landmark_rooftops.py): cells over 1.5 m above the roof's own height, 1.5 m in from its edge, as polygons of 8 m2 or more simplified to 1 m; parapets from the roof edge's rise.",
+  "structures": [
+   {
+    "ring": [
+     [
+      -75.1826459,
+      39.9560114
+     ],
+     [
+      -75.1825516,
+      39.9560012
+     ],
+     [
+      -75.1824783,
+      39.9559934
+     ],
+     [
+      -75.18242,
+      39.9559868
+     ],
+     [
+      -75.1824195,
+      39.9559892
+     ],
+     [
+      -75.1824166,
+      39.9559889
+     ],
+     [
+      -75.1823406,
+      39.9564032
+     ],
+     [
+      -75.1823288,
+      39.956402
+     ],
+     [
+      -75.1821575,
+      39.9563825
+     ],
+     [
+      -75.1821417,
+      39.9563582
+     ],
+     [
+      -75.1815682,
+      39.9562862
+     ],
+     [
+      -75.1814102,
+      39.9562682
+     ],
+     [
+      -75.181381,
+      39.9562682
+     ],
+     [
+      -75.1813751,
+      39.9562907
+     ],
+     [
+      -75.1812371,
+      39.9562775
+     ],
+     [
+      -75.1812368,
+      39.9562775
+     ],
+     [
+      -75.1812435,
+      39.9562451
+     ],
+     [
+      -75.1813187,
+      39.9558817
+     ],
+     [
+      -75.1813807,
+      39.9558864
+     ],
+     [
+      -75.181375,
+      39.955917
+     ],
+     [
+      -75.1815506,
+      39.9559395
+     ],
+     [
+      -75.1815272,
+      39.9560611
+     ],
+     [
+      -75.1820656,
+      39.9561285
+     ],
+     [
+      -75.1821182,
+      39.9561285
+     ],
+     [
+      -75.1821416,
+      39.9560159
+     ],
+     [
+      -75.182323,
+      39.9560294
+     ],
+     [
+      -75.182323,
+      39.9559934
+     ],
+     [
+      -75.1816501,
+      39.9559079
+     ],
+     [
+      -75.1819686,
+      39.955931
+     ],
+     [
+      -75.1826509,
+      39.9559826
+     ],
+     [
+      -75.1826718,
+      39.9559923
+     ],
+     [
+      -75.1826676,
+      39.9560114
+     ],
+     [
+      -75.1826459,
+      39.9560114
+     ]
+    ],
+    "h_m": {
+     "value": 9.82,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 3239.1 m2 rooftop structure (output/landmarks/measure/30th_street_station_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/30th_street_station.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1822526,
+      39.9554981
+     ],
+     [
+      -75.1822702,
+      39.9553765
+     ],
+     [
+      -75.1817143,
+      39.955309
+     ],
+     [
+      -75.1816792,
+      39.955309
+     ],
+     [
+      -75.1816558,
+      39.9554216
+     ],
+     [
+      -75.1814802,
+      39.9554081
+     ],
+     [
+      -75.1814744,
+      39.9554441
+     ],
+     [
+      -75.1815329,
+      39.9554531
+     ],
+     [
+      -75.1814777,
+      39.9554509
+     ],
+     [
+      -75.1814221,
+      39.9554467
+     ],
+     [
+      -75.1815152,
+      39.9549983
+     ],
+     [
+      -75.1815606,
+      39.9550022
+     ],
+     [
+      -75.1816202,
+      39.9550098
+     ],
+     [
+      -75.1816089,
+      39.9550839
+     ],
+     [
+      -75.1816616,
+      39.9550929
+     ],
+     [
+      -75.1824223,
+      39.9551873
+     ],
+     [
+      -75.1824574,
+      39.9551873
+     ],
+     [
+      -75.1824691,
+      39.9551198
+     ],
+     [
+      -75.1825174,
+      39.9551239
+     ],
+     [
+      -75.182577,
+      39.9551315
+     ],
+     [
+      -75.1825897,
+      39.9551445
+     ],
+     [
+      -75.1825158,
+      39.9555295
+     ],
+     [
+      -75.1822526,
+      39.9554981
+     ]
+    ],
+    "h_m": {
+     "value": 9.8,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 2902.5 m2 rooftop structure (output/landmarks/measure/30th_street_station_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/30th_street_station.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1825804,
+      39.9559483
+     ],
+     [
+      -75.1825629,
+      39.9559483
+     ],
+     [
+      -75.1825629,
+      39.9559168
+     ],
+     [
+      -75.1825336,
+      39.9559168
+     ],
+     [
+      -75.1825336,
+      39.9559438
+     ],
+     [
+      -75.1824985,
+      39.9559438
+     ],
+     [
+      -75.1825102,
+      39.9558763
+     ],
+     [
+      -75.1825395,
+      39.9558763
+     ],
+     [
+      -75.1825453,
+      39.9558988
+     ],
+     [
+      -75.1825863,
+      39.9559033
+     ],
+     [
+      -75.1825804,
+      39.9559483
+     ]
+    ],
+    "h_m": {
+     "value": 1.6,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 34.5 m2 rooftop structure (output/landmarks/measure/30th_street_station_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/30th_street_station.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1821181,
+      39.9557593
+     ],
+     [
+      -75.1820713,
+      39.9557503
+     ],
+     [
+      -75.1820772,
+      39.9557233
+     ],
+     [
+      -75.1821064,
+      39.9557097
+     ],
+     [
+      -75.1821298,
+      39.9557142
+     ],
+     [
+      -75.1821181,
+      39.9557593
+     ]
+    ],
+    "h_m": {
+     "value": 2.69,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 19.1 m2 rooftop structure (output/landmarks/measure/30th_street_station_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/30th_street_station.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1822117,
+      39.9557097
+     ],
+     [
+      -75.1821591,
+      39.9557187
+     ],
+     [
+      -75.1821649,
+      39.9556737
+     ],
+     [
+      -75.1822,
+      39.9556737
+     ],
+     [
+      -75.1822117,
+      39.9557097
+     ]
+    ],
+    "h_m": {
+     "value": 2.43,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 17.0 m2 rooftop structure (output/landmarks/measure/30th_street_station_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/30th_street_station.json)."
+    }
+   }
+  ],
+  "parapets": []
  }
 }

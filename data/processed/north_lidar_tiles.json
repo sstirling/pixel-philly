@@ -1,120 +1,57 @@
 [
   {
-    "tile": "t_00_02",
-    "scene": "data/processed/north_lidar/tiles/t_00_02.json",
-    "frames": [
-      "frame_03_09",
-      "frame_02_10",
-      "frame_03_10",
-      "frame_01_11",
-      "frame_02_11",
-      "frame_03_11"
-    ],
-    "buildings": 5041,
-    "trees": 2056,
-    "texture_px": [
-      10240,
-      7936
-    ]
-  },
-  {
-    "tile": "t_00_03",
-    "scene": "data/processed/north_lidar/tiles/t_00_03.json",
-    "frames": [
-      "frame_00_12",
-      "frame_01_12",
-      "frame_02_12",
-      "frame_03_12",
-      "frame_00_13",
-      "frame_01_13",
-      "frame_02_13",
-      "frame_03_13",
-      "frame_00_14",
-      "frame_01_14",
-      "frame_02_14",
-      "frame_03_14",
-      "frame_00_15",
-      "frame_01_15",
-      "frame_02_15",
-      "frame_03_15"
-    ],
-    "buildings": 4729,
-    "trees": 14003,
-    "texture_px": [
-      12288,
-      12032
-    ]
-  },
-  {
     "tile": "t_00_04",
     "scene": "data/processed/north_lidar/tiles/t_00_04.json",
     "frames": [
-      "frame_02_16",
-      "frame_03_16"
+      "frame_03_16",
+      "frame_02_17",
+      "frame_03_17",
+      "frame_01_18",
+      "frame_02_18",
+      "frame_03_18",
+      "frame_00_19",
+      "frame_01_19",
+      "frame_02_19",
+      "frame_03_19"
     ],
-    "buildings": 173,
-    "trees": 7012,
+    "buildings": 2338,
+    "trees": 8053,
     "texture_px": [
-      6400,
-      6656
+      9472,
+      7168
     ]
   },
   {
-    "tile": "t_01_01",
-    "scene": "data/processed/north_lidar/tiles/t_01_01.json",
+    "tile": "t_00_05",
+    "scene": "data/processed/north_lidar/tiles/t_00_05.json",
     "frames": [
-      "frame_07_06",
-      "frame_06_07",
-      "frame_07_07"
+      "frame_00_20",
+      "frame_01_20",
+      "frame_02_20",
+      "frame_03_20",
+      "frame_00_21",
+      "frame_01_21",
+      "frame_02_21",
+      "frame_03_21",
+      "frame_01_22",
+      "frame_02_22",
+      "frame_03_22",
+      "frame_03_23"
     ],
-    "buildings": 7166,
-    "trees": 681,
+    "buildings": 1101,
+    "trees": 11441,
     "texture_px": [
-      7936,
-      6656
-    ]
-  },
-  {
-    "tile": "t_01_02",
-    "scene": "data/processed/north_lidar/tiles/t_01_02.json",
-    "frames": [
-      "frame_04_08",
-      "frame_05_08",
-      "frame_06_08",
-      "frame_07_08",
-      "frame_04_09",
-      "frame_05_09",
-      "frame_06_09",
-      "frame_07_09",
-      "frame_04_10",
-      "frame_05_10",
-      "frame_06_10",
-      "frame_07_10",
-      "frame_04_11",
-      "frame_05_11",
-      "frame_06_11",
-      "frame_07_11"
-    ],
-    "buildings": 22553,
-    "trees": 2668,
-    "texture_px": [
-      12544,
-      12032
+      8192,
+      9216
     ]
   },
   {
     "tile": "t_01_03",
     "scene": "data/processed/north_lidar/tiles/t_01_03.json",
     "frames": [
-      "frame_04_12",
-      "frame_05_12",
-      "frame_06_12",
       "frame_07_12",
-      "frame_04_13",
-      "frame_05_13",
       "frame_06_13",
       "frame_07_13",
-      "frame_04_14",
       "frame_05_14",
       "frame_06_14",
       "frame_07_14",
@@ -123,11 +60,11 @@
       "frame_06_15",
       "frame_07_15"
     ],
-    "buildings": 16483,
-    "trees": 14422,
+    "buildings": 7710,
+    "trees": 1008,
     "texture_px": [
-      12288,
-      12032
+      9728,
+      7168
     ]
   },
   {
@@ -142,71 +79,73 @@
       "frame_05_17",
       "frame_06_17",
       "frame_07_17",
+      "frame_04_18",
+      "frame_05_18",
       "frame_06_18",
-      "frame_07_18"
+      "frame_07_18",
+      "frame_04_19",
+      "frame_05_19",
+      "frame_06_19",
+      "frame_07_19"
     ],
-    "buildings": 809,
-    "trees": 9124,
+    "buildings": 7262,
+    "trees": 6039,
     "texture_px": [
-      9472,
-      10752
+      9728,
+      9472
     ]
   },
   {
-    "tile": "t_02_00",
-    "scene": "data/processed/north_lidar/tiles/t_02_00.json",
+    "tile": "t_01_05",
+    "scene": "data/processed/north_lidar/tiles/t_01_05.json",
     "frames": [
-      "frame_11_02",
-      "frame_10_03",
-      "frame_11_03"
+      "frame_04_20",
+      "frame_05_20",
+      "frame_06_20",
+      "frame_07_20",
+      "frame_04_21",
+      "frame_05_21",
+      "frame_06_21",
+      "frame_07_21",
+      "frame_04_22",
+      "frame_05_22",
+      "frame_06_22",
+      "frame_07_22",
+      "frame_04_23",
+      "frame_05_23",
+      "frame_06_23",
+      "frame_07_23"
     ],
-    "buildings": 7437,
-    "trees": 499,
+    "buildings": 1344,
+    "trees": 12177,
     "texture_px": [
-      7936,
-      6656
+      9728,
+      9216
     ]
   },
   {
-    "tile": "t_02_01",
-    "scene": "data/processed/north_lidar/tiles/t_02_01.json",
+    "tile": "t_01_06",
+    "scene": "data/processed/north_lidar/tiles/t_01_06.json",
     "frames": [
-      "frame_09_04",
-      "frame_10_04",
-      "frame_11_04",
-      "frame_08_05",
-      "frame_09_05",
-      "frame_10_05",
-      "frame_11_05",
-      "frame_08_06",
-      "frame_09_06",
-      "frame_10_06",
-      "frame_11_06",
-      "frame_08_07",
-      "frame_09_07",
-      "frame_10_07",
-      "frame_11_07"
+      "frame_05_24",
+      "frame_06_24",
+      "frame_07_24",
+      "frame_07_25"
     ],
-    "buildings": 25002,
-    "trees": 2282,
+    "buildings": 81,
+    "trees": 4676,
     "texture_px": [
-      12544,
-      11008
+      6144,
+      7168
     ]
   },
   {
     "tile": "t_02_02",
     "scene": "data/processed/north_lidar/tiles/t_02_02.json",
     "frames": [
-      "frame_08_08",
-      "frame_09_08",
-      "frame_10_08",
       "frame_11_08",
-      "frame_08_09",
-      "frame_09_09",
       "frame_10_09",
       "frame_11_09",
-      "frame_08_10",
       "frame_09_10",
       "frame_10_10",
       "frame_11_10",
@@ -215,11 +154,11 @@
       "frame_10_11",
       "frame_11_11"
     ],
-    "buildings": 39577,
-    "trees": 3415,
+    "buildings": 10356,
+    "trees": 896,
     "texture_px": [
-      12544,
-      12032
+      9728,
+      7168
     ]
   },
   {
@@ -243,11 +182,11 @@
       "frame_10_15",
       "frame_11_15"
     ],
-    "buildings": 30387,
-    "trees": 7775,
+    "buildings": 17333,
+    "trees": 1629,
     "texture_px": [
-      12288,
-      12032
+      9728,
+      9216
     ]
   },
   {
@@ -265,55 +204,78 @@
       "frame_08_18",
       "frame_09_18",
       "frame_10_18",
+      "frame_11_18",
       "frame_08_19",
-      "frame_09_19"
+      "frame_09_19",
+      "frame_10_19",
+      "frame_11_19"
     ],
-    "buildings": 7496,
-    "trees": 5413,
+    "buildings": 15781,
+    "trees": 3005,
     "texture_px": [
-      12544,
-      9984
+      9728,
+      9216
     ]
   },
   {
-    "tile": "t_03_00",
-    "scene": "data/processed/north_lidar/tiles/t_03_00.json",
+    "tile": "t_02_05",
+    "scene": "data/processed/north_lidar/tiles/t_02_05.json",
     "frames": [
-      "frame_13_00",
-      "frame_14_00",
-      "frame_12_01",
-      "frame_13_01",
-      "frame_14_01",
-      "frame_15_01",
-      "frame_12_02",
-      "frame_13_02",
-      "frame_14_02",
-      "frame_15_02",
-      "frame_12_03",
-      "frame_13_03",
-      "frame_14_03",
-      "frame_15_03"
+      "frame_08_20",
+      "frame_09_20",
+      "frame_10_20",
+      "frame_11_20",
+      "frame_08_21",
+      "frame_09_21",
+      "frame_10_21",
+      "frame_11_21",
+      "frame_08_22",
+      "frame_09_22",
+      "frame_10_22",
+      "frame_11_22",
+      "frame_08_23",
+      "frame_09_23",
+      "frame_10_23",
+      "frame_11_23"
     ],
-    "buildings": 17512,
-    "trees": 1600,
+    "buildings": 7008,
+    "trees": 8001,
     "texture_px": [
-      11776,
-      11008
+      9728,
+      9472
+    ]
+  },
+  {
+    "tile": "t_02_06",
+    "scene": "data/processed/north_lidar/tiles/t_02_06.json",
+    "frames": [
+      "frame_08_24",
+      "frame_09_24",
+      "frame_10_24",
+      "frame_11_24",
+      "frame_08_25",
+      "frame_09_25",
+      "frame_10_25",
+      "frame_11_25",
+      "frame_09_26",
+      "frame_10_26",
+      "frame_11_26",
+      "frame_11_27"
+    ],
+    "buildings": 1030,
+    "trees": 5580,
+    "texture_px": [
+      7936,
+      9216
     ]
   },
   {
     "tile": "t_03_01",
     "scene": "data/processed/north_lidar/tiles/t_03_01.json",
     "frames": [
-      "frame_12_04",
-      "frame_13_04",
-      "frame_14_04",
       "frame_15_04",
-      "frame_12_05",
-      "frame_13_05",
       "frame_14_05",
       "frame_15_05",
-      "frame_12_06",
       "frame_13_06",
       "frame_14_06",
       "frame_15_06",
@@ -322,11 +284,11 @@
       "frame_14_07",
       "frame_15_07"
     ],
-    "buildings": 39434,
-    "trees": 4323,
+    "buildings": 10166,
+    "trees": 886,
     "texture_px": [
-      12288,
-      12032
+      9472,
+      6912
     ]
   },
   {
@@ -350,11 +312,11 @@
       "frame_14_11",
       "frame_15_11"
     ],
-    "buildings": 37205,
-    "trees": 5184,
+    "buildings": 16045,
+    "trees": 1530,
     "texture_px": [
-      12544,
-      12032
+      9472,
+      9216
     ]
   },
   {
@@ -372,45 +334,122 @@
       "frame_12_14",
       "frame_13_14",
       "frame_14_14",
+      "frame_15_14",
       "frame_12_15",
-      "frame_13_15"
+      "frame_13_15",
+      "frame_14_15",
+      "frame_15_15"
     ],
-    "buildings": 26480,
-    "trees": 4356,
+    "buildings": 23506,
+    "trees": 1810,
     "texture_px": [
-      12288,
-      9728
+      9472,
+      9472
     ]
   },
   {
     "tile": "t_03_04",
     "scene": "data/processed/north_lidar/tiles/t_03_04.json",
     "frames": [
-      "frame_12_16"
+      "frame_12_16",
+      "frame_13_16",
+      "frame_14_16",
+      "frame_15_16",
+      "frame_12_17",
+      "frame_13_17",
+      "frame_14_17",
+      "frame_15_17",
+      "frame_12_18",
+      "frame_13_18",
+      "frame_14_18",
+      "frame_15_18",
+      "frame_12_19",
+      "frame_13_19",
+      "frame_14_19",
+      "frame_15_19"
     ],
-    "buildings": 4125,
-    "trees": 1548,
+    "buildings": 24562,
+    "trees": 2930,
     "texture_px": [
-      5632,
-      5632
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_03_05",
+    "scene": "data/processed/north_lidar/tiles/t_03_05.json",
+    "frames": [
+      "frame_12_20",
+      "frame_13_20",
+      "frame_14_20",
+      "frame_15_20",
+      "frame_12_21",
+      "frame_13_21",
+      "frame_14_21",
+      "frame_15_21",
+      "frame_12_22",
+      "frame_13_22",
+      "frame_14_22",
+      "frame_15_22",
+      "frame_12_23",
+      "frame_13_23",
+      "frame_14_23",
+      "frame_15_23"
+    ],
+    "buildings": 14563,
+    "trees": 5435,
+    "texture_px": [
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_03_06",
+    "scene": "data/processed/north_lidar/tiles/t_03_06.json",
+    "frames": [
+      "frame_12_24",
+      "frame_13_24",
+      "frame_14_24",
+      "frame_15_24",
+      "frame_12_25",
+      "frame_13_25",
+      "frame_14_25",
+      "frame_15_25",
+      "frame_12_26",
+      "frame_13_26",
+      "frame_14_26",
+      "frame_15_26",
+      "frame_12_27",
+      "frame_13_27",
+      "frame_14_27"
+    ],
+    "buildings": 2545,
+    "trees": 4336,
+    "texture_px": [
+      9472,
+      8704
     ]
   },
   {
     "tile": "t_04_00",
     "scene": "data/processed/north_lidar/tiles/t_04_00.json",
     "frames": [
-      "frame_16_02",
+      "frame_19_00",
+      "frame_18_01",
+      "frame_19_01",
       "frame_17_02",
+      "frame_18_02",
+      "frame_19_02",
       "frame_16_03",
       "frame_17_03",
       "frame_18_03",
       "frame_19_03"
     ],
-    "buildings": 16547,
-    "trees": 2044,
+    "buildings": 7342,
+    "trees": 579,
     "texture_px": [
-      7936,
-      9728
+      9472,
+      7168
     ]
   },
   {
@@ -434,11 +473,11 @@
       "frame_18_07",
       "frame_19_07"
     ],
-    "buildings": 41626,
-    "trees": 6960,
+    "buildings": 18897,
+    "trees": 1604,
     "texture_px": [
-      12288,
-      12032
+      9472,
+      9472
     ]
   },
   {
@@ -456,27 +495,139 @@
       "frame_16_10",
       "frame_17_10",
       "frame_18_10",
+      "frame_19_10",
       "frame_16_11",
-      "frame_17_11"
+      "frame_17_11",
+      "frame_18_11",
+      "frame_19_11"
     ],
-    "buildings": 22878,
-    "trees": 4439,
+    "buildings": 22281,
+    "trees": 1943,
     "texture_px": [
-      12544,
-      9984
+      9472,
+      9216
     ]
   },
   {
     "tile": "t_04_03",
     "scene": "data/processed/north_lidar/tiles/t_04_03.json",
     "frames": [
-      "frame_16_12"
+      "frame_16_12",
+      "frame_17_12",
+      "frame_18_12",
+      "frame_19_12",
+      "frame_16_13",
+      "frame_17_13",
+      "frame_18_13",
+      "frame_19_13",
+      "frame_16_14",
+      "frame_17_14",
+      "frame_18_14",
+      "frame_19_14",
+      "frame_16_15",
+      "frame_17_15",
+      "frame_18_15",
+      "frame_19_15"
     ],
-    "buildings": 3883,
-    "trees": 846,
+    "buildings": 22969,
+    "trees": 2491,
     "texture_px": [
-      5632,
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_04_04",
+    "scene": "data/processed/north_lidar/tiles/t_04_04.json",
+    "frames": [
+      "frame_16_16",
+      "frame_17_16",
+      "frame_18_16",
+      "frame_19_16",
+      "frame_16_17",
+      "frame_17_17",
+      "frame_18_17",
+      "frame_19_17",
+      "frame_16_18",
+      "frame_17_18",
+      "frame_18_18",
+      "frame_19_18",
+      "frame_16_19",
+      "frame_17_19",
+      "frame_18_19",
+      "frame_19_19"
+    ],
+    "buildings": 27281,
+    "trees": 2925,
+    "texture_px": [
+      9472,
+      9472
+    ]
+  },
+  {
+    "tile": "t_04_05",
+    "scene": "data/processed/north_lidar/tiles/t_04_05.json",
+    "frames": [
+      "frame_16_20",
+      "frame_17_20",
+      "frame_18_20",
+      "frame_19_20",
+      "frame_16_21",
+      "frame_17_21",
+      "frame_18_21",
+      "frame_19_21",
+      "frame_16_22",
+      "frame_17_22",
+      "frame_18_22",
+      "frame_19_22",
+      "frame_16_23",
+      "frame_17_23",
+      "frame_18_23"
+    ],
+    "buildings": 15574,
+    "trees": 3806,
+    "texture_px": [
+      9472,
+      8448
+    ]
+  },
+  {
+    "tile": "t_04_06",
+    "scene": "data/processed/north_lidar/tiles/t_04_06.json",
+    "frames": [
+      "frame_16_24",
+      "frame_17_24",
+      "frame_16_25"
+    ],
+    "buildings": 2503,
+    "trees": 1642,
+    "texture_px": [
+      6400,
       5632
+    ]
+  },
+  {
+    "tile": "t_05_00",
+    "scene": "data/processed/north_lidar/tiles/t_05_00.json",
+    "frames": [
+      "frame_20_00",
+      "frame_20_01",
+      "frame_21_01",
+      "frame_22_01",
+      "frame_20_02",
+      "frame_21_02",
+      "frame_22_02",
+      "frame_23_02",
+      "frame_20_03",
+      "frame_21_03",
+      "frame_22_03",
+      "frame_23_03"
+    ],
+    "buildings": 10322,
+    "trees": 871,
+    "texture_px": [
+      7936,
+      9216
     ]
   },
   {
@@ -485,32 +636,330 @@
     "frames": [
       "frame_20_04",
       "frame_21_04",
+      "frame_22_04",
+      "frame_23_04",
       "frame_20_05",
       "frame_21_05",
       "frame_22_05",
+      "frame_23_05",
       "frame_20_06",
       "frame_21_06",
       "frame_22_06",
+      "frame_23_06",
       "frame_20_07",
-      "frame_21_07"
+      "frame_21_07",
+      "frame_22_07",
+      "frame_23_07"
     ],
-    "buildings": 22001,
-    "trees": 4548,
+    "buildings": 23188,
+    "trees": 2177,
     "texture_px": [
-      10752,
-      9984
+      9728,
+      9216
     ]
   },
   {
     "tile": "t_05_02",
     "scene": "data/processed/north_lidar/tiles/t_05_02.json",
     "frames": [
-      "frame_20_08"
+      "frame_20_08",
+      "frame_21_08",
+      "frame_22_08",
+      "frame_23_08",
+      "frame_20_09",
+      "frame_21_09",
+      "frame_22_09",
+      "frame_23_09",
+      "frame_20_10",
+      "frame_21_10",
+      "frame_22_10",
+      "frame_23_10",
+      "frame_20_11",
+      "frame_21_11",
+      "frame_22_11",
+      "frame_23_11"
     ],
-    "buildings": 4935,
-    "trees": 1380,
+    "buildings": 22776,
+    "trees": 3076,
     "texture_px": [
-      5632,
+      9728,
+      9472
+    ]
+  },
+  {
+    "tile": "t_05_03",
+    "scene": "data/processed/north_lidar/tiles/t_05_03.json",
+    "frames": [
+      "frame_20_12",
+      "frame_21_12",
+      "frame_22_12",
+      "frame_23_12",
+      "frame_20_13",
+      "frame_21_13",
+      "frame_22_13",
+      "frame_23_13",
+      "frame_20_14",
+      "frame_21_14",
+      "frame_22_14",
+      "frame_23_14",
+      "frame_20_15",
+      "frame_21_15",
+      "frame_22_15",
+      "frame_23_15"
+    ],
+    "buildings": 22424,
+    "trees": 3207,
+    "texture_px": [
+      9728,
+      9216
+    ]
+  },
+  {
+    "tile": "t_05_04",
+    "scene": "data/processed/north_lidar/tiles/t_05_04.json",
+    "frames": [
+      "frame_20_16",
+      "frame_21_16",
+      "frame_22_16",
+      "frame_23_16",
+      "frame_20_17",
+      "frame_21_17",
+      "frame_22_17",
+      "frame_23_17",
+      "frame_20_18",
+      "frame_21_18",
+      "frame_22_18",
+      "frame_23_18",
+      "frame_20_19",
+      "frame_21_19",
+      "frame_22_19"
+    ],
+    "buildings": 16549,
+    "trees": 2584,
+    "texture_px": [
+      9728,
+      8448
+    ]
+  },
+  {
+    "tile": "t_05_05",
+    "scene": "data/processed/north_lidar/tiles/t_05_05.json",
+    "frames": [
+      "frame_20_20",
+      "frame_21_20",
+      "frame_20_21"
+    ],
+    "buildings": 7362,
+    "trees": 1365,
+    "texture_px": [
+      6400,
+      5632
+    ]
+  },
+  {
+    "tile": "t_06_00",
+    "scene": "data/processed/north_lidar/tiles/t_06_00.json",
+    "frames": [
+      "frame_24_02",
+      "frame_24_03",
+      "frame_25_03",
+      "frame_26_03"
+    ],
+    "buildings": 6730,
+    "trees": 612,
+    "texture_px": [
+      6144,
+      7168
+    ]
+  },
+  {
+    "tile": "t_06_01",
+    "scene": "data/processed/north_lidar/tiles/t_06_01.json",
+    "frames": [
+      "frame_24_04",
+      "frame_25_04",
+      "frame_26_04",
+      "frame_27_04",
+      "frame_24_05",
+      "frame_25_05",
+      "frame_26_05",
+      "frame_27_05",
+      "frame_24_06",
+      "frame_25_06",
+      "frame_26_06",
+      "frame_27_06",
+      "frame_24_07",
+      "frame_25_07",
+      "frame_26_07",
+      "frame_27_07"
+    ],
+    "buildings": 21019,
+    "trees": 3196,
+    "texture_px": [
+      9728,
+      9216
+    ]
+  },
+  {
+    "tile": "t_06_02",
+    "scene": "data/processed/north_lidar/tiles/t_06_02.json",
+    "frames": [
+      "frame_24_08",
+      "frame_25_08",
+      "frame_26_08",
+      "frame_27_08",
+      "frame_24_09",
+      "frame_25_09",
+      "frame_26_09",
+      "frame_27_09",
+      "frame_24_10",
+      "frame_25_10",
+      "frame_26_10",
+      "frame_27_10",
+      "frame_24_11",
+      "frame_25_11",
+      "frame_26_11",
+      "frame_27_11"
+    ],
+    "buildings": 26871,
+    "trees": 4533,
+    "texture_px": [
+      9728,
+      9216
+    ]
+  },
+  {
+    "tile": "t_06_03",
+    "scene": "data/processed/north_lidar/tiles/t_06_03.json",
+    "frames": [
+      "frame_24_12",
+      "frame_25_12",
+      "frame_26_12",
+      "frame_27_12",
+      "frame_24_13",
+      "frame_25_13",
+      "frame_26_13",
+      "frame_27_13",
+      "frame_24_14",
+      "frame_25_14",
+      "frame_26_14",
+      "frame_27_14",
+      "frame_24_15",
+      "frame_25_15",
+      "frame_26_15"
+    ],
+    "buildings": 12741,
+    "trees": 3165,
+    "texture_px": [
+      9728,
+      8704
+    ]
+  },
+  {
+    "tile": "t_06_04",
+    "scene": "data/processed/north_lidar/tiles/t_06_04.json",
+    "frames": [
+      "frame_24_16",
+      "frame_25_16",
+      "frame_24_17"
+    ],
+    "buildings": 4777,
+    "trees": 1171,
+    "texture_px": [
+      6656,
+      5632
+    ]
+  },
+  {
+    "tile": "t_07_01",
+    "scene": "data/processed/north_lidar/tiles/t_07_01.json",
+    "frames": [
+      "frame_28_04",
+      "frame_28_05",
+      "frame_29_05",
+      "frame_30_05",
+      "frame_28_06",
+      "frame_29_06",
+      "frame_30_06",
+      "frame_31_06",
+      "frame_28_07",
+      "frame_29_07",
+      "frame_30_07",
+      "frame_31_07"
+    ],
+    "buildings": 17915,
+    "trees": 3205,
+    "texture_px": [
+      8192,
+      9472
+    ]
+  },
+  {
+    "tile": "t_07_02",
+    "scene": "data/processed/north_lidar/tiles/t_07_02.json",
+    "frames": [
+      "frame_28_08",
+      "frame_29_08",
+      "frame_30_08",
+      "frame_31_08",
+      "frame_28_09",
+      "frame_29_09",
+      "frame_30_09",
+      "frame_31_09",
+      "frame_28_10",
+      "frame_29_10",
+      "frame_30_10",
+      "frame_31_10",
+      "frame_28_11",
+      "frame_29_11",
+      "frame_30_11"
+    ],
+    "buildings": 21742,
+    "trees": 4595,
+    "texture_px": [
+      9728,
+      8704
+    ]
+  },
+  {
+    "tile": "t_07_03",
+    "scene": "data/processed/north_lidar/tiles/t_07_03.json",
+    "frames": [
+      "frame_28_12",
+      "frame_29_12",
+      "frame_28_13"
+    ],
+    "buildings": 6038,
+    "trees": 1650,
+    "texture_px": [
+      6656,
+      5632
+    ]
+  },
+  {
+    "tile": "t_08_01",
+    "scene": "data/processed/north_lidar/tiles/t_08_01.json",
+    "frames": [
+      "frame_32_07"
+    ],
+    "buildings": 5988,
+    "trees": 1343,
+    "texture_px": [
+      4864,
+      4864
+    ]
+  },
+  {
+    "tile": "t_08_02",
+    "scene": "data/processed/north_lidar/tiles/t_08_02.json",
+    "frames": [
+      "frame_32_08",
+      "frame_32_09"
+    ],
+    "buildings": 8166,
+    "trees": 1733,
+    "texture_px": [
+      5888,
       5632
     ]
   }

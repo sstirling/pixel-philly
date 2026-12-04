@@ -1706,5 +1706,203 @@
    "The sign panel's color today (blue in 1985, dark in recent photos); the letters' exact layout.",
    "1234 Market (86 m) stands against the west side and hides most of the office wing's west face below that height."
   ]
+ },
+ "rooftops": {
+  "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+  "method": "LiDAR-placed (scripts/55_landmark_rooftops.py): cells over 1.5 m above the roof's own height, 1.5 m in from its edge, as polygons of 8 m2 or more simplified to 1 m; parapets from the roof edge's rise.",
+  "structures": [
+   {
+    "ring": [
+     [
+      -75.160342,
+      39.9515821
+     ],
+     [
+      -75.1603317,
+      39.9516311
+     ],
+     [
+      -75.1603101,
+      39.9516311
+     ],
+     [
+      -75.1603218,
+      39.9516716
+     ],
+     [
+      -75.1602984,
+      39.9516716
+     ],
+     [
+      -75.1602698,
+      39.9515001
+     ],
+     [
+      -75.1602694,
+      39.951496
+     ],
+     [
+      -75.1603445,
+      39.951496
+     ],
+     [
+      -75.1603566,
+      39.9514975
+     ],
+     [
+      -75.160342,
+      39.9515821
+     ]
+    ],
+    "h_m": {
+     "value": 6.58,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 90.6 m2 rooftop structure (output/landmarks/measure/psfs_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/psfs.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1604681,
+      39.9515905
+     ],
+     [
+      -75.1604739,
+      39.9515365
+     ],
+     [
+      -75.1605124,
+      39.951545
+     ],
+     [
+      -75.1605026,
+      39.9515905
+     ],
+     [
+      -75.1604681,
+      39.9515905
+     ]
+    ],
+    "h_m": {
+     "value": 2.52,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 17.6 m2 rooftop structure (output/landmarks/measure/psfs_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/psfs.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1603978,
+      39.9514464
+     ],
+     [
+      -75.1603803,
+      39.9514464
+     ],
+     [
+      -75.1603643,
+      39.951471
+     ],
+     [
+      -75.1602519,
+      39.9514572
+     ],
+     [
+      -75.1602429,
+      39.9514561
+     ],
+     [
+      -75.160149,
+      39.9514445
+     ],
+     [
+      -75.1601285,
+      39.9514421
+     ],
+     [
+      -75.1601103,
+      39.9514399
+     ],
+     [
+      -75.1601014,
+      39.9514195
+     ],
+     [
+      -75.1601128,
+      39.9513656
+     ],
+     [
+      -75.1601353,
+      39.9513682
+     ],
+     [
+      -75.160275,
+      39.9513856
+     ],
+     [
+      -75.160275,
+      39.9513969
+     ],
+     [
+      -75.1603653,
+      39.9513969
+     ],
+     [
+      -75.1603868,
+      39.9513996
+     ],
+     [
+      -75.1603978,
+      39.9514464
+     ]
+    ],
+    "h_m": {
+     "value": 2.08,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 191.7 m2 rooftop structure (output/landmarks/measure/psfs_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/psfs.json)."
+    }
+   }
+  ],
+  "parapets": [
+   {
+    "at": [
+     -75.1604272,
+     39.9516699
+    ],
+    "h_m": {
+     "value": 1.01,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/psfs_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/psfs.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1603181,
+     39.9514283
+    ],
+    "h_m": {
+     "value": 2.12,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/psfs_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/psfs.json)."
+    }
+   },
+   {
+    "at": [
+     -75.160147,
+     39.9517379
+    ],
+    "h_m": {
+     "value": 2.25,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/psfs_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/psfs.json)."
+    }
+   }
+  ]
  }
 }

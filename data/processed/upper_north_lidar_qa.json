@@ -939,7 +939,7 @@
       "h": 57.5
     }
   ],
-  "trees_in_scene": 45414,
+  "trees_in_scene": 45416,
   "height_overrides": [
     {
       "id": 478499,
@@ -949,11 +949,11 @@
       "neighbors": 28
     }
   ],
-  "render_tiles": 20,
-  "max_ground_texture_px": 12544,
-  "uv_fit_max_residual_m": 0.00024666866619303863,
+  "render_tiles": 41,
+  "max_ground_texture_px": 9728,
+  "uv_fit_max_residual_m": 0.00021817544180592009,
   "ground_median_filter_px": 5,
-  "frames": 235,
+  "frames": 479,
   "lidar_buildings_shaped": 40344,
   "lidar_fallback_single_height": 362,
   "lidar_parts": 84742,
@@ -1014,10 +1014,10 @@
   "facade_osm_items": 1019,
   "facade_street_fronts": 26412,
   "facade_unmatched": "plain walls (no facade)",
-  "lawn_corrected_px": 114348286,
-  "lawn_park_px": 250138775,
-  "lawn_woods_px": 82039575,
-  "golf_turf_px": 10272066,
-  "bridge_deck_ground_px": 208614,
-  "bridge_deck_shadow_kept_px": 24150
+  "lawn_corrected_px": 147849439,
+  "lawn_park_px": 328128361,
+  "lawn_woods_px": 113413975,
+  "golf_turf_px": 17002911,
+  "bridge_deck_ground_px": 278152,
+  "bridge_deck_shadow_kept_px": 32200
 }

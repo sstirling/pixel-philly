@@ -3026,5 +3026,71 @@
    "No exterior heights are published; the wings' rectangles are traced on the LiDAR and their roofs are all hipped (the 1912 drawings show gables on the entrance pavilion); the pieces between them are flat-topped tiers.",
    "The rotunda's drum windows (triple arched clerestories) and its roof material aren't documented well enough to paint."
   ]
+ },
+ "rooftops": {
+  "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+  "method": "LiDAR-placed (scripts/55_landmark_rooftops.py): cells over 1.5 m above the roof's own height, 1.5 m in from its edge, as polygons of 8 m2 or more simplified to 1 m; parapets from the roof edge's rise.",
+  "structures": [
+   {
+    "ring": [
+     [
+      -75.1911677,
+      39.9488137
+     ],
+     [
+      -75.1910565,
+      39.9488228
+     ],
+     [
+      -75.1911793,
+      39.9487102
+     ],
+     [
+      -75.1911965,
+      39.9487497
+     ],
+     [
+      -75.1912004,
+      39.9487676
+     ],
+     [
+      -75.1911677,
+      39.9488137
+     ]
+    ],
+    "h_m": {
+     "value": 2.73,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 68.4 m2 rooftop structure (output/landmarks/measure/penn_museum_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/penn_museum.json)."
+    }
+   }
+  ],
+  "parapets": [
+   {
+    "at": [
+     -75.1911667,
+     39.9487372
+    ],
+    "h_m": {
+     "value": 2.44,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/penn_museum_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/penn_museum.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1910014,
+     39.948735
+    ],
+    "h_m": {
+     "value": 1.04,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/penn_museum_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/penn_museum.json)."
+    }
+   }
+  ]
  }
 }

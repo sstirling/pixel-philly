@@ -351,6 +351,40 @@ def region_sheet(style, out=REPO_ROOT / "output" / "landmarks" / "review_regions
     print("->", out / "index.html")
 
 
+def rooftop_sheet(style, out=REPO_ROOT / "output" / "landmarks" / "review_rooftops"):
+    """Rooftop detail (Dec. 1): each spot whose model gained LiDAR rooftop
+    structures, parapets or membrane panels (output/landmarks/
+    rooftop_spots.txt, scripts/55_landmark_rooftops.py), its render before
+    (renders_pre_rooftops/) and after, with the measured counts."""
+    out.mkdir(parents=True, exist_ok=True)
+    slugs = (REPO_ROOT / "output" / "landmarks" / "rooftop_spots.txt").read_text().split()
+    idx = {e["slug"]: e for e in json.loads((REPO_ROOT / "config/landmarks/index.json").read_text())["entries"]}
+    h = ["<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>"
+         f"<title>Landmark Rooftops</title><style>{CSS}</style>",
+         "<h1>v19 landmarks: rooftop detail (renders only)</h1>",
+         "<p>Each model with a flat roof, before and after the rooftop pass: boxes where the 2022 LiDAR shows "
+         "rooftop structures, parapets where it shows one, and membrane panels (a drawing convention) on every "
+         "large flat roof. Spot renders at 0.2 m per pixel; nothing is drawn.</p>"]
+    for slug in slugs:
+        cfg = load_config(f"atlas_lm_{slug}")
+        _, _, frames = area_setup(cfg)
+        box = landmark_box(slug, cfg, frames)
+        m = json.loads((REPO_ROOT / "output" / "landmarks" / "measure" / f"{slug}_rooftops.json").read_text())
+        cells = []
+        for kind, cap in (("renders_pre_rooftops", "Before"), ("renders", "With rooftop detail")):
+            name = f"{slug}_{kind}.jpg"
+            if crop_of(style, cfg, area_dir(cfg, kind), box, out / name):
+                cells.append((name, cap))
+        info = (f"{len(m['caps'])} flat roofs, {len(m['structures'])} LiDAR rooftop structures, "
+                f"{len(m['parapets'])} parapets; {len(m['skipped'])} masses skipped (too big or tall for a box)")
+        h.append(f"<h2>{html.escape(idx[slug]['name'])}</h2><p>{html.escape(info)}</p><div class=row>"
+                 + "".join(f"<figure><img src='{n}' alt='{html.escape(idx[slug]['name'])}, {html.escape(c)}'>"
+                           f"<figcaption>{html.escape(c)}</figcaption></figure>" for n, c in cells) + "</div>")
+        print(slug, len(cells), info, flush=True)
+    (out / "index.html").write_text("\n".join(h))
+    print("->", out / "index.html")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("slugs", nargs="*", default=PILOT)
@@ -362,8 +396,12 @@ def main():
                                                        "output/landmarks/review_all/")
     ap.add_argument("--regions", action="store_true", help="Phase 4: each landmark in the map regions that draw it, "
                                                            "in output/landmarks/review_regions/")
+    ap.add_argument("--rooftops", action="store_true", help="rooftop detail (Dec. 1): before/after spot renders, "
+                                                            "in output/landmarks/review_rooftops/")
     a = ap.parse_args()
     style = _load("style_compare", "24_style_compare.py")
+    if a.rooftops:
+        return rooftop_sheet(style)
     if a.regions:
         return region_sheet(style)
     if a.all:

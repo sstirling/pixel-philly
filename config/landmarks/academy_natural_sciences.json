@@ -2229,5 +2229,416 @@
    "Current roof materials (Sanborn's tile roofs; the LiDAR shows only the Cherry block pitched).",
    "The research couldn't confirm the refacing's architect (Wilson, Harris & Richards per PAB; Wilson Brothers per the Inquirer)."
   ]
+ },
+ "rooftops": {
+  "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+  "method": "LiDAR-placed (scripts/55_landmark_rooftops.py): cells over 1.5 m above the roof's own height, 1.5 m in from its edge, as polygons of 8 m2 or more simplified to 1 m; parapets from the roof edge's rise.",
+  "structures": [
+   {
+    "ring": [
+     [
+      -75.1713633,
+      39.9568681
+     ],
+     [
+      -75.1713223,
+      39.9568681
+     ],
+     [
+      -75.1713574,
+      39.9567871
+     ],
+     [
+      -75.171375,
+      39.9568231
+     ],
+     [
+      -75.1713633,
+      39.9568681
+     ]
+    ],
+    "h_m": {
+     "value": 2.7,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 21.5 m2 rooftop structure (output/landmarks/measure/academy_natural_sciences_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/academy_natural_sciences.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.171334,
+      39.9568141
+     ],
+     [
+      -75.1712404,
+      39.9568096
+     ],
+     [
+      -75.1712462,
+      39.9567736
+     ],
+     [
+      -75.1713282,
+      39.9567826
+     ],
+     [
+      -75.171334,
+      39.9568141
+     ]
+    ],
+    "h_m": {
+     "value": 1.97,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 28.1 m2 rooftop structure (output/landmarks/measure/academy_natural_sciences_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/academy_natural_sciences.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1711994,
+      39.9568006
+     ],
+     [
+      -75.1711292,
+      39.9567826
+     ],
+     [
+      -75.1711526,
+      39.9567601
+     ],
+     [
+      -75.171217,
+      39.9567691
+     ],
+     [
+      -75.1711994,
+      39.9568006
+     ]
+    ],
+    "h_m": {
+     "value": 2.19,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 19.9 m2 rooftop structure (output/landmarks/measure/academy_natural_sciences_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/academy_natural_sciences.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1710765,
+      39.9567871
+     ],
+     [
+      -75.1710122,
+      39.9567736
+     ],
+     [
+      -75.171018,
+      39.9567466
+     ],
+     [
+      -75.1710765,
+      39.9567511
+     ],
+     [
+      -75.1710765,
+      39.9567871
+     ]
+    ],
+    "h_m": {
+     "value": 2.21,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 18.6 m2 rooftop structure (output/landmarks/measure/academy_natural_sciences_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/academy_natural_sciences.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1714042,
+      39.9567465
+     ],
+     [
+      -75.1713867,
+      39.9568321
+     ],
+     [
+      -75.1713808,
+      39.9567871
+     ],
+     [
+      -75.1713457,
+      39.9567781
+     ],
+     [
+      -75.1713516,
+      39.956724
+     ],
+     [
+      -75.1713984,
+      39.956724
+     ],
+     [
+      -75.1714042,
+      39.9567465
+     ]
+    ],
+    "h_m": {
+     "value": 5.25,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 33.0 m2 rooftop structure (output/landmarks/measure/academy_natural_sciences_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/academy_natural_sciences.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1716269,
+      39.956635
+     ],
+     [
+      -75.1715435,
+      39.9566247
+     ],
+     [
+      -75.1715299,
+      39.9566212
+     ],
+     [
+      -75.1715301,
+      39.9566212
+     ],
+     [
+      -75.1715466,
+      39.9566212
+     ],
+     [
+      -75.1715472,
+      39.9566185
+     ],
+     [
+      -75.1715642,
+      39.9566169
+     ],
+     [
+      -75.171593,
+      39.9566205
+     ],
+     [
+      -75.171665,
+      39.9566378
+     ],
+     [
+      -75.1716649,
+      39.9566382
+     ],
+     [
+      -75.1716269,
+      39.956635
+     ]
+    ],
+    "h_m": {
+     "value": 7.9,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 8.4 m2 rooftop structure (output/landmarks/measure/academy_natural_sciences_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/academy_natural_sciences.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1711467,
+      39.9566385
+     ],
+     [
+      -75.1711058,
+      39.956634
+     ],
+     [
+      -75.1711113,
+      39.9566041
+     ],
+     [
+      -75.1711522,
+      39.9566091
+     ],
+     [
+      -75.1711467,
+      39.9566385
+     ]
+    ],
+    "h_m": {
+     "value": 1.78,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 11.8 m2 rooftop structure (output/landmarks/measure/academy_natural_sciences_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/academy_natural_sciences.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1715925,
+      39.9569698
+     ],
+     [
+      -75.1715679,
+      39.9569667
+     ],
+     [
+      -75.1715271,
+      39.9569582
+     ],
+     [
+      -75.1715564,
+      39.9569357
+     ],
+     [
+      -75.1716029,
+      39.9569491
+     ],
+     [
+      -75.1716026,
+      39.9569502
+     ],
+     [
+      -75.1715925,
+      39.9569698
+     ]
+    ],
+    "h_m": {
+     "value": 4.96,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 14.3 m2 rooftop structure (output/landmarks/measure/academy_natural_sciences_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/academy_natural_sciences.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1715447,
+      39.9569357
+     ],
+     [
+      -75.1715037,
+      39.9569357
+     ],
+     [
+      -75.1715096,
+      39.9569041
+     ],
+     [
+      -75.1715505,
+      39.9569132
+     ],
+     [
+      -75.1715447,
+      39.9569357
+     ]
+    ],
+    "h_m": {
+     "value": 1.69,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 10.8 m2 rooftop structure (output/landmarks/measure/academy_natural_sciences_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/academy_natural_sciences.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1715096,
+      39.9568411
+     ],
+     [
+      -75.1714276,
+      39.9568366
+     ],
+     [
+      -75.1714306,
+      39.9568072
+     ],
+     [
+      -75.1714365,
+      39.9567785
+     ],
+     [
+      -75.1715213,
+      39.9567916
+     ],
+     [
+      -75.1715096,
+      39.9568411
+     ]
+    ],
+    "h_m": {
+     "value": 3.25,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 43.8 m2 rooftop structure (output/landmarks/measure/academy_natural_sciences_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/academy_natural_sciences.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1716032,
+      39.956751
+     ],
+     [
+      -75.171609,
+      39.956724
+     ],
+     [
+      -75.171647,
+      39.9567365
+     ],
+     [
+      -75.171644,
+      39.956751
+     ],
+     [
+      -75.1716032,
+      39.956751
+     ]
+    ],
+    "h_m": {
+     "value": 2.05,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 8.0 m2 rooftop structure (output/landmarks/measure/academy_natural_sciences_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/academy_natural_sciences.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.171609,
+      39.9567195
+     ],
+     [
+      -75.1715095,
+      39.9567105
+     ],
+     [
+      -75.1715329,
+      39.956661
+     ],
+     [
+      -75.1715739,
+      39.956661
+     ],
+     [
+      -75.171609,
+      39.9567195
+     ]
+    ],
+    "h_m": {
+     "value": 4.38,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 35.8 m2 rooftop structure (output/landmarks/measure/academy_natural_sciences_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/academy_natural_sciences.json)."
+    }
+   }
+  ],
+  "parapets": []
  }
 }

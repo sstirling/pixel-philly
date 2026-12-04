@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 903,
-  "buildings_in_scene": 2247,
+  "buildings_in_scene": 2250,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 893,
@@ -196,8 +196,8 @@
       "h": 285.2
     },
     {
-      "id": "lm-comcast_technology_center-block-3",
-      "h": 277.67
+      "id": "lm-comcast_technology_center-rooftop-6",
+      "h": 281.82
     }
   ],
   "trees_in_scene": 1687,
@@ -228,15 +228,19 @@
   "landmarks3d": {
     "comcast_technology_center": {
       "kit": "tower_stages",
-      "prisms": 6,
+      "prisms": 9,
       "tubes": 0,
-      "facet_groups": 1,
+      "facet_groups": 3,
       "replaced_parts": 13,
-      "notes": [],
+      "notes": [
+        "rooftops: 2 LiDAR-placed boxes on 5 flat roofs",
+        "rooftops: LiDAR-measured parapets on 1 flat roofs",
+        "roof finish: membrane panels on 5 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 6,
-        "rms_m": 61.7,
-        "worst_m": -129.66
+        "parts": 8,
+        "rms_m": 59.29,
+        "worst_m": -129.11
       }
     }
   },
@@ -276,5 +280,6 @@
   "facade_osm_footprints": 19,
   "facade_osm_items": 195,
   "facade_street_fronts": 125,
-  "facade_unmatched": "plain walls (no facade)"
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 0
 }

@@ -689,9 +689,8 @@
         "area": "east_riverfront",
         "distance_m": 96.5
       },
-      "region": "east_riverfront",
+      "region": "lower_northeast",
       "regions": [
-        "east_riverfront",
         "lower_northeast"
       ]
     },
@@ -913,11 +912,9 @@
         "area": "north_lidar",
         "distance_m": 64.0
       },
-      "region": "north_lidar",
+      "region": "upper_north_lidar",
       "regions": [
-        "north_lidar",
         "upper_north_lidar",
-        "west_north",
         "roxborough"
       ]
     },

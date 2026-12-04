@@ -203,6 +203,14 @@ def check(d: dict, entry: dict) -> list[str]:
         if key not in d["dims"] and key not in d["kit_params"]:
             errs.append(f"kit {d['kit']} needs {key}")
     errs += _color_ref_errors("kit_params", d["kit_params"], d["colors"])
+    # LiDAR-placed rooftop structures (Dec. 1): each height is a record; the
+    # rings are plan geometry, like the footprint's
+    for key, geo in (("structures", "ring"), ("parapets", "at")):
+        for i, s in enumerate((d.get("rooftops") or {}).get(key, [])):
+            if "h_m" not in s or geo not in s:
+                errs.append(f"rooftops.{key}[{i}]: needs {geo} and h_m")
+            else:
+                errs += _walk(f"rooftops.{key}[{i}].h_m", s["h_m"])
     if not (isinstance(d["credits"], list) and d["credits"]):
         errs.append("credits: empty")
     return errs

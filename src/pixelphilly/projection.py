@@ -37,6 +37,17 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 # a margin.
 CITY_LIMITS = REPO_ROOT / "data" / "raw" / "city_limits.geojson"
 CITY_FETCH_BBOX = [-75.30, 39.85, -74.94, 40.15]
+
+# The map's scale through v18. Pixel constants tuned at it whose meaning is a
+# real-world size (a 25 m reach, a 34 m2 pool) go through scaled_px, so v19's
+# 0.2 m/px gets the same ground size and 0.293 gets exactly the v18 value.
+V18_MPP = 0.293
+
+
+def scaled_px(v18_px, mpp: float, power: int = 1) -> int:
+    """A pixel size tuned at V18_MPP, for a camera at mpp meters per pixel:
+    power 1 for lengths, 2 for areas."""
+    return int(round(v18_px * (V18_MPP / mpp) ** power))
 _CITY_CACHE: dict = {}
 
 

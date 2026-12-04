@@ -1,0 +1,15 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "viewer",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/stirlis/Documents/Github/pixel-philly && exec uv run python -m http.server 8010"
+      ],
+      "port": 8010,
+      "autoPort": false
+    }
+  ]
+}

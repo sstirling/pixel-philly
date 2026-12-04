@@ -99,7 +99,7 @@ def seam_ratio_local(img: np.ndarray, cols, rows, band: int = 16) -> float:
     return float(np.median(ratios))
 
 
-def alignment_failed(row: dict) -> bool:
+def alignment_failed(row: dict, mpp: float = 0.293) -> bool:
     """The alignment check's verdict on one frame of
     output/<area>/masks/alignment_report.json (scripts/09_check_alignment.py;
     the region runner's gate uses the same rule).
@@ -115,4 +115,8 @@ def alignment_failed(row: dict) -> bool:
     dx, dy = row["best_shift_px"]
     tiou = row["iou_1px"]
     shifted = max(abs(dx), abs(dy)) > 2 and tiou < 0.99
-    return row["building_px"] > 5000 and (tiou < 0.97 or shifted)
+    # 5,000 px of buildings at 0.293 m/px (about 430 m2) is the least a frame
+    # needs to be judged; an area, so it scales with the camera (v19, Dec. 1)
+    from .projection import scaled_px
+
+    return row["building_px"] > scaled_px(5000, mpp, power=2) and (tiou < 0.97 or shifted)

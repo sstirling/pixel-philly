@@ -1,9 +1,13 @@
-"""Build the static files for the live transit layer (viewer/transit.js).
+"""Build the static files for the live transit layer (viewer/transit.js), for
+one map version (--version, default v18).
 
 Input:  data/raw/septa_gtfs_<release>.zip, data/raw/philly_rail_tunnels_osm.json
         (scripts/04r_fetch_transit.py), data/raw/city_limits.geojson,
-        output/philly/tiles/v18/map.json (the lon/lat -> pixel fit)
-Output: output/philly/transit/<release>/
+        output/philly/tiles/<version>/map.json (the lon/lat -> pixel fit)
+Output: output/philly/transit/<release>/ for v18 (where the hosted viewer
+        already loads it), output/philly/transit/<version>/<release>/ for
+        any other version. Every file below is in that map's px, so each
+        version needs its own copy:
           routes.json          every drawn route: kind, SEPTA color, name, shape
                                file; Regional Rail line names; the city line in
                                map px (vehicles outside it aren't drawn)
@@ -14,7 +18,11 @@ Each GTFS release gets its own folder, like map versions, so a CDN never
 serves a mix of old and new files. The viewer reads the folder named in
 viewer/transit.js (GTFS_RELEASE).
 
-Usage: uv run python scripts/35_build_transit.py [--release v202611010]
+Px tolerances (SIMPLIFY_PX in pixelphilly.transit, the city line's 8 px)
+are left as they were: at 0.2 m/px they are finer on the ground (0.4 m and
+1.6 m instead of 0.6 m and 2.3 m), which only adds a few points.
+
+Usage: uv run python scripts/35_build_transit.py [--version v18] [--release v202611010] [--dry-run]
 """
 
 import argparse
@@ -31,8 +39,21 @@ from pixelphilly.projection import REPO_ROOT
 from pixelphilly.sources import RAW
 from pixelphilly.viewer_geo import lonlat_to_px
 
-MAP_JSON = REPO_ROOT / "output" / "philly" / "tiles" / "v18" / "map.json"
 OUT_ROOT = REPO_ROOT / "output" / "philly" / "transit"
+DEFAULT_VERSION = "v18"
+
+
+def map_json(version):
+    return REPO_ROOT / "output" / "philly" / "tiles" / version / "map.json"
+
+
+def out_dir(version, release):
+    """v18's files stay at transit/<release>/, the path the hosted viewer
+    loads; later versions get transit/<version>/<release>/."""
+    return OUT_ROOT / release if version == DEFAULT_VERSION else OUT_ROOT / version / release
+
+
+MAP_JSON = map_json(DEFAULT_VERSION)
 
 
 def city_line_px(fit):
@@ -49,16 +70,26 @@ def city_line_px(fit):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--version", default=DEFAULT_VERSION, help="map version (default v18)")
     ap.add_argument("--release", default="v202611010")
+    ap.add_argument("--dry-run", action="store_true", help="check inputs and print where the files would go")
     args = ap.parse_args()
     t0 = time.time()
 
-    meta = json.loads(MAP_JSON.read_text())
+    meta = json.loads(map_json(args.version).read_text())
+    if meta["version"] != args.version:
+        raise SystemExit(f"{map_json(args.version)} says version {meta['version']}, not {args.version}")
     fit = meta["fit"]
     clip = fit["bounds_wgs84"]
-    feeds = tr.read_gtfs(RAW / f"septa_gtfs_{args.release}.zip")
+    out = out_dir(args.version, args.release)
+    gtfs = RAW / f"septa_gtfs_{args.release}.zip"
+    print(f"{args.version}: {meta['width']:,} x {meta['height']:,} px map; GTFS {gtfs.relative_to(REPO_ROOT)} "
+          f"({'found' if gtfs.exists() else 'MISSING'}); output {out.relative_to(REPO_ROOT)}/"
+          f"{' (exists)' if out.exists() else ''}")
+    if args.dry_run:
+        return
+    feeds = tr.read_gtfs(gtfs)
     tunnels = tr.Tunnels(json.loads((RAW / "philly_rail_tunnels_osm.json").read_text()))
-    out = OUT_ROOT / args.release
     if out.exists():
         raise SystemExit(f"{out} exists; each release is built once (delete it to rebuild)")
     (out / "routes").mkdir(parents=True)

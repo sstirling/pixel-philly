@@ -10,7 +10,7 @@
   "camera": {
     "view_bearing_deg": 54,
     "elevation_deg": 45,
-    "meters_per_pixel": 0.293,
+    "meters_per_pixel": 0.2,
     "frame_px": 1024
   },
   "max_height_m": 360,
@@ -44,7 +44,6 @@
   "golf_correct": true,
   "woods_trees": true,
   "landmarks3d": [
-    "barbelin_hall",
-    "falls_bridge"
+    "barbelin_hall"
   ]
 }

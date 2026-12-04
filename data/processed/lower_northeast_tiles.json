@@ -1,231 +1,95 @@
 [
   {
-    "tile": "t_00_06",
-    "scene": "data/processed/lower_northeast/tiles/t_00_06.json",
+    "tile": "t_00_09",
+    "scene": "data/processed/lower_northeast/tiles/t_00_09.json",
     "frames": [
-      "frame_01_25",
-      "frame_02_25",
-      "frame_03_25",
-      "frame_01_26",
-      "frame_02_26",
-      "frame_03_26",
-      "frame_01_27",
-      "frame_02_27",
-      "frame_03_27"
+      "frame_02_38",
+      "frame_03_38",
+      "frame_02_39",
+      "frame_03_39"
     ],
-    "buildings": 7690,
-    "trees": 1155,
+    "buildings": 3573,
+    "trees": 396,
     "texture_px": [
-      9984,
-      9984
+      6400,
+      6400
     ]
   },
   {
-    "tile": "t_00_07",
-    "scene": "data/processed/lower_northeast/tiles/t_00_07.json",
+    "tile": "t_00_10",
+    "scene": "data/processed/lower_northeast/tiles/t_00_10.json",
     "frames": [
-      "frame_03_28"
+      "frame_03_40"
     ],
-    "buildings": 3752,
-    "trees": 387,
+    "buildings": 1917,
+    "trees": 333,
     "texture_px": [
-      5632,
-      5632
+      4864,
+      4864
     ]
   },
   {
-    "tile": "t_01_04",
-    "scene": "data/processed/lower_northeast/tiles/t_01_04.json",
+    "tile": "t_01_09",
+    "scene": "data/processed/lower_northeast/tiles/t_01_09.json",
     "frames": [
-      "frame_07_17",
-      "frame_06_18",
-      "frame_07_18",
-      "frame_05_19",
-      "frame_06_19",
-      "frame_07_19"
+      "frame_05_37",
+      "frame_06_37",
+      "frame_07_37",
+      "frame_04_38",
+      "frame_05_38",
+      "frame_06_38",
+      "frame_07_38",
+      "frame_04_39",
+      "frame_05_39",
+      "frame_06_39",
+      "frame_07_39"
     ],
-    "buildings": 8605,
-    "trees": 724,
+    "buildings": 7994,
+    "trees": 1022,
     "texture_px": [
-      10240,
-      7680
-    ]
-  },
-  {
-    "tile": "t_01_05",
-    "scene": "data/processed/lower_northeast/tiles/t_01_05.json",
-    "frames": [
-      "frame_05_20",
-      "frame_06_20",
-      "frame_07_20",
-      "frame_05_21",
-      "frame_06_21",
-      "frame_07_21",
-      "frame_06_22",
-      "frame_07_22",
-      "frame_06_23",
-      "frame_07_23"
-    ],
-    "buildings": 15417,
-    "trees": 1924,
-    "texture_px": [
-      11008,
-      11008
-    ]
-  },
-  {
-    "tile": "t_01_06",
-    "scene": "data/processed/lower_northeast/tiles/t_01_06.json",
-    "frames": [
-      "frame_06_24",
-      "frame_07_24",
-      "frame_04_25",
-      "frame_05_25",
-      "frame_06_25",
-      "frame_07_25",
-      "frame_04_26",
-      "frame_05_26",
-      "frame_06_26",
-      "frame_07_26",
-      "frame_04_27",
-      "frame_05_27",
-      "frame_06_27",
-      "frame_07_27"
-    ],
-    "buildings": 20196,
-    "trees": 2879,
-    "texture_px": [
-      12288,
-      10752
-    ]
-  },
-  {
-    "tile": "t_01_07",
-    "scene": "data/processed/lower_northeast/tiles/t_01_07.json",
-    "frames": [
-      "frame_04_28",
-      "frame_05_28",
-      "frame_06_28",
-      "frame_07_28",
-      "frame_05_29",
-      "frame_06_29",
-      "frame_07_29",
-      "frame_07_30"
-    ],
-    "buildings": 13242,
-    "trees": 1935,
-    "texture_px": [
-      8704,
-      11008
-    ]
-  },
-  {
-    "tile": "t_02_03",
-    "scene": "data/processed/lower_northeast/tiles/t_02_03.json",
-    "frames": [
-      "frame_11_13",
-      "frame_10_14",
-      "frame_11_14",
-      "frame_09_15",
-      "frame_10_15",
-      "frame_11_15"
-    ],
-    "buildings": 8061,
-    "trees": 595,
-    "texture_px": [
-      10240,
+      8448,
       7936
     ]
   },
   {
-    "tile": "t_02_04",
-    "scene": "data/processed/lower_northeast/tiles/t_02_04.json",
+    "tile": "t_01_10",
+    "scene": "data/processed/lower_northeast/tiles/t_01_10.json",
     "frames": [
-      "frame_08_16",
-      "frame_09_16",
-      "frame_10_16",
-      "frame_11_16",
-      "frame_08_17",
-      "frame_09_17",
-      "frame_10_17",
-      "frame_11_17",
-      "frame_08_18",
-      "frame_09_18",
-      "frame_10_18",
-      "frame_11_18",
-      "frame_08_19",
-      "frame_09_19",
-      "frame_10_19",
-      "frame_11_19"
+      "frame_04_40",
+      "frame_05_40",
+      "frame_06_40",
+      "frame_07_40",
+      "frame_05_41",
+      "frame_06_41",
+      "frame_07_41",
+      "frame_07_42"
     ],
-    "buildings": 20978,
-    "trees": 1625,
+    "buildings": 8823,
+    "trees": 1072,
     "texture_px": [
-      12544,
-      12032
-    ]
-  },
-  {
-    "tile": "t_02_05",
-    "scene": "data/processed/lower_northeast/tiles/t_02_05.json",
-    "frames": [
-      "frame_08_20",
-      "frame_09_20",
-      "frame_10_20",
-      "frame_11_20",
-      "frame_08_21",
-      "frame_09_21",
-      "frame_10_21",
-      "frame_11_21",
-      "frame_08_22",
-      "frame_09_22",
-      "frame_10_22",
-      "frame_11_22",
-      "frame_08_23",
-      "frame_09_23",
-      "frame_10_23",
-      "frame_11_23"
-    ],
-    "buildings": 26924,
-    "trees": 2560,
-    "texture_px": [
-      12544,
-      12032
+      6912,
+      8704
     ]
   },
   {
     "tile": "t_02_06",
     "scene": "data/processed/lower_northeast/tiles/t_02_06.json",
     "frames": [
-      "frame_08_24",
-      "frame_09_24",
-      "frame_10_24",
-      "frame_11_24",
-      "frame_08_25",
-      "frame_09_25",
-      "frame_10_25",
-      "frame_11_25",
-      "frame_08_26",
-      "frame_09_26",
-      "frame_10_26",
       "frame_11_26",
-      "frame_08_27",
-      "frame_09_27",
       "frame_10_27",
       "frame_11_27"
     ],
-    "buildings": 22446,
-    "trees": 3392,
+    "buildings": 4580,
+    "trees": 376,
     "texture_px": [
-      12288,
-      12032
+      6656,
+      5632
     ]
   },
   {
     "tile": "t_02_07",
     "scene": "data/processed/lower_northeast/tiles/t_02_07.json",
     "frames": [
-      "frame_08_28",
       "frame_09_28",
       "frame_10_28",
       "frame_11_28",
@@ -241,133 +105,123 @@
       "frame_10_31",
       "frame_11_31"
     ],
-    "buildings": 20869,
-    "trees": 4300,
+    "buildings": 10543,
+    "trees": 1393,
     "texture_px": [
-      11776,
-      12032
+      9216,
+      8704
     ]
   },
   {
     "tile": "t_02_08",
     "scene": "data/processed/lower_northeast/tiles/t_02_08.json",
     "frames": [
-      "frame_11_32"
+      "frame_09_32",
+      "frame_10_32",
+      "frame_11_32",
+      "frame_09_33",
+      "frame_10_33",
+      "frame_11_33",
+      "frame_09_34",
+      "frame_10_34",
+      "frame_11_34",
+      "frame_09_35",
+      "frame_10_35",
+      "frame_11_35"
     ],
-    "buildings": 2846,
-    "trees": 215,
+    "buildings": 10808,
+    "trees": 1561,
     "texture_px": [
-      5632,
-      5376
+      9216,
+      8704
     ]
   },
   {
-    "tile": "t_03_02",
-    "scene": "data/processed/lower_northeast/tiles/t_03_02.json",
+    "tile": "t_02_09",
+    "scene": "data/processed/lower_northeast/tiles/t_02_09.json",
     "frames": [
-      "frame_15_09",
-      "frame_14_10",
-      "frame_15_10",
-      "frame_13_11",
-      "frame_14_11",
-      "frame_15_11"
+      "frame_09_36",
+      "frame_10_36",
+      "frame_11_36",
+      "frame_08_37",
+      "frame_09_37",
+      "frame_10_37",
+      "frame_11_37",
+      "frame_08_38",
+      "frame_09_38",
+      "frame_10_38",
+      "frame_11_38",
+      "frame_08_39",
+      "frame_09_39",
+      "frame_10_39",
+      "frame_11_39"
     ],
-    "buildings": 5388,
-    "trees": 2864,
+    "buildings": 12551,
+    "trees": 1717,
     "texture_px": [
-      10240,
-      7680
+      9728,
+      8448
     ]
   },
   {
-    "tile": "t_03_03",
-    "scene": "data/processed/lower_northeast/tiles/t_03_03.json",
+    "tile": "t_02_10",
+    "scene": "data/processed/lower_northeast/tiles/t_02_10.json",
     "frames": [
-      "frame_12_12",
-      "frame_13_12",
-      "frame_14_12",
-      "frame_15_12",
-      "frame_12_13",
-      "frame_13_13",
-      "frame_14_13",
-      "frame_15_13",
-      "frame_12_14",
-      "frame_13_14",
-      "frame_14_14",
-      "frame_15_14",
-      "frame_12_15",
-      "frame_13_15",
-      "frame_14_15",
-      "frame_15_15"
+      "frame_08_40",
+      "frame_09_40",
+      "frame_10_40",
+      "frame_11_40",
+      "frame_08_41",
+      "frame_09_41",
+      "frame_10_41",
+      "frame_11_41",
+      "frame_08_42",
+      "frame_09_42",
+      "frame_10_42",
+      "frame_11_42",
+      "frame_09_43",
+      "frame_10_43",
+      "frame_11_43"
     ],
-    "buildings": 12983,
-    "trees": 9513,
+    "buildings": 11416,
+    "trees": 2500,
     "texture_px": [
-      12544,
-      12032
+      9216,
+      9216
     ]
   },
   {
-    "tile": "t_03_04",
-    "scene": "data/processed/lower_northeast/tiles/t_03_04.json",
+    "tile": "t_02_11",
+    "scene": "data/processed/lower_northeast/tiles/t_02_11.json",
     "frames": [
-      "frame_12_16",
-      "frame_13_16",
-      "frame_14_16",
-      "frame_15_16",
-      "frame_12_17",
-      "frame_13_17",
-      "frame_14_17",
-      "frame_15_17",
-      "frame_12_18",
-      "frame_13_18",
-      "frame_14_18",
-      "frame_15_18",
-      "frame_12_19",
-      "frame_13_19",
-      "frame_14_19",
-      "frame_15_19"
+      "frame_11_44"
     ],
-    "buildings": 26188,
-    "trees": 1979,
+    "buildings": 3732,
+    "trees": 297,
     "texture_px": [
-      12288,
-      12032
+      5120,
+      4864
     ]
   },
   {
     "tile": "t_03_05",
     "scene": "data/processed/lower_northeast/tiles/t_03_05.json",
     "frames": [
-      "frame_12_20",
-      "frame_13_20",
-      "frame_14_20",
-      "frame_15_20",
-      "frame_12_21",
-      "frame_13_21",
-      "frame_14_21",
-      "frame_15_21",
-      "frame_12_22",
-      "frame_13_22",
-      "frame_14_22",
       "frame_15_22",
-      "frame_12_23",
-      "frame_13_23",
       "frame_14_23",
       "frame_15_23"
     ],
-    "buildings": 29574,
-    "trees": 2175,
+    "buildings": 3975,
+    "trees": 295,
     "texture_px": [
-      12544,
-      12032
+      6656,
+      5632
     ]
   },
   {
     "tile": "t_03_06",
     "scene": "data/processed/lower_northeast/tiles/t_03_06.json",
     "frames": [
-      "frame_12_24",
       "frame_13_24",
       "frame_14_24",
       "frame_15_24",
@@ -384,11 +238,11 @@
       "frame_14_27",
       "frame_15_27"
     ],
-    "buildings": 25315,
-    "trees": 4290,
+    "buildings": 10801,
+    "trees": 827,
     "texture_px": [
-      12288,
-      12032
+      9728,
+      8704
     ]
   },
   {
@@ -412,11 +266,11 @@
       "frame_14_31",
       "frame_15_31"
     ],
-    "buildings": 19855,
-    "trees": 4037,
+    "buildings": 16245,
+    "trees": 1449,
     "texture_px": [
-      12544,
-      12032
+      9728,
+      9216
     ]
   },
   {
@@ -427,124 +281,121 @@
       "frame_13_32",
       "frame_14_32",
       "frame_15_32",
+      "frame_12_33",
       "frame_13_33",
       "frame_14_33",
-      "frame_15_33"
+      "frame_15_33",
+      "frame_12_34",
+      "frame_13_34",
+      "frame_14_34",
+      "frame_15_34",
+      "frame_12_35",
+      "frame_13_35",
+      "frame_14_35",
+      "frame_15_35"
     ],
-    "buildings": 5545,
-    "trees": 391,
+    "buildings": 15388,
+    "trees": 1568,
     "texture_px": [
-      8704,
-      9728
+      9728,
+      9216
     ]
   },
   {
-    "tile": "t_04_01",
-    "scene": "data/processed/lower_northeast/tiles/t_04_01.json",
+    "tile": "t_03_09",
+    "scene": "data/processed/lower_northeast/tiles/t_03_09.json",
     "frames": [
-      "frame_19_05",
-      "frame_18_06",
-      "frame_19_06",
-      "frame_17_07",
-      "frame_18_07",
-      "frame_19_07"
+      "frame_12_36",
+      "frame_13_36",
+      "frame_14_36",
+      "frame_15_36",
+      "frame_12_37",
+      "frame_13_37",
+      "frame_14_37",
+      "frame_15_37",
+      "frame_12_38",
+      "frame_13_38",
+      "frame_14_38",
+      "frame_15_38",
+      "frame_12_39",
+      "frame_13_39",
+      "frame_14_39",
+      "frame_15_39"
     ],
-    "buildings": 6718,
-    "trees": 1305,
+    "buildings": 12133,
+    "trees": 2202,
     "texture_px": [
-      10240,
-      7680
+      9728,
+      9472
     ]
   },
   {
-    "tile": "t_04_02",
-    "scene": "data/processed/lower_northeast/tiles/t_04_02.json",
+    "tile": "t_03_10",
+    "scene": "data/processed/lower_northeast/tiles/t_03_10.json",
     "frames": [
-      "frame_16_08",
-      "frame_17_08",
-      "frame_18_08",
-      "frame_19_08",
-      "frame_16_09",
-      "frame_17_09",
-      "frame_18_09",
-      "frame_19_09",
-      "frame_16_10",
-      "frame_17_10",
-      "frame_18_10",
-      "frame_19_10",
-      "frame_16_11",
-      "frame_17_11",
-      "frame_18_11",
-      "frame_19_11"
+      "frame_12_40",
+      "frame_13_40",
+      "frame_14_40",
+      "frame_15_40",
+      "frame_12_41",
+      "frame_13_41",
+      "frame_14_41",
+      "frame_15_41",
+      "frame_12_42",
+      "frame_13_42",
+      "frame_14_42",
+      "frame_15_42",
+      "frame_12_43",
+      "frame_13_43",
+      "frame_14_43",
+      "frame_15_43"
     ],
-    "buildings": 12411,
-    "trees": 10802,
+    "buildings": 15559,
+    "trees": 2761,
     "texture_px": [
-      12544,
-      12032
+      9728,
+      9216
     ]
   },
   {
-    "tile": "t_04_03",
-    "scene": "data/processed/lower_northeast/tiles/t_04_03.json",
+    "tile": "t_03_11",
+    "scene": "data/processed/lower_northeast/tiles/t_03_11.json",
     "frames": [
-      "frame_16_12",
-      "frame_17_12",
-      "frame_18_12",
-      "frame_19_12",
-      "frame_16_13",
-      "frame_17_13",
-      "frame_18_13",
-      "frame_19_13",
-      "frame_16_14",
-      "frame_17_14",
-      "frame_18_14",
-      "frame_19_14",
-      "frame_16_15",
-      "frame_17_15",
-      "frame_18_15",
-      "frame_19_15"
+      "frame_12_44",
+      "frame_13_44",
+      "frame_14_44",
+      "frame_15_44",
+      "frame_13_45",
+      "frame_14_45",
+      "frame_15_45",
+      "frame_15_46"
     ],
-    "buildings": 21946,
-    "trees": 9763,
+    "buildings": 11208,
+    "trees": 900,
     "texture_px": [
-      12544,
-      12032
+      7168,
+      8448
     ]
   },
   {
     "tile": "t_04_04",
     "scene": "data/processed/lower_northeast/tiles/t_04_04.json",
     "frames": [
-      "frame_16_16",
-      "frame_17_16",
-      "frame_18_16",
-      "frame_19_16",
-      "frame_16_17",
-      "frame_17_17",
-      "frame_18_17",
-      "frame_19_17",
-      "frame_16_18",
-      "frame_17_18",
-      "frame_18_18",
       "frame_19_18",
-      "frame_16_19",
-      "frame_17_19",
       "frame_18_19",
       "frame_19_19"
     ],
-    "buildings": 28015,
-    "trees": 4611,
+    "buildings": 2273,
+    "trees": 446,
     "texture_px": [
-      12288,
-      12032
+      6400,
+      5632
     ]
   },
   {
     "tile": "t_04_05",
     "scene": "data/processed/lower_northeast/tiles/t_04_05.json",
     "frames": [
-      "frame_16_20",
       "frame_17_20",
       "frame_18_20",
       "frame_19_20",
@@ -561,11 +412,11 @@
       "frame_18_23",
       "frame_19_23"
     ],
-    "buildings": 33783,
-    "trees": 3350,
+    "buildings": 9488,
+    "trees": 673,
     "texture_px": [
-      12544,
-      12032
+      9472,
+      8448
     ]
   },
   {
@@ -589,11 +440,11 @@
       "frame_18_27",
       "frame_19_27"
     ],
-    "buildings": 31908,
-    "trees": 3073,
+    "buildings": 14514,
+    "trees": 960,
     "texture_px": [
-      12288,
-      12032
+      9472,
+      9216
     ]
   },
   {
@@ -611,136 +462,163 @@
       "frame_16_30",
       "frame_17_30",
       "frame_18_30",
+      "frame_19_30",
       "frame_16_31",
-      "frame_17_31"
+      "frame_17_31",
+      "frame_18_31",
+      "frame_19_31"
     ],
-    "buildings": 15462,
-    "trees": 2441,
+    "buildings": 16751,
+    "trees": 1315,
     "texture_px": [
-      12544,
-      9984
+      9472,
+      9472
     ]
   },
   {
     "tile": "t_04_08",
     "scene": "data/processed/lower_northeast/tiles/t_04_08.json",
     "frames": [
-      "frame_16_32"
+      "frame_16_32",
+      "frame_17_32",
+      "frame_18_32",
+      "frame_19_32",
+      "frame_16_33",
+      "frame_17_33",
+      "frame_18_33",
+      "frame_19_33",
+      "frame_16_34",
+      "frame_17_34",
+      "frame_18_34",
+      "frame_19_34",
+      "frame_16_35",
+      "frame_17_35",
+      "frame_18_35",
+      "frame_19_35"
     ],
-    "buildings": 568,
-    "trees": 72,
+    "buildings": 15327,
+    "trees": 985,
     "texture_px": [
-      5888,
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_04_09",
+    "scene": "data/processed/lower_northeast/tiles/t_04_09.json",
+    "frames": [
+      "frame_16_36",
+      "frame_17_36",
+      "frame_18_36",
+      "frame_19_36",
+      "frame_16_37",
+      "frame_17_37",
+      "frame_18_37",
+      "frame_19_37",
+      "frame_16_38",
+      "frame_17_38",
+      "frame_18_38",
+      "frame_19_38",
+      "frame_16_39",
+      "frame_17_39",
+      "frame_18_39",
+      "frame_19_39"
+    ],
+    "buildings": 12509,
+    "trees": 1401,
+    "texture_px": [
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_04_10",
+    "scene": "data/processed/lower_northeast/tiles/t_04_10.json",
+    "frames": [
+      "frame_16_40",
+      "frame_17_40",
+      "frame_18_40",
+      "frame_19_40",
+      "frame_16_41",
+      "frame_17_41",
+      "frame_18_41",
+      "frame_19_41",
+      "frame_16_42",
+      "frame_17_42",
+      "frame_18_42",
+      "frame_19_42",
+      "frame_16_43",
+      "frame_17_43",
+      "frame_18_43",
+      "frame_19_43"
+    ],
+    "buildings": 12354,
+    "trees": 3328,
+    "texture_px": [
+      9472,
+      9472
+    ]
+  },
+  {
+    "tile": "t_04_11",
+    "scene": "data/processed/lower_northeast/tiles/t_04_11.json",
+    "frames": [
+      "frame_16_44",
+      "frame_17_44",
+      "frame_18_44",
+      "frame_19_44",
+      "frame_16_45",
+      "frame_17_45",
+      "frame_18_45",
+      "frame_19_45",
+      "frame_16_46",
+      "frame_17_46",
+      "frame_18_46",
+      "frame_19_46",
+      "frame_17_47",
+      "frame_18_47",
+      "frame_19_47"
+    ],
+    "buildings": 13224,
+    "trees": 1618,
+    "texture_px": [
+      8960,
+      9216
+    ]
+  },
+  {
+    "tile": "t_04_12",
+    "scene": "data/processed/lower_northeast/tiles/t_04_12.json",
+    "frames": [
+      "frame_18_48",
+      "frame_19_48"
+    ],
+    "buildings": 1809,
+    "trees": 191,
+    "texture_px": [
+      5376,
       5632
-    ]
-  },
-  {
-    "tile": "t_05_00",
-    "scene": "data/processed/lower_northeast/tiles/t_05_00.json",
-    "frames": [
-      "frame_23_01",
-      "frame_22_02",
-      "frame_23_02",
-      "frame_21_03",
-      "frame_22_03",
-      "frame_23_03"
-    ],
-    "buildings": 2434,
-    "trees": 1130,
-    "texture_px": [
-      10240,
-      7936
-    ]
-  },
-  {
-    "tile": "t_05_01",
-    "scene": "data/processed/lower_northeast/tiles/t_05_01.json",
-    "frames": [
-      "frame_20_04",
-      "frame_21_04",
-      "frame_22_04",
-      "frame_23_04",
-      "frame_20_05",
-      "frame_21_05",
-      "frame_22_05",
-      "frame_23_05",
-      "frame_20_06",
-      "frame_21_06",
-      "frame_22_06",
-      "frame_23_06",
-      "frame_20_07",
-      "frame_21_07",
-      "frame_22_07",
-      "frame_23_07"
-    ],
-    "buildings": 12816,
-    "trees": 2486,
-    "texture_px": [
-      12544,
-      12032
-    ]
-  },
-  {
-    "tile": "t_05_02",
-    "scene": "data/processed/lower_northeast/tiles/t_05_02.json",
-    "frames": [
-      "frame_20_08",
-      "frame_21_08",
-      "frame_22_08",
-      "frame_23_08",
-      "frame_20_09",
-      "frame_21_09",
-      "frame_22_09",
-      "frame_23_09",
-      "frame_20_10",
-      "frame_21_10",
-      "frame_22_10",
-      "frame_23_10",
-      "frame_20_11",
-      "frame_21_11",
-      "frame_22_11",
-      "frame_23_11"
-    ],
-    "buildings": 16408,
-    "trees": 5720,
-    "texture_px": [
-      12544,
-      12032
     ]
   },
   {
     "tile": "t_05_03",
     "scene": "data/processed/lower_northeast/tiles/t_05_03.json",
     "frames": [
-      "frame_20_12",
-      "frame_21_12",
-      "frame_22_12",
-      "frame_23_12",
-      "frame_20_13",
-      "frame_21_13",
-      "frame_22_13",
-      "frame_23_13",
-      "frame_20_14",
-      "frame_21_14",
-      "frame_22_14",
       "frame_23_14",
-      "frame_20_15",
-      "frame_21_15",
       "frame_22_15",
       "frame_23_15"
     ],
-    "buildings": 23570,
-    "trees": 11212,
+    "buildings": 2662,
+    "trees": 1258,
     "texture_px": [
-      12544,
-      12032
+      6400,
+      5632
     ]
   },
   {
     "tile": "t_05_04",
     "scene": "data/processed/lower_northeast/tiles/t_05_04.json",
     "frames": [
-      "frame_20_16",
       "frame_21_16",
       "frame_22_16",
       "frame_23_16",
@@ -757,11 +635,11 @@
       "frame_22_19",
       "frame_23_19"
     ],
-    "buildings": 34148,
-    "trees": 3108,
+    "buildings": 7270,
+    "trees": 4142,
     "texture_px": [
-      12288,
-      12032
+      9472,
+      8448
     ]
   },
   {
@@ -785,11 +663,11 @@
       "frame_22_23",
       "frame_23_23"
     ],
-    "buildings": 29335,
-    "trees": 3100,
+    "buildings": 9104,
+    "trees": 6129,
     "texture_px": [
-      12544,
-      12032
+      9472,
+      9472
     ]
   },
   {
@@ -807,111 +685,198 @@
       "frame_20_26",
       "frame_21_26",
       "frame_22_26",
+      "frame_23_26",
       "frame_20_27",
-      "frame_21_27"
+      "frame_21_27",
+      "frame_22_27",
+      "frame_23_27"
     ],
-    "buildings": 25025,
-    "trees": 1978,
+    "buildings": 14069,
+    "trees": 1023,
     "texture_px": [
-      12288,
-      9984
+      9472,
+      9216
     ]
   },
   {
     "tile": "t_05_07",
     "scene": "data/processed/lower_northeast/tiles/t_05_07.json",
     "frames": [
-      "frame_20_28"
+      "frame_20_28",
+      "frame_21_28",
+      "frame_22_28",
+      "frame_23_28",
+      "frame_20_29",
+      "frame_21_29",
+      "frame_22_29",
+      "frame_23_29",
+      "frame_20_30",
+      "frame_21_30",
+      "frame_22_30",
+      "frame_23_30",
+      "frame_20_31",
+      "frame_21_31",
+      "frame_22_31",
+      "frame_23_31"
     ],
-    "buildings": 4784,
-    "trees": 351,
-    "texture_px": [
-      5632,
-      5632
-    ]
-  },
-  {
-    "tile": "t_06_00",
-    "scene": "data/processed/lower_northeast/tiles/t_06_00.json",
-    "frames": [
-      "frame_24_01",
-      "frame_24_02",
-      "frame_25_02",
-      "frame_26_02",
-      "frame_27_02",
-      "frame_24_03",
-      "frame_25_03",
-      "frame_26_03",
-      "frame_27_03"
-    ],
-    "buildings": 3575,
-    "trees": 1320,
+    "buildings": 18246,
+    "trees": 1169,
     "texture_px": [
       9472,
-      11008
+      9216
     ]
   },
   {
-    "tile": "t_06_01",
-    "scene": "data/processed/lower_northeast/tiles/t_06_01.json",
+    "tile": "t_05_08",
+    "scene": "data/processed/lower_northeast/tiles/t_05_08.json",
     "frames": [
-      "frame_24_04",
-      "frame_25_04",
-      "frame_26_04",
-      "frame_27_04",
-      "frame_24_05",
-      "frame_25_05",
-      "frame_26_05",
-      "frame_27_05",
-      "frame_24_06",
-      "frame_25_06",
-      "frame_26_06",
-      "frame_27_06",
-      "frame_24_07",
-      "frame_25_07",
-      "frame_26_07",
-      "frame_27_07"
+      "frame_20_32",
+      "frame_21_32",
+      "frame_22_32",
+      "frame_23_32",
+      "frame_20_33",
+      "frame_21_33",
+      "frame_22_33",
+      "frame_23_33",
+      "frame_20_34",
+      "frame_21_34",
+      "frame_22_34",
+      "frame_23_34",
+      "frame_20_35",
+      "frame_21_35",
+      "frame_22_35",
+      "frame_23_35"
     ],
-    "buildings": 8471,
-    "trees": 3072,
+    "buildings": 17971,
+    "trees": 1385,
     "texture_px": [
-      12544,
-      12032
+      9472,
+      9472
+    ]
+  },
+  {
+    "tile": "t_05_09",
+    "scene": "data/processed/lower_northeast/tiles/t_05_09.json",
+    "frames": [
+      "frame_20_36",
+      "frame_21_36",
+      "frame_22_36",
+      "frame_23_36",
+      "frame_20_37",
+      "frame_21_37",
+      "frame_22_37",
+      "frame_23_37",
+      "frame_20_38",
+      "frame_21_38",
+      "frame_22_38",
+      "frame_23_38",
+      "frame_20_39",
+      "frame_21_39",
+      "frame_22_39",
+      "frame_23_39"
+    ],
+    "buildings": 15811,
+    "trees": 1978,
+    "texture_px": [
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_05_10",
+    "scene": "data/processed/lower_northeast/tiles/t_05_10.json",
+    "frames": [
+      "frame_20_40",
+      "frame_21_40",
+      "frame_22_40",
+      "frame_23_40",
+      "frame_20_41",
+      "frame_21_41",
+      "frame_22_41",
+      "frame_23_41",
+      "frame_20_42",
+      "frame_21_42",
+      "frame_22_42",
+      "frame_23_42",
+      "frame_20_43",
+      "frame_21_43",
+      "frame_22_43",
+      "frame_23_43"
+    ],
+    "buildings": 10164,
+    "trees": 3421,
+    "texture_px": [
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_05_11",
+    "scene": "data/processed/lower_northeast/tiles/t_05_11.json",
+    "frames": [
+      "frame_20_44",
+      "frame_21_44",
+      "frame_22_44",
+      "frame_23_44",
+      "frame_20_45",
+      "frame_21_45",
+      "frame_22_45",
+      "frame_23_45",
+      "frame_20_46",
+      "frame_21_46",
+      "frame_22_46",
+      "frame_23_46",
+      "frame_20_47",
+      "frame_21_47",
+      "frame_22_47",
+      "frame_23_47"
+    ],
+    "buildings": 10779,
+    "trees": 2560,
+    "texture_px": [
+      9472,
+      9472
+    ]
+  },
+  {
+    "tile": "t_05_12",
+    "scene": "data/processed/lower_northeast/tiles/t_05_12.json",
+    "frames": [
+      "frame_20_48",
+      "frame_21_48",
+      "frame_22_48",
+      "frame_23_48",
+      "frame_20_49",
+      "frame_21_49",
+      "frame_22_49",
+      "frame_23_49"
+    ],
+    "buildings": 1830,
+    "trees": 114,
+    "texture_px": [
+      7424,
+      7680
     ]
   },
   {
     "tile": "t_06_02",
     "scene": "data/processed/lower_northeast/tiles/t_06_02.json",
     "frames": [
-      "frame_24_08",
-      "frame_25_08",
-      "frame_26_08",
-      "frame_27_08",
-      "frame_24_09",
-      "frame_25_09",
-      "frame_26_09",
-      "frame_27_09",
-      "frame_24_10",
-      "frame_25_10",
-      "frame_26_10",
       "frame_27_10",
-      "frame_24_11",
-      "frame_25_11",
       "frame_26_11",
       "frame_27_11"
     ],
-    "buildings": 7093,
-    "trees": 5103,
+    "buildings": 3577,
+    "trees": 375,
     "texture_px": [
-      12544,
-      12032
+      6656,
+      5632
     ]
   },
   {
     "tile": "t_06_03",
     "scene": "data/processed/lower_northeast/tiles/t_06_03.json",
     "frames": [
-      "frame_24_12",
       "frame_25_12",
       "frame_26_12",
       "frame_27_12",
@@ -928,11 +893,11 @@
       "frame_26_15",
       "frame_27_15"
     ],
-    "buildings": 14403,
-    "trees": 3182,
+    "buildings": 8163,
+    "trees": 2561,
     "texture_px": [
-      12544,
-      12032
+      9728,
+      8704
     ]
   },
   {
@@ -956,11 +921,11 @@
       "frame_26_19",
       "frame_27_19"
     ],
-    "buildings": 16989,
-    "trees": 1894,
+    "buildings": 7627,
+    "trees": 9829,
     "texture_px": [
-      12288,
-      12032
+      9472,
+      9216
     ]
   },
   {
@@ -981,13 +946,14 @@
       "frame_27_22",
       "frame_24_23",
       "frame_25_23",
-      "frame_26_23"
+      "frame_26_23",
+      "frame_27_23"
     ],
-    "buildings": 14801,
-    "trees": 1816,
+    "buildings": 10477,
+    "trees": 8089,
     "texture_px": [
-      12544,
-      11008
+      9472,
+      9216
     ]
   },
   {
@@ -996,68 +962,218 @@
     "frames": [
       "frame_24_24",
       "frame_25_24",
-      "frame_24_25"
+      "frame_26_24",
+      "frame_27_24",
+      "frame_24_25",
+      "frame_25_25",
+      "frame_26_25",
+      "frame_27_25",
+      "frame_24_26",
+      "frame_25_26",
+      "frame_26_26",
+      "frame_27_26",
+      "frame_24_27",
+      "frame_25_27",
+      "frame_26_27",
+      "frame_27_27"
     ],
-    "buildings": 5018,
-    "trees": 343,
+    "buildings": 15022,
+    "trees": 1926,
     "texture_px": [
-      7936,
-      6656
+      9472,
+      9472
     ]
   },
   {
-    "tile": "t_07_00",
-    "scene": "data/processed/lower_northeast/tiles/t_07_00.json",
+    "tile": "t_06_07",
+    "scene": "data/processed/lower_northeast/tiles/t_06_07.json",
     "frames": [
-      "frame_28_02",
-      "frame_28_03"
+      "frame_24_28",
+      "frame_25_28",
+      "frame_26_28",
+      "frame_27_28",
+      "frame_24_29",
+      "frame_25_29",
+      "frame_26_29",
+      "frame_27_29",
+      "frame_24_30",
+      "frame_25_30",
+      "frame_26_30",
+      "frame_27_30",
+      "frame_24_31",
+      "frame_25_31",
+      "frame_26_31",
+      "frame_27_31"
     ],
-    "buildings": 355,
-    "trees": 1787,
+    "buildings": 17365,
+    "trees": 1221,
     "texture_px": [
-      7168,
-      6656
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_06_08",
+    "scene": "data/processed/lower_northeast/tiles/t_06_08.json",
+    "frames": [
+      "frame_24_32",
+      "frame_25_32",
+      "frame_26_32",
+      "frame_27_32",
+      "frame_24_33",
+      "frame_25_33",
+      "frame_26_33",
+      "frame_27_33",
+      "frame_24_34",
+      "frame_25_34",
+      "frame_26_34",
+      "frame_27_34",
+      "frame_24_35",
+      "frame_25_35",
+      "frame_26_35",
+      "frame_27_35"
+    ],
+    "buildings": 20054,
+    "trees": 2433,
+    "texture_px": [
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_06_09",
+    "scene": "data/processed/lower_northeast/tiles/t_06_09.json",
+    "frames": [
+      "frame_24_36",
+      "frame_25_36",
+      "frame_26_36",
+      "frame_27_36",
+      "frame_24_37",
+      "frame_25_37",
+      "frame_26_37",
+      "frame_27_37",
+      "frame_24_38",
+      "frame_25_38",
+      "frame_26_38",
+      "frame_27_38",
+      "frame_24_39",
+      "frame_25_39",
+      "frame_26_39",
+      "frame_27_39"
+    ],
+    "buildings": 21015,
+    "trees": 2019,
+    "texture_px": [
+      9472,
+      9472
+    ]
+  },
+  {
+    "tile": "t_06_10",
+    "scene": "data/processed/lower_northeast/tiles/t_06_10.json",
+    "frames": [
+      "frame_24_40",
+      "frame_25_40",
+      "frame_26_40",
+      "frame_27_40",
+      "frame_24_41",
+      "frame_25_41",
+      "frame_26_41",
+      "frame_27_41",
+      "frame_24_42",
+      "frame_25_42",
+      "frame_26_42",
+      "frame_27_42",
+      "frame_24_43",
+      "frame_25_43",
+      "frame_26_43",
+      "frame_27_43"
+    ],
+    "buildings": 14643,
+    "trees": 3127,
+    "texture_px": [
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_06_11",
+    "scene": "data/processed/lower_northeast/tiles/t_06_11.json",
+    "frames": [
+      "frame_24_44",
+      "frame_25_44",
+      "frame_26_44",
+      "frame_27_44",
+      "frame_24_45",
+      "frame_25_45",
+      "frame_26_45",
+      "frame_27_45",
+      "frame_24_46",
+      "frame_25_46",
+      "frame_26_46",
+      "frame_24_47",
+      "frame_25_47"
+    ],
+    "buildings": 6561,
+    "trees": 1079,
+    "texture_px": [
+      9472,
+      7680
+    ]
+  },
+  {
+    "tile": "t_06_12",
+    "scene": "data/processed/lower_northeast/tiles/t_06_12.json",
+    "frames": [
+      "frame_24_48"
+    ],
+    "buildings": 385,
+    "trees": 46,
+    "texture_px": [
+      4864,
+      4864
     ]
   },
   {
     "tile": "t_07_01",
     "scene": "data/processed/lower_northeast/tiles/t_07_01.json",
     "frames": [
-      "frame_28_04",
-      "frame_28_05",
-      "frame_28_06",
-      "frame_29_06",
-      "frame_28_07",
-      "frame_29_07"
+      "frame_31_06",
+      "frame_30_07",
+      "frame_31_07"
     ],
-    "buildings": 3231,
-    "trees": 1801,
+    "buildings": 1848,
+    "trees": 636,
     "texture_px": [
-      10240,
-      9984
+      6656,
+      5632
     ]
   },
   {
     "tile": "t_07_02",
     "scene": "data/processed/lower_northeast/tiles/t_07_02.json",
     "frames": [
-      "frame_28_08",
       "frame_29_08",
+      "frame_30_08",
+      "frame_31_08",
       "frame_28_09",
       "frame_29_09",
       "frame_30_09",
+      "frame_31_09",
       "frame_28_10",
       "frame_29_10",
       "frame_30_10",
+      "frame_31_10",
       "frame_28_11",
       "frame_29_11",
-      "frame_30_11"
+      "frame_30_11",
+      "frame_31_11"
     ],
-    "buildings": 897,
-    "trees": 1461,
+    "buildings": 7827,
+    "trees": 1068,
     "texture_px": [
-      11008,
-      11008
+      9728,
+      8704
     ]
   },
   {
@@ -1067,21 +1183,25 @@
       "frame_28_12",
       "frame_29_12",
       "frame_30_12",
+      "frame_31_12",
       "frame_28_13",
       "frame_29_13",
       "frame_30_13",
+      "frame_31_13",
       "frame_28_14",
       "frame_29_14",
       "frame_30_14",
+      "frame_31_14",
       "frame_28_15",
       "frame_29_15",
-      "frame_30_15"
+      "frame_30_15",
+      "frame_31_15"
     ],
-    "buildings": 2061,
-    "trees": 1010,
+    "buildings": 9183,
+    "trees": 3993,
     "texture_px": [
-      11776,
-      11008
+      9728,
+      9216
     ]
   },
   {
@@ -1090,16 +1210,1003 @@
     "frames": [
       "frame_28_16",
       "frame_29_16",
+      "frame_30_16",
+      "frame_31_16",
       "frame_28_17",
       "frame_29_17",
+      "frame_30_17",
+      "frame_31_17",
       "frame_28_18",
-      "frame_28_19"
+      "frame_29_18",
+      "frame_30_18",
+      "frame_31_18",
+      "frame_28_19",
+      "frame_29_19",
+      "frame_30_19",
+      "frame_31_19"
     ],
-    "buildings": 2923,
-    "trees": 374,
+    "buildings": 10836,
+    "trees": 9734,
     "texture_px": [
-      10752,
-      8960
+      9728,
+      9216
+    ]
+  },
+  {
+    "tile": "t_07_05",
+    "scene": "data/processed/lower_northeast/tiles/t_07_05.json",
+    "frames": [
+      "frame_28_20",
+      "frame_29_20",
+      "frame_30_20",
+      "frame_31_20",
+      "frame_28_21",
+      "frame_29_21",
+      "frame_30_21",
+      "frame_31_21",
+      "frame_28_22",
+      "frame_29_22",
+      "frame_30_22",
+      "frame_31_22",
+      "frame_28_23",
+      "frame_29_23",
+      "frame_30_23",
+      "frame_31_23"
+    ],
+    "buildings": 16508,
+    "trees": 6604,
+    "texture_px": [
+      9728,
+      9216
+    ]
+  },
+  {
+    "tile": "t_07_06",
+    "scene": "data/processed/lower_northeast/tiles/t_07_06.json",
+    "frames": [
+      "frame_28_24",
+      "frame_29_24",
+      "frame_30_24",
+      "frame_31_24",
+      "frame_28_25",
+      "frame_29_25",
+      "frame_30_25",
+      "frame_31_25",
+      "frame_28_26",
+      "frame_29_26",
+      "frame_30_26",
+      "frame_31_26",
+      "frame_28_27",
+      "frame_29_27",
+      "frame_30_27",
+      "frame_31_27"
+    ],
+    "buildings": 20239,
+    "trees": 1898,
+    "texture_px": [
+      9728,
+      9216
+    ]
+  },
+  {
+    "tile": "t_07_07",
+    "scene": "data/processed/lower_northeast/tiles/t_07_07.json",
+    "frames": [
+      "frame_28_28",
+      "frame_29_28",
+      "frame_30_28",
+      "frame_31_28",
+      "frame_28_29",
+      "frame_29_29",
+      "frame_30_29",
+      "frame_31_29",
+      "frame_28_30",
+      "frame_29_30",
+      "frame_30_30",
+      "frame_31_30",
+      "frame_28_31",
+      "frame_29_31",
+      "frame_30_31",
+      "frame_31_31"
+    ],
+    "buildings": 18261,
+    "trees": 2323,
+    "texture_px": [
+      9728,
+      9472
+    ]
+  },
+  {
+    "tile": "t_07_08",
+    "scene": "data/processed/lower_northeast/tiles/t_07_08.json",
+    "frames": [
+      "frame_28_32",
+      "frame_29_32",
+      "frame_30_32",
+      "frame_31_32",
+      "frame_28_33",
+      "frame_29_33",
+      "frame_30_33",
+      "frame_31_33",
+      "frame_28_34",
+      "frame_29_34",
+      "frame_30_34",
+      "frame_31_34",
+      "frame_28_35",
+      "frame_29_35",
+      "frame_30_35",
+      "frame_31_35"
+    ],
+    "buildings": 21328,
+    "trees": 2160,
+    "texture_px": [
+      9728,
+      9216
+    ]
+  },
+  {
+    "tile": "t_07_09",
+    "scene": "data/processed/lower_northeast/tiles/t_07_09.json",
+    "frames": [
+      "frame_28_36",
+      "frame_29_36",
+      "frame_30_36",
+      "frame_31_36",
+      "frame_28_37",
+      "frame_29_37",
+      "frame_30_37",
+      "frame_31_37",
+      "frame_28_38",
+      "frame_29_38",
+      "frame_30_38",
+      "frame_31_38",
+      "frame_28_39",
+      "frame_29_39",
+      "frame_30_39",
+      "frame_31_39"
+    ],
+    "buildings": 22858,
+    "trees": 1782,
+    "texture_px": [
+      9728,
+      9216
+    ]
+  },
+  {
+    "tile": "t_07_10",
+    "scene": "data/processed/lower_northeast/tiles/t_07_10.json",
+    "frames": [
+      "frame_28_40",
+      "frame_29_40",
+      "frame_30_40",
+      "frame_31_40",
+      "frame_28_41",
+      "frame_29_41",
+      "frame_30_41",
+      "frame_31_41",
+      "frame_28_42",
+      "frame_29_42",
+      "frame_30_42",
+      "frame_28_43",
+      "frame_29_43"
+    ],
+    "buildings": 12550,
+    "trees": 1085,
+    "texture_px": [
+      9728,
+      7936
+    ]
+  },
+  {
+    "tile": "t_07_11",
+    "scene": "data/processed/lower_northeast/tiles/t_07_11.json",
+    "frames": [
+      "frame_28_44"
+    ],
+    "buildings": 3725,
+    "trees": 242,
+    "texture_px": [
+      4864,
+      4864
+    ]
+  },
+  {
+    "tile": "t_08_00",
+    "scene": "data/processed/lower_northeast/tiles/t_08_00.json",
+    "frames": [
+      "frame_35_02",
+      "frame_34_03",
+      "frame_35_03"
+    ],
+    "buildings": 768,
+    "trees": 114,
+    "texture_px": [
+      6400,
+      5632
+    ]
+  },
+  {
+    "tile": "t_08_01",
+    "scene": "data/processed/lower_northeast/tiles/t_08_01.json",
+    "frames": [
+      "frame_33_04",
+      "frame_34_04",
+      "frame_35_04",
+      "frame_32_05",
+      "frame_33_05",
+      "frame_34_05",
+      "frame_35_05",
+      "frame_32_06",
+      "frame_33_06",
+      "frame_34_06",
+      "frame_35_06",
+      "frame_32_07",
+      "frame_33_07",
+      "frame_34_07",
+      "frame_35_07"
+    ],
+    "buildings": 5083,
+    "trees": 1714,
+    "texture_px": [
+      9728,
+      8448
+    ]
+  },
+  {
+    "tile": "t_08_02",
+    "scene": "data/processed/lower_northeast/tiles/t_08_02.json",
+    "frames": [
+      "frame_32_08",
+      "frame_33_08",
+      "frame_34_08",
+      "frame_35_08",
+      "frame_32_09",
+      "frame_33_09",
+      "frame_34_09",
+      "frame_35_09",
+      "frame_32_10",
+      "frame_33_10",
+      "frame_34_10",
+      "frame_35_10",
+      "frame_32_11",
+      "frame_33_11",
+      "frame_34_11",
+      "frame_35_11"
+    ],
+    "buildings": 8633,
+    "trees": 1879,
+    "texture_px": [
+      9728,
+      9216
+    ]
+  },
+  {
+    "tile": "t_08_03",
+    "scene": "data/processed/lower_northeast/tiles/t_08_03.json",
+    "frames": [
+      "frame_32_12",
+      "frame_33_12",
+      "frame_34_12",
+      "frame_35_12",
+      "frame_32_13",
+      "frame_33_13",
+      "frame_34_13",
+      "frame_35_13",
+      "frame_32_14",
+      "frame_33_14",
+      "frame_34_14",
+      "frame_35_14",
+      "frame_32_15",
+      "frame_33_15",
+      "frame_34_15",
+      "frame_35_15"
+    ],
+    "buildings": 7611,
+    "trees": 4129,
+    "texture_px": [
+      9728,
+      9472
+    ]
+  },
+  {
+    "tile": "t_08_04",
+    "scene": "data/processed/lower_northeast/tiles/t_08_04.json",
+    "frames": [
+      "frame_32_16",
+      "frame_33_16",
+      "frame_34_16",
+      "frame_35_16",
+      "frame_32_17",
+      "frame_33_17",
+      "frame_34_17",
+      "frame_35_17",
+      "frame_32_18",
+      "frame_33_18",
+      "frame_34_18",
+      "frame_35_18",
+      "frame_32_19",
+      "frame_33_19",
+      "frame_34_19",
+      "frame_35_19"
+    ],
+    "buildings": 11728,
+    "trees": 5273,
+    "texture_px": [
+      9728,
+      9216
+    ]
+  },
+  {
+    "tile": "t_08_05",
+    "scene": "data/processed/lower_northeast/tiles/t_08_05.json",
+    "frames": [
+      "frame_32_20",
+      "frame_33_20",
+      "frame_34_20",
+      "frame_35_20",
+      "frame_32_21",
+      "frame_33_21",
+      "frame_34_21",
+      "frame_35_21",
+      "frame_32_22",
+      "frame_33_22",
+      "frame_34_22",
+      "frame_35_22",
+      "frame_32_23",
+      "frame_33_23",
+      "frame_34_23",
+      "frame_35_23"
+    ],
+    "buildings": 17964,
+    "trees": 3045,
+    "texture_px": [
+      9728,
+      9216
+    ]
+  },
+  {
+    "tile": "t_08_06",
+    "scene": "data/processed/lower_northeast/tiles/t_08_06.json",
+    "frames": [
+      "frame_32_24",
+      "frame_33_24",
+      "frame_34_24",
+      "frame_35_24",
+      "frame_32_25",
+      "frame_33_25",
+      "frame_34_25",
+      "frame_35_25",
+      "frame_32_26",
+      "frame_33_26",
+      "frame_34_26",
+      "frame_35_26",
+      "frame_32_27",
+      "frame_33_27",
+      "frame_34_27",
+      "frame_35_27"
+    ],
+    "buildings": 21858,
+    "trees": 2024,
+    "texture_px": [
+      9728,
+      9216
+    ]
+  },
+  {
+    "tile": "t_08_07",
+    "scene": "data/processed/lower_northeast/tiles/t_08_07.json",
+    "frames": [
+      "frame_32_28",
+      "frame_33_28",
+      "frame_34_28",
+      "frame_35_28",
+      "frame_32_29",
+      "frame_33_29",
+      "frame_34_29",
+      "frame_35_29",
+      "frame_32_30",
+      "frame_33_30",
+      "frame_34_30",
+      "frame_35_30",
+      "frame_32_31",
+      "frame_33_31",
+      "frame_34_31",
+      "frame_35_31"
+    ],
+    "buildings": 19901,
+    "trees": 1992,
+    "texture_px": [
+      9728,
+      9216
+    ]
+  },
+  {
+    "tile": "t_08_08",
+    "scene": "data/processed/lower_northeast/tiles/t_08_08.json",
+    "frames": [
+      "frame_32_32",
+      "frame_33_32",
+      "frame_34_32",
+      "frame_35_32",
+      "frame_32_33",
+      "frame_33_33",
+      "frame_34_33",
+      "frame_35_33",
+      "frame_32_34",
+      "frame_33_34",
+      "frame_34_34",
+      "frame_35_34",
+      "frame_32_35",
+      "frame_33_35",
+      "frame_34_35",
+      "frame_35_35"
+    ],
+    "buildings": 16918,
+    "trees": 2019,
+    "texture_px": [
+      9728,
+      9472
+    ]
+  },
+  {
+    "tile": "t_08_09",
+    "scene": "data/processed/lower_northeast/tiles/t_08_09.json",
+    "frames": [
+      "frame_32_36",
+      "frame_33_36",
+      "frame_34_36",
+      "frame_35_36",
+      "frame_32_37",
+      "frame_33_37",
+      "frame_34_37",
+      "frame_35_37",
+      "frame_32_38",
+      "frame_33_38",
+      "frame_34_38",
+      "frame_32_39",
+      "frame_33_39"
+    ],
+    "buildings": 14814,
+    "trees": 811,
+    "texture_px": [
+      9728,
+      7936
+    ]
+  },
+  {
+    "tile": "t_08_10",
+    "scene": "data/processed/lower_northeast/tiles/t_08_10.json",
+    "frames": [
+      "frame_32_40"
+    ],
+    "buildings": 4282,
+    "trees": 178,
+    "texture_px": [
+      5120,
+      4864
+    ]
+  },
+  {
+    "tile": "t_09_00",
+    "scene": "data/processed/lower_northeast/tiles/t_09_00.json",
+    "frames": [
+      "frame_36_03"
+    ],
+    "buildings": 466,
+    "trees": 109,
+    "texture_px": [
+      4864,
+      4864
+    ]
+  },
+  {
+    "tile": "t_09_01",
+    "scene": "data/processed/lower_northeast/tiles/t_09_01.json",
+    "frames": [
+      "frame_36_04",
+      "frame_37_04",
+      "frame_38_04",
+      "frame_39_04",
+      "frame_36_05",
+      "frame_37_05",
+      "frame_38_05",
+      "frame_39_05",
+      "frame_36_06",
+      "frame_37_06",
+      "frame_38_06",
+      "frame_39_06",
+      "frame_36_07",
+      "frame_37_07",
+      "frame_38_07",
+      "frame_39_07"
+    ],
+    "buildings": 5060,
+    "trees": 1451,
+    "texture_px": [
+      9472,
+      9472
+    ]
+  },
+  {
+    "tile": "t_09_02",
+    "scene": "data/processed/lower_northeast/tiles/t_09_02.json",
+    "frames": [
+      "frame_36_08",
+      "frame_37_08",
+      "frame_38_08",
+      "frame_39_08",
+      "frame_36_09",
+      "frame_37_09",
+      "frame_38_09",
+      "frame_39_09",
+      "frame_36_10",
+      "frame_37_10",
+      "frame_38_10",
+      "frame_39_10",
+      "frame_36_11",
+      "frame_37_11",
+      "frame_38_11",
+      "frame_39_11"
+    ],
+    "buildings": 6907,
+    "trees": 1635,
+    "texture_px": [
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_09_03",
+    "scene": "data/processed/lower_northeast/tiles/t_09_03.json",
+    "frames": [
+      "frame_36_12",
+      "frame_37_12",
+      "frame_38_12",
+      "frame_39_12",
+      "frame_36_13",
+      "frame_37_13",
+      "frame_38_13",
+      "frame_39_13",
+      "frame_36_14",
+      "frame_37_14",
+      "frame_38_14",
+      "frame_39_14",
+      "frame_36_15",
+      "frame_37_15",
+      "frame_38_15",
+      "frame_39_15"
+    ],
+    "buildings": 4914,
+    "trees": 596,
+    "texture_px": [
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_09_04",
+    "scene": "data/processed/lower_northeast/tiles/t_09_04.json",
+    "frames": [
+      "frame_36_16",
+      "frame_37_16",
+      "frame_38_16",
+      "frame_39_16",
+      "frame_36_17",
+      "frame_37_17",
+      "frame_38_17",
+      "frame_39_17",
+      "frame_36_18",
+      "frame_37_18",
+      "frame_38_18",
+      "frame_39_18",
+      "frame_36_19",
+      "frame_37_19",
+      "frame_38_19",
+      "frame_39_19"
+    ],
+    "buildings": 6503,
+    "trees": 2694,
+    "texture_px": [
+      9472,
+      9472
+    ]
+  },
+  {
+    "tile": "t_09_05",
+    "scene": "data/processed/lower_northeast/tiles/t_09_05.json",
+    "frames": [
+      "frame_36_20",
+      "frame_37_20",
+      "frame_38_20",
+      "frame_39_20",
+      "frame_36_21",
+      "frame_37_21",
+      "frame_38_21",
+      "frame_39_21",
+      "frame_36_22",
+      "frame_37_22",
+      "frame_38_22",
+      "frame_39_22",
+      "frame_36_23",
+      "frame_37_23",
+      "frame_38_23",
+      "frame_39_23"
+    ],
+    "buildings": 10553,
+    "trees": 2159,
+    "texture_px": [
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_09_06",
+    "scene": "data/processed/lower_northeast/tiles/t_09_06.json",
+    "frames": [
+      "frame_36_24",
+      "frame_37_24",
+      "frame_38_24",
+      "frame_39_24",
+      "frame_36_25",
+      "frame_37_25",
+      "frame_38_25",
+      "frame_39_25",
+      "frame_36_26",
+      "frame_37_26",
+      "frame_38_26",
+      "frame_39_26",
+      "frame_36_27",
+      "frame_37_27",
+      "frame_38_27",
+      "frame_39_27"
+    ],
+    "buildings": 12367,
+    "trees": 1337,
+    "texture_px": [
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_09_07",
+    "scene": "data/processed/lower_northeast/tiles/t_09_07.json",
+    "frames": [
+      "frame_36_28",
+      "frame_37_28",
+      "frame_38_28",
+      "frame_39_28",
+      "frame_36_29",
+      "frame_37_29",
+      "frame_38_29",
+      "frame_39_29",
+      "frame_36_30",
+      "frame_37_30",
+      "frame_38_30",
+      "frame_39_30",
+      "frame_36_31",
+      "frame_37_31",
+      "frame_38_31",
+      "frame_39_31"
+    ],
+    "buildings": 12270,
+    "trees": 1311,
+    "texture_px": [
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_09_08",
+    "scene": "data/processed/lower_northeast/tiles/t_09_08.json",
+    "frames": [
+      "frame_36_32",
+      "frame_37_32",
+      "frame_38_32",
+      "frame_39_32",
+      "frame_36_33",
+      "frame_37_33",
+      "frame_38_33",
+      "frame_39_33",
+      "frame_36_34",
+      "frame_37_34",
+      "frame_38_34",
+      "frame_36_35",
+      "frame_37_35"
+    ],
+    "buildings": 8978,
+    "trees": 669,
+    "texture_px": [
+      9472,
+      7680
+    ]
+  },
+  {
+    "tile": "t_09_09",
+    "scene": "data/processed/lower_northeast/tiles/t_09_09.json",
+    "frames": [
+      "frame_36_36"
+    ],
+    "buildings": 2444,
+    "trees": 141,
+    "texture_px": [
+      4864,
+      5120
+    ]
+  },
+  {
+    "tile": "t_10_00",
+    "scene": "data/processed/lower_northeast/tiles/t_10_00.json",
+    "frames": [
+      "frame_40_03",
+      "frame_41_03",
+      "frame_42_03"
+    ],
+    "buildings": 59,
+    "trees": 91,
+    "texture_px": [
+      5888,
+      6400
+    ]
+  },
+  {
+    "tile": "t_10_01",
+    "scene": "data/processed/lower_northeast/tiles/t_10_01.json",
+    "frames": [
+      "frame_40_04",
+      "frame_41_04",
+      "frame_42_04",
+      "frame_40_05",
+      "frame_41_05",
+      "frame_42_05",
+      "frame_40_06",
+      "frame_41_06",
+      "frame_42_06",
+      "frame_40_07",
+      "frame_41_07",
+      "frame_42_07"
+    ],
+    "buildings": 2271,
+    "trees": 2214,
+    "texture_px": [
+      8960,
+      8448
+    ]
+  },
+  {
+    "tile": "t_10_02",
+    "scene": "data/processed/lower_northeast/tiles/t_10_02.json",
+    "frames": [
+      "frame_40_08",
+      "frame_41_08",
+      "frame_42_08",
+      "frame_43_08",
+      "frame_40_09",
+      "frame_41_09",
+      "frame_42_09",
+      "frame_43_09",
+      "frame_40_10",
+      "frame_41_10",
+      "frame_42_10",
+      "frame_43_10",
+      "frame_40_11",
+      "frame_41_11",
+      "frame_42_11",
+      "frame_43_11"
+    ],
+    "buildings": 3293,
+    "trees": 1286,
+    "texture_px": [
+      9472,
+      9472
+    ]
+  },
+  {
+    "tile": "t_10_03",
+    "scene": "data/processed/lower_northeast/tiles/t_10_03.json",
+    "frames": [
+      "frame_40_12",
+      "frame_41_12",
+      "frame_42_12",
+      "frame_43_12",
+      "frame_40_13",
+      "frame_41_13",
+      "frame_42_13",
+      "frame_43_13",
+      "frame_40_14",
+      "frame_41_14",
+      "frame_42_14",
+      "frame_43_14",
+      "frame_40_15",
+      "frame_41_15",
+      "frame_42_15",
+      "frame_43_15"
+    ],
+    "buildings": 1380,
+    "trees": 889,
+    "texture_px": [
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_10_04",
+    "scene": "data/processed/lower_northeast/tiles/t_10_04.json",
+    "frames": [
+      "frame_40_16",
+      "frame_41_16",
+      "frame_42_16",
+      "frame_43_16",
+      "frame_40_17",
+      "frame_41_17",
+      "frame_42_17",
+      "frame_43_17",
+      "frame_40_18",
+      "frame_41_18",
+      "frame_42_18",
+      "frame_43_18",
+      "frame_40_19",
+      "frame_41_19",
+      "frame_42_19",
+      "frame_43_19"
+    ],
+    "buildings": 1345,
+    "trees": 1870,
+    "texture_px": [
+      9472,
+      9216
+    ]
+  },
+  {
+    "tile": "t_10_05",
+    "scene": "data/processed/lower_northeast/tiles/t_10_05.json",
+    "frames": [
+      "frame_40_20",
+      "frame_41_20",
+      "frame_42_20",
+      "frame_43_20",
+      "frame_40_21",
+      "frame_41_21",
+      "frame_42_21",
+      "frame_43_21",
+      "frame_40_22",
+      "frame_41_22",
+      "frame_42_22",
+      "frame_43_22",
+      "frame_40_23",
+      "frame_41_23",
+      "frame_42_23",
+      "frame_43_23"
+    ],
+    "buildings": 2476,
+    "trees": 747,
+    "texture_px": [
+      9472,
+      9472
+    ]
+  },
+  {
+    "tile": "t_10_06",
+    "scene": "data/processed/lower_northeast/tiles/t_10_06.json",
+    "frames": [
+      "frame_40_24",
+      "frame_41_24",
+      "frame_42_24",
+      "frame_43_24",
+      "frame_40_25",
+      "frame_41_25",
+      "frame_42_25",
+      "frame_43_25",
+      "frame_40_26",
+      "frame_41_26",
+      "frame_42_26",
+      "frame_40_27",
+      "frame_41_27",
+      "frame_42_27"
+    ],
+    "buildings": 3669,
+    "trees": 399,
+    "texture_px": [
+      9472,
+      8448
+    ]
+  },
+  {
+    "tile": "t_10_07",
+    "scene": "data/processed/lower_northeast/tiles/t_10_07.json",
+    "frames": [
+      "frame_40_28",
+      "frame_41_28",
+      "frame_40_29",
+      "frame_41_29",
+      "frame_40_30",
+      "frame_41_30",
+      "frame_40_31",
+      "frame_41_31"
+    ],
+    "buildings": 2116,
+    "trees": 456,
+    "texture_px": [
+      8448,
+      7680
+    ]
+  },
+  {
+    "tile": "t_10_08",
+    "scene": "data/processed/lower_northeast/tiles/t_10_08.json",
+    "frames": [
+      "frame_40_32"
+    ],
+    "buildings": 706,
+    "trees": 278,
+    "texture_px": [
+      4864,
+      4864
+    ]
+  },
+  {
+    "tile": "t_11_03",
+    "scene": "data/processed/lower_northeast/tiles/t_11_03.json",
+    "frames": [
+      "frame_44_12",
+      "frame_44_13",
+      "frame_44_14",
+      "frame_44_15"
+    ],
+    "buildings": 144,
+    "trees": 615,
+    "texture_px": [
+      7936,
+      7168
+    ]
+  },
+  {
+    "tile": "t_11_04",
+    "scene": "data/processed/lower_northeast/tiles/t_11_04.json",
+    "frames": [
+      "frame_44_16",
+      "frame_44_17",
+      "frame_44_18",
+      "frame_45_18",
+      "frame_44_19",
+      "frame_45_19"
+    ],
+    "buildings": 172,
+    "trees": 723,
+    "texture_px": [
+      7936,
+      7936
+    ]
+  },
+  {
+    "tile": "t_11_05",
+    "scene": "data/processed/lower_northeast/tiles/t_11_05.json",
+    "frames": [
+      "frame_44_20",
+      "frame_45_20",
+      "frame_44_21",
+      "frame_45_21",
+      "frame_44_22",
+      "frame_45_22",
+      "frame_44_23"
+    ],
+    "buildings": 421,
+    "trees": 359,
+    "texture_px": [
+      8448,
+      6912
+    ]
+  },
+  {
+    "tile": "t_11_06",
+    "scene": "data/processed/lower_northeast/tiles/t_11_06.json",
+    "frames": [
+      "frame_44_24"
+    ],
+    "buildings": 15,
+    "trees": 0,
+    "texture_px": [
+      4864,
+      4864
     ]
   }
 ]

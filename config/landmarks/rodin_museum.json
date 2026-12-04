@@ -337,5 +337,55 @@
    "No published dimensions; all sizes are photo-scaled estimates.",
    "The raised central attic block (to the LiDAR's 13 m) is drawn as the whole attic."
   ]
+ },
+ "rooftops": {
+  "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+  "method": "LiDAR-placed (scripts/55_landmark_rooftops.py): cells over 1.5 m above the roof's own height, 1.5 m in from its edge, as polygons of 8 m2 or more simplified to 1 m; parapets from the roof edge's rise.",
+  "structures": [
+   {
+    "ring": [
+     [
+      -75.1740088,
+      39.9619565
+     ],
+     [
+      -75.173962,
+      39.9619925
+     ],
+     [
+      -75.1738567,
+      39.9619025
+     ],
+     [
+      -75.1739152,
+      39.9618709
+     ],
+     [
+      -75.1740088,
+      39.9619565
+     ]
+    ],
+    "h_m": {
+     "value": 1.97,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 75.8 m2 rooftop structure (output/landmarks/measure/rodin_museum_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/rodin_museum.json)."
+    }
+   }
+  ],
+  "parapets": [
+   {
+    "at": [
+     -75.1739391,
+     39.9619424
+    ],
+    "h_m": {
+     "value": 0.84,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/rodin_museum_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/rodin_museum.json)."
+    }
+   }
+  ]
  }
 }

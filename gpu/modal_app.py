@@ -477,7 +477,9 @@ class Editor(_QwenBase):
         }
 
 
-@app.cls(image=image, gpu=GPU, volumes={WEIGHTS_DIR: weights, "/runs": runs}, timeout=4 * 3600,
+# 8 hours (was 4 through v18): at v19's 0.2 m/px, south_lidar is about 1,440
+# frames, about 4 hours at v18's 10 s a frame, right at the old limit (Dec. 1)
+@app.cls(image=image, gpu=GPU, volumes={WEIGHTS_DIR: weights, "/runs": runs}, timeout=8 * 3600,
          memory=65536, scaledown_window=60)
 class AreaSampler(_QwenBase):
     """Joint denoising for areas too big to pass around as one PNG.

@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 141,
-  "buildings_in_scene": 1442,
+  "buildings_in_scene": 1445,
   "buildings_dropped": [],
   "height_source_counts": {
     "max_hgt": 10,
@@ -116,14 +116,18 @@
   "landmarks3d": {
     "penn_museum": {
       "kit": "block_detail",
-      "prisms": 17,
+      "prisms": 20,
       "tubes": 0,
-      "facet_groups": 17,
+      "facet_groups": 19,
       "replaced_parts": 52,
-      "notes": [],
+      "notes": [
+        "rooftops: 1 LiDAR-placed boxes on 3 flat roofs",
+        "rooftops: LiDAR-measured parapets on 2 flat roofs",
+        "roof finish: membrane panels on 3 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 17,
-        "rms_m": 3.18,
+        "parts": 18,
+        "rms_m": 3.09,
         "worst_m": -7.8
       }
     }
@@ -153,5 +157,6 @@
   "facade_osm_footprints": 2,
   "facade_osm_items": 25,
   "facade_street_fronts": 7,
-  "facade_unmatched": "plain walls (no facade)"
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 0
 }

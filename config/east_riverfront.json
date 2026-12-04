@@ -10,7 +10,7 @@
   "camera": {
     "view_bearing_deg": 54,
     "elevation_deg": 45,
-    "meters_per_pixel": 0.293,
+    "meters_per_pixel": 0.2,
     "frame_px": 1024
   },
   "max_height_m": 360,
@@ -45,7 +45,6 @@
   "woods_trees": true,
   "vessels": true,
   "landmarks3d": [
-    "betsy_ross_bridge",
-    "tacony_palmyra_bridge"
+    "betsy_ross_bridge"
   ]
 }

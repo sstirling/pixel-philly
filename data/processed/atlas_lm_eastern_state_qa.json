@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 3453,
-  "buildings_in_scene": 5797,
+  "buildings_in_scene": 5807,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 3453
@@ -76,11 +76,15 @@
   "landmarks3d": {
     "eastern_state": {
       "kit": "walled_complex",
-      "prisms": 80,
+      "prisms": 90,
       "tubes": 0,
-      "facet_groups": 24,
+      "facet_groups": 26,
       "replaced_parts": 128,
-      "notes": [],
+      "notes": [
+        "rooftops: 4 LiDAR-placed boxes on 14 flat roofs",
+        "rooftops: LiDAR-measured parapets on 6 flat roofs",
+        "roof finish: membrane panels on 14 flat roofs"
+      ],
       "landmark_fit": {
         "parts": 15,
         "rms_m": 1.16,
@@ -122,5 +126,6 @@
   "facade_osm_footprints": 3,
   "facade_osm_items": 3,
   "facade_street_fronts": 293,
-  "facade_unmatched": "plain walls (no facade)"
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 0
 }

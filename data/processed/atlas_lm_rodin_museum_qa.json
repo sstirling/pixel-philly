@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 1092,
-  "buildings_in_scene": 2131,
+  "buildings_in_scene": 2133,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 1084,
@@ -77,14 +77,17 @@
   "landmarks3d": {
     "rodin_museum": {
       "kit": "colonnade_portico",
-      "prisms": 6,
+      "prisms": 8,
       "tubes": 0,
-      "facet_groups": 0,
+      "facet_groups": 2,
       "replaced_parts": 4,
-      "notes": [],
+      "notes": [
+        "rooftops: 1 LiDAR-placed boxes on 1 flat roofs",
+        "roof finish: membrane panels on 1 flat roofs"
+      ],
       "landmark_fit": {
         "parts": 3,
-        "rms_m": 3.23,
+        "rms_m": 2.65,
         "worst_m": -3.29
       }
     }
@@ -121,5 +124,6 @@
   "facade_osm_footprints": 1,
   "facade_osm_items": 15,
   "facade_street_fronts": 34,
-  "facade_unmatched": "plain walls (no facade)"
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 0
 }

@@ -173,3 +173,31 @@ def test_short_gap_between_tunnels_is_underground():
     far = tr.Tunnels(_osm([("rail", [(m(100), 39.95), (m(300), 39.95)]), ("rail", [(m(700), 39.95), (m(900), 39.95)])]))
     [piece] = tr.shape_pieces(lon, lat, FIT, BOX, "rail", far)
     assert len(piece["tunnels"]) == 2
+
+
+# ---- scripts/35_build_transit.py --version (Dec. 3)
+
+def _build_transit():
+    import importlib.util
+
+    from pixelphilly.projection import REPO_ROOT
+
+    spec = importlib.util.spec_from_file_location("build_transit", REPO_ROOT / "scripts" / "35_build_transit.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod, REPO_ROOT / "output" / "philly"
+
+
+def test_transit_v18_paths_are_unchanged():
+    bt, philly = _build_transit()
+    # The hosted viewer loads output/philly/transit/<release>/ for v18
+    assert bt.MAP_JSON == philly / "tiles" / "v18" / "map.json"
+    assert bt.OUT_ROOT == philly / "transit"
+    assert bt.out_dir("v18", "v202611010") == philly / "transit" / "v202611010"
+    assert bt.map_json("v18") == bt.MAP_JSON
+
+
+def test_transit_v19_goes_in_its_own_folder():
+    bt, philly = _build_transit()
+    assert bt.map_json("v19") == philly / "tiles" / "v19" / "map.json"
+    assert bt.out_dir("v19", "v202611010") == philly / "transit" / "v19" / "v202611010"

@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 659,
-  "buildings_in_scene": 1982,
+  "buildings_in_scene": 1991,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 648,
@@ -102,14 +102,18 @@
   "landmarks3d": {
     "franklin_institute": {
       "kit": "colonnade_portico",
-      "prisms": 19,
+      "prisms": 28,
       "tubes": 0,
-      "facet_groups": 8,
+      "facet_groups": 10,
       "replaced_parts": 71,
-      "notes": [],
+      "notes": [
+        "rooftop structure at (59.2, 11.6): no flat roof under it in the model, dropped",
+        "rooftops: 8 LiDAR-placed boxes on 1 flat roofs",
+        "roof finish: membrane panels on 1 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 5,
-        "rms_m": 14.18,
+        "parts": 8,
+        "rms_m": 11.14,
         "worst_m": 21.77
       }
     }
@@ -148,5 +152,6 @@
   "facade_osm_footprints": 5,
   "facade_osm_items": 74,
   "facade_street_fronts": 26,
-  "facade_unmatched": "plain walls (no facade)"
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 0
 }

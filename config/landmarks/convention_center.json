@@ -4245,5 +4245,951 @@
    "The Race Street service side and the expansion's lower blocks are flat LiDAR tiers.",
    "Atrium height: 110 ft (the authority) against 115 ft (Inquirer); the LiDAR's 36.0 m favors 115 ft."
   ]
+ },
+ "rooftops": {
+  "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+  "method": "LiDAR-placed (scripts/55_landmark_rooftops.py): cells over 1.5 m above the roof's own height, 1.5 m in from its edge, as polygons of 8 m2 or more simplified to 1 m; parapets from the roof edge's rise.",
+  "structures": [
+   {
+    "ring": [
+     [
+      -75.1614918,
+      39.9558821
+     ],
+     [
+      -75.1614508,
+      39.9558956
+     ],
+     [
+      -75.1614157,
+      39.9558821
+     ],
+     [
+      -75.1614157,
+      39.9558505
+     ],
+     [
+      -75.1613923,
+      39.9558415
+     ],
+     [
+      -75.1614391,
+      39.9558415
+     ],
+     [
+      -75.1614391,
+      39.9558595
+     ],
+     [
+      -75.1614801,
+      39.9558595
+     ],
+     [
+      -75.1614918,
+      39.9558821
+     ]
+    ],
+    "h_m": {
+     "value": 2.0,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 24.9 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1612811,
+      39.9557965
+     ],
+     [
+      -75.1612109,
+      39.9557875
+     ],
+     [
+      -75.1611943,
+      39.9558258
+     ],
+     [
+      -75.1611871,
+      39.9558248
+     ],
+     [
+      -75.1611758,
+      39.955819
+     ],
+     [
+      -75.1611817,
+      39.955774
+     ],
+     [
+      -75.1611465,
+      39.9557199
+     ],
+     [
+      -75.161287,
+      39.955738
+     ],
+     [
+      -75.1613045,
+      39.955756
+     ],
+     [
+      -75.1612811,
+      39.9557965
+     ]
+    ],
+    "h_m": {
+     "value": 4.27,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 80.5 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.160538,
+      39.9557289
+     ],
+     [
+      -75.1604912,
+      39.9557244
+     ],
+     [
+      -75.1604912,
+      39.9557064
+     ],
+     [
+      -75.160538,
+      39.9557109
+     ],
+     [
+      -75.160538,
+      39.9557289
+     ]
+    ],
+    "h_m": {
+     "value": 2.3,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 8.0 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1611348,
+      39.9557199
+     ],
+     [
+      -75.1611173,
+      39.9557289
+     ],
+     [
+      -75.1610997,
+      39.9556839
+     ],
+     [
+      -75.161129,
+      39.9556794
+     ],
+     [
+      -75.1611348,
+      39.9557199
+     ]
+    ],
+    "h_m": {
+     "value": 1.73,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 10.2 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1611407,
+      39.9557785
+     ],
+     [
+      -75.1610997,
+      39.955774
+     ],
+     [
+      -75.1610997,
+      39.9557605
+     ],
+     [
+      -75.1610237,
+      39.955774
+     ],
+     [
+      -75.1609593,
+      39.955765
+     ],
+     [
+      -75.1609593,
+      39.9557515
+     ],
+     [
+      -75.1609944,
+      39.955747
+     ],
+     [
+      -75.1610178,
+      39.9556659
+     ],
+     [
+      -75.161088,
+      39.9556794
+     ],
+     [
+      -75.1610822,
+      39.955747
+     ],
+     [
+      -75.1611465,
+      39.955747
+     ],
+     [
+      -75.1611407,
+      39.9557785
+     ]
+    ],
+    "h_m": {
+     "value": 5.55,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 96.5 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1607806,
+      39.9555326
+     ],
+     [
+      -75.160777,
+      39.9555381
+     ],
+     [
+      -75.1607775,
+      39.9555398
+     ],
+     [
+      -75.160737,
+      39.9555353
+     ],
+     [
+      -75.1607428,
+      39.9555173
+     ],
+     [
+      -75.1607896,
+      39.9555083
+     ],
+     [
+      -75.1607806,
+      39.9555326
+     ]
+    ],
+    "h_m": {
+     "value": 2.1,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 10.1 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1592917,
+      39.9555442
+     ],
+     [
+      -75.1592871,
+      39.9555442
+     ],
+     [
+      -75.1592743,
+      39.9555425
+     ],
+     [
+      -75.1592743,
+      39.9555424
+     ],
+     [
+      -75.159277,
+      39.955522
+     ],
+     [
+      -75.1592822,
+      39.9555001
+     ],
+     [
+      -75.1593033,
+      39.9554993
+     ],
+     [
+      -75.1592917,
+      39.9555442
+     ]
+    ],
+    "h_m": {
+     "value": 4.52,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 8.3 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1600992,
+      39.9554902
+     ],
+     [
+      -75.1600757,
+      39.9554857
+     ],
+     [
+      -75.1600757,
+      39.9554677
+     ],
+     [
+      -75.1603098,
+      39.9554903
+     ],
+     [
+      -75.1602995,
+      39.9555061
+     ],
+     [
+      -75.160292,
+      39.955507
+     ],
+     [
+      -75.1602918,
+      39.9555077
+     ],
+     [
+      -75.1600992,
+      39.9554902
+     ]
+    ],
+    "h_m": {
+     "value": 1.59,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 42.4 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1591742,
+      39.9553749
+     ],
+     [
+      -75.1591703,
+      39.9553747
+     ],
+     [
+      -75.1591698,
+      39.9553917
+     ],
+     [
+      -75.159159,
+      39.9554333
+     ],
+     [
+      -75.1591529,
+      39.95544
+     ],
+     [
+      -75.1591466,
+      39.955439
+     ],
+     [
+      -75.1591258,
+      39.9554317
+     ],
+     [
+      -75.159102,
+      39.9554317
+     ],
+     [
+      -75.1590822,
+      39.9554285
+     ],
+     [
+      -75.1590463,
+      39.9554208
+     ],
+     [
+      -75.1590635,
+      39.9553371
+     ],
+     [
+      -75.1590927,
+      39.9552966
+     ],
+     [
+      -75.1591922,
+      39.9553056
+     ],
+     [
+      -75.1591742,
+      39.9553749
+     ]
+    ],
+    "h_m": {
+     "value": 7.46,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 142.6 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1590401,
+      39.9554181
+     ],
+     [
+      -75.1590328,
+      39.9554179
+     ],
+     [
+      -75.1590259,
+      39.9554164
+     ],
+     [
+      -75.1590083,
+      39.955417
+     ],
+     [
+      -75.1589172,
+      39.9554136
+     ],
+     [
+      -75.1589406,
+      39.955274
+     ],
+     [
+      -75.1590518,
+      39.9552876
+     ],
+     [
+      -75.1590401,
+      39.9554181
+     ]
+    ],
+    "h_m": {
+     "value": 7.37,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 151.4 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.162508,
+      39.9552725
+     ],
+     [
+      -75.1624291,
+      39.9556492
+     ],
+     [
+      -75.1624139,
+      39.9557218
+     ],
+     [
+      -75.1623524,
+      39.9559925
+     ],
+     [
+      -75.1623497,
+      39.9559921
+     ],
+     [
+      -75.1623402,
+      39.9559812
+     ],
+     [
+      -75.1624105,
+      39.955693
+     ],
+     [
+      -75.1623988,
+      39.9556209
+     ],
+     [
+      -75.1623637,
+      39.9556119
+     ],
+     [
+      -75.1623582,
+      39.9555909
+     ],
+     [
+      -75.1623585,
+      39.9555893
+     ],
+     [
+      -75.1624105,
+      39.9555804
+     ],
+     [
+      -75.1624339,
+      39.9554588
+     ],
+     [
+      -75.1624046,
+      39.9554543
+     ],
+     [
+      -75.1623929,
+      39.9554273
+     ],
+     [
+      -75.1624456,
+      39.9554183
+     ],
+     [
+      -75.1624631,
+      39.9553507
+     ],
+     [
+      -75.1624631,
+      39.9553057
+     ],
+     [
+      -75.1624222,
+      39.9552967
+     ],
+     [
+      -75.1624397,
+      39.9552832
+     ],
+     [
+      -75.1624293,
+      39.9552512
+     ],
+     [
+      -75.1624302,
+      39.955247
+     ],
+     [
+      -75.1624865,
+      39.9552426
+     ],
+     [
+      -75.1625041,
+      39.9551346
+     ],
+     [
+      -75.1624592,
+      39.9551087
+     ],
+     [
+      -75.1624596,
+      39.9551069
+     ],
+     [
+      -75.1625217,
+      39.9550895
+     ],
+     [
+      -75.1625392,
+      39.9549725
+     ],
+     [
+      -75.1624933,
+      39.954946
+     ],
+     [
+      -75.1624934,
+      39.9549452
+     ],
+     [
+      -75.1625509,
+      39.9549319
+     ],
+     [
+      -75.1625568,
+      39.9549094
+     ],
+     [
+      -75.1625802,
+      39.9549049
+     ],
+     [
+      -75.162508,
+      39.9552725
+     ]
+    ],
+    "h_m": {
+     "value": 5.1,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 325.4 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1624164,
+      39.9546333
+     ],
+     [
+      -75.1624142,
+      39.9546435
+     ],
+     [
+      -75.1624041,
+      39.9546427
+     ],
+     [
+      -75.1623639,
+      39.9546377
+     ],
+     [
+      -75.1623695,
+      39.9545942
+     ],
+     [
+      -75.1624164,
+      39.9545942
+     ],
+     [
+      -75.1624164,
+      39.9546333
+     ]
+    ],
+    "h_m": {
+     "value": 7.22,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 22.0 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1619959,
+      39.9545917
+     ],
+     [
+      -75.1618877,
+      39.9545782
+     ],
+     [
+      -75.1618878,
+      39.9545779
+     ],
+     [
+      -75.1618257,
+      39.9545702
+     ],
+     [
+      -75.1618371,
+      39.9545221
+     ],
+     [
+      -75.1618565,
+      39.9545146
+     ],
+     [
+      -75.1619727,
+      39.9545291
+     ],
+     [
+      -75.1619775,
+      39.9545401
+     ],
+     [
+      -75.1620126,
+      39.9545446
+     ],
+     [
+      -75.1619959,
+      39.9545917
+     ]
+    ],
+    "h_m": {
+     "value": 7.19,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 93.4 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1615269,
+      39.9559811
+     ],
+     [
+      -75.1614508,
+      39.9559721
+     ],
+     [
+      -75.1614618,
+      39.955934
+     ],
+     [
+      -75.1614725,
+      39.9559334
+     ],
+     [
+      -75.1615386,
+      39.9559451
+     ],
+     [
+      -75.1615269,
+      39.9559811
+     ]
+    ],
+    "h_m": {
+     "value": 2.22,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 28.8 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1610669,
+      39.9544446
+     ],
+     [
+      -75.161063,
+      39.9544637
+     ],
+     [
+      -75.161012,
+      39.9544681
+     ],
+     [
+      -75.1610235,
+      39.9544106
+     ],
+     [
+      -75.1610703,
+      39.9544165
+     ],
+     [
+      -75.1610669,
+      39.9544446
+     ]
+    ],
+    "h_m": {
+     "value": 2.03,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 24.6 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1608365,
+      39.9544455
+     ],
+     [
+      -75.1608269,
+      39.9544455
+     ],
+     [
+      -75.1608075,
+      39.9544431
+     ],
+     [
+      -75.1608095,
+      39.9544265
+     ],
+     [
+      -75.1608158,
+      39.9543965
+     ],
+     [
+      -75.1608365,
+      39.9544005
+     ],
+     [
+      -75.1608365,
+      39.9544455
+     ]
+    ],
+    "h_m": {
+     "value": 2.17,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 11.3 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1608599,
+      39.9544499
+     ],
+     [
+      -75.1608498,
+      39.9544487
+     ],
+     [
+      -75.1608498,
+      39.9544484
+     ],
+     [
+      -75.1608426,
+      39.9544475
+     ],
+     [
+      -75.1608482,
+      39.954396
+     ],
+     [
+      -75.1608189,
+      39.954387
+     ],
+     [
+      -75.1608681,
+      39.9543912
+     ],
+     [
+      -75.1608716,
+      39.9543916
+     ],
+     [
+      -75.1608599,
+      39.9544499
+     ]
+    ],
+    "h_m": {
+     "value": 2.15,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 12.2 m2 rooftop structure (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   }
+  ],
+  "parapets": [
+   {
+    "at": [
+     -75.1609978,
+     39.955741
+    ],
+    "h_m": {
+     "value": 0.56,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1593659,
+     39.9542335
+    ],
+    "h_m": {
+     "value": 2.71,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "at": [
+     -75.157795,
+     39.9553003
+    ],
+    "h_m": {
+     "value": 0.55,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1617338,
+     39.9559968
+    ],
+    "h_m": {
+     "value": 1.14,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1584922,
+     39.9552875
+    ],
+    "h_m": {
+     "value": 0.5,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1596875,
+     39.9554187
+    ],
+    "h_m": {
+     "value": 0.54,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1590994,
+     39.9554984
+    ],
+    "h_m": {
+     "value": 1.18,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1609394,
+     39.9544299
+    ],
+    "h_m": {
+     "value": 1.99,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1625775,
+     39.9546045
+    ],
+    "h_m": {
+     "value": 0.92,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/convention_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/convention_center.json)."
+    }
+   }
+  ]
  }
 }

@@ -147,6 +147,65 @@ def find_blobs(drawing, render, water_ok, buildings, pools_px=(), pool_radius_px
     return out
 
 
+# Shore water (v19, Dec. 1): drawn water that touches mapped water (grown by
+# the scan's margin) and reaches no farther than this from it is the model's
+# drawn shoreline, not an invented pond. The v19 northwest pilot's 15 blobs
+# touching mapped water reached 13-31 m (creeks drawn wider, Wissahickon
+# frame_21_21) or 67 m (a pond-marsh invented beside a run, frame_29_21,
+# rightly filled as land); 40 m sits in that gap. Measured from the grown
+# water's edge as a square (Chebyshev) reach, which is never more than the
+# straight-line distance, so the 67 m pond stays out.
+SHORE_REACH_M = 40.0
+SHORE_TOUCH_PX = 2
+
+
+def _dilate(mask, r):
+    """Square dilation by r px in log2(r) shifts (no scipy here; PIL's
+    MaxFilter is quadratic in the kernel and r is ~200 px at 0.2 m/px)."""
+    out = mask.copy()
+    done, step = 0, 1
+    while done < r:
+        s = min(step, r - done)
+        for axis in (0, 1):
+            grown = out.copy()
+            if axis == 0:
+                grown[s:] |= out[:-s]
+                grown[:-s] |= out[s:]
+            else:
+                grown[:, s:] |= out[:, :-s]
+                grown[:, :-s] |= out[:, s:]
+            out = grown
+        done += s
+        step *= 2
+    return out
+
+
+def mark_shore_water(blobs, water_ok, reach_px):
+    """Mark non-exempt blobs that touch water_ok and lie within reach_px of it
+    as shore water: fill "water", kind "shore water" (repair paints them in
+    the water style). Changes blobs in place and returns them."""
+    h, w = water_ok.shape
+    reach = None
+    for b in blobs:
+        if b["exempt"] or b.get("fill"):
+            continue
+        x0, y0, x1, y1 = b["bbox"]
+        t = SHORE_TOUCH_PX
+        near = water_ok[max(y0 - t, 0):y1 + t, max(x0 - t, 0):x1 + t]
+        if not near.any():
+            continue
+        full = np.zeros((h, w), bool)
+        full[y0:y1, x0:x1] = b["mask_bbox"]
+        if not (_dilate(full[max(y0 - t, 0):y1 + t, max(x0 - t, 0):x1 + t], t) & near).any():
+            continue
+        if reach is None:
+            reach = _dilate(water_ok, int(round(reach_px)))
+        if reach[full].all():
+            b["fill"], b["kind"] = "water", "shore water"
+            b["link_px"] = int(round(reach_px))
+    return blobs
+
+
 def _band(rgb, band):
     h, s_, v = _hsv(rgb)
     (h0, h1), (s0, s1), (v0, v1) = band["h"], band["s"], band["v"]
@@ -170,7 +229,7 @@ COURTYARD_REACH_PX = 85  # ~25 m: how far past the footprint hole a confirmed co
 COURTYARD_PAVING_MAX_S = 0.18  # aerial saturation: City Hall's paving < 0.15, dormant grass 0.25-0.40
 
 
-def courtyard_lawn(drawing, render, buildings, holes, min_area=MIN_AREA_PX):
+def courtyard_lawn(drawing, render, buildings, holes, min_area=MIN_AREA_PX, reach_px=COURTYARD_REACH_PX):
     """Lawn the model drew in a paved courtyard. holes: bool mask of courtyard
     holes in building footprints (a hole in ONE building's outline, as at
     City Hall). Open ground merely enclosed by separate buildings doesn't
@@ -193,7 +252,7 @@ def courtyard_lawn(drawing, render, buildings, holes, min_area=MIN_AREA_PX):
         return []
     h_, s_, v_ = _hsv(drawing)
     greenish = (h_ >= 60) & (h_ <= 160) & (s_ >= 0.15) & (v_ >= 0.12)
-    near = _grow(holes, COURTYARD_REACH_PX)
+    near = _grow(holes, reach_px)
     out = []
     open_ground = ~buildings
     for geom, _ in shapes(open_ground.astype(np.uint8), mask=open_ground, connectivity=4):
@@ -221,13 +280,21 @@ def courtyard_lawn(drawing, render, buildings, holes, min_area=MIN_AREA_PX):
     return out
 
 
-def repair(drawing, render, blobs):
+def repair(drawing, render, blobs, ripple_origin=(0, 0)):
     """A copy of drawing with every non-exempt blob (plus its bluish fringe)
     filled flat with the surrounding drawing's typical color: the ring pixel
     nearest the ring's median, so the fill is a color the drawing already
     uses. A flat fill suits the pixel-art style; mapping the aerial's
     texture onto the ring's palette was tried and left noisy dark blotches.
-    render is unused by the fill (kept for the call signature)."""
+    render is unused by the fill (kept for the call signature).
+
+    Shore water (fill "water", mark_shore_water) is painted in the repaint's
+    water style instead, together with the already painted water it touches,
+    so the two read as one body with no shore line between them.
+    ripple_origin: the window's top-left in the repaint's ripple coordinates
+    (mosaic px plus the region's ripple offset), so ripples line up."""
+    from . import waterpaint
+
     out = drawing.copy()
     h, w = drawing.shape[:2]
     bluish = _band(drawing, FRINGE_BAND)
@@ -238,6 +305,32 @@ def repair(drawing, render, blobs):
         full = np.zeros((h, w), bool)
         full[y0:y1, x0:x1] = b["mask_bbox"]
         full |= _grow(full, FRINGE_PX) & bluish
+        if b.get("fill") == "water":
+            _, ss, vv = _hsv(drawing)
+            shore = _band(drawing, SHORE_BAND)
+            full = _extent(full, shore, shore | ((ss < 0.15) & (vv > 0.75)))
+            # Join the drawn water between the blob and the painted channel:
+            # the scan's margin strip along mapped water (~7 m) isn't part of
+            # the blob and the repaint left it as drawn, so without this the
+            # bay and the channel each keep a shore line across it (v19
+            # pilot, frame_21_21). Grown through water-hued pixels only, at
+            # most link_px from the blob
+            for _ in range(b.get("link_px", 0)):
+                grown = full | (_dilate(full, 1) & shore)
+                if (grown == full).all():
+                    break
+                full = grown
+            style = waterpaint.WATER_STYLE
+            painted = np.zeros((h, w), bool)
+            for k in ("base", "ripple", "shore"):
+                painted |= (out == np.asarray(style[k], np.uint8)).all(axis=2)
+            water = full | painted
+            wet = waterpaint.apply(out, water, ripple_origin[0], ripple_origin[1], 1.0)
+            # Only the blob and the channel edge it meets change: elsewhere
+            # the painted water keeps its own shore band
+            take = _grow(full, style["shore_px"] + 1) & water
+            out[take] = wet[take]
+            continue
         if b.get("fill") != "non_green":
             # The blob's whole extent: the model's dark shore outline and
             # darker patches connected to it (SHORE_BAND, up to SHORE_REACH_PX),

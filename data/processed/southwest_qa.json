@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 46394,
-  "buildings_in_scene": 84052,
+  "buildings_in_scene": 83985,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 46037,
@@ -477,12 +477,12 @@
       "h": 76.51
     }
   ],
-  "trees_in_scene": 25099,
-  "render_tiles": 35,
-  "max_ground_texture_px": 12544,
-  "uv_fit_max_residual_m": 0.0001027362709968659,
+  "trees_in_scene": 25016,
+  "render_tiles": 66,
+  "max_ground_texture_px": 9728,
+  "uv_fit_max_residual_m": 6.536717800171169e-05,
   "ground_median_filter_px": 5,
-  "frames": 404,
+  "frames": 843,
   "lidar_buildings_shaped": 34151,
   "lidar_fallback_single_height": 396,
   "lidar_parts": 64671,
@@ -638,11 +638,15 @@
     },
     "penn_museum": {
       "kit": "block_detail",
-      "prisms": 17,
+      "prisms": 20,
       "tubes": 0,
-      "facet_groups": 17,
+      "facet_groups": 19,
       "replaced_parts": 1,
-      "notes": []
+      "notes": [
+        "rooftops: 1 LiDAR-placed boxes on 3 flat roofs",
+        "rooftops: LiDAR-measured parapets on 2 flat roofs",
+        "roof finish: membrane panels on 3 flat roofs"
+      ]
     },
     "platt_bridge": {
       "kit": "bridge_spans",
@@ -699,10 +703,10 @@
   "facade_osm_items": 196,
   "facade_street_fronts": 24257,
   "facade_unmatched": "plain walls (no facade)",
-  "lawn_corrected_px": 114722178,
-  "lawn_park_px": 193414068,
-  "lawn_woods_px": 18748115,
-  "bridge_deck_ground_px": 21969245,
-  "bridge_deck_shadow_kept_px": 1678134,
-  "golf_turf_px": 5050823
+  "lawn_corrected_px": 137700906,
+  "lawn_park_px": 232320147,
+  "lawn_woods_px": 21526539,
+  "bridge_deck_ground_px": 26966275,
+  "bridge_deck_shadow_kept_px": 1974736,
+  "golf_turf_px": 1425482
 }

@@ -3,6 +3,7 @@
 import json
 
 import numpy as np
+import pytest
 
 from pixelphilly.projection import REPO_ROOT, area_setup, load_config
 from pixelphilly.viewer_geo import fit_lonlat_to_px
@@ -66,3 +67,32 @@ def test_union_fit_matches_each_area_fit_plus_its_offset():
         ax, ay = lonlat_to_px(fit, lon, lat)
         ux, uy = lonlat_to_px(ufit, lon, lat)
         assert np.max(np.hypot(ux - (ax + ox), uy - (ay + oy))) < 0.5
+
+
+def test_old_links_convert_between_map_versions():
+    # v19 (Dec. 3): #x/y/z links are in map px, and v19 is v18's camera at
+    # 0.2 m/px instead of 0.293. A v18 link opened on v19 must land on the
+    # same ground: checked at City Hall, Germantown and the Navy Yard against
+    # each version's own lon/lat fit
+    from playwright.sync_api import sync_playwright
+
+    tiles = REPO_ROOT / "output" / "philly" / "tiles"
+    m18 = json.loads((tiles / "v18" / "map.json").read_text())
+    m19 = json.loads((tiles / "v19" / "map.json").read_text())
+    pts = [(-75.16355, 39.9524), (-75.1745, 40.0370), (-75.1780, 39.8920)]
+    js = (REPO_ROOT / "viewer" / "projection.js").read_text().replace("export ", "")
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page()
+        page.set_content(f"<script>{js}</script>")
+        got = page.evaluate("""([m18, m19, pts]) => pts.map(([lon, lat]) => {
+            const [x, y] = lonLatToPx(m18.fit, lon, lat);
+            const c = convertPx({x, y, z: 1}, m18, m19);
+            const [ex, ey] = lonLatToPx(m19.fit, lon, lat);
+            return [c.x - ex, c.y - ey, c.z, mapMpp(m18), mapMpp(m19)];
+        })""", [m18, m19, pts])
+        browser.close()
+    for dx, dy, z, a, b in got:
+        assert abs(dx) < 1 and abs(dy) < 1
+        assert z == pytest.approx(0.2 / 0.293)  # same ground per screen px
+        assert (a, b) == (0.293, 0.2)

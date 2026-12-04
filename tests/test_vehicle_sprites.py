@@ -45,3 +45,15 @@ def test_ground_matrix_is_the_camera():
         sx, sy = CAM.world_to_screen(e, n, 0.0)
         assert A @ [e, n] == pytest.approx([sx, sy], abs=1e-9)
     assert meta["kinds"]["el"]["trucks"] == [0.15, 0.85]
+
+
+# v19 (Dec. 3): the configs moved to 0.2 m/px, so the script pins the camera to
+# the map version's scale and writes v19's sheet beside v18's, never over it
+def test_v18_keeps_its_scale_and_path():
+    assert sp.out_dir("v18") == REPO_ROOT / "output" / "philly" / "transit"
+    assert sp.camera("v18").meters_per_pixel == pytest.approx(0.293)
+
+
+def test_v19_gets_its_own_scale_and_path():
+    assert sp.out_dir("v19") == REPO_ROOT / "output" / "philly" / "transit" / "v19"
+    assert sp.camera("v19").meters_per_pixel == pytest.approx(0.2)

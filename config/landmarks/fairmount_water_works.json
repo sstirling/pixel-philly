@@ -788,5 +788,319 @@
    "Paint and roof colors aren't written down; the cream and gray-green are picks from a sunset photo.",
    "The Old Mill House's river wall: 43 ft (sheet 29) against 26 ft 2 1/2 in (sheet 31) below the deck; the scene shows it to the LiDAR ground."
   ]
+ },
+ "rooftops": {
+  "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+  "method": "LiDAR-placed (scripts/55_landmark_rooftops.py): cells over 1.5 m above the roof's own height, 1.5 m in from its edge, as polygons of 8 m2 or more simplified to 1 m; parapets from the roof edge's rise.",
+  "structures": [
+   {
+    "ring": [
+     [
+      -75.1837021,
+      39.9665255
+     ],
+     [
+      -75.1837046,
+      39.966535
+     ],
+     [
+      -75.1836788,
+      39.966535
+     ],
+     [
+      -75.1836764,
+      39.9665263
+     ],
+     [
+      -75.1836661,
+      39.9664513
+     ],
+     [
+      -75.1836777,
+      39.9664495
+     ],
+     [
+      -75.1836818,
+      39.9664495
+     ],
+     [
+      -75.1836827,
+      39.9664527
+     ],
+     [
+      -75.1836775,
+      39.9664765
+     ],
+     [
+      -75.1837021,
+      39.9665255
+     ]
+    ],
+    "h_m": {
+     "value": 3.52,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 13.3 m2 rooftop structure (output/landmarks/measure/fairmount_water_works_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/fairmount_water_works.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1836191,
+      39.9667332
+     ],
+     [
+      -75.1835751,
+      39.9667205
+     ],
+     [
+      -75.1835727,
+      39.9667117
+     ],
+     [
+      -75.1835723,
+      39.9667118
+     ],
+     [
+      -75.1835722,
+      39.9666476
+     ],
+     [
+      -75.1835195,
+      39.9664585
+     ],
+     [
+      -75.1834939,
+      39.9664546
+     ],
+     [
+      -75.1834902,
+      39.9664414
+     ],
+     [
+      -75.1834902,
+      39.9664372
+     ],
+     [
+      -75.1835888,
+      39.9664214
+     ],
+     [
+      -75.1836416,
+      39.9664136
+     ],
+     [
+      -75.1836424,
+      39.9664164
+     ],
+     [
+      -75.1836424,
+      39.9664295
+     ],
+     [
+      -75.183605,
+      39.9664356
+     ],
+     [
+      -75.1835605,
+      39.9664405
+     ],
+     [
+      -75.1835605,
+      39.9664765
+     ],
+     [
+      -75.1835783,
+      39.966504
+     ],
+     [
+      -75.1835839,
+      39.966524
+     ],
+     [
+      -75.1835839,
+      39.9666001
+     ],
+     [
+      -75.183582,
+      39.9666005
+     ],
+     [
+      -75.1835839,
+      39.9666071
+     ],
+     [
+      -75.1835839,
+      39.9666161
+     ],
+     [
+      -75.1836074,
+      39.9667016
+     ],
+     [
+      -75.1836483,
+      39.9667106
+     ],
+     [
+      -75.1836483,
+      39.9667163
+     ],
+     [
+      -75.1836445,
+      39.9667253
+     ],
+     [
+      -75.1836191,
+      39.9667332
+     ]
+    ],
+    "h_m": {
+     "value": 2.88,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 121.3 m2 rooftop structure (output/landmarks/measure/fairmount_water_works_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/fairmount_water_works.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1835504,
+      39.9662784
+     ],
+     [
+      -75.1834493,
+      39.9662947
+     ],
+     [
+      -75.1834427,
+      39.9662712
+     ],
+     [
+      -75.1834375,
+      39.9662514
+     ],
+     [
+      -75.1835078,
+      39.9662468
+     ],
+     [
+      -75.1835122,
+      39.9662605
+     ],
+     [
+      -75.1835147,
+      39.9662692
+     ],
+     [
+      -75.1835815,
+      39.9662579
+     ],
+     [
+      -75.1835999,
+      39.966256
+     ],
+     [
+      -75.1836014,
+      39.9662614
+     ],
+     [
+      -75.1836014,
+      39.9662693
+     ],
+     [
+      -75.1835504,
+      39.9662784
+     ]
+    ],
+    "h_m": {
+     "value": 4.61,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 39.4 m2 rooftop structure (output/landmarks/measure/fairmount_water_works_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/fairmount_water_works.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1834346,
+      39.9662424
+     ],
+     [
+      -75.1834214,
+      39.9661951
+     ],
+     [
+      -75.1833848,
+      39.9660262
+     ],
+     [
+      -75.1834024,
+      39.9660397
+     ],
+     [
+      -75.1834551,
+      39.9662424
+     ],
+     [
+      -75.1834346,
+      39.9662424
+     ]
+    ],
+    "h_m": {
+     "value": 2.71,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 36.8 m2 rooftop structure (output/landmarks/measure/fairmount_water_works_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/fairmount_water_works.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1834327,
+      39.9660246
+     ],
+     [
+      -75.1834258,
+      39.9660257
+     ],
+     [
+      -75.1834257,
+      39.965987
+     ],
+     [
+      -75.1834969,
+      39.9659967
+     ],
+     [
+      -75.1835018,
+      39.9660082
+     ],
+     [
+      -75.1834327,
+      39.9660246
+     ]
+    ],
+    "h_m": {
+     "value": 3.76,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 17.8 m2 rooftop structure (output/landmarks/measure/fairmount_water_works_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/fairmount_water_works.json)."
+    }
+   }
+  ],
+  "parapets": [
+   {
+    "at": [
+     -75.1835876,
+     39.9666013
+    ],
+    "h_m": {
+     "value": 2.32,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/fairmount_water_works_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/fairmount_water_works.json)."
+    }
+   }
+  ]
  }
 }

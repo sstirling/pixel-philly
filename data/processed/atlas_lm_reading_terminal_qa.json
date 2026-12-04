@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 797,
-  "buildings_in_scene": 2613,
+  "buildings_in_scene": 2624,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 793,
@@ -192,15 +192,19 @@
   "landmarks3d": {
     "reading_terminal": {
       "kit": "shed",
-      "prisms": 11,
+      "prisms": 22,
       "tubes": 0,
-      "facet_groups": 5,
+      "facet_groups": 13,
       "replaced_parts": 62,
-      "notes": [],
+      "notes": [
+        "rooftops: 9 LiDAR-placed boxes on 5 flat roofs",
+        "rooftops: LiDAR-measured parapets on 2 flat roofs",
+        "roof finish: membrane panels on 5 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 11,
-        "rms_m": 22.39,
-        "worst_m": -70.95
+        "parts": 20,
+        "rms_m": 31.82,
+        "worst_m": -86.54
       }
     }
   },
@@ -238,5 +242,6 @@
   "facade_osm_footprints": 12,
   "facade_osm_items": 101,
   "facade_street_fronts": 252,
-  "facade_unmatched": "plain walls (no facade)"
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 0
 }

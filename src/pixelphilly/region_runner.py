@@ -287,7 +287,8 @@ def needle_reviewed(needle: dict, area: str, lonlat, exceptions: dict) -> dict |
 
 
 def evaluate_gates(area: str, alignment_rows, needles, scene_qa: dict, exceptions: dict, to_lonlat,
-                   run_frames: int, new_frames: int, budget_usd: float, facades_required: bool) -> dict:
+                   run_frames: int, new_frames: int, budget_usd: float, facades_required: bool,
+                   mpp: float = 0.293) -> dict:
     """Every stop gate before GPU spend. alignment_rows: the alignment
     report's rows (None if missing); needles: qa_scan.json's; to_lonlat:
     local_xy -> (lon, lat) in this area's frame."""
@@ -298,7 +299,7 @@ def evaluate_gates(area: str, alignment_rows, needles, scene_qa: dict, exception
         failures.append({"gate": "alignment", "message": "no alignment report (09_check_alignment.py didn't run)"})
     else:
         reviewed = {e["frame"] for e in exceptions.get("alignment", []) if e.get("area") == area}
-        bad = [r for r in alignment_rows if alignment_failed(r)]
+        bad = [r for r in alignment_rows if alignment_failed(r, mpp)]
         details["alignment_failed_frames"] = [r["frame"] for r in bad]
         unreviewed = [r for r in bad if r["frame"] not in reviewed]
         if unreviewed:
@@ -361,7 +362,8 @@ def run_region(cfg: dict, root: Path, frames: list[str], new_frames: int, opts: 
     gates = evaluate_gates(a, _load(by["09"].outputs[0]), scan.get("needles", []),
                            _load(root / "data" / "processed" / f"{a}_qa.json") or {}, exceptions, to_lonlat,
                            run_frames=len(frames), new_frames=new_frames, budget_usd=opts.budget_usd,
-                           facades_required=bool(cfg.get("facades")))
+                           facades_required=bool(cfg.get("facades")),
+                           mpp=cfg.get("camera", {}).get("meters_per_pixel", 0.293))
     report["gates"] = gates
     if not gates["pass"]:
         for f in gates["failures"]:

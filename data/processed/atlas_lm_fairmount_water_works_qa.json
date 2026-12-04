@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 1065,
-  "buildings_in_scene": 1275,
+  "buildings_in_scene": 1281,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 1060,
@@ -84,14 +84,18 @@
   "landmarks3d": {
     "fairmount_water_works": {
       "kit": "colonnade_portico",
-      "prisms": 52,
+      "prisms": 58,
       "tubes": 0,
-      "facet_groups": 10,
+      "facet_groups": 12,
       "replaced_parts": 23,
-      "notes": [],
+      "notes": [
+        "rooftops: 5 LiDAR-placed boxes on 1 flat roofs",
+        "rooftops: LiDAR-measured parapets on 1 flat roofs",
+        "roof finish: membrane panels on 1 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 8,
-        "rms_m": 3.52,
+        "parts": 13,
+        "rms_m": 3.15,
         "worst_m": -8.93
       }
     }
@@ -130,5 +134,6 @@
   "facade_osm_footprints": 2,
   "facade_osm_items": 15,
   "facade_street_fronts": 180,
-  "facade_unmatched": "plain walls (no facade)"
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 0
 }

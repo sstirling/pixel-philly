@@ -1,5 +1,6 @@
 {
-  "_about": "Reviewed hold list for --invented-water fix (Stephen, Oct. 27, 2026). Boxes are in each area's mosaic px (as in 10b's blobs.json). Blobs centered inside a box are left as drawn and logged as held. Reviewed on the qwen_joint_light8_fac dry run.",
+  "_about": "Reviewed hold list for --invented-water fix (Stephen, Oct. 27, 2026). Boxes are in each area's mosaic px at _meters_per_pixel (as in 10b's blobs.json); 10_repaint_water.load_holds converts them to the config's scale (v19, Dec. 1, 2026). Blobs centered inside a box are left as drawn and logged as held. Reviewed on the qwen_joint_light8_fac dry run.",
+  "_meters_per_pixel": 0.293,
   "south_lidar": [
     {
       "bbox": [

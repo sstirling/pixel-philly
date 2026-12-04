@@ -532,5 +532,78 @@
    "The front wings' low mansards and dormers are drawn as flat slate tops at their LiDAR height.",
    "Tall neighbors south across Appletree Street will hide much of the south wall from the camera."
   ]
+ },
+ "rooftops": {
+  "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+  "method": "LiDAR-placed (scripts/55_landmark_rooftops.py): cells over 1.5 m above the roof's own height, 1.5 m in from its edge, as polygons of 8 m2 or more simplified to 1 m; parapets from the roof edge's rise.",
+  "structures": [
+   {
+    "ring": [
+     [
+      -75.1634285,
+      39.9551566
+     ],
+     [
+      -75.1634262,
+      39.9551667
+     ],
+     [
+      -75.1634262,
+      39.9551667
+     ],
+     [
+      -75.1634207,
+      39.9551919
+     ],
+     [
+      -75.1634206,
+      39.9551919
+     ],
+     [
+      -75.1634151,
+      39.9552176
+     ],
+     [
+      -75.1634119,
+      39.9552323
+     ],
+     [
+      -75.1634052,
+      39.9552427
+     ],
+     [
+      -75.1634142,
+      39.9551852
+     ],
+     [
+      -75.1634262,
+      39.9551302
+     ],
+     [
+      -75.1633689,
+      39.9551228
+     ],
+     [
+      -75.1633643,
+      39.9551121
+     ],
+     [
+      -75.1634345,
+      39.9551211
+     ],
+     [
+      -75.1634285,
+      39.9551566
+     ]
+    ],
+    "h_m": {
+     "value": 5.34,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 13.6 m2 rooftop structure (output/landmarks/measure/pafa_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/pafa.json)."
+    }
+   }
+  ],
+  "parapets": []
  }
 }

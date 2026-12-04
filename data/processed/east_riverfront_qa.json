@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 45039,
-  "buildings_in_scene": 80752,
+  "buildings_in_scene": 80647,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 44561,
@@ -309,7 +309,7 @@
       "h": 48.43
     }
   ],
-  "trees_in_scene": 13315,
+  "trees_in_scene": 13276,
   "height_overrides": [
     {
       "id": 478499,
@@ -319,11 +319,11 @@
       "neighbors": 1
     }
   ],
-  "render_tiles": 23,
-  "max_ground_texture_px": 12544,
-  "uv_fit_max_residual_m": 0.00015972116695077792,
+  "render_tiles": 39,
+  "max_ground_texture_px": 9728,
+  "uv_fit_max_residual_m": 7.525561910092025e-05,
   "ground_median_filter_px": 5,
-  "frames": 227,
+  "frames": 470,
   "lidar_buildings_shaped": 37831,
   "lidar_fallback_single_height": 499,
   "lidar_parts": 70850,
@@ -380,16 +380,6 @@
       "facet_groups": 4,
       "replaced_parts": 10,
       "notes": []
-    },
-    "tacony_palmyra_bridge": {
-      "kit": "arch_bascule",
-      "prisms": 77,
-      "tubes": 150,
-      "facet_groups": 0,
-      "replaced_parts": 0,
-      "notes": [
-        "bascule drawn closed as deck; approach piers past the placed spans not modeled"
-      ]
     }
   },
   "facade_join": {
@@ -427,10 +417,10 @@
   "facade_osm_items": 0,
   "facade_street_fronts": 12155,
   "facade_unmatched": "plain walls (no facade)",
-  "lawn_corrected_px": 41530169,
-  "lawn_park_px": 43994768,
-  "lawn_woods_px": 65640,
-  "golf_turf_px": 12209495,
-  "bridge_deck_ground_px": 6064057,
-  "bridge_deck_shadow_kept_px": 623299
+  "lawn_corrected_px": 43905768,
+  "lawn_park_px": 50420064,
+  "lawn_woods_px": 82050,
+  "golf_turf_px": 9862019,
+  "bridge_deck_ground_px": 8050306,
+  "bridge_deck_shadow_kept_px": 772977
 }

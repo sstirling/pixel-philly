@@ -5,9 +5,13 @@
 // - live/vehicles.json: written every 15 s by a Cloudflare Worker
 //   (worker/septa-live.js) on the hosted site, or by scripts/38_live_feed.py
 //   on a local server (output/live/vehicles.json).
-// - output/philly/transit/<gtfs>/: route shapes in map px, tunnels and the El
-//   timetable (scripts/35_build_transit.py); sprites.png (37_vehicle_sprites.py).
-// - output/philly/overlays/v18/occlusion: building masks (36_build_occlusion.py).
+// - output/philly/transit/<gtfs>/ (v18) or transit/<version>/<gtfs>/ (v19 on):
+//   route shapes in map px, tunnels and the El timetable (scripts/35_build_transit.py);
+//   sprites.png in transit/ (v18) or transit/<version>/ (37_vehicle_sprites.py).
+// - output/philly/overlays/<version>/occlusion: building masks (36_build_occlusion.py).
+// Everything in map px is per version: v19 is drawn at 0.2 m per px instead of
+// 0.293, so the px thresholds here and in transit_core.js are rescaled from
+// the sprite sheet's meters_per_pixel (setMapScale).
 //
 // Drawing: one <canvas> over OpenSeadragon's, redrawn every animation frame
 // while the layer is on. Vehicles appear only zoomed in (MIN_SCALE), as
@@ -20,11 +24,11 @@
 // so what you see runs about one update behind SEPTA's reports. Vehicles in
 // tunnels and outside the city line aren't drawn.
 
-import { lonLatToPx } from "./projection.js";
+import { lonLatToPx } from "./projection.js?v=19";   // ?v=19: see viewer.js
 import {
   carLayout, describe, elTrains, extendBack, hiddenByTree, inTunnel, invert2, isPlaceholder, MAX_SNAP_PX, motionAt, onRoute, planMove,
-  pointInPolygon, positionOf, prepareShape, RAIL_SNAP_PX, snap, trackCars,
-} from "./transit_core.js";
+  pointInPolygon, positionOf, prepareShape, RAIL_SNAP_PX, setMapScale, snap, trackCars,
+} from "./transit_core.js?v=19";
 
 export const GTFS_RELEASE = "v202611010";
 const POLL_MS = 15000;
@@ -32,18 +36,24 @@ const GLIDE_MS = 15000;
 const STALE_S = 120;
 // Below this many screen px per map px nothing is drawn: the layer is
 // something to come across when zoomed in, not a citywide dashboard (Stephen,
-// Nov. 14). At 0.12 a bus is about 5 screen px long.
+// Nov. 14). At 0.12 a bus is about 5 screen px long. Screen px per map px at
+// v18's 0.293 m per px; divided by k (below) for other scales.
 const MIN_SCALE = 0.12;
 const HIT_PX = 14;
 const MASK_CACHE = 400;
-// Trees (overlays/v18/trees, scripts/40_build_tree_mask.py) hide vehicles only
+// Trees (overlays/<version>/trees, scripts/40_build_tree_mask.py) hide vehicles only
 // zoomed in: below this a bus is a few px long and per-car work isn't worth it
 const TREE_MIN_SCALE = 0.3;
+// Map px a sprite reaches beyond its anchor at v18's scale, for the off-screen margin
+const MARGIN_PX = 80;
 const TREE_CACHE = 120; // full-resolution tiles, 256 KB each decoded
 
 export function createTransitLayer(viewer, { meta, root, liveUrl, button = null, status, reduceMotion }) {
-  const staticBase = `${root}output/philly/transit/${GTFS_RELEASE}/`;
-  const overlayBase = `${root}output/philly/overlays/v18/`;
+  // v18's files stay where the hosted v18 viewer has always loaded them
+  const transitBase = `${root}output/philly/transit/${meta.version === "v18" ? "" : `${meta.version}/`}`;
+  const staticBase = `${transitBase}${GTFS_RELEASE}/`;
+  const overlayBase = `${root}output/philly/overlays/${meta.version}/`;
+  let k = 1; // map px per meter relative to v18 (1.465 at v19's 0.2 m per px)
   const canvas = document.createElement("canvas");
   canvas.className = "transit-layer";
   canvas.setAttribute("aria-hidden", "true");
@@ -72,14 +82,17 @@ export function createTransitLayer(viewer, { meta, root, liveUrl, button = null,
   async function loadStatic() {
     const get = async (url) => { const r = await fetch(url); if (!r.ok) throw new Error(url); return r.json(); };
     [index, sprites, occlusion, schedule] = await Promise.all([
-      get(staticBase + "routes.json"), get(`${root}output/philly/transit/sprites.json`),
+      get(staticBase + "routes.json"), get(`${transitBase}sprites.json`),
       get(overlayBase + "occlusion.json"), get(staticBase + "el_schedule.json")]);
     inv = invert2(sprites.ground_to_px);
+    // The sheet is drawn at the map's own scale, so it says what that scale is
+    k = 0.293 / sprites.meters_per_pixel;
+    setMapScale(sprites.meters_per_pixel);
     // Optional: without it vehicles are simply drawn over trees
     trees = await fetch(overlayBase + "trees/trees.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
     if (trees) trees.have = new Set(trees.tiles);
     sheet = new Image();
-    sheet.src = `${root}output/philly/transit/sprites.png`;
+    sheet.src = `${transitBase}sprites.png`;
     await sheet.decode();
     // The El, and every Regional Rail line: a train may be on any line's track
     await Promise.all(["L1", ...new Set(Object.values(index.rail_lines))].map(routeShapes));
@@ -289,9 +302,9 @@ export function createTransitLayer(viewer, { meta, root, liveUrl, button = null,
     const p0 = item.imageToViewerElementCoordinates(new OpenSeadragon.Point(0, 0));
     const p1 = item.imageToViewerElementCoordinates(new OpenSeadragon.Point(1000, 0));
     const scale = (p1.x - p0.x) / 1000;
-    if (scale < MIN_SCALE) { drawn = []; canvas.dataset.drawn = "0"; return; } // zoomed out: nothing to draw
+    if (scale < MIN_SCALE / k) { drawn = []; canvas.dataset.drawn = "0"; return; } // zoomed out: nothing to draw
     const toScreen = (x, y) => [p0.x + x * scale, p0.y + y * scale];
-    const margin = 80 * Math.max(scale, 0.1) + 10;
+    const margin = MARGIN_PX * k * Math.max(scale, 0.1 / k) + 10;
     const visible = (sx, sy) => sx > -margin && sy > -margin && sx < w + margin && sy < h + margin;
     const now = performance.now();
 
@@ -335,7 +348,7 @@ export function createTransitLayer(viewer, { meta, root, liveUrl, button = null,
     g.clearRect(0, 0, scratch.width, scratch.height);
     g.setTransform(dpr, 0, 0, dpr, 0, 0);
     g.imageSmoothingEnabled = scale < 1;
-    const treesNow = trees && scale >= TREE_MIN_SCALE;
+    const treesNow = trees && scale >= TREE_MIN_SCALE / k;
     for (const it of items) {
       const { sx, sy, sprite: s } = it;
       const c = treesNow ? treeCut(it) : null;

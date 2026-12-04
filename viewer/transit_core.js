@@ -2,25 +2,45 @@
 // shapes, snapping, motion, the El timetable and sprite choice. No DOM and
 // no imports, so tests/test_transit_viewer.py can run them in Chromium.
 //
-// Units: map image pixels (the v18 Deep Zoom image), the same space as
+// Units: map image pixels (the version's Deep Zoom image), the same space as
 // projection.js lonLatToPx. A shape is a route polyline from
 // output/philly/transit/<gtfs>/routes/<route>.json (scripts/35_build_transit.py);
 // "along" is the distance in map px from its start. GTFS shapes are
 // directional (each direction of a route has its own), so moving forward on
 // a shape means a larger "along".
 
-export const MAX_SNAP_PX = 60;      // about 15-18 m: farther than that from every shape, a vehicle is off-route (detour, garage)
-// Trains: TrainView positions sit a median 29 px from the GTFS track and a quarter
-// are past 51 px (Nov. 18 recording), and rail corridors are several tracks wide
-export const RAIL_SNAP_PX = 120;    // about 30-40 m
-// Another line's track costs this much extra, so where lines share a corridor a
-// train stays on its own line's shape
-export const OTHER_LINE_PX = 15;
-export const BACKTRACK_PX = 40;     // GPS jitter allowed backward along a shape before it counts as the wrong direction
-export const MAX_GLIDE_PX = 6000;   // more than this in one update (about 1.5 km) is a jump, not a drive
+// Distance thresholds in map px, tuned on v18 (0.293 m per px). They stand for
+// ground distances, so setMapScale rescales them for a map drawn at another
+// scale (v19: 0.2 m per px, 1.465 times as many px per meter). `let` exports
+// are live bindings, so importers see the rescaled values.
+const V18_MPP = 0.293;
+const BASE_PX = {
+  MAX_SNAP_PX: 60,     // about 15-18 m: farther than that from every shape, a vehicle is off-route (detour, garage)
+  // Trains: TrainView positions sit a median 29 px from the GTFS track and a quarter
+  // are past 51 px (Nov. 18 recording), and rail corridors are several tracks wide
+  RAIL_SNAP_PX: 120,   // about 30-40 m
+  // Another line's track costs this much extra, so where lines share a corridor a
+  // train stays on its own line's shape
+  OTHER_LINE_PX: 15,
+  BACKTRACK_PX: 40,    // GPS jitter allowed backward along a shape before it counts as the wrong direction
+  MAX_GLIDE_PX: 6000,  // more than this in one update (about 1.5 km) is a jump, not a drive
+  HOP_PX: 30,          // shorter moves (snapping onto the road, GPS jitter) don't turn a vehicle
+  EXTEND_JOIN_PX: 20,  // see extendBack
+  WRONG_WAY_PX: 80,    // snap's cost for a backward jump on the vehicle's own shape
+};
+export let MAX_SNAP_PX, RAIL_SNAP_PX, OTHER_LINE_PX, BACKTRACK_PX, MAX_GLIDE_PX, HOP_PX;
+let EXTEND_JOIN_PX, WRONG_WAY_PX;
+export function setMapScale(metersPerPixel = V18_MPP) {
+  const k = V18_MPP / metersPerPixel;
+  const v = Object.fromEntries(Object.entries(BASE_PX).map(([name, px]) => [name, Math.round(px * k)]));
+  ({ MAX_SNAP_PX, RAIL_SNAP_PX, OTHER_LINE_PX, BACKTRACK_PX, MAX_GLIDE_PX, HOP_PX, EXTEND_JOIN_PX, WRONG_WAY_PX } = v);
+}
+export const scaledPx = () => ({ MAX_SNAP_PX, RAIL_SNAP_PX, OTHER_LINE_PX, BACKTRACK_PX, MAX_GLIDE_PX, HOP_PX,
+  EXTEND_JOIN_PX, WRONG_WAY_PX });
+setMapScale(V18_MPP);
 
 // The map camera foreshortens the ground: one meter is 2.4 to 3.4 map px
-// depending on its compass direction. Vehicle layout (car lengths, spacing,
+// at v18's scale (3.5 to 5.0 at v19's) depending on its compass direction. Vehicle layout (car lengths, spacing,
 // truck positions) and gliding speed are therefore worked out in ground
 // meters. `inv` is the 2 x 2 matrix from map px back to ground meters (east,
 // north): the inverse of sprites.json "ground_to_px" (37_vehicle_sprites.py).
@@ -135,7 +155,7 @@ export function snap(shapes, x, y, prev = null, { maxPx = MAX_SNAP_PX, others = 
     if (p.dist > maxPx) continue;
     let cost = p.dist + (own.has(s) ? 0 : OTHER_LINE_PX);
     if (prev && prev.shape) {
-      if (prev.shape.id === s.id) cost += p.along < prev.along - BACKTRACK_PX ? 80 : -5;
+      if (prev.shape.id === s.id) cost += p.along < prev.along - BACKTRACK_PX ? WRONG_WAY_PX : -5;
       else cost += 10;
     }
     if (cost < bestCost) { bestCost = cost; best = { shape: s, along: p.along, dist: p.dist }; }
@@ -156,7 +176,6 @@ export function positionOf(snapped, x, y, bearing) {
   return { x, y, bearing };
 }
 
-export const HOP_PX = 30; // shorter moves (snapping onto the road, GPS jitter) don't turn a vehicle
 
 // Options: maxPx, how far a vehicle may be from a shape to count as on it
 // (RAIL_SNAP_PX for trains); track: a vehicle that only exists on track (a
@@ -317,7 +336,6 @@ export function carLayout(shape, centerAlong, kind, cars, inv = shape.inv || IDE
 // where the original starts), from (the other shape's id)}. trackCars uses
 // it. The original shape is unchanged, so snapping and gliding aren't.
 export const EXTEND_BACK_M = 300;   // longer than an 8-car train (8 x 26.9 m)
-const EXTEND_JOIN_PX = 20;
 export function extendBack(shape, candidates, inv = shape.inv || IDENTITY) {
   const s0 = pointAt(shape, 0);
   let best = null;

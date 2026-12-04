@@ -507,5 +507,129 @@
    "The glass elevators on the west face and the tower's step heights aren't published; the wings' heights are LiDAR medians.",
    "The top tiers are LiDAR-placed squares; the blades are thin glass fins, drawn as one box."
   ]
+ },
+ "rooftops": {
+  "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+  "method": "LiDAR-placed (scripts/55_landmark_rooftops.py): cells over 1.5 m above the roof's own height, 1.5 m in from its edge, as polygons of 8 m2 or more simplified to 1 m; parapets from the roof edge's rise.",
+  "structures": [
+   {
+    "ring": [
+     [
+      -75.1708657,
+      39.9551615
+     ],
+     [
+      -75.1708252,
+      39.955157
+     ],
+     [
+      -75.1707853,
+      39.9551518
+     ],
+     [
+      -75.1707904,
+      39.9551306
+     ],
+     [
+      -75.1708715,
+      39.9551306
+     ],
+     [
+      -75.1708657,
+      39.9551615
+     ]
+    ],
+    "h_m": {
+     "value": 4.15,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 20.3 m2 rooftop structure (output/landmarks/measure/comcast_technology_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_technology_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1708081,
+      39.9549522
+     ],
+     [
+      -75.1708077,
+      39.9549538
+     ],
+     [
+      -75.1708067,
+      39.9549588
+     ],
+     [
+      -75.1707677,
+      39.9549588
+     ],
+     [
+      -75.1700984,
+      39.9548708
+     ],
+     [
+      -75.1700934,
+      39.9548553
+     ],
+     [
+      -75.1700934,
+      39.9548553
+     ],
+     [
+      -75.170146,
+      39.9548598
+     ],
+     [
+      -75.1701636,
+      39.9547832
+     ],
+     [
+      -75.1702923,
+      39.9547967
+     ],
+     [
+      -75.1704795,
+      39.9548238
+     ],
+     [
+      -75.1704854,
+      39.9549048
+     ],
+     [
+      -75.1706726,
+      39.9549273
+     ],
+     [
+      -75.1708131,
+      39.9549138
+     ],
+     [
+      -75.1708081,
+      39.9549522
+     ]
+    ],
+    "h_m": {
+     "value": 4.06,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 329.5 m2 rooftop structure (output/landmarks/measure/comcast_technology_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_technology_center.json)."
+    }
+   }
+  ],
+  "parapets": [
+   {
+    "at": [
+     -75.1703608,
+     39.9550236
+    ],
+    "h_m": {
+     "value": 0.55,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/comcast_technology_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_technology_center.json)."
+    }
+   }
+  ]
  }
 }

@@ -1096,5 +1096,143 @@
    "The Duhring wing's and the 1931 gallery's heights are LiDAR medians; their facades are our estimates.",
    "Reference photos on file show the north (apse) and west fronts; the public-domain Daderot 2010 west front (https://commons.wikimedia.org/wiki/File:Fisher_Fine_Arts_Library_-_IMG_6602.JPG) and the 1904 view (https://commons.wikimedia.org/wiki/File:Library,_University_of_Pennsylvania_ca.1904_LOC4a11779v.jpg) are alternates."
   ]
+ },
+ "rooftops": {
+  "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+  "method": "LiDAR-placed (scripts/55_landmark_rooftops.py): cells over 1.5 m above the roof's own height, 1.5 m in from its edge, as polygons of 8 m2 or more simplified to 1 m; parapets from the roof edge's rise.",
+  "structures": [
+   {
+    "ring": [
+     [
+      -75.1928012,
+      39.9515243
+     ],
+     [
+      -75.1926785,
+      39.9515175
+     ],
+     [
+      -75.1926481,
+      39.9515152
+     ],
+     [
+      -75.1926436,
+      39.9515149
+     ],
+     [
+      -75.1926375,
+      39.9515146
+     ],
+     [
+      -75.1926607,
+      39.9514207
+     ],
+     [
+      -75.1928245,
+      39.9514342
+     ],
+     [
+      -75.1928012,
+      39.9515243
+     ]
+    ],
+    "h_m": {
+     "value": 3.55,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 145.8 m2 rooftop structure (output/landmarks/measure/fisher_fine_arts_library_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/fisher_fine_arts_library.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1926665,
+      39.9513487
+     ],
+     [
+      -75.1926021,
+      39.9513307
+     ],
+     [
+      -75.1928947,
+      39.9513621
+     ],
+     [
+      -75.1929123,
+      39.9513756
+     ],
+     [
+      -75.1926665,
+      39.9513487
+     ]
+    ],
+    "h_m": {
+     "value": 1.73,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 28.9 m2 rooftop structure (output/landmarks/measure/fisher_fine_arts_library_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/fisher_fine_arts_library.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1925552,
+      39.9516989
+     ],
+     [
+      -75.192554,
+      39.9516998
+     ],
+     [
+      -75.192497,
+      39.9516954
+     ],
+     [
+      -75.192497,
+      39.9516774
+     ],
+     [
+      -75.1925496,
+      39.9516819
+     ],
+     [
+      -75.1925552,
+      39.9516989
+     ]
+    ],
+    "h_m": {
+     "value": 2.15,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 9.4 m2 rooftop structure (output/landmarks/measure/fisher_fine_arts_library_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/fisher_fine_arts_library.json)."
+    }
+   }
+  ],
+  "parapets": [
+   {
+    "at": [
+     -75.1927548,
+     39.9513648
+    ],
+    "h_m": {
+     "value": 0.94,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/fisher_fine_arts_library_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/fisher_fine_arts_library.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1925388,
+     39.9516122
+    ],
+    "h_m": {
+     "value": 0.77,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/fisher_fine_arts_library_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/fisher_fine_arts_library.json)."
+    }
+   }
+  ]
  }
 }

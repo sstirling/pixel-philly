@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 282,
-  "buildings_in_scene": 730,
+  "buildings_in_scene": 735,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 276,
@@ -84,14 +84,17 @@
   "landmarks3d": {
     "30th_street_station": {
       "kit": "colonnade_portico",
-      "prisms": 17,
+      "prisms": 22,
       "tubes": 0,
-      "facet_groups": 2,
+      "facet_groups": 4,
       "replaced_parts": 61,
-      "notes": [],
+      "notes": [
+        "rooftops: 5 LiDAR-placed boxes on 4 flat roofs",
+        "roof finish: membrane panels on 4 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 5,
-        "rms_m": 17.35,
+        "parts": 10,
+        "rms_m": 12.71,
         "worst_m": 27.87
       }
     }
@@ -129,5 +132,6 @@
   "facade_osm_footprints": 4,
   "facade_osm_items": 22,
   "facade_street_fronts": 2,
-  "facade_unmatched": "plain walls (no facade)"
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 0
 }

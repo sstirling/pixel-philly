@@ -390,7 +390,9 @@ def test_liberty_shaft_is_a_glass_curtain_wall():
 
     out = lm.build_one("liberty_place", _frame_at("liberty_place"))
     d = lm.load("liberty_place")
-    shafts = [b for b in out["buildings"] if b["h"] > 100]
+    # the shaft's stages, not the rooftop pass's parapets and boxes on their setbacks (Dec. 1)
+    shafts = [b for b in out["buildings"] if b["h"] > 100 and "-roofparapet-" not in b["id"]
+              and "-rooftop-" not in b["id"]]
     assert shafts and all(b.get("facade") and b["facade"]["b"] & BAND_GLASS for b in shafts)
     cw = d.kp["curtain_wall"]
     for b in shafts:
@@ -875,7 +877,9 @@ def test_steeples_churches_reach_their_recorded_top(slug):
     """Batch 3: each model tops out at its dossier's height_total_m (a
     spire tip, a cross, a tower), the figure its sources or the LiDAR give."""
     d = lm.load(slug)
-    out = lm.build_one(slug, _frame_at(slug))
+    # the kit's own top: the rooftop pass (Dec. 1) adds the LiDAR's rooftop
+    # structures above the recorded roof plane, so it's left out here
+    out = lm.build_one(slug, _frame_at(slug), rooftops=False)
     top = max([p[2] for f in out["facets"] for t in f["t"] for p in t] + [b["h"] for b in out["buildings"]])
     assert top == pytest.approx(d.v("height_total_m"), abs=0.3)
 
@@ -906,7 +910,9 @@ SHEDS_WALLS_ROWS = ["reading_terminal", "convention_center", "eastern_state", "e
 @pytest.mark.parametrize("slug", SHEDS_WALLS_ROWS)
 def test_sheds_walls_rows_reach_their_recorded_top(slug):
     d = lm.load(slug)
-    out = lm.build_one(slug, _frame_at(slug))
+    # the kit's own top: the rooftop pass (Dec. 1) adds the LiDAR's rooftop
+    # structures above the recorded roof plane, so it's left out here
+    out = lm.build_one(slug, _frame_at(slug), rooftops=False)
     top = max([p[2] for f in out["facets"] for t in f["t"] for p in t] + [b["h"] for b in out["buildings"]])
     assert top == pytest.approx(d.v("height_total_m"), abs=0.3)
 

@@ -88,7 +88,36 @@ def photo_color(slug, file, box, page, what, drop_dark=0.25):
                     "Reference photo, a modeling reference only."}
 
 
+def rooftops_block(slug):
+    """The config's "rooftops" block from scripts/55_landmark_rooftops.py's
+    measure (output/landmarks/measure/<slug>_rooftops.json), or None when it
+    hasn't run or found nothing: the LiDAR's rooftop structures (median
+    height above the roof) and parapets on the model's flat roofs, added by
+    landmarks3d.build_one (pixelphilly.landmark_rooftops)."""
+    p = REPO / "output" / "landmarks" / "measure" / f"{slug}_rooftops.json"
+    if not p.exists():
+        return None
+    r = json.loads(p.read_text())
+    if not (r["structures"] or r["parapets"]):
+        return None
+    what = f"output/landmarks/measure/{slug}_rooftops.json"
+    return {
+        "source": PASDA,
+        "method": "LiDAR-placed (scripts/55_landmark_rooftops.py): cells over 1.5 m above the roof's own height, "
+                  "1.5 m in from its edge, as polygons of 8 m2 or more simplified to 1 m; parapets from the roof "
+                  "edge's rise.",
+        "structures": [{"ring": s["ring"], "h_m": lidar(s["h_m"], "m", slug, f"median height above the roof of a "
+                                                         f"{s['area_m2']} m2 rooftop structure ({what})")}
+                       for s in r["structures"]],
+        "parapets": [{"at": p_["at"], "h_m": lidar(p_["h_m"], "m", slug, f"parapet rise over the roof ({what})")}
+                     for p_ in r["parapets"]],
+    }
+
+
 def write(d):
+    rt = rooftops_block(d["slug"])
+    if rt:
+        d = {**d, "rooftops": rt}
     p = REPO / "config" / "landmarks" / f"{d['slug']}.json"
     p.write_text(json.dumps(d, indent=1, ensure_ascii=False) + "\n")
     print("wrote", p)

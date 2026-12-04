@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 741,
-  "buildings_in_scene": 1977,
+  "buildings_in_scene": 1989,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 731,
@@ -156,14 +156,17 @@
   "landmarks3d": {
     "academy_natural_sciences": {
       "kit": "block_detail",
-      "prisms": 7,
+      "prisms": 19,
       "tubes": 0,
-      "facet_groups": 5,
+      "facet_groups": 7,
       "replaced_parts": 35,
-      "notes": [],
+      "notes": [
+        "rooftops: 12 LiDAR-placed boxes on 3 flat roofs",
+        "roof finish: membrane panels on 3 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 7,
-        "rms_m": 2.68,
+        "parts": 19,
+        "rms_m": 1.48,
         "worst_m": -5.16
       }
     }
@@ -204,5 +207,6 @@
   "facade_osm_footprints": 8,
   "facade_osm_items": 101,
   "facade_street_fronts": 52,
-  "facade_unmatched": "plain walls (no facade)"
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 0
 }

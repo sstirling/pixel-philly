@@ -211,3 +211,65 @@ def test_phone_crop_stays_inside_the_neighborhood_and_the_map():
     x0, y0, x1, y1 = prints.phone_rect((100, 80000, 900, 80600), (500, 80300), (82944, 89088))
     assert (x1 - x0, y1 - y0) == (1290, 2796)
     assert x0 >= 0 and y1 <= 89088
+
+
+# ---- --version (Dec. 3): v19 prints go in their own folder; v18's paths stay
+
+PHILLY = REPO_ROOT / "output" / "philly"
+
+
+def test_v18_defaults_are_todays_paths_and_credit():
+    assert prints.VERSION == "v18"
+    assert prints.TILES == PHILLY / "tiles" / "v18" / "map_files" / "17"
+    assert prints.MAP_JSON == PHILLY / "tiles" / "v18" / "map.json"
+    assert prints.OCCLUSION == PHILLY / "overlays" / "v18" / "occlusion_files" / "17"
+    assert prints.TREES_DIR == PHILLY / "overlays" / "v18" / "trees"
+    assert prints.FROZEN == PHILLY / "FROZEN_v18.json"
+    assert prints.OUT == PHILLY / "prints" / "v18"
+    assert prints.CREDIT == ("Neighborhood boundaries: OpenDataPhilly, by Robert Cheetham, CC BY 4.0. "
+                             "Map: Pixel Philly v18, pixelphilly.sstirling.com.")
+    assert prints.paths("v18") == {"VERSION": "v18", "TILES": prints.TILES, "MAP_JSON": prints.MAP_JSON,
+                                   "OCCLUSION": prints.OCCLUSION, "TREES_DIR": prints.TREES_DIR,
+                                   "FROZEN": prints.FROZEN, "OUT": prints.OUT, "CREDIT": prints.CREDIT}
+
+
+def test_v19_paths_and_credit():
+    p = prints.paths("v19")
+    assert p["TILES"] == PHILLY / "tiles" / "v19" / "map_files" / "17"
+    assert p["OCCLUSION"] == PHILLY / "overlays" / "v19" / "occlusion_files" / "17"
+    assert p["TREES_DIR"] == PHILLY / "overlays" / "v19" / "trees"
+    assert p["FROZEN"] == PHILLY / "FROZEN_v19.json"
+    assert p["OUT"] == PHILLY / "prints" / "v19"
+    assert "Map: Pixel Philly v19, pixelphilly.sstirling.com." in p["CREDIT"]
+
+
+def _scene_regions(version):
+    frozen = json.loads((PHILLY / f"FROZEN_{version}.json").read_text())
+    meta = json.loads((PHILLY / "tiles" / version / "map.json").read_text())
+    return nb.SceneBuildings(frozen["regions_in_precedence_order"], meta["lattice_origin_px"], version=version), meta
+
+
+@pytest.mark.skipif(not (REPO_ROOT / "data" / "processed" / "south_lidar_tiles_v18.json").exists(),
+                    reason="v18 render scenes not on this machine")
+def test_v18_scene_buildings_read_the_v18_scenes_at_v18_scale():
+    # Dec. 1 moved v18's scenes to data/processed/<region>_v18/ and its tile
+    # index to <region>_tiles_v18.json; the plain names are v19's now
+    scenes, meta = _scene_regions("v18")
+    assert scenes.available()
+    for name, _, boxes in scenes.regions:
+        assert boxes, name
+        for path, x0, y0, x1, y1 in boxes:
+            assert path.parent.parent.name == f"{name}_v18", path
+            # v18's frames sit on v18's canvas
+            assert -1024 <= x0 and x1 <= meta["width"] + 1024 and -1024 <= y0 and y1 <= meta["height"] + 1024
+
+
+@pytest.mark.skipif(not (PHILLY / "tiles" / "v19" / "map.json").exists(), reason="v19 not on this machine")
+def test_v19_scene_buildings_read_the_plain_scenes():
+    scenes, meta = _scene_regions("v19")
+    assert scenes.available()
+    for name, _, boxes in scenes.regions:
+        assert boxes, name
+        for path, x0, y0, x1, y1 in boxes:
+            assert path.parent.parent.name == name, path
+            assert -1024 <= x0 and x1 <= meta["width"] + 1024 and -1024 <= y0 and y1 <= meta["height"] + 1024

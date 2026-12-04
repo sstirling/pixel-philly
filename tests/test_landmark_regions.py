@@ -33,8 +33,11 @@ def owners():
 
 def test_straddling_bridges_belong_to_both_regions(owners):
     assert {"south_lidar", "north_lidar"} <= set(owners["connecting_railroad_bridge"])
-    assert {"east_riverfront", "lower_northeast"} <= set(owners["tacony_palmyra_bridge"])
     assert {"south_lidar", "southwest"} <= set(owners["girard_point_bridge"])
+    # Scale-dependent: at v18's 0.293 m/px Tacony-Palmyra also reached an
+    # east_riverfront frame; at v19's 0.2 the finer lattice keeps it in
+    # lower_northeast alone (Dec. 1)
+    assert "lower_northeast" in owners["tacony_palmyra_bridge"]
 
 
 def test_each_region_lists_the_frames_the_model_reaches(owners):

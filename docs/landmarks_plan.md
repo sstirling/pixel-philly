@@ -92,7 +92,9 @@ The remaining structures go in batches by kit type: classical buildings, towers,
 
 ## Phase 4: into the regions (part of the v19 plan, not this one)
 
-Turn on `"landmarks3d"` in the owning region configs (mostly `south_lidar`). The final drawing happens in the v19 rebuild at 0.2 m/px, which gets its own plan covering cost (about $280, estimate), freezing and hosting. Until then nothing changes in the regions.
+Turn on `"landmarks3d"` in the owning region configs (mostly `south_lidar`). The final drawing happens in the v19 rebuild at 0.2 m/px, which gets its own plan covering cost, freezing and hosting. That plan (Dec. 1) puts the GPU cost at about $135–155 (estimate: v18's $48.58 of main drawing runs times 2.15, the pixel-count ratio, plus a $30–50 reserve for fix passes); the earlier "about $280" was v18's all-in GPU spend, experiments included, times 2.1. Until then nothing changes in the regions.
+
+**Status (Dec. 3):** drawn and published in v19, the 0.2 m/px rebuild. Actual GPU cost of that rebuild: about $119.42 over 26.8 GPU-hours (estimate, `output/gpu_runs.jsonl` at Modal's Dec. 3 rates), with no fix pass needed; see the CHANGELOG, Dec. 3.
 
 **Status (Nov. 30):** wired in, renders only.
 - **Configs:** eight region configs list their landmarks in `"landmarks3d"`, from the index's `regions` (`pixelphilly.landmark_regions`).

@@ -38,7 +38,7 @@ from PIL import Image, ImageFilter
 from shapely.ops import unary_union
 
 from pixelphilly import bridges, nodata, waterpaint
-from pixelphilly.projection import REPO_ROOT, area_dir, area_setup, load_config
+from pixelphilly.projection import REPO_ROOT, area_dir, area_setup, load_config, scaled_px
 from pixelphilly.qa import seam_ratio
 from pixelphilly.regions import PlacedFrame, known_sources, place_frames, ripple_offset, ripple_root
 
@@ -633,13 +633,15 @@ def main_tiled(cfg, args, frame, cam, frames):
                             "ripple_root": root, "ripple_offset_px": [ox, oy],
                             "mosaic_png": "skipped (16_build_tiles.py --areas)"}
     if args.invented_water == "fix":
-        report["invented_water"] = fix_invented_water(cfg, frame, cam, frames, args, out_dir)
+        report["invented_water"] = fix_invented_water(cfg, frame, cam, frames, args, out_dir, ripple=(ox, oy))
     (out_dir / "report.json").write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps(report, indent=2))
 
 
 # --- invented water on land (pixelphilly.invented_water) ----------------------
-INVENTED_HALO = 128  # px of context around each frame when looking for blobs
+# Sizes in px at v18's 0.293 m/px; each is a ground size, so the functions
+# below scale it to the area's camera (projection.scaled_px; v19, Dec. 1)
+INVENTED_HALO = 128  # px of context around each frame when looking for blobs (~38 m)
 WATER_MARGIN_PX = 24  # mapped water (NHD, PWD) grown by ~7 m: shores and piers stay the repaint's business
 POOL_RADIUS_PX = 85  # ~25 m: a blob this close to a City pool point is that pool
 
@@ -651,7 +653,8 @@ def invented_water_context(cfg, frame, cam, x_origin, y_origin):
 
     water = unary_union([waterpaint.water_geometry(cfg, frame, cam, x_origin, y_origin, s)
                          for s in ("water_nhd", "water")]
-                        + [waterpaint.golf_hazard_geometry(cfg, frame, cam, x_origin, y_origin)]).buffer(WATER_MARGIN_PX)
+                        + [waterpaint.golf_hazard_geometry(cfg, frame, cam, x_origin, y_origin)]).buffer(
+        scaled_px(WATER_MARGIN_PX, cfg["camera"]["meters_per_pixel"]))
     pools = []
     path = REPO_ROOT / "data" / "raw" / f"{cfg['name']}_pools.geojson"
     if path.exists():
@@ -689,18 +692,27 @@ def courtyard_geometry(cfg, frame, cam, x_origin, y_origin):
 
 
 def scan_invented_water(cfg, frames, size, drawing, renders, masks, water_geom, pools, wetlands_geom=None,
-                        holds=(), courtyards_geom=None, protect_geom=None):
+                        holds=(), courtyards_geom=None, protect_geom=None, ripple=(0, 0)):
     """Look for invented water frame by frame, each with INVENTED_HALO of
     context. Returns (blobs, repaired): blobs as logged in report.json
     (frame, area_px, bbox in mosaic px, exempt), merged across frames;
     repaired: {frame name: repaired frame array} for frames with a
-    non-exempt blob (nothing is written here)."""
+    non-exempt blob (nothing is written here). ripple: the region's ripple
+    offset (ripple_reference), so shore water's ripples match the repaint's."""
     from pixelphilly import invented_water as iw
 
+    mpp = cfg["camera"]["meters_per_pixel"]
+    halo = scaled_px(INVENTED_HALO, mpp)
+    pool_r = scaled_px(POOL_RADIUS_PX, mpp)
+    min_area = scaled_px(iw.MIN_AREA_PX, mpp, power=2)
+    reach = scaled_px(iw.COURTYARD_REACH_PX, mpp)
+    # Shore water reach is measured from the raw mapped water; `ok` below is
+    # already grown by the water margin, so take the margin off
+    shore_reach = iw.SHORE_REACH_M / mpp - scaled_px(WATER_MARGIN_PX, mpp)
     found, repaired = [], {}
     for f in frames:
-        gx, gy = f.col * size - INVENTED_HALO, f.row * size - INVENTED_HALO
-        span = size + 2 * INVENTED_HALO
+        gx, gy = f.col * size - halo, f.row * size - halo
+        span = size + 2 * halo
         d = drawing.region(gx, gy, span, span)
         r = renders.region(gx, gy, span, span)
         bmask = waterpaint.grow(masks.region(gx, gy, span, span) > 127, 9) | protected(protect_geom, gx, gy, span)
@@ -709,21 +721,24 @@ def scan_invented_water(cfg, frames, size, drawing, renders, masks, water_geom, 
         local_pools = [(x - gx, y - gy) for x, y in pools if -500 < x - gx < span + 500 and -500 < y - gy < span + 500]
         wet = (waterpaint.rasterize_view(wetlands_geom, gx, gy, 1.0, span, span)
                if wetlands_geom is not None and not wetlands_geom.is_empty else None)
-        blobs = iw.find_blobs(d, r, ok, bmask, pools_px=local_pools, pool_radius_px=POOL_RADIUS_PX, wetlands=wet)
+        blobs = iw.find_blobs(d, r, ok, bmask, pools_px=local_pools, pool_radius_px=pool_r, min_area=min_area,
+                              wetlands=wet)
         # Lawn the model invented in a paved courtyard (City Hall, v5); the
         # silhouettes are used ungrown so courtyards stay open
         if courtyards_geom is not None and not courtyards_geom.is_empty:
             holes = waterpaint.rasterize_view(courtyards_geom, gx, gy, 1.0, span, span)
-            blobs += iw.courtyard_lawn(d, r, masks.region(gx, gy, span, span) > 127, holes)
+            blobs += iw.courtyard_lawn(d, r, masks.region(gx, gy, span, span) > 127, holes, min_area=min_area,
+                                       reach_px=reach)
         blobs = iw.apply_holds(blobs, gx, gy, holds)
-        h0, h1 = INVENTED_HALO, INVENTED_HALO + size
+        iw.mark_shore_water(blobs, ok, shore_reach)
+        h0, h1 = halo, halo + size
         mine = [b for b in blobs if b["bbox"][0] < h1 and b["bbox"][2] > h0 and b["bbox"][1] < h1 and b["bbox"][3] > h0]
         for b in mine:
             x0, y0, x1, y1 = b["bbox"]
             found.append({"frame": f.name, "area_px": b["area_px"], "bbox": [x0 + gx, y0 + gy, x1 + gx, y1 + gy],
                           "exempt": b["exempt"], "kind": b.get("kind", "invented water")})
         if any(not b["exempt"] for b in mine):
-            repaired[f.name] = iw.repair(d, r, mine)[h0:h1, h0:h1]
+            repaired[f.name] = iw.repair(d, r, mine, ripple_origin=(gx + ripple[0], gy + ripple[1]))[h0:h1, h0:h1]
     # One entry per blob: frames that saw the same blob share an overlapping bbox
     merged = []
     for b in sorted(found, key=lambda b: -b["area_px"]):
@@ -746,10 +761,34 @@ def load_holds(cfg):
     path = REPO_ROOT / "config" / "invented_water_holds.json"
     if not path.exists():
         return []
-    return json.loads(path.read_text()).get(cfg["name"], [])
+    data = json.loads(path.read_text())
+    holds = data.get(cfg["name"], [])
+    # The boxes were reviewed in the area's mosaic px at _meters_per_pixel
+    # (v18's 0.293). At another scale the same mosaic px is other ground, and
+    # the v19 pilot erased a held garden pond (Dec. 1). The camera is a pure
+    # scale about the shared projection origin, so a box maps to a box:
+    # screen px scale by old/new mpp, then shift by each lattice's origin.
+    # Corners round outward so the box never shrinks.
+    mpp, was = cfg["camera"]["meters_per_pixel"], data.get("_meters_per_pixel", 0.293)
+    if not holds or mpp == was:
+        return holds
+    import math
+
+    from pixelphilly.regions import mosaic_origin
+
+    old = {**cfg, "camera": {**cfg["camera"], "meters_per_pixel": was}}
+    (ox, oy), (nx, ny) = mosaic_origin(area_setup(old)[2]), mosaic_origin(area_setup(cfg)[2])
+    k = was / mpp
+    out = []
+    for h in holds:
+        x0, y0, x1, y1 = h["bbox"]
+        box = [math.floor((x0 + ox) * k - nx), math.floor((y0 + oy) * k - ny),
+               math.ceil((x1 + ox) * k - nx), math.ceil((y1 + oy) * k - ny)]
+        out.append({**h, "bbox": box})
+    return out
 
 
-def fix_invented_water(cfg, frame, cam, frames, args, out_dir):
+def fix_invented_water(cfg, frame, cam, frames, args, out_dir, ripple=(0, 0)):
     """--invented-water fix: after the repaint, scan the finished frames and
     rewrite those with invented water. Returns the report entry."""
     size = cfg["camera"]["frame_px"]
@@ -763,14 +802,16 @@ def fix_invented_water(cfg, frame, cam, frames, args, out_dir):
         holds=load_holds(cfg), courtyards_geom=courtyard_geometry(cfg, frame, cam, x_origin, y_origin),
         protect_geom=unary_union([protect_for(cfg, frame, cam, x_origin, y_origin),
                                   bridges_for(cfg, frame, cam, x_origin, y_origin),
-                                  structures_for(cfg, frame, cam, x_origin, y_origin)]))
+                                  structures_for(cfg, frame, cam, x_origin, y_origin)]), ripple=ripple)
     for name, img in repaired.items():
         Image.fromarray(img).save(out_dir / f"{name}.png")
     print(f"invented water: {sum(not b['exempt'] for b in blobs)} blobs repaired in {len(repaired)} frames, "
-          f"{sum(bool(b['exempt']) for b in blobs)} exempt")
+          f"{sum(bool(b['exempt']) for b in blobs)} exempt; "
+          f"{sum(b['kind'] == 'shore water' and not b['exempt'] for b in blobs)} of the repaired painted as shore water")
     from pixelphilly.invented_water import MIN_AREA_PX
 
-    return {"blobs": blobs, "frames_rewritten": sorted(repaired), "min_area_px": MIN_AREA_PX}
+    return {"blobs": blobs, "frames_rewritten": sorted(repaired),
+            "min_area_px": scaled_px(MIN_AREA_PX, cfg["camera"]["meters_per_pixel"], power=2)}
 
 
 def main():

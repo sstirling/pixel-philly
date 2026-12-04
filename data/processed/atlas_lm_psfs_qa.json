@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 897,
-  "buildings_in_scene": 3062,
+  "buildings_in_scene": 3068,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 893,
@@ -182,6 +182,14 @@
       "h": 158.19
     },
     {
+      "id": "lm-psfs-roofparapet-15",
+      "h": 152.12
+    },
+    {
+      "id": "lm-psfs-rooftop-13",
+      "h": 152.08
+    },
+    {
       "id": "lm-psfs-block-8",
       "h": 150.0
     },
@@ -196,14 +204,6 @@
     {
       "id": "lm-psfs-block-6",
       "h": 147.27
-    },
-    {
-      "id": "lm-psfs-block-7",
-      "h": 147.27
-    },
-    {
-      "id": "303226-15",
-      "h": 144.66
     }
   ],
   "trees_in_scene": 884,
@@ -234,14 +234,18 @@
   "landmarks3d": {
     "psfs": {
       "kit": "tower_stages",
-      "prisms": 11,
+      "prisms": 17,
       "tubes": 0,
-      "facet_groups": 3,
+      "facet_groups": 5,
       "replaced_parts": 16,
-      "notes": [],
+      "notes": [
+        "rooftops: 3 LiDAR-placed boxes on 6 flat roofs",
+        "rooftops: LiDAR-measured parapets on 3 flat roofs",
+        "roof finish: membrane panels on 6 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 10,
-        "rms_m": 35.34,
+        "parts": 12,
+        "rms_m": 32.21,
         "worst_m": -110.78
       }
     }
@@ -282,5 +286,6 @@
   "facade_osm_footprints": 15,
   "facade_osm_items": 104,
   "facade_street_fronts": 237,
-  "facade_unmatched": "plain walls (no facade)"
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 0
 }

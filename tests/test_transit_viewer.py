@@ -22,7 +22,7 @@ def js():
         page.add_script_tag(content=src + "\nwindow.T = { prepareShape, pointAt, projectOnto, snap, inTunnel, positionOf,"
                                           " planMove, motionAt, nyClock, servicesFor, elTrains, pickByBearing, carLayout,"
                                           " pointInPolygon, describe, invert2, pxToGround, bearingOf, mToPx, pxToM, lengthM, onRoute,"
-                                          " RAIL_SNAP_PX, trackCars, isPlaceholder, extendBack, hiddenByTree }; window.__ready = true;", type="module")
+                                          " RAIL_SNAP_PX, trackCars, isPlaceholder, extendBack, hiddenByTree, setMapScale, scaledPx }; window.__ready = true;", type="module")
         page.wait_for_function("window.__ready === true")
 
         def run(expr, arg=None):
@@ -319,3 +319,23 @@ def test_a_tree_hides_a_vehicle_behind_it_but_not_one_in_front(js):
     # Bus at y 110 (behind the trunk, under the canopy): hidden. Level with it: hidden.
     # At y 130 (in front, nearer the viewer): drawn over the tree. No tree: drawn.
     assert got == [True, True, False, False]
+
+
+# v19 (Dec. 3): map px per meter grows by 0.293 / 0.2 at 0.2 m/px, so every
+# distance threshold in map px scales with it; setMapScale(0.293) is v18 exactly
+def test_v18_scale_keeps_the_tuned_thresholds(js):
+    got = js("T.setMapScale(0.293); return T.scaledPx();")
+    assert got == {"MAX_SNAP_PX": 60, "RAIL_SNAP_PX": 120, "OTHER_LINE_PX": 15, "BACKTRACK_PX": 40,
+                   "MAX_GLIDE_PX": 6000, "HOP_PX": 30, "EXTEND_JOIN_PX": 20, "WRONG_WAY_PX": 80}
+
+
+def test_v19_scale_grows_the_thresholds(js):
+    try:
+        got = js("T.setMapScale(0.2); return T.scaledPx();")
+        assert got == {"MAX_SNAP_PX": 88, "RAIL_SNAP_PX": 176, "OTHER_LINE_PX": 22, "BACKTRACK_PX": 59,
+                       "MAX_GLIDE_PX": 8790, "HOP_PX": 44, "EXTEND_JOIN_PX": 29, "WRONG_WAY_PX": 117}
+        # 75 px off the road: off-route at v18's scale, on it at v19's (about 15 m either way)
+        assert js(SHAPES + "T.setMapScale(0.2); return T.snap([east, west], 260, 75) !== null;") is True
+        assert js(SHAPES + "T.setMapScale(0.293); return T.snap([east, west], 260, 75) !== null;") is False
+    finally:
+        js("T.setMapScale(0.293); return 0;")

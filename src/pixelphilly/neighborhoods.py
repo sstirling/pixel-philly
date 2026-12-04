@@ -376,21 +376,41 @@ class SceneBuildings:
     lattice_origin_px). Regions are split into render tiles, each a scene
     with the frames it covers; only tiles whose frames reach the window are
     read. A building in two regions' overlap is read twice; both copies give
-    the same answer, so that is harmless."""
+    the same answer, so that is harmless.
 
-    def __init__(self, regions, lattice_origin_px):
+    version (Dec. 3): the map version the scenes are for. The region configs
+    carry the newest scale (0.2 m/px since Dec. 1) and the plain
+    data/processed/<region> folders the newest scenes, so for an older
+    version the camera is pinned to that version's scale and the scenes and
+    tile index are read from the archived <region>_<version> names. None
+    reads the configs and folders as they are."""
+
+    def __init__(self, regions, lattice_origin_px, version=None):
         from .projection import REPO_ROOT, area_setup, load_config
         from .scenes import scene_paths
 
+        processed = REPO_ROOT / "data" / "processed"
+        mpp = None
+        if version is not None:
+            from .versions import map_mpp
+
+            mpp = map_mpp(version)
         self.ox, self.oy = lattice_origin_px
         self.regions = []
         for name in regions:
             cfg = load_config(name)
+            if mpp is not None:
+                cfg = {**cfg, "camera": {**cfg["camera"], "meters_per_pixel": mpp}}
             _, cam, frames = area_setup(cfg)
             by_name = {f.name: f for f in frames}
+            # "_v18" when this region's scenes for the version were archived (Dec. 1)
+            suffix = f"_{version}" if version and (processed / f"{name}_{version}").is_dir() else ""
             if cfg.get("render_tile_frames"):
-                index = json.loads((REPO_ROOT / "data" / "processed" / f"{cfg['name']}_tiles.json").read_text())
-                tiles = [(REPO_ROOT / t["scene"], [by_name[n] for n in t["frames"] if n in by_name]) for t in index]
+                index = json.loads((processed / f"{cfg['name']}_tiles{suffix}.json").read_text())
+                # The archived index still names the scenes by their old folder
+                old, new = f"data/processed/{name}/", f"data/processed/{name}{suffix}/"
+                tiles = [(REPO_ROOT / t["scene"].replace(old, new, 1), [by_name[n] for n in t["frames"] if n in by_name])
+                         for t in index]
             else:
                 tiles = [(REPO_ROOT / p, frames) for p in scene_paths(cfg)]
             boxes = []

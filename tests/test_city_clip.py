@@ -156,8 +156,13 @@ def test_city_file_is_reread_when_it_changes(city):
 @pytest.mark.parametrize("name,count", [("south_lidar", 672), ("north_lidar", 239),
                                         ("upper_north_lidar", 235), ("west_lidar", 158)])
 def test_existing_regions_unchanged(name, count):
+    # v18's lattice: the counts are at 0.293 m/px (the configs moved to 0.2
+    # for v19, Dec. 1, where these regions have about 2.15 times the frames)
+    from pixelphilly.projection import V18_MPP
+
     cfg = load_config(name)
     assert "clip_to_city" not in cfg
+    cfg = {**cfg, "camera": {**cfg["camera"], "meters_per_pixel": V18_MPP}}
     assert len(area_setup(cfg)[2]) == count
 
 

@@ -1,8 +1,8 @@
 """Draw the vehicle sprites for the live transit layer (viewer/transit.js).
 
 Each vehicle is a box at its real size, projected with the map's own camera
-(pixelphilly.projection.IsoCamera: the same bearing, 45° tilt and 0.293 m per
-pixel as every map frame), so a bus has the map's angle and scale exactly.
+(pixelphilly.projection.IsoCamera: the same bearing, 45° tilt and meters per
+pixel as the map version's frames: 0.293 for v18, 0.2 for v19), so a bus has the map's angle and scale exactly.
 Boxes are filled without antialiasing and outlined in dark pixels, like the
 map's pixel art. They are drawn at 72 compass headings (every 5°); the
 viewer works out each car's compass bearing on the ground and picks the
@@ -17,7 +17,9 @@ Trains are drawn one car at a time: the viewer lays cars out in ground meters
 along the track, each facing along the chord between its two trucks
 (TRUCKS), so they bend through curves the way real cars do.
 
-Output: output/philly/transit/sprites.png and sprites.json:
+Output: output/philly/transit/sprites.png and sprites.json for v18;
+output/philly/transit/<version>/ for later versions (v19 on), so v18's
+hosted sheet is never overwritten:
   {"ground_to_px": [[..], [..]], "kinds": {kind: {"cars": n, "length_m": .., "gap_m": ..,
    "trucks": [front, rear], "sprites": [{"bearing", "angle", "len_px", "x", "y", "w", "h", "ax", "ay"}]}}}
   ground_to_px: map px = matrix @ (east m, north m) at ground level, the
@@ -27,9 +29,10 @@ Output: output/philly/transit/sprites.png and sprites.json:
   len_px: the car's length on screen along that direction; (ax, ay): where
   the car's ground center sits inside its cell.
 
-Usage: uv run python scripts/37_vehicle_sprites.py
+Usage: uv run python scripts/37_vehicle_sprites.py [--version v19]   (default v18)
 """
 
+import argparse
 import json
 import math
 
@@ -37,8 +40,23 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 from pixelphilly.projection import REPO_ROOT, IsoCamera, load_config
+from pixelphilly.versions import map_mpp
 
 OUT = REPO_ROOT / "output" / "philly" / "transit"
+
+
+def out_dir(version):
+    # v18's sheet stays where the hosted viewer loads it; later versions get
+    # their own folder because a sheet is drawn at one map scale
+    return OUT if version == "v18" else OUT / version
+
+
+def camera(version):
+    # The region configs carry the newest scale (0.2 since Dec. 1), so the
+    # camera is pinned to the version's own scale instead
+    cfg = load_config("south_lidar")
+    cfg = {**cfg, "camera": {**cfg["camera"], "meters_per_pixel": map_mpp(version)}}
+    return IsoCamera.from_config(cfg)
 # 72 headings (5° apart): a vehicle is never more than 2.5° off its road. With
 # 16, it could be 11° off, which looked slanted on the city's streets (Nov. 14)
 HEADINGS = 72
@@ -181,12 +199,16 @@ def build(cam):
 
 
 def main():
-    cam = IsoCamera.from_config(load_config("south_lidar"))
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--version", default="v18")
+    args = ap.parse_args()
+    cam = camera(args.version)
     sheet, meta = build(cam)
-    OUT.mkdir(parents=True, exist_ok=True)
-    sheet.save(OUT / "sprites.png", optimize=True)
-    (OUT / "sprites.json").write_text(json.dumps(meta, indent=1) + "\n")
-    print(f"sprites.png {sheet.width} x {sheet.height}, {len(VEHICLES) * HEADINGS} sprites")
+    out = out_dir(args.version)
+    out.mkdir(parents=True, exist_ok=True)
+    sheet.save(out / "sprites.png", optimize=True)
+    (out / "sprites.json").write_text(json.dumps(meta, indent=1) + "\n")
+    print(f"{out} at {cam.meters_per_pixel} m/px: sprites.png {sheet.width} x {sheet.height}, {len(VEHICLES) * HEADINGS} sprites")
 
 
 if __name__ == "__main__":

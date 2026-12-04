@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 115885,
-  "buildings_in_scene": 258927,
+  "buildings_in_scene": 258926,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 115358,
@@ -1801,12 +1801,28 @@
       "h": 303.28
     },
     {
+      "id": "lm-comcast_center-rooftop-10",
+      "h": 299.47
+    },
+    {
+      "id": "lm-comcast_center-roofparapet-12",
+      "h": 298.28
+    },
+    {
       "id": "lm-comcast_center-block-4",
       "h": 296.73
     },
     {
+      "id": "lm-comcast_technology_center-rooftop-6",
+      "h": 281.82
+    },
+    {
       "id": "lm-comcast_technology_center-block-3",
       "h": 277.67
+    },
+    {
+      "id": "lm-comcast_center-roofparapet-14",
+      "h": 270.34
     },
     {
       "id": "lm-comcast_center-block-2",
@@ -1815,30 +1831,14 @@
     {
       "id": "lm-comcast_center-block-3",
       "h": 269.75
-    },
-    {
-      "id": "lm-comcast_center-block-0",
-      "h": 266.7
-    },
-    {
-      "id": "lm-comcast_center-block-1",
-      "h": 266.7
-    },
-    {
-      "id": "lm-liberty_place-stage-10",
-      "h": 243.04
-    },
-    {
-      "id": "lm-liberty_place-stage-9",
-      "h": 243.0
     }
   ],
-  "trees_in_scene": 56569,
-  "render_tiles": 58,
-  "max_ground_texture_px": 12544,
-  "uv_fit_max_residual_m": 9.871967517281085e-05,
+  "trees_in_scene": 56467,
+  "render_tiles": 106,
+  "max_ground_texture_px": 9728,
+  "uv_fit_max_residual_m": 5.815746963200139e-05,
   "ground_median_filter_px": 5,
-  "frames": 672,
+  "frames": 1391,
   "lidar_buildings_shaped": 104846,
   "lidar_fallback_single_height": 1107,
   "lidar_parts": 232853,
@@ -2363,27 +2363,33 @@
   "landmarks3d": {
     "30th_street_station": {
       "kit": "colonnade_portico",
-      "prisms": 17,
+      "prisms": 22,
       "tubes": 0,
-      "facet_groups": 2,
+      "facet_groups": 4,
       "replaced_parts": 54,
-      "notes": [],
+      "notes": [
+        "rooftops: 5 LiDAR-placed boxes on 4 flat roofs",
+        "roof finish: membrane panels on 4 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 5,
-        "rms_m": 17.35,
+        "parts": 10,
+        "rms_m": 12.71,
         "worst_m": 27.88
       }
     },
     "academy_natural_sciences": {
       "kit": "block_detail",
-      "prisms": 7,
+      "prisms": 19,
       "tubes": 0,
-      "facet_groups": 5,
+      "facet_groups": 7,
       "replaced_parts": 37,
-      "notes": [],
+      "notes": [
+        "rooftops: 12 LiDAR-placed boxes on 3 flat roofs",
+        "roof finish: membrane panels on 3 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 7,
-        "rms_m": 3.92,
+        "parts": 19,
+        "rms_m": 2.27,
         "worst_m": -9.15
       }
     },
@@ -2433,9 +2439,11 @@
       "kit": "church",
       "prisms": 14,
       "tubes": 0,
-      "facet_groups": 21,
+      "facet_groups": 23,
       "replaced_parts": 31,
-      "notes": [],
+      "notes": [
+        "roof finish: membrane panels on 1 flat roofs"
+      ],
       "landmark_fit": {
         "parts": 9,
         "rms_m": 7.2,
@@ -2498,28 +2506,36 @@
     },
     "comcast_center": {
       "kit": "tower_stages",
-      "prisms": 10,
+      "prisms": 15,
       "tubes": 0,
-      "facet_groups": 0,
+      "facet_groups": 2,
       "replaced_parts": 23,
-      "notes": [],
+      "notes": [
+        "rooftops: 2 LiDAR-placed boxes on 9 flat roofs",
+        "rooftops: LiDAR-measured parapets on 3 flat roofs",
+        "roof finish: membrane panels on 9 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 10,
-        "rms_m": 87.88,
+        "parts": 12,
+        "rms_m": 80.22,
         "worst_m": -197.41
       }
     },
     "comcast_technology_center": {
       "kit": "tower_stages",
-      "prisms": 6,
+      "prisms": 9,
       "tubes": 0,
-      "facet_groups": 1,
+      "facet_groups": 3,
       "replaced_parts": 15,
-      "notes": [],
+      "notes": [
+        "rooftops: 2 LiDAR-placed boxes on 5 flat roofs",
+        "rooftops: LiDAR-measured parapets on 1 flat roofs",
+        "roof finish: membrane panels on 5 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 6,
-        "rms_m": 61.66,
-        "worst_m": -129.55
+        "parts": 8,
+        "rms_m": 59.26,
+        "worst_m": -129.0
       }
     },
     "connecting_railroad_bridge": {
@@ -2532,37 +2548,49 @@
     },
     "convention_center": {
       "kit": "shed",
-      "prisms": 32,
+      "prisms": 58,
       "tubes": 0,
-      "facet_groups": 107,
+      "facet_groups": 109,
       "replaced_parts": 160,
-      "notes": [],
+      "notes": [
+        "rooftops: 17 LiDAR-placed boxes on 19 flat roofs",
+        "rooftops: LiDAR-measured parapets on 9 flat roofs",
+        "roof finish: membrane panels on 19 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 32,
-        "rms_m": 2.61,
-        "worst_m": -7.15
+        "parts": 49,
+        "rms_m": 18.2,
+        "worst_m": -126.83
       }
     },
     "divine_lorraine": {
       "kit": "tower_stages",
-      "prisms": 6,
+      "prisms": 10,
       "tubes": 0,
-      "facet_groups": 8,
+      "facet_groups": 10,
       "replaced_parts": 13,
-      "notes": [],
+      "notes": [
+        "rooftops: 3 LiDAR-placed boxes on 1 flat roofs",
+        "rooftops: LiDAR-measured parapets on 1 flat roofs",
+        "roof finish: membrane panels on 1 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 6,
-        "rms_m": 3.54,
+        "parts": 9,
+        "rms_m": 2.81,
         "worst_m": 6.73
       }
     },
     "eastern_state": {
       "kit": "walled_complex",
-      "prisms": 80,
+      "prisms": 90,
       "tubes": 0,
-      "facet_groups": 24,
+      "facet_groups": 26,
       "replaced_parts": 128,
-      "notes": [],
+      "notes": [
+        "rooftops: 4 LiDAR-placed boxes on 14 flat roofs",
+        "rooftops: LiDAR-measured parapets on 6 flat roofs",
+        "roof finish: membrane panels on 14 flat roofs"
+      ],
       "landmark_fit": {
         "parts": 15,
         "rms_m": 1.19,
@@ -2584,40 +2612,52 @@
     },
     "fairmount_water_works": {
       "kit": "colonnade_portico",
-      "prisms": 52,
+      "prisms": 58,
       "tubes": 0,
-      "facet_groups": 10,
+      "facet_groups": 12,
       "replaced_parts": 24,
-      "notes": [],
+      "notes": [
+        "rooftops: 5 LiDAR-placed boxes on 1 flat roofs",
+        "rooftops: LiDAR-measured parapets on 1 flat roofs",
+        "roof finish: membrane panels on 1 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 9,
-        "rms_m": 3.38,
+        "parts": 14,
+        "rms_m": 3.07,
         "worst_m": -8.92
       }
     },
     "fisher_fine_arts_library": {
       "kit": "steeple_block",
-      "prisms": 6,
+      "prisms": 11,
       "tubes": 0,
-      "facet_groups": 9,
+      "facet_groups": 13,
       "replaced_parts": 38,
-      "notes": [],
+      "notes": [
+        "rooftops: 3 LiDAR-placed boxes on 3 flat roofs",
+        "rooftops: LiDAR-measured parapets on 2 flat roofs",
+        "roof finish: membrane panels on 3 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 6,
-        "rms_m": 3.12,
+        "parts": 9,
+        "rms_m": 2.53,
         "worst_m": -6.42
       }
     },
     "franklin_institute": {
       "kit": "colonnade_portico",
-      "prisms": 20,
+      "prisms": 28,
       "tubes": 0,
-      "facet_groups": 8,
+      "facet_groups": 10,
       "replaced_parts": 74,
-      "notes": [],
+      "notes": [
+        "rooftop structure at (-676.5, 3404.3): no flat roof under it in the model, dropped",
+        "rooftops: 8 LiDAR-placed boxes on 1 flat roofs",
+        "roof finish: membrane panels on 1 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 5,
-        "rms_m": 14.04,
+        "parts": 8,
+        "rms_m": 11.16,
         "worst_m": 21.77
       }
     },
@@ -2698,15 +2738,18 @@
     },
     "lit_brothers": {
       "kit": "block_detail",
-      "prisms": 7,
+      "prisms": 17,
       "tubes": 0,
-      "facet_groups": 3,
+      "facet_groups": 5,
       "replaced_parts": 75,
-      "notes": [],
+      "notes": [
+        "rooftops: 10 LiDAR-placed boxes on 2 flat roofs",
+        "roof finish: membrane panels on 2 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 7,
-        "rms_m": 17.48,
-        "worst_m": 30.25
+        "parts": 17,
+        "rms_m": 32.05,
+        "worst_m": -123.44
       }
     },
     "merchants_exchange": {
@@ -2737,40 +2780,50 @@
     },
     "pafa": {
       "kit": "block_detail",
-      "prisms": 4,
+      "prisms": 5,
       "tubes": 0,
-      "facet_groups": 6,
+      "facet_groups": 8,
       "replaced_parts": 15,
-      "notes": [],
+      "notes": [
+        "rooftops: 1 LiDAR-placed boxes on 1 flat roofs",
+        "roof finish: membrane panels on 1 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 4,
-        "rms_m": 5.59,
-        "worst_m": -8.03
+        "parts": 5,
+        "rms_m": 5.22,
+        "worst_m": -8.0
       }
     },
     "parkway_central_library": {
       "kit": "colonnade_portico",
-      "prisms": 29,
+      "prisms": 31,
       "tubes": 0,
-      "facet_groups": 8,
+      "facet_groups": 10,
       "replaced_parts": 32,
-      "notes": [],
+      "notes": [
+        "rooftops: 2 LiDAR-placed boxes on 1 flat roofs",
+        "roof finish: membrane panels on 1 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 5,
-        "rms_m": 13.58,
+        "parts": 7,
+        "rms_m": 11.46,
         "worst_m": 22.15
       }
     },
     "penn_museum": {
       "kit": "block_detail",
-      "prisms": 17,
+      "prisms": 20,
       "tubes": 0,
-      "facet_groups": 17,
+      "facet_groups": 19,
       "replaced_parts": 67,
-      "notes": [],
+      "notes": [
+        "rooftops: 1 LiDAR-placed boxes on 3 flat roofs",
+        "rooftops: LiDAR-measured parapets on 2 flat roofs",
+        "roof finish: membrane panels on 3 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 17,
-        "rms_m": 3.19,
+        "parts": 18,
+        "rms_m": 3.1,
         "worst_m": -7.81
       }
     },
@@ -2784,37 +2837,48 @@
     },
     "psfs": {
       "kit": "tower_stages",
-      "prisms": 11,
+      "prisms": 17,
       "tubes": 0,
-      "facet_groups": 3,
+      "facet_groups": 5,
       "replaced_parts": 19,
-      "notes": [],
+      "notes": [
+        "rooftops: 3 LiDAR-placed boxes on 6 flat roofs",
+        "rooftops: LiDAR-measured parapets on 3 flat roofs",
+        "roof finish: membrane panels on 6 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 10,
-        "rms_m": 35.34,
+        "parts": 12,
+        "rms_m": 32.21,
         "worst_m": -110.79
       }
     },
     "reading_terminal": {
       "kit": "shed",
-      "prisms": 11,
+      "prisms": 22,
       "tubes": 0,
-      "facet_groups": 5,
+      "facet_groups": 13,
       "replaced_parts": 62,
-      "notes": [],
+      "notes": [
+        "rooftops: 9 LiDAR-placed boxes on 5 flat roofs",
+        "rooftops: LiDAR-measured parapets on 2 flat roofs",
+        "roof finish: membrane panels on 5 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 11,
-        "rms_m": 22.39,
-        "worst_m": -70.95
+        "parts": 20,
+        "rms_m": 31.92,
+        "worst_m": -87.33
       }
     },
     "rodin_museum": {
       "kit": "colonnade_portico",
-      "prisms": 7,
+      "prisms": 8,
       "tubes": 0,
-      "facet_groups": 0,
+      "facet_groups": 2,
       "replaced_parts": 4,
-      "notes": [],
+      "notes": [
+        "rooftops: 1 LiDAR-placed boxes on 1 flat roofs",
+        "roof finish: membrane panels on 1 flat roofs"
+      ],
       "landmark_fit": {
         "parts": 3,
         "rms_m": 2.65,
@@ -2857,15 +2921,19 @@
     },
     "wanamakers": {
       "kit": "block_detail",
-      "prisms": 4,
+      "prisms": 12,
       "tubes": 0,
-      "facet_groups": 3,
+      "facet_groups": 5,
       "replaced_parts": 24,
-      "notes": [],
+      "notes": [
+        "rooftops: 7 LiDAR-placed boxes on 1 flat roofs",
+        "rooftops: LiDAR-measured parapets on 1 flat roofs",
+        "roof finish: membrane panels on 1 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 4,
-        "rms_m": 2.66,
-        "worst_m": -4.96
+        "parts": 11,
+        "rms_m": 1.36,
+        "worst_m": -1.74
       }
     },
     "xfinity_mobile_arena": {
@@ -2921,11 +2989,11 @@
   "facade_osm_items": 867,
   "facade_street_fronts": 15626,
   "facade_unmatched": "plain walls (no facade)",
-  "lawn_corrected_px": 175635243,
-  "lawn_park_px": 321313979,
-  "lawn_woods_px": 13053613,
-  "bridge_shadow_px": 20391438,
-  "bridge_deck_ground_px": 39054836,
-  "bridge_deck_shadow_kept_px": 1948823,
-  "landmark_field_px": 64941
+  "lawn_corrected_px": 209996358,
+  "lawn_park_px": 389712178,
+  "lawn_woods_px": 16101375,
+  "bridge_shadow_px": 25178888,
+  "bridge_deck_ground_px": 45746804,
+  "bridge_deck_shadow_kept_px": 2268425,
+  "landmark_field_px": 79164
 }

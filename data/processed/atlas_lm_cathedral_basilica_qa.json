@@ -122,9 +122,11 @@
       "kit": "church",
       "prisms": 14,
       "tubes": 0,
-      "facet_groups": 21,
+      "facet_groups": 23,
       "replaced_parts": 30,
-      "notes": [],
+      "notes": [
+        "roof finish: membrane panels on 1 flat roofs"
+      ],
       "landmark_fit": {
         "parts": 9,
         "rms_m": 7.21,
@@ -166,5 +168,6 @@
   "facade_osm_footprints": 8,
   "facade_osm_items": 89,
   "facade_street_fronts": 35,
-  "facade_unmatched": "plain walls (no facade)"
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 0
 }

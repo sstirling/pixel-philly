@@ -5983,5 +5983,253 @@
    "The front building stands on the Fairmount Avenue sidewalk, about 1.8 m below the yard; its heights are above its own ground ring, the rest above the yard's.",
    "The south wall's fourteen blind lancets and the buttresses on the other walls aren't drawn."
   ]
+ },
+ "rooftops": {
+  "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+  "method": "LiDAR-placed (scripts/55_landmark_rooftops.py): cells over 1.5 m above the roof's own height, 1.5 m in from its edge, as polygons of 8 m2 or more simplified to 1 m; parapets from the roof edge's rise.",
+  "structures": [
+   {
+    "ring": [
+     [
+      -75.1737111,
+      39.967725
+     ],
+     [
+      -75.1736978,
+      39.9677403
+     ],
+     [
+      -75.1736627,
+      39.9677658
+     ],
+     [
+      -75.1736058,
+      39.9677971
+     ],
+     [
+      -75.1733119,
+      39.9680197
+     ],
+     [
+      -75.1732228,
+      39.9680843
+     ],
+     [
+      -75.173202,
+      39.9680763
+     ],
+     [
+      -75.1731967,
+      39.9680599
+     ],
+     [
+      -75.1734121,
+      39.9679039
+     ],
+     [
+      -75.173693,
+      39.9677074
+     ],
+     [
+      -75.1736975,
+      39.967711
+     ],
+     [
+      -75.1737111,
+      39.967725
+     ]
+    ],
+    "h_m": {
+     "value": 2.08,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 177.6 m2 rooftop structure (output/landmarks/measure/eastern_state_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/eastern_state.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1735393,
+      39.967583
+     ],
+     [
+      -75.173213,
+      39.9678193
+     ],
+     [
+      -75.1731961,
+      39.9678106
+     ],
+     [
+      -75.1735285,
+      39.9675728
+     ],
+     [
+      -75.1735352,
+      39.9675783
+     ],
+     [
+      -75.1735393,
+      39.967583
+     ]
+    ],
+    "h_m": {
+     "value": 2.74,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 60.7 m2 rooftop structure (output/landmarks/measure/eastern_state_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/eastern_state.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1723651,
+      39.9684366
+     ],
+     [
+      -75.1722422,
+      39.9684366
+     ],
+     [
+      -75.1723202,
+      39.9684066
+     ],
+     [
+      -75.1723417,
+      39.9684069
+     ],
+     [
+      -75.1724069,
+      39.9684136
+     ],
+     [
+      -75.1723961,
+      39.9684217
+     ],
+     [
+      -75.1723651,
+      39.9684366
+     ]
+    ],
+    "h_m": {
+     "value": 1.74,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 29.4 m2 rooftop structure (output/landmarks/measure/eastern_state_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/eastern_state.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1716394,
+      39.9684276
+     ],
+     [
+      -75.1716394,
+      39.9683975
+     ],
+     [
+      -75.1717131,
+      39.9683985
+     ],
+     [
+      -75.1717799,
+      39.9684006
+     ],
+     [
+      -75.1717799,
+      39.9684276
+     ],
+     [
+      -75.1719906,
+      39.9684321
+     ],
+     [
+      -75.1716394,
+      39.9684276
+     ]
+    ],
+    "h_m": {
+     "value": 2.67,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 41.5 m2 rooftop structure (output/landmarks/measure/eastern_state_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/eastern_state.json)."
+    }
+   }
+  ],
+  "parapets": [
+   {
+    "at": [
+     -75.1723949,
+     39.9677555
+    ],
+    "h_m": {
+     "value": 0.79,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/eastern_state_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/eastern_state.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1725377,
+     39.9688448
+    ],
+    "h_m": {
+     "value": 1.37,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/eastern_state_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/eastern_state.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1720225,
+     39.9684186
+    ],
+    "h_m": {
+     "value": 1.57,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/eastern_state_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/eastern_state.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1724069,
+     39.9679225
+    ],
+    "h_m": {
+     "value": 0.71,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/eastern_state_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/eastern_state.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1717037,
+     39.967813
+    ],
+    "h_m": {
+     "value": 0.74,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/eastern_state_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/eastern_state.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1717757,
+     39.9680873
+    ],
+    "h_m": {
+     "value": 1.25,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/eastern_state_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/eastern_state.json)."
+    }
+   }
+  ]
  }
 }

@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 801,
-  "buildings_in_scene": 1881,
+  "buildings_in_scene": 1884,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 789,
@@ -96,14 +96,17 @@
   "landmarks3d": {
     "parkway_central_library": {
       "kit": "colonnade_portico",
-      "prisms": 28,
+      "prisms": 31,
       "tubes": 0,
-      "facet_groups": 8,
+      "facet_groups": 10,
       "replaced_parts": 32,
-      "notes": [],
+      "notes": [
+        "rooftops: 2 LiDAR-placed boxes on 1 flat roofs",
+        "roof finish: membrane panels on 1 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 5,
-        "rms_m": 13.64,
+        "parts": 7,
+        "rms_m": 11.45,
         "worst_m": 22.13
       }
     }
@@ -142,5 +145,6 @@
   "facade_osm_footprints": 2,
   "facade_osm_items": 50,
   "facade_street_fronts": 28,
-  "facade_unmatched": "plain walls (no facade)"
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 0
 }

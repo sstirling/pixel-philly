@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 1780,
-  "buildings_in_scene": 3494,
+  "buildings_in_scene": 3498,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 1777,
@@ -77,14 +77,18 @@
   "landmarks3d": {
     "divine_lorraine": {
       "kit": "tower_stages",
-      "prisms": 6,
+      "prisms": 10,
       "tubes": 0,
-      "facet_groups": 8,
+      "facet_groups": 10,
       "replaced_parts": 12,
-      "notes": [],
+      "notes": [
+        "rooftops: 3 LiDAR-placed boxes on 1 flat roofs",
+        "rooftops: LiDAR-measured parapets on 1 flat roofs",
+        "roof finish: membrane panels on 1 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 6,
-        "rms_m": 3.52,
+        "parts": 9,
+        "rms_m": 2.8,
         "worst_m": 6.68
       }
     }
@@ -122,5 +126,6 @@
   "facade_osm_footprints": 11,
   "facade_osm_items": 11,
   "facade_street_fronts": 77,
-  "facade_unmatched": "plain walls (no facade)"
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 0
 }

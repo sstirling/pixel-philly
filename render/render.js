@@ -455,9 +455,26 @@ const treeMat = new THREE.MeshLambertMaterial({ flatShading: true });
 const trees = new THREE.InstancedMesh(treeGeom, treeMat, sceneData.trees.length);
 const m = new THREE.Matrix4();
 const tint = new THREE.Color();
-// Fixed seed so every run renders identical trees
-let seed = 12345;
-const rand = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
+// Each tree's tint is a hash of its own position rounded to 0.1 m, not a
+// draw from one shared sequence in list order: adding or dropping a tree (a
+// landmark, a fix pass, a rebuild) must not retint every later tree in the
+// tile. Until Dec. 1, 2026 a shared sequence did, changing up to ~207,000 px
+// in frames with no landmark (docs/landmarks.md, "Tree tints").
+// h32 is the "lowbias32" integer mix (Chris Wellons, hash-prospector);
+// Math.imul keeps the multiplies in exact 32-bit integer math in any browser.
+const h32 = (x) => {
+  x ^= x >>> 16;
+  x = Math.imul(x, 0x7feb352d);
+  x ^= x >>> 15;
+  x = Math.imul(x, 0x846ca68b);
+  x ^= x >>> 16;
+  return x >>> 0;
+};
+// Three numbers in [0, 1) for the tree at (e, n), one per salt k
+const treeRand = (e, n) => {
+  const h = h32(h32(Math.round(e * 10)) ^ Math.round(n * 10));
+  return [1, 2, 3].map((k) => h32(h ^ Math.imul(k, 0x9e3779b9)) / 4294967296);
+};
 sceneData.trees.forEach(([e, n, r], i) => {
   m.compose(
     new THREE.Vector3(e, 1.5 + r * 1.1, -n),
@@ -465,7 +482,8 @@ sceneData.trees.forEach(([e, n, r], i) => {
     new THREE.Vector3(r, r * 0.9, r),
   );
   trees.setMatrixAt(i, m);
-  tint.setHSL(0.27 + rand() * 0.06, 0.35 + rand() * 0.15, 0.3 + rand() * 0.08, THREE.SRGBColorSpace);
+  const [hu, sa, li] = treeRand(e, n);
+  tint.setHSL(0.27 + hu * 0.06, 0.35 + sa * 0.15, 0.3 + li * 0.08, THREE.SRGBColorSpace);
   trees.setColorAt(i, tint);
 });
 scene.add(trees);

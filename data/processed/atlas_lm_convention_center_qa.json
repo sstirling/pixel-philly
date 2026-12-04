@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 730,
-  "buildings_in_scene": 2050,
+  "buildings_in_scene": 2076,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 726,
@@ -156,15 +156,19 @@
   "landmarks3d": {
     "convention_center": {
       "kit": "shed",
-      "prisms": 32,
+      "prisms": 58,
       "tubes": 0,
-      "facet_groups": 107,
+      "facet_groups": 109,
       "replaced_parts": 196,
-      "notes": [],
+      "notes": [
+        "rooftops: 17 LiDAR-placed boxes on 19 flat roofs",
+        "rooftops: LiDAR-measured parapets on 9 flat roofs",
+        "roof finish: membrane panels on 19 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 32,
-        "rms_m": 2.57,
-        "worst_m": -7.15
+        "parts": 49,
+        "rms_m": 18.21,
+        "worst_m": -126.93
       }
     }
   },
@@ -204,5 +208,6 @@
   "facade_osm_footprints": 11,
   "facade_osm_items": 78,
   "facade_street_fronts": 181,
-  "facade_unmatched": "plain walls (no facade)"
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 0
 }

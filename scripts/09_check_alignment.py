@@ -202,7 +202,7 @@ def main():
                "building_px": int(np.count_nonzero(expected))}
         report.append(row)
         # The rule (and why) is in pixelphilly.qa.alignment_failed
-        if alignment_failed(row):
+        if alignment_failed(row, mpp):
             failures.append(row)
         if f["name"] == "frame_02_02":
             overlay = np.zeros((size, size, 3), np.uint8)

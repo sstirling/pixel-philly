@@ -2356,8 +2356,24 @@ def build_parts(d: Dossier, frame, P: Parts):
             raise ValueError(f"{d.slug}: unknown part type '{t}'")
 
 
-def build_one(slug, frame) -> dict:
-    """{"buildings", "tubes", "facets", "plan", "notes"} for one landmark."""
+def rooftop_records(d: Dossier, frame):
+    """The dossier's LiDAR-measured rooftop structures and parapets
+    ("rooftops", written by scripts/dossiers/dossier_lib.write from
+    scripts/55_landmark_rooftops.py) in local meters: ([{"poly", "h"}],
+    [{"pt", "h"}])."""
+    rt = d.d.get("rooftops") or {}
+    structs = [{"poly": Polygon(ring_local(frame, s["ring"])).buffer(0), "h": d.val(s["h_m"])}
+               for s in rt.get("structures", [])]
+    parapets = [{"pt": Point(*to_local(frame, p["at"])), "h": d.val(p["h_m"])} for p in rt.get("parapets", [])]
+    return structs, parapets
+
+
+def build_one(slug, frame, rooftops=True) -> dict:
+    """{"buildings", "tubes", "facets", "plan", "notes"} for one landmark.
+    rooftops=False leaves out the rooftop pass (structures and roof finish),
+    as scripts/55_landmark_rooftops.py measures the bare model."""
+    from . import landmark_rooftops
+
     d = load(slug)
     if d.kit not in KITS and not d.kp.get("parts"):
         raise ValueError(f"{slug}: no kit '{d.kit}' yet")  # a parts list needs no kit code (block_detail, mansard)
@@ -2366,6 +2382,12 @@ def build_one(slug, frame) -> dict:
         build_parts(d, frame, P)  # Phase 3: the structure described part by part
     else:
         KITS[d.kit](d, frame, P)
+    if rooftops:
+        # Rooftop detail on flat roofs, any kit (Dec. 1; pixelphilly.landmark_rooftops):
+        # the LiDAR's rooftop structures and parapets, and membrane panels
+        # unless the dossier sets "roof_finish": false
+        structs, parapets = rooftop_records(d, frame)
+        P.notes += landmark_rooftops.apply(P, structs, parapets, finish=d.d.get("roof_finish", True))
     P.finish()
     return {"buildings": P.buildings, "tubes": P.tubes, "facets": P.facets, "plan": P.plan(), "notes": P.notes,
             "dossier": d}

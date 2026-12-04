@@ -189,7 +189,12 @@ def slope_scenes():
     shutil.rmtree(root, ignore_errors=True)
     root.mkdir(parents=True)
     Image.new("RGB", (64, 64), GRAY).save(root / "ground.png")
+    # pinned to v18's 0.293 m/px: the tolerances below (a 5 px grow) were
+    # tuned at that scale; the region configs moved to 0.2 for v19 (Dec. 1)
+    from pixelphilly.projection import V18_MPP
+
     cfg = load_config("south_lidar")
+    cfg = {**cfg, "camera": {**cfg["camera"], "meters_per_pixel": V18_MPP}}
     cam = IsoCamera.from_config(cfg)
     mpp = cam.meters_per_pixel
     sx, sy = cam.world_to_screen(0.0, 0.0, H / 2)

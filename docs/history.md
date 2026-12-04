@@ -449,7 +449,7 @@ uv run python scripts/22_run_region.py germantown --known upper_north_lidar --ru
   - Each entry records the reason, the aerial checked and the review date. Unlisted footprints are untouched (Old City byte-identical).
 - **Woods as trees** (`"woods_trees": true`, all 12 city regions since Nov. 4; `lawns.canopy_trees`): woods get the street-tree canopy geometry at LiDAR treetops, one per 7 m block, thinned over 15 m toward the woods edge. Treetops from the neighboring regions' LiDAR grids (same projection origin) fill the area beyond a region's own LiDAR box, so woods don't stop in a straight line at a region border (`lawns.merge_canopy_trees`). A tinted forest floor was tried and failed: the model read the smooth green as water (CHANGELOG, Nov. 3).
 - **Golf courses** (`"golf_correct": true`, all 12 city regions; `pixelphilly.golf`, `lawns.correct_golf`, `scripts/04n_fetch_golf.py`): inside OSM golf courses and PPR "Golf" properties, turf gets a wider lawn band (hue 30–75, S 0.15–0.70, V 0.30–0.92), fairways, greens and tees a yellower, lighter green (hue ~82) and rough the park target. Bunkers and water hazards are left out; wooded rough stays woods. Reviewed construction sites (Cobbs Creek "Olde" and Karakung, `config/golf.json`) get no correction. OSM golf water hazards are water candidates for the repaint, so the Bala clubhouse pond stays water. OSM names the Torresdale course "Union League Golf Club"; that name is unverified, so don't use it in captions without a source.
-- **Invented-water review:** `10b_scan_invented_water.py --from-redraws` lists what the repair changed; real water (ponds, pools, creeks outside the mapped polygons) goes into `config/invented_water_holds.json` after a check on the 2024 aerial, and the area is repainted. Known gap: the scan's hue band (185–215°) misses teal water (hue ~165°). A teal lake the model drew on the Cobbs Creek construction site was found by eye and redrawn (CHANGELOG, Nov. 4); a teal scan elsewhere found only real basins and pools.
+- **Invented-water review:** `10b_scan_invented_water.py --from-redraws` lists what the repair changed; real water (ponds, pools, creeks outside the mapped polygons) goes into `config/invented_water_holds.json` after a check on the 2024 aerial, and the area is repainted. The hold boxes are in v18's mosaic px (0.293 m/px); since v19 (Dec. 1) the repaint converts them to the config's scale. Known gap: the scan's hue band (185–215°) misses teal water (hue ~165°). A teal lake the model drew on the Cobbs Creek construction site was found by eye and redrawn (CHANGELOG, Nov. 4); a teal scan elsewhere found only real basins and pools.
 - **Redrawing a few frames** of a drawn area: `15_joint_sample.py --full --volume --known-area <neighbors>,<area itself> --known-name <run> --redraw frame_a,frame_b [--context 2] --name <new run>`. The frames within `--context` stay at their finished pixels. Known pixels must be final: 15 refuses to run if a known frame's drawing is newer than its repainted PNG (a redraw merged, its repaint pending, or a later area's `water_band/` re-repaint not rerun) or if a known area has a GPU run in flight, and 16 refuses to build a map with such cells (`regions.stale_known`, `in_flight_runs`). Run redraws of neighboring areas one after another, each repainted before the next. An area's known pixels only cover cells in its own frame list: to match a seam with an area that has no frame there, redraw on that area's side.
 - **Join seams:** `scripts/25_join_seams.py --areas ... --prompt <run> --version vN` (output `output/philly/join_seams_vN.json`).
 
@@ -533,9 +533,24 @@ uv run python scripts/24_style_compare.py
 - **Not yet made for v17:** an offline copy. The one below is v14. Build one with `27_offline_copy.py --version v17`.
 - **Hosted:** v17's illustration layer is online at https://pixelphilly.sstirling.com/viewer/index.html (see "Hosting" below).
 
-## The current map: v18, frozen (Nov. 9)
+## The current map: v19, frozen (Dec. 3)
 
-`philly` v18 is the accepted map, the viewer default (`?area=philly&v=v18`) and the version hosted at https://pixelphilly.sstirling.com. It is v17 plus the 3D-modeled Ben Franklin and Walt Whitman bridges. Manifest: `output/philly/FROZEN_v18.json`; check with `uv run python scripts/26_freeze_map.py --name philly --version v18 --verify`. Don't rebuild or edit `output/philly/tiles/v18/`; build v19 instead.
+`philly` v19 is the accepted map, the viewer default (`?v=v19`) and hosted at https://pixelphilly.sstirling.com next to v18. It is v18's look redrawn at 0.2 m per px instead of 0.293, with the 47 hand-modeled 3D landmarks and their rooftop detail; the era flags (`facade_eras`, `front_slopes`, `roof_fit`) stay off. Manifest: `output/philly/FROZEN_v19.json` (161,185 files, 10.65 GB); check with `uv run python scripts/26_freeze_map.py --name philly --version v19 --verify`. Don't rebuild or edit `output/philly/tiles/v19/`; build v20 instead.
+
+## How v19 was built: the 0.2 m/px rebuild (Dec. 1–3)
+
+- **Why 0.2:** the Nov. 25–26 scale test (`docs/building_age_styles.md` §7) showed crisp windows and no new ground problems, at about 2.1 times v18's frames, GPU time and storage. The landmarks could reach the public map only through a full rebuild.
+- **Setup (Dec. 1):** pixel constants that stand for ground sizes became functions of the scale (`projection.scaled_px`), each tested to give v18's value at 0.293. v18's working folders moved to `<region>_v18` names, and the 12 configs were set to 0.2. The GPU job limit went from 4 to 8 hours.
+- **Gate A (Dec. 1):** northwest, 489 frames, as the pilot. Kept as v19's first-drawn region, so it leads every later `--known-area` list and the tile build.
+- **Gate B (Dec. 2–3):** the other 11 regions, one at a time. Lower Northeast ran out of memory on the H100, so the two Northeast regions ran on H200s (`15_joint_sample.py --gpu`). Seams matched or beat v18's in 10 of 11 regions; no fix pass was needed after review. GPU: about $119.42 over 26.8 hours (estimate), against the $93 quoted, because of a price increase, the failed run and the H200's rate.
+- **Gate C (Dec. 3):** Stephen accepted v19 in the local viewer; frozen the same day.
+- **Overlays and viewer:** the occlusion, tree, transit and print builders take `--version` (`src/pixelphilly/versions.py`); the viewer rescales its transit thresholds per version and converts old v18 links.
+- **Gate D (Dec. 3):** uploaded with `output/v19_upload.sh`; every `rclone check` found 0 differences. The bucket is 14.99 GiB, about $0.11 a month in R2 storage (estimate).
+- **Details:** the CHANGELOG entries for Dec. 1 and Dec. 3.
+
+## Previous map: v18, frozen (Nov. 9)
+
+`philly` v18 was the accepted map and viewer default until v19 (Dec. 3); it stays hosted at `?v=v18`. It is v17 plus the 3D-modeled Ben Franklin and Walt Whitman bridges, at 0.293 m per px. Manifest: `output/philly/FROZEN_v18.json`; check with `uv run python scripts/26_freeze_map.py --name philly --version v18 --verify`. Don't rebuild or edit `output/philly/tiles/v18/`.
 
 ## How v18 was built: the 3D suspension bridges (Nov. 9)
 

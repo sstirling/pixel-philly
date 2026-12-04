@@ -895,5 +895,141 @@
    "OSM's 69 m for the strip south of the shaft can't be checked on the LiDAR (the tower's wall spills into it).",
    "The plaza canopy (OSM way 336875906, 10 m) isn't modeled."
   ]
+ },
+ "rooftops": {
+  "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+  "method": "LiDAR-placed (scripts/55_landmark_rooftops.py): cells over 1.5 m above the roof's own height, 1.5 m in from its edge, as polygons of 8 m2 or more simplified to 1 m; parapets from the roof edge's rise.",
+  "structures": [
+   {
+    "ring": [
+     [
+      -75.1685427,
+      39.9548779
+     ],
+     [
+      -75.1683789,
+      39.9548599
+     ],
+     [
+      -75.1683262,
+      39.9548283
+     ],
+     [
+      -75.1685661,
+      39.9548689
+     ],
+     [
+      -75.1685427,
+      39.9548779
+     ]
+    ],
+    "h_m": {
+     "value": 2.74,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 34.8 m2 rooftop structure (output/landmarks/measure/comcast_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_center.json)."
+    }
+   },
+   {
+    "ring": [
+     [
+      -75.1690937,
+      39.9546735
+     ],
+     [
+      -75.1690813,
+      39.9547345
+     ],
+     [
+      -75.1690778,
+      39.9547514
+     ],
+     [
+      -75.1688997,
+      39.9547338
+     ],
+     [
+      -75.1689055,
+      39.9546977
+     ],
+     [
+      -75.1689235,
+      39.9546994
+     ],
+     [
+      -75.169048,
+      39.9547145
+     ],
+     [
+      -75.1690488,
+      39.954711
+     ],
+     [
+      -75.1690518,
+      39.9547112
+     ],
+     [
+      -75.1690628,
+      39.9546432
+     ],
+     [
+      -75.1690637,
+      39.9546392
+     ],
+     [
+      -75.1690986,
+      39.9546437
+     ],
+     [
+      -75.1690937,
+      39.9546735
+     ]
+    ],
+    "h_m": {
+     "value": 6.61,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: median height above the roof of a 85.0 m2 rooftop structure (output/landmarks/measure/comcast_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_center.json)."
+    }
+   }
+  ],
+  "parapets": [
+   {
+    "at": [
+     -75.1685045,
+     39.9548168
+    ],
+    "h_m": {
+     "value": 1.55,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/comcast_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_center.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1684787,
+     39.9549422
+    ],
+    "h_m": {
+     "value": 0.55,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/comcast_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_center.json)."
+    }
+   },
+   {
+    "at": [
+     -75.1688139,
+     39.9548153
+    ],
+    "h_m": {
+     "value": 0.59,
+     "unit": "m",
+     "source": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154",
+     "note": "Measured: parapet rise over the roof (output/landmarks/measure/comcast_center_rooftops.json) (scripts/50_landmark_measure.py, output/landmarks/measure/comcast_center.json)."
+    }
+   }
+  ]
  }
 }

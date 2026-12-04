@@ -1,11 +1,11 @@
-"""Cut one Philadelphia neighborhood out of the v18 map, as print and wallpaper
-images.
+"""Cut one Philadelphia neighborhood out of a map version (--version, default
+v18), as print and wallpaper images.
 
 Method: src/pixelphilly/neighborhoods.py builds the neighborhood's mask in map
 px (ground inside the boundary, buildings by where they stand, using the
 footprints and heights of the map's render scenes in data/processed, trees
 by their trunk; see that module for the rule and its limits). This script crops the
-full-resolution v18 tiles (level 17) to the mask's bounding box, shows the
+version's full-resolution tiles (level 17) to the mask's bounding box, shows the
 map where the mask is set with a 1 px soft (antialiased) edge, and puts it
 on the map's backdrop color (#ccd6e3) with a margin of 6% of the long side.
 The neighborhood's name and the site address go small in the lower-left
@@ -13,14 +13,22 @@ corner, in the bottom margin, with flyover's text boxes
 (scripts/29_flyover.py _text_box and _measure). Assembly is pyvips, so the
 full-resolution image is streamed rather than held in memory.
 
-Outputs: output/philly/prints/v18/<slug>/
-  print.jpg    map px 1:1, the mask's bounding box plus the margin, with text
+Inputs per version: output/philly/tiles/<version>/, the version's occlusion
+and tree overlays (scripts/36 and 40, output/philly/overlays/<version>/,
+built first) and its render scenes (data/processed/<region>_v18/ for v18,
+moved there Dec. 1; data/processed/<region>/ for v19).
+
+Outputs: output/philly/prints/<version>/<slug>/
+  print.jpg    map px 1:1, the mask's bounding box plus the margin, with text.
+               So at v19's 0.2 m/px it is 0.293 / 0.2 = 1.47 times as wide
+               and tall as at v18's 0.293 (2.15 times the pixels); no DPI
+               is written, so there is no physical size to change
   desktop.jpg  5,120 x 2,880, the same composition fitted inside a 6% margin
   phone.jpg    1,290 x 2,796, a crop of the map that fills the screen (phone_rect)
   thumb.webp   600 px on the long side, no text
   preview.webp 1,920 x 1,080, the desktop image downscaled, for the page's
                click-to-enlarge view (a few hundred KB instead of a few MB)
-and output/philly/prints/v18/index.json: per neighborhood built so far, the
+and output/philly/prints/<version>/index.json: per neighborhood built so far, the
 name, slug, area (sq mi, from the boundary), each file's pixel size and
 bytes, cut_by_map_edge (the boundary reaches past the map canvas) and
 touches_top (something kept reaches the top of the work window, so a very
@@ -38,7 +46,7 @@ backdrop), so its edges can show bits of neighboring areas.
 Boundaries: OpenDataPhilly, Philadelphia neighborhoods by Robert Cheetham,
 CC BY 4.0 (data/raw/philadelphia-neighborhoods.geojson).
 
-Usage:
+Usage (add --version v19 for v19; --dry-run prints the paths and stops):
   uv run python scripts/41_neighborhood_prints.py --only "Rittenhouse,Fishtown - Lower Kensington,Chestnut Hill"
   uv run python scripts/41_neighborhood_prints.py --all [--force]
   uv run python scripts/41_neighborhood_prints.py --previews   # preview.webp only, from desktop.jpg
@@ -62,20 +70,35 @@ import pyvips
 from PIL import Image
 
 from pixelphilly import neighborhoods as nb
+from pixelphilly import versions
 from pixelphilly.projection import REPO_ROOT
 
 _spec = importlib.util.spec_from_file_location("flyover", REPO_ROOT / "scripts" / "29_flyover.py")
 fly = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(fly)
 
-VERSION = "v18"
-TILES = REPO_ROOT / "output" / "philly" / "tiles" / VERSION / "map_files" / "17"
-MAP_JSON = REPO_ROOT / "output" / "philly" / "tiles" / VERSION / "map.json"
-OCCLUSION = REPO_ROOT / "output" / "philly" / "overlays" / VERSION / "occlusion_files" / "17"
-TREES_DIR = REPO_ROOT / "output" / "philly" / "overlays" / VERSION / "trees"
-FROZEN = REPO_ROOT / "output" / "philly" / "FROZEN_v18.json"
+def paths(version):
+    """Every version-dependent path, and the credit line naming the version."""
+    return {"VERSION": version,
+            "TILES": versions.map_dir(version) / "map_files" / "17",
+            "MAP_JSON": versions.map_json(version),
+            "OCCLUSION": versions.overlays_dir(version) / "occlusion_files" / "17",
+            "TREES_DIR": versions.overlays_dir(version) / "trees",
+            "FROZEN": versions.frozen_json(version),
+            "OUT": REPO_ROOT / "output" / "philly" / "prints" / version,
+            "CREDIT": ("Neighborhood boundaries: OpenDataPhilly, by Robert Cheetham, CC BY 4.0. "
+                       f"Map: Pixel Philly {version}, pixelphilly.sstirling.com.")}
+
+
+def configure(version):
+    """Point the module-level paths at a version; the functions below read them."""
+    globals().update(paths(version))
+
+
+# v18's paths, as before --version existed; main() calls configure(--version)
+VERSION = TILES = MAP_JSON = OCCLUSION = TREES_DIR = FROZEN = OUT = CREDIT = None
+configure("v18")
 BOUNDARIES = REPO_ROOT / "data" / "raw" / "philadelphia-neighborhoods.geojson"
-OUT = REPO_ROOT / "output" / "philly" / "prints" / VERSION
 TILE = 512
 
 URL = "pixelphilly.sstirling.com"
@@ -89,8 +112,6 @@ THUMB_LONG = 600
 PREVIEW = (1920, 1080)
 FILES = ("print.jpg", "desktop.jpg", "phone.jpg", "thumb.webp", "preview.webp")
 JPEG = {"Q": 92, "subsample_mode": "off", "optimize_coding": True, "strip": True}
-CREDIT = ("Neighborhood boundaries: OpenDataPhilly, by Robert Cheetham, CC BY 4.0. "
-          "Map: Pixel Philly v18, pixelphilly.sstirling.com.")
 
 
 # ---- layout (pure, tested) ---------------------------------------------------
@@ -202,6 +223,11 @@ def make_readers():
         if f"{tx}_{ty}" not in trees:
             return None
         return np.array(Image.open(TREES_DIR / "trees_files" / "17" / f"{tx}_{ty}.png").convert("L"), np.uint8)
+
+    # A tree tile from another scale would put crowns in the wrong place
+    meta = json.loads((TREES_DIR / "trees.json").read_text())
+    if meta["map_version"] != VERSION:
+        raise SystemExit(f"{TREES_DIR / 'trees.json'} is for {meta['map_version']}, not {VERSION}")
 
     return building, tree
 
@@ -318,7 +344,25 @@ def main():
     g.add_argument("--all", action="store_true")
     g.add_argument("--previews", action="store_true", help="only (re)make preview.webp from existing desktop.jpg files")
     ap.add_argument("--force", action="store_true", help="replace existing neighborhood folders")
+    ap.add_argument("--version", default="v18", help="map version (default v18)")
+    ap.add_argument("--dry-run", action="store_true", help="check inputs, print the paths and stop")
     args = ap.parse_args()
+    configure(args.version)
+
+    if args.dry_run:
+        for k in ("TILES", "MAP_JSON", "OCCLUSION", "TREES_DIR", "FROZEN", "OUT"):
+            p = globals()[k]
+            print(f"  {k:9s} {p.relative_to(REPO_ROOT)}  {'ok' if p.exists() else 'MISSING' if k != 'OUT' else 'new'}")
+        print(f"  CREDIT    {CREDIT}")
+        frozen = json.loads(FROZEN.read_text())
+        meta = json.loads(MAP_JSON.read_text())
+        scenes = nb.SceneBuildings(frozen["regions_in_precedence_order"], meta["lattice_origin_px"], version=VERSION)
+        boxes = [b for _, _, bs in scenes.regions for b in bs]
+        folders = sorted({str(b[0].parent.parent.relative_to(REPO_ROOT)) for b in boxes})
+        print(f"  scenes    {len(boxes)} render tiles in {', '.join(folders)}: "
+              f"{'all present' if scenes.available() else 'SOME MISSING'}")
+        print(f"  map       {meta['width']:,} x {meta['height']:,} px at {versions.map_mpp(VERSION)} m/px")
+        return
 
     if args.previews:
         index_path = OUT / "index.json"
@@ -343,7 +387,7 @@ def main():
 
     readers = make_readers()
     frozen = json.loads(FROZEN.read_text())
-    scenes = nb.SceneBuildings(frozen["regions_in_precedence_order"], meta["lattice_origin_px"])
+    scenes = nb.SceneBuildings(frozen["regions_in_precedence_order"], meta["lattice_origin_px"], version=VERSION)
     if not scenes.available():
         print("warning: render scenes (data/processed) missing; buildings go by the column-run rule only")
         scenes = None

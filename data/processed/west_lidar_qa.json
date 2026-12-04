@@ -789,12 +789,12 @@
       "h": 69.49
     }
   ],
-  "trees_in_scene": 20315,
-  "render_tiles": 15,
-  "max_ground_texture_px": 12544,
-  "uv_fit_max_residual_m": 9.009350389307983e-05,
+  "trees_in_scene": 19426,
+  "render_tiles": 27,
+  "max_ground_texture_px": 9728,
+  "uv_fit_max_residual_m": 5.182337753420524e-05,
   "ground_median_filter_px": 5,
-  "frames": 158,
+  "frames": 318,
   "lidar_buildings_shaped": 43948,
   "lidar_fallback_single_height": 219,
   "lidar_parts": 81511,
@@ -846,7 +846,7 @@
   "facade_osm_items": 22,
   "facade_street_fronts": 35457,
   "facade_unmatched": "plain walls (no facade)",
-  "lawn_corrected_px": 96642609,
-  "lawn_park_px": 151597931,
-  "lawn_woods_px": 14171174
+  "lawn_corrected_px": 110866839,
+  "lawn_park_px": 174736196,
+  "lawn_woods_px": 17533184
 }

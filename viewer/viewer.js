@@ -16,18 +16,22 @@
 // the screen is filled with map detail rather than the edges of the data; the
 // home button still shows the whole city.
 
-import { inBounds, lonLatToPx } from "./projection.js";
-import { createTransitLayer } from "./transit.js";
+// The ?v=19 queries pair this file with the v19 modules: the hosted site lets
+// browsers keep viewer files for hours, and an older cached projection.js or
+// transit.js lacks the exports v19 needs (convertPx, mapMpp, setMapScale).
+// Bump them whenever a module's exports change.
+import { convertPx, inBounds, lonLatToPx, mapMpp } from "./projection.js?v=19";
+import { createTransitLayer } from "./transit.js?v=19";
 import { createWeatherLayer } from "./weather.js";
 import { addInertia } from "./inertia.js";
 
 const params = new URLSearchParams(location.search);
-// Default: the accepted map (output/philly/FROZEN_v18.json, accepted Nov. 9,
-// 2026: v17 plus the 3D-modeled Ben Franklin and Walt Whitman bridges).
+// Default: the accepted map (output/philly/FROZEN_v19.json, accepted Dec. 3,
+// 2026: v18's look redrawn at 0.2 m per px, with the 47 3D-modeled landmarks).
 // Older versions stay reachable with ?v=... (and ?area=...) where their tiles
-// are served: locally, every version. The hosted site serves v18 only (v17
-// was taken off the bucket Nov. 19, 2026, to stay in R2's free 10 GB).
-const DEFAULT_VERSION = "v18";
+// are served: locally, every version. The hosted site serves v18 and v19 (v17
+// was taken off the bucket Nov. 19, 2026).
+const DEFAULT_VERSION = "v19";
 let area = params.get("area") || "philly";
 let version = params.get("v") || DEFAULT_VERSION;
 // The offline copy (scripts/27_offline_copy.py) sets <html data-offline="1">:
@@ -50,10 +54,12 @@ if (!mapRes.ok && (version !== DEFAULT_VERSION || area !== "philly")) {
 }
 const meta = await mapRes.json();
 if (versionNote) status.textContent = versionNote;
-// The live transit layer (transit.js) runs on v18 only: its building masks
-// are v18's. Off in the offline copy (it needs the network) and with ?live=off.
+// The live transit layer (transit.js) runs on the versions that have their own
+// building masks, tree mask, route shapes and sprites (scripts/35-37, 40 with
+// --version). Off in the offline copy (it needs the network) and with ?live=off.
+const TRANSIT_VERSIONS = new Set(["v18", "v19"]);
 const liveParam = params.get("live");
-const transitOn = area === "philly" && version === "v18" && !offline && liveParam !== "off";
+const transitOn = area === "philly" && TRANSIT_VERSIONS.has(version) && !offline && liveParam !== "off";
 // map.json's credits are frozen with the map, so the transit credit is added here
 const TRANSIT_CREDIT = " Live transit: vehicle positions and schedules from SEPTA; tunnels © OpenStreetMap contributors.";
 // Live weather: the same places as transit (it needs the network). ?weather=off
@@ -67,7 +73,9 @@ document.title = `Pixel Philly: ${meta.label}`;
 
 // City Hall, at 4 map px per screen px: about 2 km of Center City across a
 // laptop screen. y is nudged up so the tower, not its hidden base, is centered.
-const START_VIEW = { lon: -75.16355, lat: 39.9524, dy: -300, z: 0.25 };
+// Tuned on v18 (0.293 m per px); scaled so every version opens on the same ground.
+const START_K = 0.293 / mapMpp(meta);
+const START_VIEW = { lon: -75.16355, lat: 39.9524, dy: -300 * START_K, z: 0.25 / START_K };
 
 const viewer = OpenSeadragon({
   element: document.getElementById("map"),
@@ -102,19 +110,32 @@ function updateSmoothing() {
 viewer.addHandler("animation", updateSmoothing);
 viewer.addHandler("animation-finish", updateSmoothing);
 
-// --- deep links: #x=<image px>&y=<image px>&z=<image zoom> ---------------
+// --- deep links: #v=<version>&x=<image px>&y=<image px>&z=<image zoom> ------
+// Coordinates are in one version's map px. Links made before v19 have no v and
+// are v18's; a link from another version is converted to the same ground
+// (projection.js convertPx), so old shared links keep working.
 function readHash() {
   const h = new URLSearchParams(location.hash.slice(1));
   const x = parseFloat(h.get("x")), y = parseFloat(h.get("y")), z = parseFloat(h.get("z"));
-  return Number.isFinite(x) && Number.isFinite(y) && Number.isFinite(z) ? { x, y, z } : null;
+  return Number.isFinite(x) && Number.isFinite(y) && Number.isFinite(z) ? { x, y, z, v: h.get("v") || "v18" } : null;
+}
+async function inThisMap(start) {
+  if (start.v === version || area !== "philly") return start;
+  try {
+    const r = await fetch(`../output/philly/tiles/${encodeURIComponent(start.v)}/map.json`);
+    return r.ok ? convertPx(start, await r.json(), meta) : null;
+  } catch {
+    return null;
+  }
 }
 function goTo({ x, y, z }, immediately = false) {
   const vp = viewer.viewport;
   vp.zoomTo(base0().imageToViewportZoom(z), null, immediately);
   vp.panTo(base0().imageToViewportCoordinates(x, y), immediately);
 }
-viewer.addHandler("open", () => {
-  const start = readHash();
+viewer.addHandler("open", async () => {
+  const hashed = readHash();
+  const start = hashed && (await inThisMap(hashed));
   if (start) goTo(start, true);
   else if (inBounds(meta.fit, START_VIEW.lon, START_VIEW.lat)) {
     const [x, y] = lonLatToPx(meta.fit, START_VIEW.lon, START_VIEW.lat);
@@ -127,7 +148,7 @@ viewer.addHandler("animation-finish", () => {
   if (!base0()) return;
   const c = base0().viewportToImageCoordinates(vp.getCenter());
   const z = base0().viewportToImageZoom(vp.getZoom());
-  history.replaceState(null, "", `#x=${Math.round(c.x)}&y=${Math.round(c.y)}&z=${z.toFixed(3)}`);
+  history.replaceState(null, "", `#v=${version}&x=${Math.round(c.x)}&y=${Math.round(c.y)}&z=${z.toFixed(3)}`);
 });
 
 // --- live transit -----------------------------------------------------------

@@ -54,7 +54,29 @@ from pixelphilly.projection import REPO_ROOT, area_dir, area_setup, load_config
 from pixelphilly.qa import seam_ratio_lines
 from pixelphilly.windows import WIN, two_grids
 
-H100_PER_HOUR = 3.95  # Modal list price, Oct. 20, 2026; estimate only
+# Modal list prices per GPU-second (modal.com/pricing, read Dec. 3, 2026;
+# H100 was $3.95/hour on Oct. 20). Estimates only: container start, CPU and
+# memory are billed too. The H200 (141 GB) is for regions whose canvas
+# tensors don't fit an 80 GB H100 (lower_northeast ran out of memory, Dec. 3)
+GPU_PER_SECOND = {"H100": 0.001192, "H200": 0.001386}
+
+
+def gpu_cost(seconds, gpu="H100"):
+    if gpu not in GPU_PER_SECOND:
+        raise ValueError(f"no price for GPU {gpu!r}; known: {sorted(GPU_PER_SECOND)}")
+    return seconds * GPU_PER_SECOND[gpu]
+
+
+def run_gpu(info):
+    """The GPU a detached run used; runs started before --gpu were all H100."""
+    return info.get("gpu", "H100")
+
+
+def sampler_cls(modal, gpu):
+    """AreaSampler on the chosen GPU. H100 is the deployed default, so it
+    stays untouched; another GPU is a per-call override of the same class."""
+    cls = modal.Cls.from_name("pixel-philly", "AreaSampler")
+    return cls if gpu == "H100" else cls.with_options(gpu=gpu)
 CROP = (4224, 2176, 1792)  # mosaic x, y, size: centered on the corner of frames (4,2)-(5,3)
 # Where N Broad St crosses the North/South Philly boundary (lat 39.975),
 # approximate: the default center of the --only-near-known boundary test
@@ -84,6 +106,8 @@ def main():
     ap.add_argument("--collect", action="store_true", help="fetch a run started with --detach")
     ap.add_argument("--volume", action="store_true",
                     help="--full only: large areas; frames go through the pp-runs Volume (implies --detach)")
+    ap.add_argument("--gpu", default="H100", choices=sorted(GPU_PER_SECOND),
+                    help="--full --volume only: the GPU for the drawing job (H200 for canvases too big for an H100)")
     ap.add_argument("--known-area", help="--volume only: areas already drawn next to this one, comma list in "
                     "precedence order (e.g. south_lidar,north_lidar)")
     ap.add_argument("--plan-only", action="store_true",
@@ -117,6 +141,8 @@ def main():
         ap.error("--known-area and --only-near-known need --full --volume")
     if args.only_near_known is not None and not args.known_area:
         ap.error("--only-near-known needs --known-area")
+    if args.gpu != "H100" and not (args.full and args.volume):
+        ap.error("--gpu needs --full --volume")
     if args.landmarks and not (args.full and args.volume):
         ap.error("--landmarks needs --full --volume")
     if args.landmarks and args.known_area:
@@ -162,7 +188,7 @@ def main():
     if args.full and args.volume:
         start_volume_run(cfg, args.name, prompt, {k: v for k, v in common.items() if k != "prompt"}, known,
                          args.known_ramp, args.repair_width_px, args.repair_sigma,
-                         landmark_baseline=args.landmark_baseline if args.landmarks else None)
+                         landmark_baseline=args.landmark_baseline if args.landmarks else None, gpu=args.gpu)
         return
     editor = modal.Cls.from_name("pixel-philly", "Editor")()
     mosaic = Image.open(area_dir(cfg, "renders", "mosaic.png")).convert("RGB")
@@ -211,7 +237,7 @@ def main():
                    "pass": bool(verdict), "wall_seconds": round(wall, 1)}
         (out_dir / "result.json").write_text(json.dumps(summary, indent=2) + "\n")
         log_run({"run": f"15_joint_sample test {args.name}", "gpu": "H100", "wall_seconds": round(wall, 1),
-                 "estimated_cost_usd": round(wall / 3600 * H100_PER_HOUR, 2)})
+                 "estimated_cost_usd": round(gpu_cost(wall), 2)})
         print(json.dumps({k: (v if not isinstance(v, dict) else {kk: vv for kk, vv in v.items() if kk != "sigmas"})
                           for k, v in summary.items()}, indent=2))
         return
@@ -325,7 +351,7 @@ def landmark_plan(cfg, payload, baseline):
 
 
 def start_volume_run(cfg, name, prompt, settings, known=None, ramp=0, repair_width_px=200, repair_sigma=0.6,
-                     landmark_baseline=None):
+                     landmark_baseline=None, gpu="H100"):
     """Upload the area's render frames to the pp-runs Volume and start
     AreaSampler.joint_volume detached (large areas: ~45 min). With `known`
     (plan_known), the known area's drawn frames go up too, under this
@@ -361,7 +387,7 @@ def start_volume_run(cfg, name, prompt, settings, known=None, ramp=0, repair_wid
         if lm is not None:
             for s, r in refs.items():
                 batch.put_file(str(REPO_ROOT / lm["landmarks"][s]["local_path"]), r)
-    sampler = modal.Cls.from_name("pixel-philly", "AreaSampler")()
+    sampler = sampler_cls(modal, gpu)()
     # landmarks is only passed when used, so the default call is unchanged
     call = sampler.joint_volume.spawn(cfg["name"], name, payload, cfg["camera"]["frame_px"], prompt,
                                       known_frames=known_names or None, known_ramp_cells=ramp,
@@ -369,7 +395,7 @@ def start_volume_run(cfg, name, prompt, settings, known=None, ramp=0, repair_wid
                                       **({"landmarks": lm_arg} if lm_arg else {}), **settings)
     out_dir = area_dir(cfg, "joint", name)
     out_dir.mkdir(parents=True, exist_ok=True)
-    info = {"call_id": call.object_id, "volume": True, "prompt": prompt, "settings": settings,
+    info = {"call_id": call.object_id, "volume": True, "gpu": gpu, "prompt": prompt, "settings": settings,
             "started_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
     if known:
         info["known"] = {"area": known["area"], "areas": known["areas"], "run": known["name"], "stage": known["stage"],
@@ -424,9 +450,10 @@ def collect(cfg, name):
              **({"landmark_plan": info["landmarks"], "landmark_safety": safety} if safety is not None else {})},
             indent=2) + "\n")
         wall = res["total_seconds"]
-        log_run({"run": f"15_joint_sample volume {cfg['name']}/{name}", "gpu": "H100", "wall_seconds": wall,
-                 "estimated_cost_usd": round(wall / 3600 * H100_PER_HOUR, 2)})
-        print(f"done in {wall / 60:.1f} min (~${wall / 3600 * H100_PER_HOUR:.2f}); {res['windows']} windows, "
+        gpu = run_gpu(info)
+        log_run({"run": f"15_joint_sample volume {cfg['name']}/{name}", "gpu": gpu, "wall_seconds": wall,
+                 "estimated_cost_usd": round(gpu_cost(wall, gpu), 2)})
+        print(f"done in {wall / 60:.1f} min on {gpu} (~${gpu_cost(wall, gpu):.2f}); {res['windows']} windows, "
               f"{res['forwards']} forwards, peak {res['peak_gb']} GB; {len(names)} frames in {frame_dir}")
         return
     # Server-side time; container start and weight loading add ~1-2 min
@@ -482,8 +509,8 @@ def finish_full(cfg, name, res, wall, prompt, settings):
     (out_dir / "result.json").write_text(json.dumps({"area": cfg["name"], "settings": settings,
                                                      "prompt": prompt, **res, "wall_seconds": round(wall, 1)}, indent=2) + "\n")
     log_run({"run": f"15_joint_sample full {cfg['name']}/{name}", "gpu": "H100", "wall_seconds": round(wall, 1),
-             "estimated_cost_usd": round(wall / 3600 * H100_PER_HOUR, 2)})
-    print(f"done in {wall / 60:.1f} min (~${wall / 3600 * H100_PER_HOUR:.2f}); "
+             "estimated_cost_usd": round(gpu_cost(wall), 2)})
+    print(f"done in {wall / 60:.1f} min (~${gpu_cost(wall):.2f}); "
           f"{res['windows']} windows, {res['forwards']} forwards, peak {res['peak_gb']} GB; frames in {frame_dir}")
 
 

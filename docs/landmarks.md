@@ -291,6 +291,29 @@ Colors are measured from the picked photos except where a photo's cast makes tha
 - **Academy of Natural Sciences:** the brick wing's hipped roof survived the drawing; no change.
 - **PAFA:** taller buildings to its south hide most of it from this camera; no change.
 
+## Rooftop detail (Dec. 1)
+
+The Phase 4 test drawings showed that a plain model draws as plainly as it renders. Wanamaker's roof was one flat color with two hand-placed boxes, where the v18 building it replaced had sampled the aerial's bulkheads and vents. The models keep fixed-color roofs, since only bridge decks take the aerial. Stephen chose to add the detail as geometry and paint (Dec. 1).
+
+- **Flat roofs** (`pixelphilly.landmark_rooftops.flat_caps`): a model's fixed-color prism tops of at least 150 m² left exposed, after cutting out every prism and facet standing on or rising over them. Bridge decks are excluded, and so are thin rings such as cornices (a top mostly narrower than 4 m).
+- **Measured** (`scripts/55_landmark_rooftops.py`, output `output/landmarks/measure/<slug>_rooftops.json`), on the area's 0.5 m LiDAR grid:
+  - **Roof reference:** the roof's own height is the 30th percentile of its cells. Heights are read above that surface, not above the model's cap, so a cap a little off the LiDAR still gets each box's true height.
+  - **Structures:** cells more than 1.5 m above the roof and at least 1.5 m in from its edge and from anything the model stands on it. They become polygons of 8 m² or more, smoothed and simplified to 1 m, each with its median height.
+  - **Reported, not added:** a mass over half the roof (the roof's height was misread) or over 15 m tall (a tower the model should hold) is listed as `skipped`.
+  - **Parapets:** the 75th-percentile rise of a band 0.25–1.25 m inside the roof's edge, kept from 0.5 to 3 m. A parapet of a fixed size on every roof was tried first, and it pushed Reading Terminal past its measured height.
+- **Into the configs:** `dossier_lib.write` adds a `"rooftops"` block (`structures` with `ring` and `h_m`, and `parapets` with `at` and `h_m`, each height a LiDAR record) whenever the measure exists. Rerun the dossier scripts after 55.
+- **Built** (`landmarks3d.build_one`, any kit; `rooftops=False` skips it):
+  - each structure is a box on the flat roof that holds its centroid;
+  - each measured parapet is a 0.4 m wall ring (`parapet_wall`), unless the dossier already has one.
+- **Drawing conventions, not measured:** these give the drawing model texture to keep.
+  - **Membrane panels:** strips 3 m wide (an estimate, the width of a single-ply roofing roll) along the roof's long axis, alternating the roof color at 96% and 104%.
+  - **Box colors:** walls at 80% of the roof color, tops at 105%.
+  - **Opt-out:** `"roof_finish": false` in a dossier turns the panels off.
+- **Tests:**
+  - `tests/test_landmark_rooftops.py`: synthetic roofs, and Wanamaker's built model.
+  - Tests of a kit's recorded top build without the rooftop pass (`rooftops=False`), because the rooftop structures stand above the recorded roof plane.
+- **Review:** `uv run python scripts/51_landmark_review.py --rooftops` writes `output/landmarks/review_rooftops/index.html`. Spots are re-rendered by `output/landmarks/run_rooftop_spots.sh`, and the old renders are kept in `renders_pre_rooftops/`.
+
 ## Phase 4: into the regions (Nov. 30)
 
 Stephen chose to wire the 47 models into the map's region configs now and check them at the regions' 0.293 m per pixel, with a few test drawings. Nothing is merged into the map: the landmarks reach the public map in the 0.2 m/px v19 rebuild, which has its own plan.
@@ -305,7 +328,7 @@ Stephen chose to wire the 47 models into the map's region configs now and check 
   - **Water-level bridge bands and deck masks:** `bridges.lines_for` clips the landmark bridges' painted-out decks (`bridges.landmark_corridor_for`) out of these, as it does the v18 structures. There the photo deck is river now and should be repainted like river. This applies to the spots too.
   - **Tiled builds:** each render tile takes the facets and tubes within its reach. `tests/test_landmark_region_wiring.py` checks that no landmark piece is dropped at a reach edge.
   - **Woods trees:** they skip every building footprint, landmark parts included.
-- **Tree tints (accepted Nov. 30):** `render/render.js` tints trees from one fixed random sequence in list order. A landmark that drops even one woods tree changes the tint of every later tree in the same render tile, so frames outside a landmark's list can change. In north_lidar, 10 of 37 control frames changed, up to about 207,000 px, with the same tree positions, identical masks and a mean shift of about 8 color levels. Stephen accepted this. Seeding each tree's tint from its position would fix it, but that is a `render.js` change and would retint every tree on the map, so it waits for the 0.2 m/px rebuild plan.
+- **Tree tints (accepted Nov. 30):** `render/render.js` tints trees from one fixed random sequence in list order. A landmark that drops even one woods tree changes the tint of every later tree in the same render tile, so frames outside a landmark's list can change. In north_lidar, 10 of 37 control frames changed, up to about 207,000 px, with the same tree positions, identical masks and a mean shift of about 8 color levels. Stephen accepted this. **Fixed Dec. 1, 2026:** each tree's tint is now a hash of its own position rounded to 0.1 m, so dropping or adding a tree changes only that tree's pixels (`tests/test_render_trees.py`). This retints every tree once; it lands with the v19 0.2 m/px rebuild, which redraws every tree anyway. v18 tiles are unchanged.
 - **Bridge-shadow fill reaches past the model:** `bridge_shadows` fills river pixels in a zone around each motorway span. Skipping the landmark spans changes that zone's pixels, which can lie outside the frames `54_landmark_frames.py` lists (south_lidar `frame_25_26` near Girard Point: 43,873 px, the photo's shoreline shadows now show). Intended.
 - **Results (Nov. 30):** all eight regions rebuilt and pass 09; per-region counts are in the CHANGELOG. Review sheet: `output/landmarks/review_regions/index.html`.
 - **Frames:** `scripts/54_landmark_frames.py` lists the frames each region's landmarks change, plus a control ring of their neighbors, in `output/landmarks/phase4/frames.json`. `06_render.py --only` takes a comma list.

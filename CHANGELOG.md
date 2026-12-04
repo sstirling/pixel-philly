@@ -1,5 +1,112 @@
 # Changelog
 
+## 2026-12-03: v19 drawn, frozen and published (Gates B, C and D)
+
+- **Gate B, the main drawing (go from Stephen):** the 11 regions after the northwest pilot were drawn as run `qwen_joint_light8_fac_v19`, one at a time, each with `--known-area` listing the regions already drawn. Northwest comes first in that list, and in the tile build, because it was drawn first; listing it last made Roxborough's plan look up northwest's frames in Germantown's folder ("111 drawn known frames missing"). South Philly was drawn without a known area, as in v18, because none of its frames sit on northwest's. Each region was collected, repainted (`10_repaint_water.py --invented-water fix`) and scored by the scratch QA script before the next one started (`output/v19_after_draw.sh`).
+- **GPU choice (`15_joint_sample.py --gpu`):** the drawing job's full-canvas tensors scale with a region's bounding box, not its frame count. Lower Northeast's repair pass ran out of memory on the 80 GB H100 ("Tried to allocate 2.25 GiB") after about 2.9 hours; nothing was collected. Stephen chose the H200 (141 GB) for the two Northeast regions. `--gpu H200` swaps the GPU for that one job through `modal.Cls.with_options`; the model, prompt, seed and settings are unchanged, and the default stays H100. `call.json` records the GPU, and collect prices each run at its own GPU's rate. Peak memory: Lower Northeast 89.3 GB, Upper Northeast 111.7 GB. New `tests/test_gpu_choice.py` (5).
+- **Rate correction:** `15_joint_sample.py` priced the H100 at $3.95 an hour, the rate from Oct. 20. [Modal's pricing page](https://modal.com/pricing) (read Dec. 3) lists $0.001192 a second for the H100 (about $4.29 an hour) and $0.001386 for the H200. The script now uses those. Five older scripts still carry $3.95 (`12`, `20`, `23`, `25_clean_v2`, `src/pixelphilly/region_runner.py`); none is part of the v19 drawing.
+- **GPU spend for v19 (estimates, from `output/gpu_runs.jsonl` at the current rates):** $119.42 over 26.8 GPU-hours, including the northwest pilot ($5.89) and the failed Lower Northeast H100 run ($12.52). The Gate B quote was about $93 for the main drawing; the difference is the price change, the failed run and the H200's higher rate. No fix pass was run, so none of the $30–50 reserve was spent.
+- **Results per region (v19 against the same region's v18 drawing):**
+
+  | Region | Frames drawn | Seam ratio v19 / v18 | Invented-water spots repaired v19 / v18 | Cost (estimate) |
+  |---|---|---|---|---|
+  | south_lidar | 1,391 | 1.052 / 1.155 | 67 / 28 | $16.11 |
+  | north_lidar | 423 | 1.014 / 1.065 | 12 / 10 | $5.54 |
+  | upper_north_lidar | 419 | 1.029 / 1.109 | 20 / 6 | $6.00 |
+  | west_lidar | 277 | 1.045 / 1.097 | 8 / 11 | $3.97 |
+  | west_north | 234 | 1.000 / 1.254 | 16 / 8 | $5.41 |
+  | southwest | 546 | 1.023 / 1.211 | 35 / 12 | $10.18 |
+  | germantown | 305 | 1.028 / 1.153 | 15 / 27 | $7.63 |
+  | east_riverfront | 408 | 1.044 / 1.160 | 14 / 13 | $5.76 |
+  | roxborough | 212 | 1.032 / 1.093 | 12 / 22 | $8.02 |
+  | lower_northeast | 996 | 1.013 / 1.104 | 55 / 23 | $13.94 (H200) |
+  | upper_northeast | 1,154 | 1.013 / 0.999 | 190 / 123 | $18.45 (H200) |
+
+  Seams are as good as or better than v18's everywhere except Upper Northeast (slightly worse). Invented-water counts are higher, as expected with about 2.1 times the frames; every spot was repaired automatically. Invented color stayed at 0.02–0.12% of pixels per region.
+- **Review before fix passes, and why none was run:**
+  - 221 frames in four regions shifted more than 1 px by the registration measure. 220 are open water, where rippled river makes the measure fail (it did in v18 too; the largest "shifts," about 500 px, are all over water). The one land frame, southwest frame_26_26, is 2 px and lines up with its render.
+  - southwest frame_44_21: the dark channel repainted as water is a mapped creek; the render shows a green channel there.
+  - lower_northeast frame_40_29: the drawing put a brick building on the Delaware next to the Tacony-Palmyra Bridge. The water repaint already replaced it with water; the bridge, piers and shadow are intact.
+  - Landmarks checked against their renders: Comcast Center, Liberty Place, 30th Street Station, Eastern State, Baptist Temple, Barbelin Hall, the Strawberry Mansion, Falls, Platt, Girard Point and Tacony-Palmyra bridges.
+- **Tiles:** `16_build_tiles.py --version v19 --with-photo`, northwest first. 6,854 cells; 120,832 x 131,072 px; 80,590 illustration tiles (9.1 GB) and 80,590 photo tiles (1.5 GB); 25.6 minutes. Region joins (`25_join_seams.py`, `output/philly/join_seams_v19.json`): 519 joins, median ratio 2.55 (v18: 2.45), top tenth 3.89 (v18: 3.92), worst 8.50 (v18: 10.32). The worst two (East Riverfront to Lower Northeast; South Philly to Southwest at the refinery) are texture changes along a straight line, like v18's.
+- **Gate C:** Stephen accepted v19 in the local viewer (Dec. 3). Frozen: `output/philly/FROZEN_v19.json`, 161,185 files, 10.65 GB, `--verify` OK.
+- **Overlays take a version:** new `src/pixelphilly/versions.py` (each version's paths and scale; v18's scale is fixed at 0.293, later versions' scale comes from the region configs and is checked against the map's own lon/lat fit). `36_build_occlusion.py`, `40_build_tree_mask.py`, `35_build_transit.py`, `37_vehicle_sprites.py` and `41_neighborhood_prints.py` take `--version` (default v18); v18's paths, constants and outputs are unchanged (the v18 sprite sheet regenerates byte for byte).
+  - Occlusion reads `output/<region>_v18/masks*` for v18 and `output/<region>/masks` for v19, and refuses a folder whose frames don't match the version's lattice. Built for v19: 79,296 tiles, 76 MB (`output/philly/overlays/v19/`).
+  - Tree mask: ground-size constants scale with the map (growth 3→4 px, crown area 8–6,000→17–12,877 px, trunk 4→6 px, window pad 64→94 px, outline evidence 15→22, minimum 12→26 px); outline kernels and the 0.6 outline density stay, because the model draws outlines at about the same pixel width at both scales (measured: 2.55 px in v18, 2.89 in v19). Built for v19: 23,946 tiles with canopy, 70 MB. Known false hit: part of the cooler-green lawn along Kelly Drive is taken as canopy; it stops at the road edge, so vehicles are at most clipped at a lawn's edge.
+  - Transit routes for v19: `output/philly/transit/v19/v202611010/` (158 routes); sprites at 0.2 m/px: `output/philly/transit/v19/sprites.*`.
+  - Prints: paths and credit line take the version; `SceneBuildings` pins the scale and reads v18's archived scene index for v18. v19 prints are not built yet: two constants in `neighborhoods.py` (`TREE_REACH_PX = 36`, `TREE_VOTE_PX = 6`) are in px and await a decision; at 0.2 the full prints are 1.47 times as wide and tall (about 3.6–4 GB in all, estimate).
+- **Viewer:**
+  - `viewer.js`: v19 is the default; live transit runs on v18 and v19; the opening view is scaled so every version opens on the same ground.
+  - Links: `#x/y/z` links are map px, so a v18 link opened on v19 would land elsewhere. New links carry their version (`#v=v19&x=…`); a link with no version is read as v18 and converted (`projection.js` `convertPx`: shift to the shared projection origin, rescale by the meters-per-pixel ratio, shift into the other lattice). Checked within 1 px at City Hall, Germantown and the Navy Yard (`tests/test_viewer.py`).
+  - `transit_core.js`: the map-px thresholds (snap, rail snap, other-line cost, backtrack, glide, hop, extend-join and the wrong-way cost) stand for ground distances, so `setMapScale` rescales them from the sprite sheet's meters per pixel (1.465 times at v19). `transit.js` loads each version's routes, sprites and overlays and scales its zoom thresholds and edge margin the same way. Headless check: at the default view, v18 and v19 draw the same 15 vehicles over the same ground; no console errors, no missing files.
+  - `about.html`: version line, frame count (about 6,900), a line on the 47 landmarks, and, at Stephen's request, a credit line for the Creative Commons reference photos used for the landmarks (13 CC BY photographers, and Mr. Matté's CC BY-SA photo for the Tacony-Palmyra Bridge's colors only).
+  - Tests: 1,290 passed, 92 skipped (the inertia test deselected).
+- **Gate D, R2 price (Cloudflare's [R2 pricing page](https://developers.cloudflare.com/r2/pricing/), dated Oct. 30):** $0.015 per GB-month past the free 10 GB, rounded up to the next GB; egress free. The bucket held 6.34 GiB (87,476 objects); v19 adds about 10.8 GiB, for about 17.2 GiB (18.4 GB), or about $0.14 a month (estimate). Stephen gave the go to upload and make v19 the default.
+- **Upload (Dec. 3, 9:02–9:47 p.m., `output/v19_upload.sh`, log `output/philly/v19_upload.log`):** v19 tiles, overlays (occlusion tiles immutable; `trees.json` cached a day, as v18's), transit (cached an hour), then `map.dzi` and `map.json`, then `rclone check` (tiles 80,593, overlays 103,246, transit 162 files: 0 differences each), then the viewer (0 differences). The photo layer isn't uploaded. Bucket after: 271,477 objects, 14.99 GiB (16.1 GB), so about $0.11 a month (estimate; 7 billed GB past the free 10). The estimate above counted the photo layer, which stays local.
+- **Cached viewer files:** the zone lets browsers keep viewer files for 4 hours, so a returning visitor could pair a new module with an old cached one that lacks its new exports. `viewer.js` and `transit.js` import the changed modules as `projection.js?v=19`, `transit.js?v=19` and `transit_core.js?v=19`, which always fetch the new copies. Bump the query when a module's exports change.
+- **Live check (headless Chromium against https://pixelphilly.sstirling.com, 9:49 p.m.):** the default opens v19 and draws live vehicles; `?v=v18` opens v18 with vehicles; an old v18 link (`#x=54201&y=60844&z=1`, City Hall) opens on City Hall in v19 (`#v=v19&x=78483&y=89858`). No console errors or failed requests.
+
+## 2026-12-01: v19 rebuild, setup at 0.2 m/px and the northwest pilot (Gate A)
+
+- **Plan (approved by Stephen, Dec. 1):** v19 is v18's look at 0.2 m/px plus the 47 landmarks and their rooftop detail. The era flags stay off. v18 and v19 both stay hosted. The work runs through four gates: A, the northwest pilot; B, the main drawing; C, local acceptance; D, the upload.
+- **Pixel constants that mean ground size now scale with the camera:** new `projection.scaled_px(v18_px, mpp, power)` and `V18_MPP = 0.293`. At 0.293 it returns the v18 value exactly.
+  - Uses: `qa.alignment_failed` (the 5,000 px building limit, area-scaled), `region_runner.evaluate_gates`, `09_check_alignment.py`, and `10_repaint_water.py`'s water margin, pool radius, courtyard reach and minimum area (passed into `invented_water.courtyard_lawn`).
+  - Left for the overlay step: `neighborhoods.py`, `40_build_tree_mask.py` and `palette.remove_specks`. Left alone because they don't depend on scale in a way that matters: transit `SIMPLIFY_PX`, bridges `RING_PX` and trainset `SPECK_MEDIAN_PX`.
+  - New `tests/test_scale_px.py` (4).
+- **GPU job limit:** `AreaSampler` in `gpu/modal_app.py` now times out at 8 hours, up from 4. At about 10 s a frame, south_lidar's 1,391-frame lattice alone needs about 3.9 hours.
+- **v18 working folders kept:** for all 12 regions, `output/<region>/` moved to `output/<region>_v18/`, and `data/processed/<region>`, `<region>_qa.json` and `<region>_tiles.json` moved to `_v18` names. The LiDAR grids and the fetch caches stay where they are and are reused. `output/philly/tiles/v18/` and `FROZEN_v18.json` are untouched.
+- **Configs:** the 12 region configs are set to `"meters_per_pixel": 0.2`. Nothing else changed.
+- **Landmark wiring recomputed at the 0.2 lattices** (`49_landmark_index.py`): Tacony-Palmyra now belongs to lower_northeast only, and Falls Bridge to upper_north_lidar and roxborough. The `landmarks3d` lists drop falls_bridge from north_lidar and west_north, and tacony_palmyra_bridge from east_riverfront.
+- **Tests pinned to v18's scale:** `test_landmark_regions` (the Tacony assertion is now scale-dependent), `test_city_clip`, `test_roofs` and `test_occlusion` (which now reads the `_v18` folders). 1,242 passed.
+- **Size at 0.2 (lattice counts):** 8,711 frames across the 12 region lattices, and 6,854 unique frames on the finished map (v18: 3,254).
+- **Cost (estimate):** a region's GPU run is billed for its whole lattice, including frames a neighbor already drew. v18's northwest run took 2,516 s and cost $2.76 for 244 lattice frames, 35 of them new. At $0.0113 a lattice frame, the main drawing is about $98; with a $30–50 reserve for fix passes, about $128–148.
+- **Northwest pilot:**
+  - CPU: 05, 06 (mosaic 43,008 × 31,744 px), 06 mask, 09 (PASS; 439 frames checked, IoU min 0.9593, mean 0.9842) and 18. Log: `output/northwest/v19_build.log`.
+  - GPU (Stephen's go, Dec. 1): 489 frames drawn without known areas as run `qwen_joint_light8_fac_v19`. The new run name keeps v18's outputs on the Modal volume. Estimate about $5.50.
+  - **Result:** 489 frames in 82.3 min, about $5.42 (10.1 s a frame, the same as v18). Repaint (`10_repaint_water.py --invented-water fix`): 93 invented-water blobs repaired in 82 frames, 18 exempt; 3 bridge-band frames. Log: `output/northwest/v19_repaint.log`.
+  - **Quality against v18** (frame-by-frame version of `48_scale_test`'s measures): seam 1.02 (v18 northwest 1.065, Germantown 1.153, Roxborough 1.093); flat share 0.581 (0.584); invented color 0.22% (0.39%); max shift 1 px in every frame (same).
+  - **Invented water is higher:** 93 blobs and about 14,800 m² repaired, against 55 blobs and about 10,900 m² over v18's northwest, Germantown and Roxborough together, which cover about twice the ground. The largest are outside the city line, where the model drew the gray fill as river; the repaint clears those. Two repairs are worse than v18 at the same ground: a real pond that the aerial shows (`frame_14_16`) was erased to an outline, and part of Wissahickon Creek (`frame_21_21`, `frame_21_22`) was filled with a flat green rectangle. Both fixed the same day (below).
+  - **Fix 1, review holds follow the scale:** `config/invented_water_holds.json` boxes were reviewed in each region's v18 mosaic px, and at 0.2 the same px are other ground, so every hold missed its blob. The pond was northwest's reviewed hold (estate garden pond, Nov. 4). The file now records `"_meters_per_pixel": 0.293`, and `10_repaint_water.load_holds` converts each box to the config's mosaic: the camera is a pure scale about the shared projection origin, so screen px scale by 0.293/0.2 and shift by each lattice's origin, with corners rounded outward. In the pilot this restored the pond and three held backyard pools. New `tests/test_invented_water_scale.py` (6).
+  - **Fix 2, shore water:** the model drew Wissahickon Creek wider than the mapped channel. That bay was flagged as invented and filled with one flat green, cut off by the mapped channel's buffer into straight-edged slabs. New `invented_water.mark_shore_water`: a non-exempt blob that touches the mapped water (as grown by the scan's ~7 m margin) and lies within `SHORE_REACH_M` = 40 m of the mapped water is "shore water", and `repair` paints it in the repaint's water style together with the painted water it touches. It also joins the drawn water in the margin strip between them, so no shore line crosses the bay. Ripples use the region's ripple offset (`fix_invented_water(..., ripple=(ox, oy))`). The 40 m cutoff sits in the pilot's gap: the 15 blobs touching mapped water reached 13–31 m (creeks drawn wider) or 67 m (a pond-marsh invented beside a run in `frame_29_21`, still filled as land). Reach is measured as a square distance, which never exceeds the straight-line one. Tests in `tests/test_invented_water.py` (5 new).
+  - **After the fixes:** 91 blobs repaired in 78 frames, 9 of them painted as shore water; 22 exempt, 4 of them by review holds. QA unchanged (seam 1.02, flat 0.581, invented color 0.22%, max shift 1 px). Scratch tiles rebuilt. 1,253 tests pass.
+  - **Still open:** `invented_water.py`'s other pixel constants (`RING_PX`, `FRINGE_PX`, `SHORE_REACH_PX`, `HOLE_FILL_PX`) are v18 pixel sizes and cover less ground at 0.2. The pilot shows no harm from them, so they stay unscaled.
+  - **Scratch tiles:** `16_build_tiles.py --areas northwest --name v19_pilot --version pilot --with-photo`, 4,794 tiles a layer, 692 MB illustration. Open `viewer/?area=v19_pilot&v=pilot`.
+  - **Order change from the plan:** the pilot is kept as v19's first-drawn region, not thrown away. It costs the same as northwest's later turn would have, so the total doesn't change. The tile build has to list northwest first, and its joins with Germantown and Roxborough are drawn from the other side than in v18.
+
+## 2026-12-01: v19, tree tints seeded from each tree's position (renderer)
+
+- **Why:** `render/render.js` drew every tree's tint from one shared random sequence in list order, so adding or dropping one tree retinted every later tree in the same render tile. In Phase 4, a landmark that dropped woods trees changed up to about 207,000 px in frames with no landmark (`docs/landmarks.md`, "Tree tints"). Stable tints keep rebuilds and fix passes from touching trees they did not change. The v19 rebuild at 0.2 m/px retints every tree anyway, so this is the time to make the switch.
+- **Change:** each tree's hue, saturation and lightness offsets now come from a 32-bit integer hash ("lowbias32") of its east and north position rounded to 0.1 m. The HSL ranges are unchanged. On the 7,047 Old City trees and the 2,850 Art Museum trees, the three numbers average 0.50 with a variance of 0.082 to 0.085, matching a uniform draw (1/12 = 0.083), so the look is unchanged on average.
+- **Check:** old against new `render.js` on all 30 Old City frames and all 10 Art Museum LiDAR frames. 648,081 and 662,559 px changed. None lie more than 2 px outside a tree, and every building mask is identical. On changed pixels the mean shift is about 12 color levels.
+- **Tests:** new `tests/test_render_trees.py` (2). Dropping the first of 16 trees changes only that tree's pixels, and reversing the list changes nothing. Both failed before the change (3,105 px of other trees changed). The golden checksums in `tests/fixtures/render_golden.json` are unchanged: their test scene has no trees.
+- **Not touched:** v18 tiles, `viewer/` and the region renders, which the 0.2 m/px rebuild redraws. No GPU.
+
+## 2026-12-01: v19 landmarks, rooftop detail on the flat-roofed models (renders only)
+
+- **Why:** the Phase 4 test drawings drew Wanamaker's as a bare slab. Its model's roof was one flat color with two hand-placed boxes, where the v18 building had sampled the aerial's rooftop clutter. Stephen chose geometry and paint over aerial roofs (Dec. 1).
+- **New `src/pixelphilly/landmark_rooftops.py`:**
+  - `flat_caps`: fixed-color prism tops of at least 150 m² left exposed. Bridge decks and thin rings such as cornices are excluded.
+  - `structures`: LiDAR cells over 1.5 m above the roof's 30th-percentile height and 1.5 m in from its edges, as polygons of 8 m² or more. A mass over half the roof or over 15 m tall is reported, not added.
+  - `parapet_rise`: the roof edge's 75th-percentile rise, kept from 0.5 to 3 m.
+  - `apply`: boxes on their roof, measured parapets (`parapet_wall`) and membrane panels, which are a drawing convention (3 m strips at 96% and 104% of the roof color).
+- **New `scripts/55_landmark_rooftops.py`:** measures every model into `output/landmarks/measure/<slug>_rooftops.json`.
+  - 18 of the 47 models have flat roofs. The measure found 104 structures and 33 parapets, and reported 23 masses as `skipped`.
+  - The bridges, stadiums, churches and pitched-roof buildings have none.
+- **Dossiers:** `dossier_lib.write` adds a `"rooftops"` block, with a LiDAR record for each height. `landmark_dossier.check` validates it.
+  - All 47 dossier scripts were rerun. A baseline run before the change reproduced every config except Wanamaker's: its script replaces three more OSM rooftop parts than the committed config did, so the config now matches the script.
+- **Build:** `landmarks3d.build_one(..., rooftops=True)` adds the pass to any kit. `"roof_finish": false` turns the panels off.
+- **First try dropped:** a fixed 1 m parapet on every flat roof pushed Reading Terminal past its measured height. Parapets now come only from the LiDAR.
+- **Tests:**
+  - `tests/test_landmark_rooftops.py` (14).
+  - The recorded-top tests build without the rooftop pass, since the structures stand above the recorded roof plane.
+  - One Liberty's glass test leaves out the pass's parts.
+- **Renders:** 19 spots re-rendered (the 18 plus Cathedral Basilica, which has panels only), and all pass 09.
+  - Runner: `output/landmarks/run_rooftop_spots.sh`. Log: `output/landmarks/spots_rooftops.log`. Old renders: `renders_pre_rooftops/`.
+  - Sheet: `output/landmarks/review_rooftops/index.html` (`51_landmark_review.py --rooftops`).
+- **Flat share** of each model's on-screen pixels, before and after: Wanamaker's 0.62 → 0.43, Franklin Institute 0.73 → 0.49, Lit Brothers 0.74 → 0.53, 30th Street 0.76 → 0.57, Parkway Central 0.72 → 0.50, Rodin 0.71 → 0.45, Academy 0.61 → 0.37. Cathedral Basilica (0.72 → 0.71) and the Penn Museum (0.26) barely change.
+- **Look:** Lit Brothers' raised sections have jagged outlines. They follow the LiDAR, simplified to 1 m.
+- **Not touched:** the region renders (the 0.2 m/px rebuild redraws them), the drawings, `viewer/` and `render/render.js`. No GPU.
+
 ## 2026-11-30: v19 landmarks, Phase 4 (wired into the regions, renders only)
 
 - **Decision (Stephen, Nov. 30):** wire the 47 models into the region configs and check them at the regions' 0.293 m/px; merge nothing. The landmarks reach the public map in the 0.2 m/px v19 rebuild, which has its own plan.

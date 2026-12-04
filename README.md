@@ -2,7 +2,7 @@
 
 An isometric pixel-art map of all of Philadelphia, drawn by an AI image model from City of Philadelphia open data. A project by Stephen Stirling.
 
-**See it:** https://pixelphilly.sstirling.com (current version: **v18**, frozen Nov. 9, 2026)
+**See it:** https://pixelphilly.sstirling.com (current version: **v19**, frozen Dec. 3, 2026; v18 at `?v=v18`)
 
 The map is an **AI-generated illustration**, not a photograph or a survey. Buildings, streets and water come from public data, but an image model drew every pixel, and it gets details wrong. The drawing style was trained on images made with Google's Gemini 3 Pro Image model; see [Licensing and disclosure](#licensing-and-disclosure).
 
@@ -41,7 +41,7 @@ The idea comes from [tiny.london](https://tiny.london) and [isometric.nyc](https
    - Ships at berth and the Ben Franklin and Walt Whitman bridges are modeled from reviewed outlines, LiDAR and published dimensions (`config/vessels.json`, `config/bridge_structures.json`).
    - Reviewed data fixes are applied here, not by hand on the drawing: wrong heights, footprints that aren't stadiums, structures gone since 2022 (`config/height_overrides.json`, `stadium_exclusions.json`, `structure_exclusions.json`, `part_caps.json`).
 
-3. **Render isometric frames** (`scripts/06_render.py`, `render/`). A three.js page in headless Chromium draws the scene with an orthographic camera tilted 45° down at 0.293 m per pixel, turned to a 54° bearing so Philadelphia's street grid sits at 45° to the screen (the same relationship isometric.nyc has with Manhattan's grid). The city is cut into 1,024 px frames on one global lattice, a fixed grid of frame positions shared by every region, so every frame lines up to the pixel with its neighbors. (A frame's slot on the lattice is also called a cell.) The renderer also writes a white building mask, which `scripts/09_check_alignment.py` compares against an independent Python rasterization.
+3. **Render isometric frames** (`scripts/06_render.py`, `render/`). A three.js page in headless Chromium draws the scene with an orthographic camera tilted 45° down at 0.2 m per pixel (0.293 through v18), turned to a 54° bearing so Philadelphia's street grid sits at 45° to the screen (the same relationship isometric.nyc has with Manhattan's grid). The city is cut into 1,024 px frames on one global lattice, a fixed grid of frame positions shared by every region, so every frame lines up to the pixel with its neighbors. (A frame's slot on the lattice is also called a cell.) The renderer also writes a white building mask, which `scripts/09_check_alignment.py` compares against an independent Python rasterization.
 
 4. **Check before spending money** (`scripts/18_qa_scan.py`, `scripts/22_run_region.py`). No GPU time is bought until the region passes: alignment, no unexplained "needles" (thin, tall LiDAR spikes that would draw as towers), at least 95% of footprints matched to a property record, and an estimated cost under the budget. Hits are reviewed against the aerial and either fixed in the data or listed in `config/qa_exceptions.json` with a reason.
 
@@ -49,9 +49,9 @@ The idea comes from [tiny.london](https://tiny.london) and [isometric.nyc](https
 
 6. **Draw without seams.** Drawing frames one at a time leaves visible tone shifts at every border. Instead, as tiny.london does, the model denoises a whole region as one image: overlapping windows are predicted separately and averaged at every denoising step. The seam ratio measures this: the average color jump across frame borders divided by the average jump between any two neighboring pixels, so 1.0 means the borders are invisible. On the Old City test, joint drawing cut it from 3.7 to 1.09, about the same as the plain render's 1.08.
 
-7. **Draw the city in regions.** One region tops out around 1,300 frames (the GPU job's four-hour limit), so the city is 12 regions on the same lattice. Each is drawn next to regions already finished: the neighbor's drawn frames are held fixed during denoising (the "known band," listed as "known neighbors" in the rebuild table below), then a 200 px strip on the new side is re-noised and redrawn to reconcile buildings that straddle the join (`src/pixelphilly/regions.py`, `joint_sampler.py`).
+7. **Draw the city in regions.** One region topped out around 1,300 frames under the GPU job's four-hour limit through v18 (raised to eight hours for v19's 0.2 m/px, where South Philly is about 1,440 frames), so the city is 12 regions on the same lattice. Each is drawn next to regions already finished: the neighbor's drawn frames are held fixed during denoising (the "known band," listed as "known neighbors" in the rebuild table below), then a 200 px strip on the new side is re-noised and redrawn to reconcile buildings that straddle the join (`src/pixelphilly/regions.py`, `joint_sampler.py`).
 
-8. **Repaint water and fix mistakes** (`scripts/10_repaint_water.py`, `10b_scan_invented_water.py`). The model picks its own water color in every frame, so open water (USGS outlines checked against the render's colors) is repainted in one style. The same step removes water the model invented on land. Problems found by review are fixed by changing the scene and redrawing only the affected frames, with their neighbors held fixed: woods and golf, region borders, ships, the bridges.
+8. **Repaint water and fix mistakes** (`scripts/10_repaint_water.py`, `10b_scan_invented_water.py`). The model picks its own water color in every frame, so open water (USGS outlines checked against the render's colors) is repainted in one style. The same step removes water the model invented on land. Drawn water that touches mapped water and stays within 40 m of it is the model's shoreline, so it's repainted as water instead. Problems found by review are fixed by changing the scene and redrawing only the affected frames, with their neighbors held fixed: woods and golf, region borders, ships, the bridges.
 
 9. **Cut tiles and show them** (`scripts/16_build_tiles.py`, `viewer/`). The regions merge into one Deep Zoom pyramid: the full map cut into 512 px lossless WebP tiles, plus smaller copies at each zoom level, so the browser loads only what's on screen. The viewer is plain JavaScript with OpenSeadragon: crisp pixels up close, shareable links, and address search through the City's AIS geocoder.
 
@@ -59,26 +59,29 @@ The idea comes from [tiny.london](https://tiny.london) and [isometric.nyc](https
 
 ## Scale and cost
 
-- **Coverage:** the whole city, clipped to the city line. 12 regions, 3,254 frames of 1,024 × 1,024 px (cells per region in `output/philly/FROZEN_v18.json`).
-- **Tiles:** 37,681 per layer; v18 is 75,367 files and 5.54 GB with the photo layer. Only the illustration layer is hosted: the 37,681 tiles (plus a libvips metadata file) in `map_files/`, `map.dzi` and `map.json`, about 4.3 GiB. The photo layer, the renders the drawing was made from, is built with `--with-photo` for side-by-side review but not published.
-- **Seams:** inside a region, joint drawing keeps frame borders near 1.0. Where two separately drawn regions meet, they match less well: across the 335 frame edges on region joins, the median seam ratio in v18 is 2.45, and the worst is 10.32, on the South/North join (`output/philly/join_seams_v18.json`). At 1:1 the joins can be found, mostly as texture or color changes in parks and lots; at normal browsing zoom they are hard to see.
-- **GPU cost (estimate): about $150.** `output/gpu_runs.jsonl` logs 155 runs totaling $149.71 and 37.4 hours on rented Nvidia H100 GPUs through [Modal](https://modal.com): $129.95 for drawing and redrawing the map, $12.78 for training LoRAs (the map's and a rejected clean-style one), $3.19 for building the clean-style training set, $2.23 for early tests and $1.56 of estimated start-up overhead. Each run's figure is estimated from its own server time. Start-up time for most drawing runs isn't logged, so the true total is somewhat higher; it hasn't been checked against Modal's bills.
+- **Coverage:** the whole city, clipped to the city line. v19: 12 regions, 6,854 frames of 1,024 × 1,024 px, 120,832 × 131,072 px in all (cells per region in `output/philly/FROZEN_v19.json`). v18: 3,254 frames.
+- **Tiles:** v19 has 80,590 per layer, 161,185 files and 10.65 GB with the photo layer; v18 has 37,681 per layer (75,367 files, 5.54 GB). Only the illustration layer is hosted: the tiles in `map_files/`, `map.dzi` and `map.json` (v19 about 8.8 GiB, v18 about 4.3 GiB). The photo layer, the renders the drawing was made from, is built with `--with-photo` for side-by-side review but not published.
+- **Seams:** inside a region, joint drawing keeps frame borders near 1.0. Where two separately drawn regions meet, they match less well: across the 519 frame edges on region joins, the median seam ratio in v19 is 2.55 and the worst is 8.50, on the East Riverfront/Lower Northeast join (`output/philly/join_seams_v19.json`); v18's 335 edges have a median of 2.45 and a worst of 10.32. At 1:1 the joins can be found, mostly as texture or color changes in parks and lots; at normal browsing zoom they are hard to see.
+- **GPU cost (estimate): about $150.** `output/gpu_runs.jsonl` logs 155 runs totaling $149.71 and 37.4 hours on rented Nvidia H100 GPUs through [Modal](https://modal.com): $129.95 for drawing and redrawing the map, $12.78 for training LoRAs (the map's and a rejected clean-style one), $3.19 for building the clean-style training set, $2.23 for early tests and $1.56 of estimated start-up overhead. Each run's figure is estimated from its own server time. Start-up time for most drawing runs isn't logged, so the true total is somewhat higher; it hasn't been checked against Modal's bills. v19 (the whole map redrawn at 0.2 m/px) adds about $119.42 over 26.8 GPU-hours (13 runs, estimates at Modal's Dec. 3 rates: H100 $0.001192 and H200 $0.001386 a second), including a failed run of $12.52.
 - **Gemini calls (estimate): about $21**, billed separately: about $16 for the 141 training pairs and $4.82 for the Old City pilot.
-- **Hosting:** Cloudflare R2's free tier covers this size; expected cost is about $0 a month.
+- **Hosting:** the bucket holds v18 and v19 (illustration layers, overlays, transit, prints and the viewer): 14.99 GiB (16.1 GB) after the Dec. 3 upload, past the free 10 GB: about $0.11 a month at $0.015 per GB-month (estimate; [R2 pricing](https://developers.cloudflare.com/r2/pricing/), Oct. 30, 2026). Egress is free.
 
 ## Map versions
 
 | Version | Frozen | What it is | Open with |
 |---|---|---|---|
-| **v18** | Nov. 9, 2026 | **Current.** v17 plus the Ben Franklin and Walt Whitman bridges modeled in 3D. Viewer default and hosted | `?v=v18` (default) |
+| **v19** | Dec. 3, 2026 | **Current.** v18's look redrawn at 0.2 m per px, with the 47 hand-modeled 3D landmarks and their rooftop detail. Viewer default and hosted | `?v=v19` (default) |
+| v18 | Nov. 9, 2026 | v17 plus the Ben Franklin and Walt Whitman bridges modeled in 3D, at 0.293 m per px. Hosted | `?v=v18` |
 | v17 | Nov. 9, 2026 | v14 plus ship fixes (v15) and bridge-deck fixes (v16, v17). Local only since Nov. 19, 2026 (taken off the hosted bucket to stay in R2's free 10 GB) | `?v=v17` |
 | v14 | Nov. 4, 2026 | The first full-city map. Local only, plus an offline copy | `?v=v14` |
 
-Each frozen version has a manifest, `output/philly/FROZEN_<version>.json`. Check one with `uv run python scripts/26_freeze_map.py --name philly --version v18 --verify`. Don't rebuild or edit a frozen version; **the next version is v19.** A change for v19 usually means: fix the scene data or a reviewed config list, rerender the affected region, redraw only the frames that changed ("Fix passes" below), merge and repaint, then build v19. Versions before v14 were working builds; the CHANGELOG describes each.
+Each frozen version has a manifest, `output/philly/FROZEN_<version>.json`. Check one with `uv run python scripts/26_freeze_map.py --name philly --version v19 --verify`. Don't rebuild or edit a frozen version; **the next version is v20.** A change for v20 usually means: fix the scene data or a reviewed config list, rerender the affected region, redraw only the frames that changed ("Fix passes" below), merge and repaint, then build v20.
+
+Links into the map (`#v=v19&x=…&y=…&z=…`) are in one version's map pixels. A link without `v` is read as v18 and converted to the version being shown (`viewer/projection.js` `convertPx`), so links shared before v19 still land on the same place. Versions before v14 were working builds; the CHANGELOG describes each.
 
 ## Live transit layer
 
-The viewer draws SEPTA vehicles on the map: buses, trolleys and Regional Rail trains from SEPTA's live feeds, and Market-Frankford El trains from the timetable. It's a layer over the map, so the map image and version don't change. It runs on v18 only, because it uses v18's building masks.
+The viewer draws SEPTA vehicles on the map: buses, trolleys and Regional Rail trains from SEPTA's live feeds, and Market-Frankford El trains from the timetable. It's a layer over the map, so the map image and version don't change. It runs on v18 and v19; each version has its own building masks, tree mask, route shapes and vehicle sprites, because they are all in that version's map pixels.
 
 **How it works**
 
@@ -119,11 +122,14 @@ viewer/transit.js ── snaps vehicles to route shapes, glides them along, hide
 
 ```bash
 uv run python scripts/04r_fetch_transit.py        # SEPTA GTFS (pinned release) + OSM rail tunnels -> data/raw/
-uv run python scripts/35_build_transit.py         # -> output/philly/transit/v202611010/ (routes, shapes, El timetable, 1.3 MB)
-uv run python scripts/36_build_occlusion.py       # -> output/philly/overlays/v18/ (building masks, 37,039 tiles, 47 MB)
-uv run python scripts/37_vehicle_sprites.py       # -> output/philly/transit/sprites.png + sprites.json
-uv run python scripts/40_build_tree_mask.py       # -> output/philly/overlays/v18/trees/ (tree canopy and trunk depth, 11,770 tiles, 39 MB)
+V=v19   # every script takes --version (default v18; v18's paths and outputs are unchanged)
+uv run python scripts/35_build_transit.py --version $V     # -> output/philly/transit/v19/v202611010/ (routes, shapes, El timetable; v18: transit/v202611010/)
+uv run python scripts/36_build_occlusion.py --version $V   # -> output/philly/overlays/v19/ (building masks, 79,296 tiles, 76 MB)
+uv run python scripts/37_vehicle_sprites.py --version $V   # -> output/philly/transit/v19/sprites.png + sprites.json (v18: transit/sprites.*)
+uv run python scripts/40_build_tree_mask.py --version $V   # -> output/philly/overlays/v19/trees/ (23,946 tiles with canopy, 70 MB)
 ```
+
+The scale for each version comes from `src/pixelphilly/versions.py`. Pixel thresholds that stand for ground distances are rescaled from v18's tuned values: the tree mask's crown, trunk and window sizes in `40_build_tree_mask.py`, and the viewer's snapping and motion distances (`viewer/transit_core.js` `setMapScale`, from the sprite sheet's `meters_per_pixel`).
 
 **Work on it locally:** run `uv run python scripts/38_live_feed.py` next to the local web server. It writes `output/live/vehicles.json` every 15 s, and the viewer reads that file when it's served from `localhost` or `127.0.0.1` (or with `?live=local`).
 
@@ -132,8 +138,8 @@ uv run python scripts/40_build_tree_mask.py       # -> output/philly/overlays/v1
 **Publish** (after the files above are built):
 
 ```bash
-rclone copy output/philly/transit r2:pixel-philly/output/philly/transit --s3-no-check-bucket --header-upload "Cache-Control: public, max-age=3600"
-rclone copy output/philly/overlays/v18 r2:pixel-philly/output/philly/overlays/v18 --transfers 32 --checkers 64 --s3-no-check-bucket \
+rclone copy output/philly/transit/v19 r2:pixel-philly/output/philly/transit/v19 --s3-no-check-bucket --header-upload "Cache-Control: public, max-age=3600"
+rclone copy output/philly/overlays/v19 r2:pixel-philly/output/philly/overlays/v19 --transfers 32 --checkers 64 --s3-no-check-bucket \
   --header-upload "Cache-Control: public, max-age=31536000, immutable"
 rclone copy viewer r2:pixel-philly/viewer --s3-no-check-bucket --header-upload "Cache-Control: public, max-age=300"   # last
 ```
@@ -190,6 +196,7 @@ When it's raining or snowing in Philadelphia, the viewer draws falling pixel rai
   - `preview.webp`: 1,920 x 1,080, from the desktop image, for the page's click-to-enlarge view (`--previews` remakes only these).
   - The name and site address are on every image but the thumbnail, small, lower left. JPEGs are quality 92 with no chroma subsampling.
   - `index.json` lists every neighborhood's sizes and bytes.
+- **Version:** the prints on the site are cut from v18. `--version v19` builds them from v19 into `output/philly/prints/v19/`, but first decide `TREE_REACH_PX` (36) and `TREE_VOTE_PX` (6) in `src/pixelphilly/neighborhoods.py`, which are in px and were tuned at 0.293 m/px (about 53 and 9 at 0.2). At 0.2 the full-size prints are 1.47 times as wide and tall.
 - **Build:** `uv run python scripts/41_neighborhood_prints.py --all` (or `--only "Rittenhouse,Chestnut Hill"`; `--force` rebuilds). It needs the v18 tiles, the building and tree masks, and the render scenes in `data/processed`.
 - **Publish:**
   ```bash
@@ -277,6 +284,23 @@ PP_AREA=west_north uv run python scripts/10_repaint_water.py --prompt qwen_joint
 
 If the runner stops partway, rerun it; finished steps are skipped.
 
+### Draw v19 (run `qwen_joint_light8_fac_v19`, 0.2 m/px)
+
+v19 used `15_joint_sample.py` directly for every region, in this order, each with `--known-area` listing every region drawn before it, northwest first: northwest (the pilot, no known area), south_lidar (no known area: none of its frames sit on northwest's), north_lidar, upper_north_lidar, west_lidar, west_north, southwest, germantown, east_riverfront, roxborough, lower_northeast, upper_northeast. The order of `--known-area` is precedence, so it must match the drawing order. Run `--plan-only` first; it lists the known and new frames and refuses missing or stale ones. A run is billed for its whole lattice, known frames included. The two Northeast regions need `--gpu H200`: their full-canvas tensors (sized by the region's bounding box) peaked at 89 and 112 GB, past the H100's 80 GB.
+
+```bash
+R=upper_northeast
+K=northwest,south_lidar,north_lidar,upper_north_lidar,west_lidar,west_north,southwest,germantown,east_riverfront,roxborough,lower_northeast
+A=(--name qwen_joint_light8_fac_v19 --gpu H200 --known-area $K --known-name qwen_joint_light8_fac_v19 --lightning 8 --steps 8 \
+   --style /runs/lora/qe2511_oldcity_r16_v1/qe2511_oldcity_r16_v1.safetensors \
+   --prompt-text "Redraw this render as isometric pixel art in the pixel philly style.")
+PP_AREA=$R uv run python scripts/15_joint_sample.py --full --volume --plan-only "${A[@]}"
+PP_AREA=$R uv run python scripts/15_joint_sample.py --full --volume --detach "${A[@]}"
+output/v19_after_draw.sh $R $K     # collect every 5 minutes, repaint water, then the QA numbers next to v18's
+```
+
+(In zsh, keep the options in an array as above; a plain string variable isn't split into words.)
+
 **Regions 1–4** run the same steps one script at a time: the fetch scripts (`01`–`04k`, plus `04n` golf and `04o` piers where the config asks), `05_build_scene.py`, `06_render.py` and `06_render.py --mode mask`, `09_check_alignment.py`, `18_qa_scan.py`, then the `15_joint_sample.py --full --volume` drawing above (no `--known-area` for south_lidar), collect, and `10_repaint_water.py`. Upper North and West both need North finished first.
 
 **Important settings** (all in `config/<area>.json`): `"building_shapes": "lidar"`, `"facades": "opa"`, `"woods_trees"`, `"golf_correct"` and `"lawn_correct"` in all 12 regions; `"clip_to_city": true` in regions 5–12; a shared `"projection_origin"` ([-75.165, 39.9275], south_lidar's center) in every region but South; `"vessels"` in south, southwest and east_riverfront; the `"bridge_*"` flags only in south_lidar. The fetch scripts take no arguments beyond `PP_AREA`. The bridge fetches aren't runner steps; run them by hand for south_lidar: `PP_AREA=south_lidar uv run python scripts/04p_fetch_bridges.py`, then `04q_fetch_bridge_towers.py`. The `fac` in the run name stands for facades.
@@ -316,9 +340,9 @@ Other `qwen_joint_light8_fac_*` folders hold earlier tries; none of their frames
 ### Build, check, freeze and publish
 
 ```bash
-AREAS=south_lidar,north_lidar,upper_north_lidar,west_lidar,west_north,southwest,germantown,east_riverfront,roxborough,lower_northeast,northwest,upper_northeast
-uv run python scripts/16_build_tiles.py --areas $AREAS --name philly --prompt qwen_joint_light8_fac --version v19 --with-photo
-uv run python scripts/25_join_seams.py --areas $AREAS --prompt qwen_joint_light8_fac --name philly --version v19
+AREAS=northwest,south_lidar,north_lidar,upper_north_lidar,west_lidar,west_north,southwest,germantown,east_riverfront,roxborough,lower_northeast,upper_northeast
+uv run python scripts/16_build_tiles.py --areas $AREAS --name philly --prompt qwen_joint_light8_fac_v19 --version v19 --with-photo
+uv run python scripts/25_join_seams.py --areas $AREAS --prompt qwen_joint_light8_fac_v19 --name philly --version v19
 uv run python scripts/26_freeze_map.py --name philly --version v19            # after the version is accepted
 uv run python scripts/26_freeze_map.py --name philly --version v19 --verify
 uv run python scripts/27_offline_copy.py --name philly --version v19          # optional: a copy that runs with no internet
@@ -326,7 +350,7 @@ uv run python scripts/34_site_images.py --version v19                         # 
 uv run python -m http.server 8000     # then open http://localhost:8000/viewer/?v=v19
 ```
 
-- `16_build_tiles.py` refuses to overwrite an existing version. The order of `--areas` decides which region owns a shared frame; it is the order above, which swaps germantown and southwest relative to the drawing order.
+- `16_build_tiles.py` refuses to overwrite an existing version. The order of `--areas` decides which region owns a shared frame; for v19 it is the drawing order above. (v18 used `qwen_joint_light8_fac` and the order south_lidar, north_lidar, upper_north_lidar, west_lidar, west_north, southwest, germantown, east_riverfront, roxborough, lower_northeast, northwest, upper_northeast.)
 - `26_freeze_map.py` writes a generic `purpose` into the manifest; edit it to describe the version.
 - To make a new version the default, change the fallback version in `viewer/viewer.js` and the version line in `viewer/about.html`.
 
@@ -344,7 +368,7 @@ rclone check output/philly/tiles/v19/map_files $B/map_files --one-way        # e
 rclone copy viewer r2:pixel-philly/viewer --s3-no-check-bucket --header-upload "Cache-Control: public, max-age=300"   # last
 ```
 
-Upload the viewer last, so it never points at tiles that aren't there yet. The photo layer isn't uploaded. Two settings live in the Cloudflare dashboard, not the repo: a redirect from `/` to `/viewer/index.html`, and DNS. Address search works from this domain because the City's AIS API allows any origin. The hosted pages load a GoatCounter visit counter (no cookies); the offline copy removes it.
+For v19 the whole sequence, with the overlays and transit files and a `rclone check` of each before the viewer, is `output/v19_upload.sh` (log in `output/philly/v19_upload.log`). Upload the viewer last, so it never points at tiles that aren't there yet. The photo layer isn't uploaded. Two settings live in the Cloudflare dashboard, not the repo: a redirect from `/` to `/viewer/index.html`, and DNS. Address search works from this domain because the City's AIS API allows any origin. The hosted pages load a GoatCounter visit counter (no cookies); the offline copy removes it.
 
 ### Run the tests
 
@@ -377,7 +401,7 @@ uv run pytest      # projection, regions, LiDAR shaping, facades, water, bridges
 | `scripts/42_weather_prints_promo` | 14-second promo of live weather (simulated snow and rain, labeled on screen) and the prints page, filmed from the local site; `--parts` picks scenes (snow, rain, storm, grid, preview, prints); `--vertical` for TikTok/Reels |
 | `scripts/43_feature_promo` | About 15-second promo of the map's features (transit, storm, prints, the whole city), joined from segments made by 39, 42 and 29 (`config/flyover/feature_city*.json`); `--vertical` for TikTok/Reels |
 | `scripts/04r`, `35`–`38`, `40` | Live transit layer: SEPTA timetable and tunnels, route shapes and El timetable, building-mask pyramid, vehicle sprites, local feed, tree mask (see "Live transit layer") |
-| `scripts/49`–`54`, `scripts/dossiers/`, `config/landmarks/` | v19 hand-modeled landmarks: the landmark index and its regions (`49`), measurements (`50`), review sheets (`51`, `--regions` for the map regions), spot drawings (`52`), spot configs (`53`) and the frames each region's landmarks change (`54`). A region config lists its landmarks in `"landmarks3d"`. See `docs/landmarks.md` |
+| `scripts/49`–`55`, `scripts/dossiers/`, `config/landmarks/` | v19 hand-modeled landmarks: the landmark index and its regions (`49`), measurements (`50`), review sheets (`51`, `--regions` for the map regions, `--rooftops` for rooftop detail), spot drawings (`52`), spot configs (`53`), the frames each region's landmarks change (`54`) and the LiDAR rooftop structures and parapets on the models' flat roofs (`55`; rerun the dossier scripts afterward to write them into the configs). A region config lists its landmarks in `"landmarks3d"`. See `docs/landmarks.md` |
 | `worker/` | The Cloudflare Worker that copies SEPTA's live feeds to the bucket |
 | `src/pixelphilly/` | The library: `projection.py` (the single source of truth for the camera), `lidar.py`, `facades.py`, `lawns.py`, `golf.py`, `vessels.py`, `bridges.py`, `water.py`/`waterpaint.py`, `regions.py`, `joint_sampler.py`, `region_runner.py`, `qa.py`/`qa_scan.py`, `viewer_geo.py` and others |
 | `render/` | The three.js page that draws scenes (three.js r169, vendored, MIT) |

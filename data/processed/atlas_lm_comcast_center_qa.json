@@ -1,6 +1,6 @@
 {
   "buildings_downloaded": 702,
-  "buildings_in_scene": 1918,
+  "buildings_in_scene": 1923,
   "buildings_dropped": [],
   "height_source_counts": {
     "approx_hgt": 692,
@@ -220,6 +220,14 @@
       "h": 303.41
     },
     {
+      "id": "lm-comcast_center-rooftop-10",
+      "h": 299.47
+    },
+    {
+      "id": "lm-comcast_center-roofparapet-12",
+      "h": 298.28
+    },
+    {
       "id": "lm-comcast_center-block-4",
       "h": 296.73
     },
@@ -232,20 +240,12 @@
       "h": 278.22
     },
     {
+      "id": "lm-comcast_center-roofparapet-14",
+      "h": 270.34
+    },
+    {
       "id": "lm-comcast_center-block-2",
       "h": 269.75
-    },
-    {
-      "id": "lm-comcast_center-block-3",
-      "h": 269.75
-    },
-    {
-      "id": "lm-comcast_center-block-0",
-      "h": 266.7
-    },
-    {
-      "id": "lm-comcast_center-block-1",
-      "h": 266.7
     }
   ],
   "trees_in_scene": 1532,
@@ -276,14 +276,18 @@
   "landmarks3d": {
     "comcast_center": {
       "kit": "tower_stages",
-      "prisms": 10,
+      "prisms": 15,
       "tubes": 0,
-      "facet_groups": 0,
+      "facet_groups": 2,
       "replaced_parts": 20,
-      "notes": [],
+      "notes": [
+        "rooftops: 2 LiDAR-placed boxes on 9 flat roofs",
+        "rooftops: LiDAR-measured parapets on 3 flat roofs",
+        "roof finish: membrane panels on 9 flat roofs"
+      ],
       "landmark_fit": {
-        "parts": 10,
-        "rms_m": 88.06,
+        "parts": 12,
+        "rms_m": 80.39,
         "worst_m": -197.41
       }
     }
@@ -324,5 +328,6 @@
   "facade_osm_footprints": 18,
   "facade_osm_items": 203,
   "facade_street_fronts": 108,
-  "facade_unmatched": "plain walls (no facade)"
+  "facade_unmatched": "plain walls (no facade)",
+  "bridge_deck_ground_px": 0
 }
