@@ -1,10 +1,11 @@
 // Neighborhood prints page: one card per neighborhood from
-// output/philly/prints/v18/index.json (scripts/41_neighborhood_prints.py),
+// output/philly/prints/v19/index.json (scripts/41_neighborhood_prints.py),
 // sorted A-Z, with a filter box. Each card links the three downloads with
 // their pixel sizes and file sizes. A thumbnail opens a larger preview
 // (preview.webp, 1,920 x 1,080) in a modal dialog.
 
-const BASE = "../output/philly/prints/v18/";
+// v19 since Dec. 4; v18's prints stay in the bucket for links made before
+const BASE = "../output/philly/prints/v19/";
 const grid = document.getElementById("grid");
 const filter = document.getElementById("filter");
 const count = document.getElementById("count");

@@ -46,7 +46,7 @@ OUT = REPO_ROOT / "output" / "landmarks" / "experiment_a"
 SHEET = REPO_ROOT / "output" / "landmarks" / "experiment_a.jpg"
 STYLE = {"path": "/runs/lora/qe2511_oldcity_r16_v1/qe2511_oldcity_r16_v1.safetensors", "scale": 1.0}
 SEED = 0
-H100_PER_HOUR = 3.95  # Modal list price, Oct. 20, 2026 (https://modal.com/pricing); estimate only
+from pixelphilly.gpu_prices import H100_PER_HOUR  # noqa: E402  Modal list price, estimate only (was a stale $3.95 until Dec. 4)
 BUDGET_USD = 1.00
 
 # The LoRA's fixed training caption (scripts/14_train_lora.py CAPTION)

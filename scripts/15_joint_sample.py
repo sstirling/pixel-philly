@@ -54,17 +54,9 @@ from pixelphilly.projection import REPO_ROOT, area_dir, area_setup, load_config
 from pixelphilly.qa import seam_ratio_lines
 from pixelphilly.windows import WIN, two_grids
 
-# Modal list prices per GPU-second (modal.com/pricing, read Dec. 3, 2026;
-# H100 was $3.95/hour on Oct. 20). Estimates only: container start, CPU and
-# memory are billed too. The H200 (141 GB) is for regions whose canvas
-# tensors don't fit an 80 GB H100 (lower_northeast ran out of memory, Dec. 3)
-GPU_PER_SECOND = {"H100": 0.001192, "H200": 0.001386}
-
-
-def gpu_cost(seconds, gpu="H100"):
-    if gpu not in GPU_PER_SECOND:
-        raise ValueError(f"no price for GPU {gpu!r}; known: {sorted(GPU_PER_SECOND)}")
-    return seconds * GPU_PER_SECOND[gpu]
+# Modal's per-second GPU prices and the cost estimate live in
+# pixelphilly.gpu_prices (shared with the older GPU scripts, Dec. 4)
+from pixelphilly.gpu_prices import GPU_PER_SECOND, gpu_cost  # noqa: E402
 
 
 def run_gpu(info):

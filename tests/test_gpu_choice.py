@@ -74,3 +74,33 @@ def test_unknown_gpu_is_refused():
     js = _script()
     with pytest.raises(ValueError):
         js.gpu_cost(10, "A100")
+
+
+# The older GPU scripts priced the H100 at $3.95/hour (Oct. 20), after the
+# rate rose to $0.001192/s ($4.29/hour, Dec. 3). They now read one shared
+# table (pixelphilly.gpu_prices), so a price change is made once.
+
+def _load(path):
+    spec = importlib.util.spec_from_file_location(path.stem.replace("-", "_"), path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+@pytest.mark.parametrize("script", ["12_qwen_baseline.py", "20_landmark_experiment_a.py",
+                                    "23_build_clean_trainset.py", "25_clean_v2.py"])
+def test_older_scripts_use_the_shared_h100_rate(script):
+    from pixelphilly.gpu_prices import H100_PER_HOUR
+    assert H100_PER_HOUR == pytest.approx(0.001192 * 3600)
+    assert _load(REPO_ROOT / "scripts" / script).H100_PER_HOUR == H100_PER_HOUR
+
+
+def test_region_runner_uses_the_shared_h100_rate():
+    from pixelphilly import region_runner
+    from pixelphilly.gpu_prices import H100_PER_HOUR
+    assert region_runner.H100_PER_HOUR == H100_PER_HOUR
+
+
+def test_joint_sampler_reads_the_shared_table():
+    from pixelphilly import gpu_prices
+    assert _script().GPU_PER_SECOND is gpu_prices.GPU_PER_SECOND

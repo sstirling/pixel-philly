@@ -54,6 +54,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 from pixelphilly.projection import REPO_ROOT, IsoCamera, LocalFrame
+from pixelphilly.versions import map_mpp
 
 TS = 512  # DZI tile size (map.dzi TileSize, Overlap 0)
 
@@ -105,8 +106,13 @@ class Pyramid:
         self.bg = tuple(int(meta["background"][i:i + 2], 16) for i in (1, 3, 5))
         self.max_level = max(int(p.name) for p in (tiles_dir / "map_files").iterdir() if p.name.isdigit())
         # All citywide regions share one camera and projection origin, so any
-        # region config converts lon/lat to merged-map pixels
+        # region config converts lon/lat to merged-map pixels, once its scale
+        # is pinned to this map's: the configs carry the newest version's
+        # scale (0.2 m/px since Dec. 1), not v18's (versions.map_mpp)
         cfg = json.loads((REPO_ROOT / "config" / "west_north.json").read_text())
+        mpp = map_mpp(tiles_dir.name, tiles_dir.parent.parent.name)
+        cfg = {**cfg, "camera": {**cfg["camera"], "meters_per_pixel": mpp}}
+        self.mpp = mpp
         self.cam = IsoCamera.from_config(cfg)
         self.lf = LocalFrame(cfg["bbox_wgs84"], cfg["projection_origin"])
         self.tile = lru_cache(maxsize=800)(self._tile)

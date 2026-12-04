@@ -174,3 +174,23 @@ def test_via_sweep_captions_switch_between_waypoints():
     # Each caption appears once, in order
     order = [c for i, c in enumerate(caps) if i == 0 or caps[i - 1] != c]
     assert order == ["Start", "Middle", "End"]
+
+
+# Pyramid.to_px must use the scale of the map it reads (Dec. 4). It read the
+# camera from config/west_north.json, which moved to 0.2 m/px for v19 (Dec. 1),
+# so on v18 it aimed 1.465 times too far from the projection origin. Checked
+# against each map's own lon/lat fit (map.json "fit", made from the tiles'
+# scenes), an independent conversion.
+@pytest.mark.parametrize("version", ["v18", "v19"])
+def test_pyramid_to_px_matches_the_maps_own_fit(version):
+    tiles = REPO_ROOT / "output" / "philly" / "tiles" / version
+    if not (tiles / "map_files").is_dir():
+        pytest.skip(f"{version} tiles not on this machine")
+    from pixelphilly.viewer_geo import lonlat_to_px
+
+    pyr = fly.Pyramid(tiles)
+    fit = json.loads((tiles / "map.json").read_text())["fit"]
+    for lon, lat in ((-75.16355, 39.9524), (-75.1745, 40.0370), (-75.1800, 39.8950)):
+        x, y = pyr.to_px(lon, lat)
+        (fx,), (fy,) = lonlat_to_px(fit, [lon], [lat])
+        assert abs(x - fx) < 3 and abs(y - fy) < 3, (version, lon, lat, (x, y), (fx, fy))

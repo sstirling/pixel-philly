@@ -273,3 +273,42 @@ def test_v19_scene_buildings_read_the_plain_scenes():
         for path, x0, y0, x1, y1 in boxes:
             assert path.parent.parent.name == name, path
             assert -1024 <= x0 and x1 <= meta["width"] + 1024 and -1024 <= y0 and y1 <= meta["height"] + 1024
+
+
+# v19 prints (Dec. 4): the mask's three px constants stand for ground sizes
+# (a crown's reach, a crown-sized vote, a tower's height), so they scale with
+# the map like the tree mask's constants (scripts/40, scaled_px)
+
+def test_print_constants_are_v18s_at_v18_scale():
+    assert nb.print_constants(0.293) == {"up": 1500, "reach": 36, "vote": 6}
+
+
+def test_print_constants_keep_ground_size_at_v19_scale():
+    # x 0.293 / 0.2 = 1.465: 2,197.5, 52.74 and 8.79 px, rounded
+    assert nb.print_constants(0.2) == {"up": 2198, "reach": 53, "vote": 9}
+
+
+def test_tree_reach_is_a_parameter():
+    """A crown whose column runs 10 px down to a trunk inside the band: with a
+    reach of 4 px the trunk is read above the band (dropped); with 10, inside."""
+    t = np.zeros((H, W), np.uint8)
+    for y in range(16, 20):
+        t[y, 10:14] = 29 - y  # trunk at y = 29, inside the band (24-39)
+    rb, rt = _readers(np.zeros((H, W), bool), t)
+
+    def kept(reach):
+        m = nb.neighborhood_mask(BAND, rb, rt, W, H, tile=T, up=20, pad=2, strip_tiles=2, reach=reach, vote=1)
+        x0, y0 = m["origin"]
+        return m["mask"][16 - y0:20 - y0, 10 - x0:14 - x0]
+
+    assert not kept(4).any()
+    assert kept(10).all()
+
+
+def test_prints_script_uses_v18_constants_until_told_the_scale():
+    assert prints.GROUND == {"up": 1500, "reach": 36, "vote": 6}
+    prints.set_scale(0.2)
+    try:
+        assert prints.GROUND == nb.print_constants(0.2)
+    finally:
+        prints.set_scale(0.293)

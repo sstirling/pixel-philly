@@ -64,7 +64,7 @@ The idea comes from [tiny.london](https://tiny.london) and [isometric.nyc](https
 - **Seams:** inside a region, joint drawing keeps frame borders near 1.0. Where two separately drawn regions meet, they match less well: across the 519 frame edges on region joins, the median seam ratio in v19 is 2.55 and the worst is 8.50, on the East Riverfront/Lower Northeast join (`output/philly/join_seams_v19.json`); v18's 335 edges have a median of 2.45 and a worst of 10.32. At 1:1 the joins can be found, mostly as texture or color changes in parks and lots; at normal browsing zoom they are hard to see.
 - **GPU cost (estimate): about $150.** `output/gpu_runs.jsonl` logs 155 runs totaling $149.71 and 37.4 hours on rented Nvidia H100 GPUs through [Modal](https://modal.com): $129.95 for drawing and redrawing the map, $12.78 for training LoRAs (the map's and a rejected clean-style one), $3.19 for building the clean-style training set, $2.23 for early tests and $1.56 of estimated start-up overhead. Each run's figure is estimated from its own server time. Start-up time for most drawing runs isn't logged, so the true total is somewhat higher; it hasn't been checked against Modal's bills. v19 (the whole map redrawn at 0.2 m/px) adds about $119.42 over 26.8 GPU-hours (13 runs, estimates at Modal's Dec. 3 rates: H100 $0.001192 and H200 $0.001386 a second), including a failed run of $12.52.
 - **Gemini calls (estimate): about $21**, billed separately: about $16 for the 141 training pairs and $4.82 for the Old City pilot.
-- **Hosting:** the bucket holds v18 and v19 (illustration layers, overlays, transit, prints and the viewer): 14.99 GiB (16.1 GB) after the Dec. 3 upload, past the free 10 GB: about $0.11 a month at $0.015 per GB-month (estimate; [R2 pricing](https://developers.cloudflare.com/r2/pricing/), Oct. 30, 2026). Egress is free.
+- **Hosting:** the bucket holds v18 and v19 (illustration layers, overlays, transit, prints and the viewer): 18.18 GiB (19.5 GB) after the Dec. 4 prints upload, past the free 10 GB: about $0.15 a month at $0.015 per GB-month (estimate; [R2 pricing](https://developers.cloudflare.com/r2/pricing/), Oct. 30, 2026). Egress is free.
 
 ## Map versions
 
@@ -181,14 +181,15 @@ When it's raining or snowing in Philadelphia, the viewer draws falling pixel rai
 
 ## Neighborhood prints
 
-`viewer/neighborhoods.html` offers every Philadelphia neighborhood, cut from v18, as free images for personal use (not for sale; Stephen's terms, Nov. 19, 2026). It's linked from a small link next to the title in the map's top bar, the map's credits and the about page.
+`viewer/neighborhoods.html` offers every Philadelphia neighborhood, cut from v19, as free images for personal use (not for sale; Stephen's terms, Nov. 19, 2026). It's linked from a small link next to the title in the map's top bar, the map's credits and the about page.
 
 - **Boundaries:** `data/raw/philadelphia-neighborhoods.geojson`, 159 neighborhoods from [OpenDataPhilly](https://opendataphilly.org/datasets/philadelphia-neighborhoods/), CC BY 4.0, credit Robert Cheetham. Areas are measured from the boundaries: the file's own `Shape_Area` is out of date by more than 2% for 9 neighborhoods, and missing for 1.
 - **The cut-out (`src/pixelphilly/neighborhoods.py`):** the map looks down at 45°, so tall things are drawn up from their base, and a plain boundary would slice towers. The mask is:
   - the ground inside the boundary;
   - **buildings:** whole, assigned by the center of their footprint, using the render scenes' footprints and heights in `data/processed`, drawn back to front so each building pixel goes to the building actually drawn there. Without the scenes, a column-run rule is the fallback, but it lets slivers of towers behind low buildings through.
-  - **trees:** assigned by their trunk (the tree mask's depth, capped at 36 px), then smoothed by a majority vote within 6 px.
-- **Outputs (`scripts/41_neighborhood_prints.py`),** in `output/philly/prints/v18/<slug>/`:
+  - **trees:** assigned by their trunk (the tree mask's depth, capped at 36 px at v18's scale), then smoothed by a majority vote within 6 px.
+  - The mask's px constants stand for ground sizes, so they scale with the map (`print_constants`, through `scaled_px`): the window's extra height above the neighborhood (1,500 px, room for the tallest tower), the trunk cap and the vote. At v19's 0.2 m/px they are 2,198, 53 and 9 px.
+- **Outputs (`scripts/41_neighborhood_prints.py`),** in `output/philly/prints/<version>/<slug>/`:
   - `print.jpg`: full resolution, 1 map px per image px, on the map's backdrop (`#ccd6e3`) with a 6% margin;
   - `desktop.jpg`: 5,120 x 2,880, the whole neighborhood fitted inside;
   - `phone.jpg`: 1,290 x 2,796, a crop of the full map that fills the screen. It's the largest phone-shaped rectangle inside the neighborhood's bounds, centered on its center of mass, and never upscaled, so it can show bits of neighboring areas at its edges.
@@ -196,13 +197,13 @@ When it's raining or snowing in Philadelphia, the viewer draws falling pixel rai
   - `preview.webp`: 1,920 x 1,080, from the desktop image, for the page's click-to-enlarge view (`--previews` remakes only these).
   - The name and site address are on every image but the thumbnail, small, lower left. JPEGs are quality 92 with no chroma subsampling.
   - `index.json` lists every neighborhood's sizes and bytes.
-- **Version:** the prints on the site are cut from v18. `--version v19` builds them from v19 into `output/philly/prints/v19/`, but first decide `TREE_REACH_PX` (36) and `TREE_VOTE_PX` (6) in `src/pixelphilly/neighborhoods.py`, which are in px and were tuned at 0.293 m/px (about 53 and 9 at 0.2). At 0.2 the full-size prints are 1.47 times as wide and tall.
-- **Build:** `uv run python scripts/41_neighborhood_prints.py --all` (or `--only "Rittenhouse,Chestnut Hill"`; `--force` rebuilds). It needs the v18 tiles, the building and tree masks, and the render scenes in `data/processed`.
+- **Version:** the prints page uses v19's prints (`output/philly/prints/v19/`). v18's (`--version v18`, the default) stay in the bucket for links made before Dec. 4. At 0.2 m/px the full-size prints are 1.465 times as wide and tall as v18's.
+- **Build:** `uv run python scripts/41_neighborhood_prints.py --version v19 --all` (or `--only "Rittenhouse,Chestnut Hill"`; `--force` rebuilds; `--dry-run` checks the inputs and prints the paths and mask constants). It needs the version's tiles, its occlusion and tree overlays, and the render scenes in `data/processed`.
 - **Publish:**
   ```bash
-  rclone copy output/philly/prints r2:pixel-philly/output/philly/prints --transfers 16 --s3-no-check-bucket --header-upload "Cache-Control: public, max-age=86400"
+  rclone copy output/philly/prints/v19 r2:pixel-philly/output/philly/prints/v19 --transfers 16 --s3-no-check-bucket --header-upload "Cache-Control: public, max-age=86400"
   ```
-  Then upload `viewer/` as usual. The R2 free tier is 10 GB; check `rclone size r2:pixel-philly` before adding more.
+  Then `rclone check` it, and upload `viewer/` as usual (`output/v19_prints_upload.sh` does all three). The R2 free tier is 10 GB; check `rclone size r2:pixel-philly` before adding more.
 
 ## Rebuild the map
 
@@ -346,7 +347,8 @@ uv run python scripts/25_join_seams.py --areas $AREAS --prompt qwen_joint_light8
 uv run python scripts/26_freeze_map.py --name philly --version v19            # after the version is accepted
 uv run python scripts/26_freeze_map.py --name philly --version v19 --verify
 uv run python scripts/27_offline_copy.py --name philly --version v19          # optional: a copy that runs with no internet
-uv run python scripts/34_site_images.py --version v19                         # favicon, touch icon, social preview
+uv run python scripts/34_site_images.py --version v19 --out output/review/site_images/v19   # favicon, touch icon, social preview, to review
+uv run python scripts/34_site_images.py --version v19                         # the same, written into viewer/
 uv run python -m http.server 8000     # then open http://localhost:8000/viewer/?v=v19
 ```
 

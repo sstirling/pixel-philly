@@ -99,6 +99,18 @@ SQ_M_PER_SQ_MI = 1609.344**2
 UP_PX = 1500
 TREE_REACH_PX = 36  # the farthest a crown pixel sits above its trunk, in px (a tall crown is ~30 px)
 TREE_VOTE_PX = 6  # half-width of the tree majority vote; crowns are ~20-30 px across
+# The three constants above were tuned on v18 (0.293 m/px) and stand for
+# ground sizes: a tower's height, a crown's reach, a crown-sized vote. A map
+# at another scale gets them through print_constants (v19, Dec. 4).
+
+
+def print_constants(mpp: float) -> dict:
+    """UP_PX, TREE_REACH_PX and TREE_VOTE_PX for a map at mpp meters per
+    pixel, at the same ground size; exactly the v18 values at 0.293."""
+    from .projection import scaled_px
+
+    return {"up": scaled_px(UP_PX, mpp), "reach": scaled_px(TREE_REACH_PX, mpp),
+            "vote": scaled_px(TREE_VOTE_PX, mpp)}
 
 
 def slugify(name: str) -> str:
@@ -223,7 +235,7 @@ def prism_labels(prisms, inside, x0: int, y0: int, w: int, h: int) -> np.ndarray
     return np.array(img, np.uint8)
 
 
-def _assign_strip(ground, building, tree_d, labels=None):
+def _assign_strip(ground, building, tree_d, labels=None, reach=TREE_REACH_PX, vote=TREE_VOTE_PX):
     """The keep / drop rule for one strip; all arrays (h, w) in the same window.
 
     ground: bool, inside the ground polygon. building: bool. tree_d: uint8,
@@ -262,7 +274,7 @@ def _assign_strip(ground, building, tree_d, labels=None):
         # in the pilot that cut 10-15 px wide gaps, 150 px tall, into
         # Chestnut Hill's wooded edge. No single crown is that tall, so the
         # trunk is taken at most TREE_REACH_PX below the pixel.
-        trunk = ty + np.minimum(tree_d[ty, tx], TREE_REACH_PX).astype(np.int64)
+        trunk = ty + np.minimum(tree_d[ty, tx], reach).astype(np.int64)
         inside = trunk < h
         val = np.zeros(len(ty), bool)
         val[inside] = ground[trunk[inside], tx[inside]]
@@ -274,8 +286,8 @@ def _assign_strip(ground, building, tree_d, labels=None):
         raw = np.zeros((h, w), bool)
         raw[ty, tx] = val
         trees = tree_d > 0
-        votes = _box_sum(raw, TREE_VOTE_PX)
-        total = _box_sum(trees, TREE_VOTE_PX)
+        votes = _box_sum(raw, vote)
+        total = _box_sum(trees, vote)
         keep[ty, tx] = 2 * votes[ty, tx] >= total[ty, tx]
     return keep
 
@@ -304,7 +316,7 @@ def neighborhood_window(polygons_px, width: int, height: int, up: int = UP_PX, p
 
 def neighborhood_mask(polygons_px, read_building, read_tree, width: int, height: int,
                       tile: int = 512, up: int = UP_PX, pad: int = 16, strip_tiles: int = 4,
-                      prisms=None) -> dict:
+                      prisms=None, reach: int = TREE_REACH_PX, vote: int = TREE_VOTE_PX) -> dict:
     """The neighborhood's cut-out mask in map px.
 
     read_building(tx, ty) -> bool (tile, tile) array or None (no building);
@@ -312,7 +324,9 @@ def neighborhood_mask(polygons_px, read_building, read_tree, width: int, height:
     width, height: the map canvas in px. prisms: optional list of Prism (the
     buildings from the render scenes, see SceneBuildings); with them, building
     pixels go by the building actually drawn there. Without them, the
-    column-run rule decides.
+    column-run rule decides. up, reach and vote: the window's extra height
+    and the tree rule's reach and vote half-width, in px (print_constants
+    gives them for a map's scale).
 
     Returns {"mask": bool (h, w), "origin": (x0, y0), "cut_by_map_edge": the
     ground polygon reaches past the canvas, "touches_top": a kept building or
@@ -357,7 +371,7 @@ def neighborhood_mask(polygons_px, read_building, read_tree, width: int, height:
         labels = None
         if prisms:
             labels = prism_labels(prisms, inside, sx * tile, y0, sw, y1 - y0)
-        keep = _assign_strip(ground, building, tree_d, labels)
+        keep = _assign_strip(ground, building, tree_d, labels, reach, vote)
         # Copy the strip's columns that fall in the window
         a, b = max(x0, sx * tile), min(x1, sx1 * tile)
         mask[:, a - x0:b - x0] = keep[:, a - sx * tile:b - sx * tile]

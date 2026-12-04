@@ -35,7 +35,7 @@ from pixelphilly.qa import flat_share, registration_shift
 
 OUT = REPO_ROOT / "output" / "trainset_clean_v2"
 V1 = REPO_ROOT / "output" / "trainset_clean"
-H100_PER_HOUR = 3.95
+from pixelphilly.gpu_prices import H100_PER_HOUR  # noqa: E402  Modal list price, estimate only (was a stale $3.95 until Dec. 4)
 SEC_PER_FORWARD = 0.55  # measured on 1,024 px windows (joint runs, Oct. 26-28)
 
 NEGATIVE = ("cars, vehicles, trucks, buses, parked cars, traffic, people, pedestrians, text, letters, signs, "

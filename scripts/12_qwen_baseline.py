@@ -47,9 +47,9 @@ SETTINGS = [
     ("light8_a", "qwen_v1a", 8, 1.0, 0, "8"),
     ("light8_b", "qwen_v1b", 8, 1.0, 0, "8"),
 ]
-# Modal H100 list price, checked Oct. 20, 2026 (https://modal.com/pricing).
-# Used only to estimate spend; Modal's dashboard is the authority.
-H100_PER_HOUR = 3.95
+# Modal H100 list price (pixelphilly.gpu_prices). Used only to estimate
+# spend; Modal's dashboard is the authority.
+from pixelphilly.gpu_prices import H100_PER_HOUR  # noqa: E402  Modal list price, estimate only (was a stale $3.95 until Dec. 4)
 # Planning estimate: ~1 s per transformer forward at 1,024 px; CFG doubles it
 EST_SECONDS_PER_FORWARD = 1.0
 

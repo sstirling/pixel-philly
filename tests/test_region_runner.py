@@ -391,7 +391,8 @@ def test_full_run_collects_until_done_then_postprocesses(tmp_path):
     assert rep["status"] == "done"
     assert ex.calls.count("15_launch") == 1 and ex.calls.count("15_collect") == 3
     assert ex.calls[-2:] == ["10", "10b"]
-    assert rep["gpu"]["estimated_cost_usd"] == pytest.approx(3.95, abs=0.01)
+    # one GPU-hour at the shared H100 rate (pixelphilly.gpu_prices; $3.95 until Dec. 4)
+    assert rep["gpu"]["estimated_cost_usd"] == pytest.approx(rr.H100_PER_HOUR, abs=0.01)
     assert rep["invented_water"] == {"repaired": 2, "held": 1}
     assert rep["invented_water_scan"]["flagged_blobs"] == 1 and rep["invented_water_scan"]["flagged_px"] == 50
     # Resume: everything is fresh, nothing runs again

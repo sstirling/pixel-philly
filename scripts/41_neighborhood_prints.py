@@ -71,7 +71,7 @@ from PIL import Image
 
 from pixelphilly import neighborhoods as nb
 from pixelphilly import versions
-from pixelphilly.projection import REPO_ROOT
+from pixelphilly.projection import REPO_ROOT, V18_MPP
 
 _spec = importlib.util.spec_from_file_location("flyover", REPO_ROOT / "scripts" / "29_flyover.py")
 fly = importlib.util.module_from_spec(_spec)
@@ -95,9 +95,19 @@ def configure(version):
     globals().update(paths(version))
 
 
-# v18's paths, as before --version existed; main() calls configure(--version)
-VERSION = TILES = MAP_JSON = OCCLUSION = TREES_DIR = FROZEN = OUT = CREDIT = None
+def set_scale(mpp):
+    """The mask's px constants (window height, tree reach and vote) for a map
+    at mpp meters per pixel: tuned on v18, held at the same ground size."""
+    global GROUND
+    GROUND = nb.print_constants(mpp)
+
+
+# v18's paths and scale, as before --version existed; main() calls
+# configure(--version) and set_scale(the version's meters per pixel). The
+# scale is set apart from the paths because reading it needs the map's files.
+VERSION = TILES = MAP_JSON = OCCLUSION = TREES_DIR = FROZEN = OUT = CREDIT = GROUND = None
 configure("v18")
+set_scale(V18_MPP)
 BOUNDARIES = REPO_ROOT / "data" / "raw" / "philadelphia-neighborhoods.geojson"
 TILE = 512
 
@@ -268,8 +278,8 @@ def _info(path: Path) -> dict:
 def build(hood: dict, fit: dict, size, readers, scenes, dest: Path) -> dict:
     t0 = time.time()
     polys = nb.project_polygons(hood["polygons_lonlat"], fit)
-    prisms = scenes.prisms(nb.neighborhood_window(polys, *size)) if scenes else None
-    m = nb.neighborhood_mask(polys, *readers, *size, tile=TILE, prisms=prisms)
+    prisms = scenes.prisms(nb.neighborhood_window(polys, *size, up=GROUND["up"])) if scenes else None
+    m = nb.neighborhood_mask(polys, *readers, *size, tile=TILE, prisms=prisms, **GROUND)
     t_mask = time.time() - t0
     if m["touches_top"]:
         print(f"  warning: something kept reaches the window's top; a tall building may be cut off")
@@ -348,6 +358,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="check inputs, print the paths and stop")
     args = ap.parse_args()
     configure(args.version)
+    set_scale(versions.map_mpp(args.version))
 
     if args.dry_run:
         for k in ("TILES", "MAP_JSON", "OCCLUSION", "TREES_DIR", "FROZEN", "OUT"):
@@ -362,6 +373,7 @@ def main():
         print(f"  scenes    {len(boxes)} render tiles in {', '.join(folders)}: "
               f"{'all present' if scenes.available() else 'SOME MISSING'}")
         print(f"  map       {meta['width']:,} x {meta['height']:,} px at {versions.map_mpp(VERSION)} m/px")
+        print(f"  mask px   window up {GROUND['up']}, tree reach {GROUND['reach']}, tree vote {GROUND['vote']}")
         return
 
     if args.previews:

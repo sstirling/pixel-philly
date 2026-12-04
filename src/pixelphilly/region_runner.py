@@ -38,7 +38,7 @@ from typing import Callable
 # frame), and the budget counts every frame in the run. An estimate.
 USD_PER_FRAME = 0.011
 GPU_MIN_PER_FRAME = 0.17
-H100_PER_HOUR = 3.95  # Modal list price, as in 15_joint_sample.py
+from .gpu_prices import H100_PER_HOUR  # Modal list price, estimate only (was a stale $3.95 until Dec. 4)
 FACADE_MIN_MATCH = 0.95
 
 # Every citywide region in draw order (earlier-drawn first: the precedence

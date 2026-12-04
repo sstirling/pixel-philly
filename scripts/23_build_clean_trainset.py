@@ -72,7 +72,7 @@ PROMPT = "Redraw this render as isometric pixel art."  # Candidate A's caption
 MODEL_ID = "Qwen/Qwen-Image-Edit-2511@6f3ccc0b56e431dc6a0c2b2039706d7d26f22cb9"
 LIGHTNING_ID = ("lightx2v/Qwen-Image-Edit-2511-Lightning@107d238d68b8387e32843d0b4a2e24ceb0d3ad86 "
                 "Qwen-Image-Edit-2511-Lightning-8steps-V1.0-bf16.safetensors")
-H100_PER_HOUR = 3.95
+from pixelphilly.gpu_prices import H100_PER_HOUR  # noqa: E402  Modal list price, estimate only (was a stale $3.95 until Dec. 4)
 
 # Stratified quotas: full frames and 2x quarters per terrain class. Rowhouses
 # are most of the city but are capped so other terrain is not drowned out
