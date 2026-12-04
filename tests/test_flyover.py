@@ -194,3 +194,105 @@ def test_pyramid_to_px_matches_the_maps_own_fit(version):
         x, y = pyr.to_px(lon, lat)
         (fx,), (fy,) = lonlat_to_px(fit, [lon], [lat])
         assert abs(x - fx) < 3 and abs(y - fy) < 3, (version, lon, lat, (x, y), (fx, fy))
+
+
+# The v19 features promo (Dec. 4): a "compare" shot wipes from another map
+# version (v18) to the config's own at the same ground, and a second caption
+# line names each landmark.
+
+def test_compare_shot_wipes_from_zero_to_one_on_a_still_view():
+    frames = path([{"seconds": 2, "compare": "v18", "before": 0.5, "caption": "Sharper"}])
+    assert len(frames) == 20
+    assert all(f["view"] == (1000.0, 2000.0, 1.0) for f in frames)
+    wipes = [f["compare"]["wipe"] for f in frames]
+    assert all(f["compare"]["version"] == "v18" for f in frames)
+    assert wipes[:5] == [0.0] * 5  # the first 0.5 s shows only the other version
+    assert wipes[-1] == 1.0 and wipes == sorted(wipes)
+    assert all(f["caption"] == "Sharper" for f in frames)
+
+
+def test_frames_outside_a_compare_shot_have_no_compare():
+    frames = path([{"seconds": 1, "hold": True}, {"seconds": 1, "compare": "v18"}, {"seconds": 1, "hold": True}])
+    assert [bool(f.get("compare")) for f in frames] == [False] * 10 + [True] * 10 + [False] * 10
+
+
+def test_subcaption_is_carried_and_replaced_with_the_caption():
+    frames = path([{"seconds": 1, "hold": True, "caption": "A", "subcaption": "one"},
+                   {"seconds": 1, "hold": True},
+                   {"seconds": 1, "cut": True, "lonlat": [12, 20], "caption": "B"}])
+    assert frames[0]["subcaption"] == "one" and frames[19]["subcaption"] == "one"
+    # A new caption without a subcaption clears it
+    assert frames[-1]["subcaption"] is None
+    assert frames[-1]["prev"]["subcaption"] == "one"
+
+
+def test_subcaption_stays_inside_the_safe_box_and_below_the_caption():
+    from PIL import Image
+    import numpy as np
+
+    W, H = 1080, 1920
+    safe = {"top": 270, "right": 150, "bottom": 672, "left": 65}
+    a = Image.new("RGB", (W, H), (128, 128, 128))
+    fly.draw_overlays(a, caption="47 landmarks, modeled in 3D", label="pixelphilly.sstirling.com", safe=safe)
+    b = Image.new("RGB", (W, H), (128, 128, 128))
+    fly.draw_overlays(b, subcaption="Eastern State Penitentiary", safe=safe)
+    ma, mb = (np.asarray(a) != 128).any(axis=2), (np.asarray(b) != 128).any(axis=2)
+    assert mb.any() and not (ma & mb).any()
+    ys, xs = np.nonzero(mb)
+    assert ys.min() > np.nonzero(ma)[0].max() - 1
+    assert ys.max() < H - safe["bottom"] and xs.min() >= safe["left"] and xs.max() < W - safe["right"]
+
+
+def test_subcaption_sits_under_the_caption_without_a_safe_box():
+    from PIL import Image
+    import numpy as np
+
+    both = Image.new("RGB", (1920, 1080), (128, 128, 128))
+    fly.draw_overlays(both, caption="47 landmarks, modeled in 3D", subcaption="30th Street Station")
+    name = Image.new("RGB", (1920, 1080), (128, 128, 128))
+    fly.draw_overlays(name, subcaption="30th Street Station")
+    mb, mn = (np.asarray(both) != 128).any(axis=2), (np.asarray(name) != 128).any(axis=2)
+    cap = mb & ~mn
+    assert mn.any() and cap.any()
+    # The caption moves up to make room: all of it is above the name line
+    assert np.nonzero(cap)[0].max() < np.nonzero(mn)[0].min()
+    assert np.nonzero(mb)[0].max() < 1080
+
+
+def _pyr(version):
+    tiles = REPO_ROOT / "output" / "philly" / "tiles" / version
+    if not (tiles / "map_files").is_dir():
+        pytest.skip(f"{version} tiles not on this machine")
+    return fly.Pyramid(tiles)
+
+
+def test_convert_view_lands_on_the_same_ground_in_the_other_version():
+    p19, p18 = _pyr("v19"), _pyr("v18")
+    for lon, lat, z in ((-75.163894, 39.952247, 60), (-75.1745, 40.0370, 0)):
+        x, y = p19.to_px(lon, lat, z)
+        cx, cy, s = fly.convert_view((x, y, 1.0), p19, p18)
+        ex, ey = p18.to_px(lon, lat, z)
+        assert abs(cx - ex) < 2 and abs(cy - ey) < 2
+        assert s == pytest.approx(0.2 / 0.293)
+
+
+def test_compare_render_splits_at_the_wipe_line():
+    """Left of the line is the config's version, right of it the other one."""
+    import numpy as np
+    from PIL import Image
+
+    class Flat:
+        ox = oy = 0
+        mpp = 0.2
+        def __init__(self, color):
+            self.color = color
+        def window(self, cx, cy, scale, w, h):
+            return Image.new("RGB", (w, h), self.color)
+
+    new, old = Flat((0, 0, 200)), Flat((200, 0, 0))
+    cfg = {"size": [400, 200]}
+    frame = {"view": (0, 0, 1.0), "caption": None, "prev": None, "alpha": 1.0,
+             "compare": {"version": "v18", "wipe": 0.25}}
+    img = np.asarray(fly.render_frame(new, frame, 400, 200, cfg, others={"v18": old}))
+    assert tuple(img[150, 50]) == (0, 0, 200)   # x 50 < 100: the new version
+    assert tuple(img[150, 300]) == (200, 0, 0)  # x 300 > 100: the old one

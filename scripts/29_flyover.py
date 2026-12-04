@@ -31,6 +31,14 @@ Shot types (each runs from where the previous shot ended):
   the start view at the end makes a clean loop for a GIF.
 - "caption": text shown in the lower left from this shot on, until another
   shot sets a new one ("" clears it). The start can set one too.
+- "subcaption": a smaller second line under the caption (e.g. a landmark's
+  name). A shot that sets a new caption without one clears it.
+- "compare": "v18" (another map version), with optional "before" (seconds):
+  the view stays still while a wipe moves left to right, the other version
+  on the right of the line and the config's own version on the left, so the
+  same ground is shown before and after (Dec. 4, the v19 features promo). It
+  shows only the other version for the first "before" seconds. The other
+  version's view is the same ground at its own scale (convert_view).
 
 Config options for the text on screen: "credit" (optional, always shown), "label"
 (optional, always shown, e.g. the site address) and "safe" (optional margins
@@ -152,11 +160,23 @@ class Pyramid:
         return canvas.resize((out_w, out_h), resample, box=box)
 
 
+def convert_view(view, src, dst):
+    """The view (cx, cy, scale) in src's map px as the same ground in dst's.
+    Every version shares one camera and projection origin and differs only by
+    meters per pixel and its lattice origin, so this is a pure scale; the
+    same rule as viewer/projection.js convertPx."""
+    cx, cy, scale = view
+    k = src.mpp / dst.mpp
+    return (cx + src.ox) * k - dst.ox, (cy + src.oy) * k - dst.oy, scale * k
+
+
 def camera_path(cfg, pyr):
-    """Yield one dict per frame. "view" is (cx, cy, scale) and "caption" the
-    text over it. During a cut, "prev" holds the view being faded out (as
-    {"view", "caption"}) and "alpha" the new view's weight; otherwise prev is
-    None and alpha 1."""
+    """Yield one dict per frame. "view" is (cx, cy, scale), "caption" and
+    "subcaption" the text over it. During a cut, "prev" holds the view being
+    faded out (as {"view", "caption", "subcaption"}) and "alpha" the new
+    view's weight; otherwise prev is None and alpha 1. In a compare shot,
+    "compare" is {"version", "wipe"} (0 = all the other version, 1 = all
+    this one)."""
     out_w, out_h = cfg["size"]
     fps = cfg["fps"]
     fit_scale = max(pyr.w / out_w, pyr.h / out_h) * 1.04
@@ -165,18 +185,34 @@ def camera_path(cfg, pyr):
         dx, dy = spec.get("offset", (0, 0))
         return x + dx, y + dy, spec.get("scale", scale)
 
+    def text(shot, caption, sub):
+        # A new caption brings its own subcaption (or none); a shot may also
+        # change only the subcaption
+        if "caption" in shot:
+            return shot["caption"], shot.get("subcaption")
+        return caption, shot.get("subcaption", sub)
+
     start = cfg["start"]
     cur = point(start, start["scale"])
-    caption = start.get("caption")
+    caption, sub = start.get("caption"), start.get("subcaption")
     for shot in cfg["shots"]:
         n = max(1, round(shot["seconds"] * fps))
         if shot.get("cut"):
             target = point(shot, cur[2])
-            new_caption = shot.get("caption", caption)
-            prev = {"view": cur, "caption": caption}
+            new_caption, new_sub = text(shot, caption, sub)
+            prev = {"view": cur, "caption": caption, "subcaption": sub}
             for i in range(1, n + 1):
-                yield {"view": target, "caption": new_caption, "prev": prev, "alpha": smoothstep(i / n)}
-            cur, caption = target, new_caption
+                yield {"view": target, "caption": new_caption, "subcaption": new_sub, "prev": prev,
+                       "alpha": smoothstep(i / n)}
+            cur, caption, sub = target, new_caption, new_sub
+            continue
+        if "compare" in shot:
+            caption, sub = text(shot, caption, sub)
+            nb = min(n - 1, round(shot.get("before", 0.0) * fps))
+            for i in range(1, n + 1):
+                wipe = 0.0 if i <= nb else smoothstep((i - nb) / (n - nb))
+                yield {"view": cur, "caption": caption, "subcaption": sub, "prev": None, "alpha": 1.0,
+                       "compare": {"version": shot["compare"], "wipe": wipe}}
             continue
         if "via" in shot:
             # One continuous move through several points: no stop at each one
@@ -190,10 +226,10 @@ def camera_path(cfg, pyr):
                 caption = caps[int(np.searchsorted(switch, d, side="right"))]
                 view = (float(np.interp(d, dist, xy[:, 0])), float(np.interp(d, dist, xy[:, 1])),
                         math.exp(float(np.interp(d, at, log_s))))
-                yield {"view": view, "caption": caption, "prev": None, "alpha": 1.0}
+                yield {"view": view, "caption": caption, "subcaption": sub, "prev": None, "alpha": 1.0}
             cur = pts[-1]
             continue
-        caption = shot.get("caption", caption)
+        caption, sub = text(shot, caption, sub)
         if shot.get("hold"):
             target = cur
         elif shot.get("fit"):
@@ -212,7 +248,8 @@ def camera_path(cfg, pyr):
                 k = (s - a_s) / (b_s - a_s)
             else:
                 k = u
-            yield {"view": (ax + (bx - ax) * k, ay + (by - ay) * k, s), "caption": caption, "prev": None, "alpha": 1.0}
+            yield {"view": (ax + (bx - ax) * k, ay + (by - ay) * k, s), "caption": caption, "subcaption": sub,
+                   "prev": None, "alpha": 1.0}
         cur = target
 
 
@@ -241,9 +278,10 @@ def credit_size(img):
     return max(14, min(img.width, img.height) // 60)
 
 
-def draw_overlays(img, caption=None, label=None, credit="", safe=None):
-    """Draw the scene caption, the always-on label (e.g. the site address) and
-    the credit line. Empty or None parts are skipped.
+def draw_overlays(img, caption=None, label=None, credit="", safe=None, subcaption=None):
+    """Draw the scene caption (and its smaller second line, subcaption), the
+    always-on label (e.g. the site address) and the credit line. Empty or
+    None parts are skipped.
 
     Without `safe`: credit lower right, caption lower left above it, label
     upper left. With `safe` ({"top", "right", "bottom", "left"} in px, the
@@ -257,8 +295,13 @@ def draw_overlays(img, caption=None, label=None, credit="", safe=None):
         cap = max(24, min(W, H) // 22)
         if credit:
             _text_box(img, credit, cs, 8, W - m, H - m - _measure(credit, cs, 8)[1], "right")
+        lift = cs + 16 + m  # the credit line's height plus margin
+        if subcaption:
+            sc = round(cap * 0.75)
+            sh = _measure(subcaption, sc, sc // 3)[1]
+            _text_box(img, subcaption, sc, sc // 3, m, H - m - lift - sh, "left")
+            lift += sh + cap // 4  # the caption goes above the name
         if caption:
-            lift = cs + 16 + m  # the credit line's height plus margin
             _text_box(img, caption, cap, cap // 3, m, H - m - lift - _measure(caption, cap, cap // 3)[1], "left")
         if label:
             _text_box(img, label, cap, cap // 3, m, m, "left")
@@ -273,6 +316,10 @@ def draw_overlays(img, caption=None, label=None, credit="", safe=None):
         _text_box(img, label, ls, ls // 3, cx, y0, "center")
     if caption:
         _text_box(img, caption, cap, cap // 3, cx, y0 + slot, "center")
+    if subcaption:
+        # Under the caption's slot, reserved even without a caption
+        sc = round(cap * 0.75)
+        _text_box(img, subcaption, sc, sc // 3, cx, y0 + slot + round(cap * 1.3) + 2 * (cap // 3) + cap // 4, "center")
     if credit:
         _text_box(img, credit, cs, 8, cx, y1 - _measure(credit, cs, 8)[1], "center")
     return img
@@ -285,16 +332,49 @@ def parse_size(text):
     return int(w), int(h)
 
 
-def render_frame(pyr, frame, out_w, out_h, cfg):
+TAG = (255, 255, 255)
+
+
+def compare_image(pyr, other, view, wipe, out_w, out_h, safe=None):
+    """The wipe from the other version (right of the line) to pyr's (left),
+    with a divider and "Now" and "Before" tags beside it, each drawn only
+    where it fits inside the frame (or the safe box)."""
+    new = pyr.window(*view, out_w, out_h)
+    if wipe >= 1:
+        return new
+    img = other.window(*convert_view(view, pyr, other), out_w, out_h)
+    x = round(wipe * out_w)
+    if x > 0:
+        img.paste(new.crop((0, 0, x, out_h)), (0, 0))
+        ImageDraw.Draw(img).rectangle([x - 2, 0, x + 1, out_h - 1], fill=TAG)
+    x0, x1 = (safe["left"], out_w - safe["right"]) if safe else (0, out_w)
+    y = ((safe["top"] + out_h - safe["bottom"]) / 2 if safe else out_h / 2)
+    size = max(20, min(out_w, out_h) // 30)
+    pad, gap = size // 3, size // 2
+    for text, left in (("Now", True), ("Before", False)):
+        w, h = _measure(text, size, pad)
+        a = x - gap - w if left else x + gap
+        if a >= x0 and a + w <= x1 and (wipe > 0 or not left):
+            _text_box(img, text, size, pad, a, round(y - h / 2), "left")
+    return img
+
+
+def render_frame(pyr, frame, out_w, out_h, cfg, others=None):
+    """One video frame. others: {version: Pyramid} for compare shots."""
     safe = cfg.get("safe")
 
-    def one(view, caption):
-        return draw_overlays(pyr.window(*view, out_w, out_h), caption=caption, safe=safe)
+    def one(view, caption, sub, compare=None):
+        if compare:
+            base = compare_image(pyr, others[compare["version"]], view, compare["wipe"], out_w, out_h, safe)
+        else:
+            base = pyr.window(*view, out_w, out_h)
+        return draw_overlays(base, caption=caption, subcaption=sub, safe=safe)
 
-    img = one(frame["view"], frame["caption"])
+    img = one(frame["view"], frame["caption"], frame.get("subcaption"), frame.get("compare"))
     if frame["prev"] is not None and frame["alpha"] < 1:
         # Captions fade with their scenes; the label and credit stay put
-        img = Image.blend(one(frame["prev"]["view"], frame["prev"]["caption"]), img, frame["alpha"])
+        prev = frame["prev"]
+        img = Image.blend(one(prev["view"], prev["caption"], prev.get("subcaption")), img, frame["alpha"])
     return draw_overlays(img, label=cfg.get("label"), credit=cfg.get("credit", ""), safe=safe)
 
 
@@ -326,6 +406,9 @@ def main():
     pyr = Pyramid(REPO_ROOT / "output" / "philly" / "tiles" / cfg["version"])
     out_w, out_h = cfg["size"]
     frames = list(camera_path(cfg, pyr))
+    # Other map versions a compare shot wipes from, opened once each
+    others = {v: Pyramid(REPO_ROOT / "output" / "philly" / "tiles" / v)
+              for v in {f["compare"]["version"] for f in frames if f.get("compare")}}
     if args.seconds:
         frames = frames[: round(args.seconds * cfg["fps"])]
     suffix = (f"_{out_w}x{out_h}" if args.size else "") + (f"_{args.seconds:g}s" if args.seconds else "")
@@ -338,7 +421,7 @@ def main():
         macro_block_size=8)
     writer.send(None)
     for i, frame in enumerate(frames):
-        img = render_frame(pyr, frame, out_w, out_h, cfg)
+        img = render_frame(pyr, frame, out_w, out_h, cfg, others)
         writer.send(np.asarray(img).tobytes())
         if i % cfg["fps"] == 0:
             print(f"  {i / cfg['fps']:5.1f} s  scale {frame['view'][2]:7.2f}", flush=True)

@@ -1,5 +1,28 @@
 # Changelog
 
+## 2026-12-04: v19 features promo
+
+Stephen asked for a 10–15 second social preview of v19's new features, horizontal and vertical.
+
+- **Output (not tracked):** `output/flyover/v19_features.mp4` (1920 x 1080, 39.5 MB) and `v19_features_vertical.mp4` (1080 x 1920, 42.7 MB), each 14.1 s at 30 fps, H.264 yuv420p with faststart.
+- **Storyboard** (`config/flyover/v19_features.json` and `_vertical.json`):
+  1. City Hall, still, 3.5 s: 1 s of v18, then a 1.6 s left-to-right wipe to v19 with a divider and "Now" and "Before" tags, then a hold. Caption: "Pixel Philly, redrawn with twice the detail." "Twice" slightly understates the measured 2.15 times the pixels per area. The shot also shows v18's AI-drawn tower next to v19's modeled one.
+  2. Five landmarks, 1.4 s each (a 0.3 s crossfade, then a slow pan at a whole-number scale): the Philadelphia Museum of Art, 30th Street Station, Eastern State Penitentiary, the Benjamin Franklin Bridge and Lincoln Financial Field. Caption: "47 landmarks, modeled in 3D," with each name on a second line. The wording follows the about page, without "by hand."
+  3. A cut to Center City and a pull-back to the whole city, 3.6 s. Caption: "Explore it free."
+  - The site address is on screen throughout; there is no credit line, as in the promos since Nov. 13.
+- **Framing:** picked by eye from contact sheets of v19 crops at 1:1. Landmark points come from `config/landmarks/index.json`. The vertical cut puts each landmark below the text in the Reels/TikTok safe box, and shows Eastern State and the Linc at scale 2 so they fit the narrow frame.
+- **`scripts/29_flyover.py`:**
+  - New `compare` shot (`"compare": "v18"`, optional `"before"` seconds). The camera stays in the config's version. `convert_view` gives the other version's view of the same ground, using the same rule as the viewer's `convertPx`. `compare_image` composites the two at the wipe line, and the other version's pyramid is opened only when a compare shot uses it.
+  - New `subcaption`, a smaller second line under the caption. A shot that sets a new caption without one clears it.
+- **Tests (`tests/test_flyover.py`, 7 new):**
+  - the wipe runs 0 to 1 on a still view, with the "before" stretch;
+  - compare frames appear only in compare shots;
+  - subcaptions carry over and clear with a new caption;
+  - their layout, with and without the safe box;
+  - `convert_view` lands City Hall and Germantown within 2 px of v18's own projection;
+  - the composite puts the new version left of the line.
+  Full suite passes (`tests/test_inertia.py` deselected).
+
 ## 2026-12-04: v19 prints and site images built; GPU rate shared; flyover scale fix
 
 Stephen asked to clear the open items from the v19 release (live wallpapers are separate), then approved uploading the v19 prints and using the v19 site images.

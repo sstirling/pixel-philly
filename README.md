@@ -395,7 +395,7 @@ uv run pytest      # projection, regions, LiDAR shaping, facades, water, bridges
 | `scripts/18`, `22`, `23_preflight_regions`, `25_join_seams` | QA scan, region runner, region pre-flight, seam scores |
 | `scripts/23_build_clean_trainset` | The clean-style training set (not used in the map) |
 | `scripts/26`–`28` | Freeze a version, make and check an offline copy |
-| `scripts/29_flyover` | Flyover video from finished tiles |
+| `scripts/29_flyover` | Flyover video from finished tiles (`config/flyover/<name>.json`). A `compare` shot wipes from another version to the config's at the same ground; `v19_features` and `v19_features_vertical` are the 14-second v19 promo (City Hall before and after, five 3D landmarks, the whole city) |
 | `scripts/39_transit_promo` | Promo video of the live transit layer, filmed from the viewer (needs the local server and `38_live_feed.py`); `--vertical` for TikTok/Reels, `--cuts` and `--caption` for shorter cuts |
 | `scripts/29_trace_vessels`–`33` | Ship and bridge review: vessel tracing, crops and contact sheets |
 | `scripts/34` | Favicon, touch icon and social preview cut from the tiles |

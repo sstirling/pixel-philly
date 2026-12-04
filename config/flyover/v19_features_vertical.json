@@ -1,0 +1,190 @@
+{
+  "about": "v19 features promo (Dec. 4, 2026): a before/after wipe from v18 to v19 at City Hall, five 3D landmarks, then a pull-back to the whole city. About 14 s. Landmark points are config/landmarks/index.json's lon/lat; heights and offsets were picked by eye from v19 crops. Close-ups are at whole-number scales so the pixels stay square. Vertical (TikTok/Reels) cut with text in the safe box of promo_vertical.json; Eastern State and the Linc are at scale 2 to fit the narrow frame.",
+  "version": "v19",
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "safe": {
+    "top": 270,
+    "right": 150,
+    "bottom": 672,
+    "left": 65
+  },
+  "label": "pixelphilly.sstirling.com",
+  "start": {
+    "name": "City Hall",
+    "lonlat": [
+      -75.163894,
+      39.952247
+    ],
+    "z": 60,
+    "offset": [
+      -40,
+      -100
+    ],
+    "scale": 1.0,
+    "caption": "Pixel Philly, redrawn with twice the detail"
+  },
+  "shots": [
+    {
+      "name": "wipe from v18 to v19",
+      "seconds": 2.6,
+      "compare": "v18",
+      "before": 1.0
+    },
+    {
+      "name": "hold on v19",
+      "seconds": 0.9,
+      "hold": true
+    },
+    {
+      "name": "cut to Philadelphia Museum of Art",
+      "seconds": 0.3,
+      "cut": true,
+      "lonlat": [
+        -75.18138888888889,
+        39.965833333333336
+      ],
+      "z": 15,
+      "offset": [
+        -150,
+        120
+      ],
+      "scale": 1,
+      "caption": "47 landmarks, modeled in 3D",
+      "subcaption": "Philadelphia Museum of Art"
+    },
+    {
+      "name": "pan across Philadelphia Museum of Art",
+      "seconds": 1.1,
+      "by": [
+        120,
+        -20
+      ]
+    },
+    {
+      "name": "cut to 30th Street Station",
+      "seconds": 0.3,
+      "cut": true,
+      "lonlat": [
+        -75.1824,
+        39.955822
+      ],
+      "z": 15,
+      "offset": [
+        -100,
+        30
+      ],
+      "scale": 1,
+      "caption": "47 landmarks, modeled in 3D",
+      "subcaption": "30th Street Station"
+    },
+    {
+      "name": "pan across 30th Street Station",
+      "seconds": 1.1,
+      "by": [
+        120,
+        -20
+      ]
+    },
+    {
+      "name": "cut to Eastern State Penitentiary",
+      "seconds": 0.3,
+      "cut": true,
+      "lonlat": [
+        -75.1725,
+        39.968333333333334
+      ],
+      "z": 8,
+      "offset": [
+        0,
+        220
+      ],
+      "scale": 2,
+      "caption": "47 landmarks, modeled in 3D",
+      "subcaption": "Eastern State Penitentiary"
+    },
+    {
+      "name": "pan across Eastern State Penitentiary",
+      "seconds": 1.1,
+      "by": [
+        200,
+        -40
+      ]
+    },
+    {
+      "name": "cut to Benjamin Franklin Bridge",
+      "seconds": 0.3,
+      "cut": true,
+      "lonlat": [
+        -75.134,
+        39.953
+      ],
+      "z": 40,
+      "offset": [
+        770,
+        -290
+      ],
+      "scale": 1,
+      "caption": "47 landmarks, modeled in 3D",
+      "subcaption": "Benjamin Franklin Bridge"
+    },
+    {
+      "name": "pan across Benjamin Franklin Bridge",
+      "seconds": 1.1,
+      "by": [
+        100,
+        -30
+      ]
+    },
+    {
+      "name": "cut to Lincoln Financial Field",
+      "seconds": 0.3,
+      "cut": true,
+      "lonlat": [
+        -75.16776,
+        39.90089
+      ],
+      "z": 20,
+      "offset": [
+        0,
+        220
+      ],
+      "scale": 2,
+      "caption": "47 landmarks, modeled in 3D",
+      "subcaption": "Lincoln Financial Field"
+    },
+    {
+      "name": "pan across Lincoln Financial Field",
+      "seconds": 1.1,
+      "by": [
+        200,
+        -40
+      ]
+    },
+    {
+      "name": "cut to Center City",
+      "seconds": 0.3,
+      "cut": true,
+      "lonlat": [
+        -75.166,
+        39.953
+      ],
+      "z": 100,
+      "scale": 2.0,
+      "caption": "Explore it free"
+    },
+    {
+      "name": "pull back to the whole city",
+      "seconds": 2.5,
+      "fit": true
+    },
+    {
+      "name": "hold on the city",
+      "seconds": 0.8,
+      "hold": true
+    }
+  ]
+}
