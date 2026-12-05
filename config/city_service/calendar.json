@@ -1,0 +1,47 @@
+{
+ "_about": "Hand-kept calendar for the City service-vehicle layer (scripts/57_build_city_service.py copies it into meta.json; viewer/city_core.js reads it). Update every year: add the City's holiday list when it is published, any one-off schedule from a Department of Sanitation press release, and the SweepPHL season dates. Past covers_through the trash trucks switch off rather than risk showing a wrong day.",
+ "covers_through": "2026-12-31",
+ "holidays": {
+  "_source": "City-observed holidays with no trash or recycling collection, 2026. The phila.gov page https://www.phila.gov/city-holidays-and-closures/ loads them from api.phila.gov/phila/trashday/v1 (403 to anonymous requests); the dates were read from the Internet Archive's copy of that feed, https://web.archive.org/web/20260813091512/https://api.phila.gov/phila/trashday/v1, and match City Council's list, https://phlcouncil.com/holidays/. The City had not published 2027 dates as of Dec. 5, 2026.",
+  "2026-01-01": "New Year's Day",
+  "2026-01-19": "Martin Luther King, Jr. Day",
+  "2026-02-16": "Presidents' Day",
+  "2026-04-03": "Good Friday",
+  "2026-05-25": "Memorial Day",
+  "2026-06-19": "Juneteenth",
+  "2026-07-04": "Independence Day",
+  "2026-09-07": "Labor Day",
+  "2026-10-12": "Columbus Day/Indigenous Peoples' Day",
+  "2026-11-11": "Veterans Day",
+  "2026-11-26": "Thanksgiving",
+  "2026-11-27": "Thanksgiving Friday",
+  "2026-12-25": "Christmas Day"
+ },
+ "rules": {
+  "_source": "https://www.phila.gov/city-holidays-and-closures/ and the holiday section of https://www.phila.gov/services/trash-recycling-city-upkeep/find-your-trash-and-recycling-collection-day/",
+  "weekday_holiday": "No collection on the holiday; collection is one day behind for the rest of the week, and a Friday holiday's collection is on Saturday.",
+  "weekend_holiday": "Holidays on a weekend don't affect collection.",
+  "twice_a_week": "Areas with twice-a-week trash get one collection in a holiday week, on their recycling (first) day.",
+  "two_holidays": "With two holidays in one week collection may be delayed more or follow a modified schedule: the layer needs an override for that week, or it shows no trash trucks that week."
+ },
+ "overrides": {
+  "_about": "Weeks the City ran a special schedule. Each week (keyed by its Monday) lists, for each date, the regular collection days picked up that date; dates not listed have no collection. No second trash collection in these weeks.",
+  "2026-11-23": {
+   "_source": "https://www.phila.gov/2026-11-25-thanksgiving-holiday-trash-and-recycling-collection-schedule-2/",
+   "2026-11-23": ["MON"],
+   "2026-11-24": ["TUE"],
+   "2026-11-25": ["WED"],
+   "2026-11-28": ["THU"],
+   "2026-11-29": ["FRI"]
+  }
+ },
+ "trash_hours": {
+  "_assumption": "Not published by the City. Residents must set out by 7 a.m. (6 a.m. in Center City), https://www.phila.gov/departments/department-of-sanitation/about/rules-and-regulations/residential-trash-and-recycling-rules/; the end time is an assumption, labeled as such on the About page.",
+  "start": "07:00",
+  "end": "15:00"
+ },
+ "sweeping": {
+  "_source": "Seasons and days from https://www.phila.gov/programs/mechanical-street-cleaning/cleaning-schedule/ and https://www.phila.gov/2026-04-01-the-department-of-sanitation-announces-the-return-of-the-weekly-seasonal-mechanical-cleaning-program/. Monday through Thursday in each block's two-hour window (9-11 a.m., 11 a.m.-1 p.m. or 1-3 p.m.); no cleaning on City holidays. Add each year's season when the City announces it (usually late March).",
+  "seasons": [["2026-04-06", "2026-10-29"]]
+ }
+}

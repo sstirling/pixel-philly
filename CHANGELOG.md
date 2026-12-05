@@ -1,5 +1,48 @@
 # Changelog
 
+## 2026-12-05: City service vehicles (trash trucks, sweepers, plow replay)
+
+Stephen chose option B from the research (`docs/city_service_vehicles.md`) for all three services, with his changes:
+- plows only while the City's PlowPHL map is active;
+- invented trash routes are fine if trucks are in the right areas on the right day;
+- sweepers per the report.
+
+He said the City had already OK'd use of the data. Built locally; not yet uploaded or deployed.
+
+- **Data (`scripts/04t_fetch_city_service.py`, new):**
+  - City street centerlines (41,252 segments), PickupPHL collection-day polygons (45 once-a-week and 20 twice-a-week, plus the program outline) and SweepPHL broom routes (8,209 blocks), citywide, into `data/raw/` and `MANIFEST.json`.
+  - It sends a generic User-Agent with the project URL and no contact address, overriding the shared session's for these requests.
+- **Build (`scripts/57_build_city_service.py`, new):** `output/philly/city/v19/20261205/`, 3.2 MB in all:
+  - 423 street chunks of 4,096 map px, each segment with its graph nodes, one-way code, class, collection days and sweep days and window;
+  - `seg_chunks.json` (100 KB gzipped) to find a plow-log segment;
+  - `meta.json` with the calendar.
+  - Counts: 40,639 driven segments, 39,619 with a collection day and 8,041 swept. 168 broom blocks have no matching centerline segment.
+- **Calendar (`config/city_service/calendar.json`, new, hand-kept):**
+  - The City's 13 holidays for 2026, read from the Internet Archive's copy of the feed behind phila.gov's holidays page (the live feed refuses anonymous requests) and checked against City Council's list.
+  - The holiday-week rules, with sources; the Thanksgiving 2026 override from Sanitation's press release; the 2026 sweeping season; and the assumed 7 a.m. to 3 p.m. trash hours, labeled an assumption.
+  - 2027 holidays aren't published yet. Past Dec. 31, 2026, trash trucks switch off until they're added.
+- **Viewer:**
+  - **`viewer/city_core.js` (new, pure):**
+    - holiday-shifted collection days (`trashPlan`);
+    - sweep days;
+    - seeded walks over each chunk's street graph, so every viewer sees the same invented trucks;
+    - the plow replay (`plowTracks`, `plowAt`): per truck, in log order, 45 minutes behind, shortest paths up to 2 km between segments that don't touch, and gaps otherwise.
+  - **`viewer/city.js` (new):** loads chunks on screen, polls `plows.json` every 60 seconds, and has its own status line and tooltips.
+  - **`viewer/transit.js`:** `addSource` lets other layers draw through its canvas and building and tree masks, with per-item sheet and alpha, and tooltips from `v.describe`. It is now imported as `?v=19b`.
+  - **`viewer/viewer.js`:** `?city=off`, and test-only `?city_date=` and `?plows=fixture`. **`viewer/index.html`:** `#city-status`.
+- **Sprites and plow feed:** built in parallel sessions.
+  - `scripts/37_vehicle_sprites.py --set city`: trash, broom and plow sheets, with sources in its docstring.
+  - The Worker's and `38_live_feed.py`'s `live/plows.json` and `live/swept.json`. See README "Live plow feed."
+- **About page and README:** new "City service vehicles" sections and data sources.
+- **Tests:**
+  - `tests/test_city_service.py` (20, new): the build's joins (polygon days, sweep days and the City's "1PM - 3PMl" typo, expressways excluded, segments outside every polygon); holiday shifts (normal, Monday, Friday, Thanksgiving override, two-holiday week, uncovered year); deterministic trucks only on the day; sweepers only in window and season; and the plow replay (order, corner waits, paths, gaps, grouping, tooltips).
+  - Fixtures: `tests/fixtures/city/`, the City's real layer 9 records saved Dec. 5, with a replay file whose active storm is labeled synthetic.
+- **Checked in headless Chromium**, serving files from disk. The preview launcher couldn't start the dev server from this session.
+  - Trash trucks on a Tuesday and a Wednesday in North Philadelphia.
+  - Sweepers on April 14, 2026, at 9:45 a.m.
+  - A plow replaying the Nov. 18 log in the Northeast, hidden behind buildings and trees like SEPTA vehicles.
+- **Fix during the check:** a plow's tooltip reached back past an hourlong gap in its log to an older block. It now names the block the truck is on, or says it's between logged blocks.
+
 ## 2026-12-04: v19 features promo
 
 Stephen asked for a 10–15 second social preview of v19's new features, horizontal and vertical.

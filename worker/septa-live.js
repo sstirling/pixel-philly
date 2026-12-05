@@ -33,13 +33,30 @@
 // shows the temperature in a small pixel badge. A
 // weather failure never touches vehicles.json.
 //
+// Plows: every 5 minutes it asks the City's storm-status endpoint (getStorm,
+// the same one the StreetSmartPHL / PlowPHL app reads) whether a snow event is
+// on. While one is, it writes live/plows.json from the City's GPS log of
+// treated streets (StreetSmartPHL layer 9, "Treated Street Status"): every
+// street segment a plow or salt truck visited in the last 3 hours.
+//   {"fetched", "storm": {"active", "deployment", "year", "letters", "begun"},
+//    "visits": [[equipment number|null, route, seg_id, visit time unix s], ...]}
+// Visits are sorted by time, then seg_id, equipment and route. While no event
+// is on, visits is empty and the file is rewritten only when the storm status
+// changes (so "fetched" then means "status last changed", not freshness); that
+// saves R2 writes for the months with no snow. A failure keeps the last good file.
+// Sweeping: in the street-cleaning season (SWEPT_SEASON) it also saves the raw
+// attributes of layer 13 ("Swept Streets") to live/swept.json every 15
+// minutes. Nothing reads it yet; it collects real data to build from.
+//
 // Setup (Cloudflare dashboard, no build step): see README "Live transit layer".
 // Bindings: an R2 bucket binding named BUCKET -> pixel-philly. Trigger: cron "* * * * *".
 // The only export is the default handler object: Workers treat other named
 // exports of the main module as entrypoints, so helpers stay unexported.
 // Tests: tests/test_live_feed.py runs normalize() in Chromium against saved
 // SEPTA responses and checks it matches scripts/38_live_feed.py;
-// tests/test_weather.py does the same for weatherKind() and weatherRecord().
+// tests/test_weather.py does the same for weatherKind() and weatherRecord(),
+// and tests/test_plow_feed.py for stormActive(), plowsRecord(),
+// plowsNeedsWrite() and arcgisQueryAll().
 
 const TRANSITVIEW = "https://www3.septa.org/api/TransitViewAll/index.php";
 const TRAINVIEW = "https://www3.septa.org/api/TrainView/index.php";
@@ -60,6 +77,27 @@ const SNOW = new Set(["SN", "SG", "PL"]);
 const RAIN = new Set(["RA", "DZ", "UP"]);
 const DESCRIPTORS = new Set(["MI", "PR", "BC", "DR", "BL", "SH", "TS", "FZ"]);
 const LEVELS = [null, "light", "moderate", "heavy"];
+// City of Philadelphia plow and sweeper data (the City OK'd its use). Only
+// anonymous endpoints: the StreetSmartPHL app's own login is never used.
+const STORM_URL = "https://stsweb.phila.gov/StreetsCityWorks/api/Storm/getStorm";
+const STREETSMART = "https://services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/StreetSmartPHL/FeatureServer";
+const PLOW_LAYER = `${STREETSMART}/9/query`; // "Treated Street Status"
+const SWEPT_LAYER = `${STREETSMART}/13/query`; // "Swept Streets"
+// The deployments for which the StreetSmartPHL app says a snow event is on:
+// hasActiveSnowEvent() in https://streetsmartphl.phila.gov/assets/index-*.js
+// (read Dec. 5, 2026) compares getStorm's Deployment, exactly, to these three
+const ACTIVE_DEPLOYMENTS = new Set(["Full Deployment", "Conditional Deployment", "Highways Only"]);
+const PLOWS_EVERY_MIN = 5;
+const PLOWS_MINUTE = 2; // off the weather minute, so the two don't share a run's subrequests
+const PLOW_WINDOW_S = 3 * 3600;
+const SWEPT_EVERY_MIN = 15;
+const SWEPT_MINUTE = 7;
+// TODO(each spring): the City announces the mechanical street-cleaning season
+// every year (2026 ran April 6 to Oct. 29). These bracket the 2027 season
+// generously until it's announced: April 1, 2027, 00:00 EDT to Dec. 1, 2027, 00:00 EST.
+const SWEPT_SEASON = [1806552000, 1827637200];
+const ARCGIS_PAGE = 2000; // the layers' maxRecordCount
+const ARCGIS_MAX_PAGES = 50; // 100,000 records; more than that means something is wrong
 
 const num = (v) => {
   const x = typeof v === "number" ? v : parseFloat(v);
@@ -175,6 +213,111 @@ async function pollWeather(env) {
   });
 }
 
+// Is a snow event on? The same test as the StreetSmartPHL app's
+// hasActiveSnowEvent(): getStorm's Deployment is exactly "Full Deployment",
+// "Conditional Deployment" or "Highways Only". Same as storm_active() in
+// scripts/38_live_feed.py.
+function stormActive(storm) {
+  const d = storm && typeof storm === "object" ? storm.Deployment : null;
+  return typeof d === "string" && ACTIVE_DEPLOYMENTS.has(d);
+}
+
+const text = (v) => (v === null || v === undefined ? "" : String(v).trim());
+
+// What live/plows.json holds, from a getStorm response and layer 9 features
+// (attributes seg_id, time_visited_UTC, time_visited_unix, Route,
+// EquipmentNumber). The visit time comes from time_visited_UTC (epoch ms),
+// because 24 of the 111 records from Nov. 18, 2026, have no
+// time_visited_unix; time_visited_unix is the fallback. (time_visted_EST is
+// that time shifted 5 hours, not a real epoch, so it's never read.) Records
+// without a whole-number seg_id or any visit time are dropped. Same as
+// plows_record() in scripts/38_live_feed.py.
+function plowsRecord(storm, features, nowS) {
+  const s = storm && typeof storm === "object" ? storm : {};
+  const visits = [];
+  for (const f of features || []) {
+    const a = (f && f.attributes) || {};
+    const seg = num(a.seg_id), ms = num(a.time_visited_UTC);
+    const t = ms !== null ? Math.floor(ms / 1000) : num(a.time_visited_unix);
+    if (!Number.isInteger(seg) || !Number.isInteger(t)) continue;
+    visits.push([text(a.EquipmentNumber) || null, text(a.Route), seg, t]);
+  }
+  const cmp = (x, y) => (x < y ? -1 : x > y ? 1 : 0);
+  visits.sort((a, b) => cmp(a[3], b[3]) || cmp(a[2], b[2]) || cmp(a[0] ?? "", b[0] ?? "") || cmp(a[1], b[1]));
+  // begun is kept as getStorm reports it (null today); its format is unseen
+  // outside a storm, so it isn't parsed
+  const begun = s.DateTimeStormBegun === undefined || s.DateTimeStormBegun === null ? null : String(s.DateTimeStormBegun);
+  return { fetched: nowS,
+           storm: { active: stormActive(s), deployment: text(s.Deployment), year: text(s.StormYear),
+                    letters: text(s.StormLetters), begun },
+           visits };
+}
+
+// Should live/plows.json be rewritten? Always during a snow event (visits
+// change); otherwise only when the storm status differs from the file's, so
+// the months without snow cost no R2 writes. Same as plows_needs_write().
+function plowsNeedsWrite(prev, next) {
+  if (next.storm.active) return true;
+  const p = prev && prev.storm;
+  if (!p) return true;
+  return ["active", "deployment", "year", "letters", "begun"].some((k) => p[k] !== next.storm[k]);
+}
+
+// Every feature an ArcGIS FeatureServer query returns, a page (ARCGIS_PAGE
+// records) at a time. ArcGIS sets exceededTransferLimit while more pages
+// remain, and reports errors as HTTP 200 with an "error" object, so both are
+// checked; a partial result throws rather than being written. Same as
+// arcgis_query_all() in scripts/38_live_feed.py. get is getJson in the Worker
+// and a stand-in in tests.
+async function arcgisQueryAll(url, params, get) {
+  const features = [];
+  for (let page = 0; page < ARCGIS_MAX_PAGES; page++) {
+    const q = new URLSearchParams({ ...params, orderByFields: "OBJECTID", resultOffset: String(page * ARCGIS_PAGE),
+                                    resultRecordCount: String(ARCGIS_PAGE), f: "json" });
+    const r = await get(`${url}?${q}`);
+    if (!r || r.error || !Array.isArray(r.features)) throw new Error(`${url}: ${JSON.stringify((r && r.error) || "no features")}`);
+    features.push(...r.features);
+    if (!r.exceededTransferLimit) return features;
+  }
+  throw new Error(`${url}: more than ${ARCGIS_MAX_PAGES} pages`);
+}
+
+// The layer 9 query: visits since the window opened, attributes only.
+// ArcGIS reads a TIMESTAMP literal as UTC (checked Dec. 5, 2026: it matched
+// comparing the field's epoch ms). The time_visited_unix clause catches any
+// record with only that field, as plowsRecord() falls back to it.
+function plowQuery(nowS) {
+  const since = nowS - PLOW_WINDOW_S;
+  const ts = new Date(since * 1000).toISOString().slice(0, 19).replace("T", " ");
+  return { where: `time_visited_UTC >= TIMESTAMP '${ts}' OR time_visited_unix >= ${since}`,
+           outFields: "seg_id,time_visited_UTC,time_visited_unix,Route,EquipmentNumber", returnGeometry: "false" };
+}
+
+async function pollPlows(env) {
+  const storm = await getJson(STORM_URL);
+  const nowS = Math.floor(Date.now() / 1000);
+  const features = stormActive(storm) ? await arcgisQueryAll(PLOW_LAYER, plowQuery(nowS), getJson) : [];
+  const out = plowsRecord(storm, features, nowS);
+  if (!out.storm.active) {
+    const obj = await env.BUCKET.get("live/plows.json");
+    const prev = obj ? await obj.json().catch(() => null) : null;
+    if (!plowsNeedsWrite(prev, out)) return "unchanged";
+  }
+  await env.BUCKET.put("live/plows.json", JSON.stringify(out), {
+    httpMetadata: { contentType: "application/json", cacheControl: "public, max-age=60" },
+  });
+  return out.storm.active ? `${out.visits.length} visits` : "inactive";
+}
+
+// Raw layer 13 attributes, saved in season to learn what the layer holds
+async function pollSwept(env) {
+  const features = await arcgisQueryAll(SWEPT_LAYER, { where: "1=1", outFields: "*", returnGeometry: "false" }, getJson);
+  const out = { fetched: Math.floor(Date.now() / 1000), features: features.map((f) => (f && f.attributes) || {}) };
+  await env.BUCKET.put("live/swept.json", JSON.stringify(out), {
+    httpMetadata: { contentType: "application/json", cacheControl: "public, max-age=300" },
+  });
+}
+
 async function getJson(url) {
   const r = await fetch(url, { headers: { "User-Agent": "pixel-philly live map (https://github.com/sstirling/pixel-philly)" },
                                cf: { cacheTtl: 0 } });
@@ -193,7 +336,18 @@ async function pollOnce(env) {
 
 export default {
   async scheduled(event, env, ctx) {
-    if (new Date(event.scheduledTime).getUTCMinutes() % WEATHER_EVERY_MIN === 0) {
+    const minute = new Date(event.scheduledTime).getUTCMinutes();
+    const nowS = Math.floor(event.scheduledTime / 1000);
+    // City feeds run alongside the SEPTA polls, not before them, so a slow
+    // City server never delays vehicles; each keeps its last good file on failure
+    const side = [];
+    if (minute % PLOWS_EVERY_MIN === PLOWS_MINUTE) {
+      side.push(pollPlows(env).catch((err) => console.log(`plows failed: ${err}`)));
+    }
+    if (minute % SWEPT_EVERY_MIN === SWEPT_MINUTE && nowS >= SWEPT_SEASON[0] && nowS < SWEPT_SEASON[1]) {
+      side.push(pollSwept(env).catch((err) => console.log(`swept failed: ${err}`)));
+    }
+    if (minute % WEATHER_EVERY_MIN === 0) {
       try {
         await pollWeather(env);
       } catch (err) {
@@ -211,6 +365,7 @@ export default {
         await new Promise((res) => setTimeout(res, Math.max(0, POLL_INTERVAL_MS - (Date.now() - started))));
       }
     }
+    await Promise.all(side);
   },
   // Visiting the Worker's own URL reports how fresh the file is. It never
   // polls SEPTA or writes, so nobody can run up requests or bucket writes.
@@ -219,6 +374,17 @@ export default {
     if (!obj) return new Response("no live/vehicles.json yet: the cron trigger hasn't run (allow up to 15 minutes after adding it)\n");
     const data = await obj.json();
     const age = Math.round(Date.now() / 1000 - data.fetched);
-    return new Response(`ok: live/vehicles.json has ${data.vehicles.length} vehicles, fetched ${age} s ago\n`);
+    let report = `ok: live/vehicles.json has ${data.vehicles.length} vehicles, fetched ${age} s ago\n`;
+    const plows = await env.BUCKET.get("live/plows.json");
+    if (!plows) {
+      report += "no live/plows.json yet (written within 5 minutes of the first run)\n";
+    } else {
+      const p = await plows.json();
+      const pAge = Math.round(Date.now() / 1000 - p.fetched);
+      report += p.storm.active
+        ? `live/plows.json: ${p.storm.deployment} (${p.storm.year} ${p.storm.letters}), ${p.visits.length} visits, fetched ${pAge} s ago\n`
+        : `live/plows.json: no snow event (status last changed ${pAge} s ago)\n`;
+    }
+    return new Response(report);
   },
 };

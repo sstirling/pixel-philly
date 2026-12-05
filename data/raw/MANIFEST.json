@@ -24489,5 +24489,70 @@
     ],
     "feature_count": 1,
     "fetched_at": "2026-11-29T01:57:29+00:00"
+  },
+  "city_streets.geojson": {
+    "description": "City of Philadelphia street centerlines, all classes, citywide (service-vehicle layer)",
+    "query_url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Street_Centerline/FeatureServer/0/query?where=1%3D1&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=%2A&outSR=4326&f=geojson&orderByFields=objectid",
+    "query_geometry": null,
+    "bbox_wgs84": [
+      -75.3,
+      39.85,
+      -74.94,
+      40.15
+    ],
+    "feature_count": 41252,
+    "fetched_at": "2026-12-05T13:44:06+00:00"
+  },
+  "city_collection_days_once.geojson": {
+    "description": "City of Philadelphia PickupPHL once-a-week rubbish and recycling collection-day polygons",
+    "query_url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PickupPHL_CollectionBoundary/FeatureServer/1/query?where=1%3D1&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=%2A&outSR=4326&f=geojson&orderByFields=OBJECTID",
+    "query_geometry": null,
+    "bbox_wgs84": [
+      -75.3,
+      39.85,
+      -74.94,
+      40.15
+    ],
+    "feature_count": 45,
+    "fetched_at": "2026-12-05T13:44:07+00:00"
+  },
+  "city_collection_days_twice.geojson": {
+    "description": "City of Philadelphia PickupPHL twice-a-week trash collection-day polygons (with SECONDARY_RUBBISH_DAY)",
+    "query_url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PickupPHL_CollectionBoundary/FeatureServer/2/query?where=1%3D1&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=%2A&outSR=4326&f=geojson&orderByFields=OBJECTID",
+    "query_geometry": null,
+    "bbox_wgs84": [
+      -75.3,
+      39.85,
+      -74.94,
+      40.15
+    ],
+    "feature_count": 20,
+    "fetched_at": "2026-12-05T13:44:07+00:00"
+  },
+  "city_collection_days_twice_outline.geojson": {
+    "description": "City of Philadelphia PickupPHL outline of the twice-a-week collection program",
+    "query_url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PickupPHL_CollectionBoundary/FeatureServer/0/query?where=1%3D1&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=%2A&outSR=4326&f=geojson&orderByFields=OBJECTID",
+    "query_geometry": null,
+    "bbox_wgs84": [
+      -75.3,
+      39.85,
+      -74.94,
+      40.15
+    ],
+    "feature_count": 1,
+    "fetched_at": "2026-12-05T13:44:07+00:00"
+  },
+  "city_broom_routes.geojson": {
+    "description": "City of Philadelphia SweepPHL mechanical street cleaning routes (block segments with day and window)",
+    "query_url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Broom_Routes_SweepPHL/FeatureServer/0/query?where=1%3D1&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=%2A&outSR=4326&f=geojson&orderByFields=OBJECTID",
+    "query_geometry": null,
+    "bbox_wgs84": [
+      -75.3,
+      39.85,
+      -74.94,
+      40.15
+    ],
+    "feature_count": 8209,
+    "fetched_at": "2026-12-05T13:44:10+00:00"
   }
 }

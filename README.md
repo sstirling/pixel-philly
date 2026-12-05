@@ -14,6 +14,8 @@ The idea comes from [tiny.london](https://tiny.london) and [isometric.nyc](https
 - [Map versions](#map-versions)
 - [Live transit layer](#live-transit-layer)
 - [Live weather](#live-weather)
+- [Live plow feed](#live-plow-feed)
+- [City service vehicles](#city-service-vehicles)
 - [Neighborhood prints](#neighborhood-prints)
 - [Rebuild the map](#rebuild-the-map)
 - [Repository layout](#repository-layout)
@@ -178,6 +180,46 @@ When it's raining or snowing in Philadelphia, the viewer draws falling pixel rai
 - **Temperature badge:** `renderTemp()` in `viewer/weather.js` draws the temperature in whole degrees Fahrenheit, "PHL" and a 9 x 9 icon (sun or moon, cloud, rain, snow, fog) as SVG squares. The digits are a hand-made 3 x 5 bitmap font, so there's no font download and it stays crisp at any screen density. The icon follows thunder first (cloud and bolt), then the rain or snow animation, then the NWS description ("Cloudy", "Overcast", "Fog" and so on). Clear weather shows a sun or a moon from the sun's position at the airport right now (`sunIsDown()`, standard low-precision solar formulas, sun below -0.833 degrees), not from NWS: its reports sometimes come without the day/night icon, and one can be 2 hours old. The badge hides when there's no temperature or the observation is more than 2 hours old. Hovering shows the full reading, and screen readers get it as text. It sits in its own box in the top-right corner on wide screens. Below 880 px, `viewer.js` moves it into the top bar's title row, without the box or "PHL" and at two-thirds size (CSS variables `--temp-icon-px` and `--temp-text-px`), so it adds nothing over the map; on the narrowest phones it wraps under the title.
 - **Try it locally:** `?weather=snow`, `?weather=rain`, `?weather=mix` or `?weather=storm`, optionally with `&intensity=light` or `&intensity=heavy`, shows it without data. `?weather=off` turns it off. The offline copy has no weather.
 - **Worker update:** paste the current `worker/septa-live.js` into the Worker (**Edit code**, replace everything, **Deploy**). No new binding or trigger is needed: the same bucket and one-minute cron are used, and the existing `/live/` Cache Rule covers `live/weather.json`. Until then, the viewer finds no weather file and draws nothing.
+
+## Live plow feed
+
+During a snow event, the Worker saves where City plows and salt trucks have been, for the plow replay in the viewer ([City service vehicles](#city-service-vehicles)). This section covers the data feed.
+
+- **Data:** City of Philadelphia, used with the City's OK, through anonymous public endpoints only.
+  - **Storm status:** `https://stsweb.phila.gov/StreetsCityWorks/api/Storm/getStorm`, the endpoint the City's StreetSmartPHL (PlowPHL) map reads. Outside a storm it returns empty fields.
+  - **Visits:** StreetSmartPHL FeatureServer layer 9, "Treated Street Status" (`https://services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/StreetSmartPHL/FeatureServer/9`): one record each time a vehicle's GPS crosses a street segment (`seg_id`), with the time, route and equipment number. The time comes from `time_visited_UTC` (epoch ms), because `time_visited_unix` is missing from some records (24 of 111 left from the Nov. 18, 2026, event); `time_visited_unix` is the fallback. `time_visted_EST` is the same time shifted 5 hours, not a real epoch, and isn't used.
+- **When a snow event counts as on:** exactly when StreetSmartPHL says so. Its `hasActiveSnowEvent()` (in the app's `assets/index-*.js`, read Dec. 5, 2026) checks whether getStorm's `Deployment` is exactly "Full Deployment", "Conditional Deployment" or "Highways Only". `storm_active()` and `stormActive()` use the same three values.
+- **Pipeline:** every 5 minutes (at minutes 2, 7, 12 and so on), the transit Worker (`worker/septa-live.js`) checks getStorm. While an event is on, it queries layer 9 for visits in the last 3 hours (attributes only, 2,000 records a page, following ArcGIS's `exceededTransferLimit`) and writes `live/plows.json`:
+  ```
+  {"fetched", "storm": {"active", "deployment", "year", "letters", "begun"},
+   "visits": [[equipment number|null, route, seg_id, visit time (unix s)], ...]}
+  ```
+  - Visits are sorted by time, then `seg_id`, equipment and route. Route names keep the City's mixed case (`6grid01`, `6GRID01`); text fields are trimmed (`StormLetters` comes as "A "). Records with no `seg_id` or no visit time are dropped.
+  - The 3-hour window is `time_visited_UTC >= TIMESTAMP '…'` (ArcGIS reads it as UTC) `OR time_visited_unix >= …`.
+  - `begun` is getStorm's `DateTimeStormBegun` as text, unparsed: its format during a storm hasn't been seen yet.
+  - **No event:** `visits` is empty, and the file is rewritten only when the storm status changes, so `fetched` then means when the status last changed. That keeps the months without snow from costing R2 writes.
+  - **Failures:** a failed request, or an ArcGIS error (which comes back as HTTP 200 with an `error` object), leaves the last good file in place. The City feeds run alongside the SEPTA polls, so a slow City server never delays vehicles.
+  - The Worker's own URL also reports the plow file's state.
+- **Swept streets:** from the street-cleaning season's start, the Worker also saves the raw attributes of layer 13 ("Swept Streets") to `live/swept.json` every 15 minutes. Nothing reads it yet; it collects real data to build a sweeper layer from. The season is the `SWEPT_SEASON` constant (April 1 to Nov. 30, 2027, for now). The City announces the dates each spring (2026 ran April 6 to Oct. 29), so update the constant then.
+- **Tests:** `tests/test_plow_feed.py` runs the Worker's helpers in Chromium and checks they match `scripts/38_live_feed.py` on saved City responses (`tests/fixtures/plows/`, whose README says which files are real and which synthetic): the active test, the file's contents, paging and the write-only-on-change rule.
+- **Work on it locally:** `uv run python scripts/38_live_feed.py` writes `output/live/plows.json` along with the other live files; add `--plows-only` to poll just the City feed (with `--once` for one check).
+- **Worker update:** paste the current `worker/septa-live.js` into the Worker (**Edit code**, replace everything, **Deploy**). No new binding or trigger is needed: the same bucket and one-minute cron are used, and the existing `/live/` Cache Rule covers `live/plows.json` and `live/swept.json`. Cost: outside a storm, one getStorm request and one R2 read every 5 minutes, and an R2 write only when the status changes; during one, about one layer 9 request and one R2 write every 5 minutes. Until then, there's no plow file.
+
+## City service vehicles
+
+Zoomed in on v19, the viewer also draws City trash trucks, street sweepers and, during snow events, plows (`viewer/city.js`, logic in `viewer/city_core.js`). None are live positions; the about page says what each is based on. Research, sources and the decision: [docs/city_service_vehicles.md](docs/city_service_vehicles.md).
+
+- **Trash trucks (invented routes):** on streets inside today's collection-day areas (City PickupPHL polygons), 7 a.m. to 3 p.m. The day is the City's, after holiday shifts; routes, truck counts and the 3 p.m. end are invented. Every viewer sees the same trucks: routes come from a random generator seeded by the date and map chunk.
+- **Sweepers (scheduled):** on today's SweepPHL blocks inside each block's two-hour window, Monday through Thursday during the season, not on City holidays.
+- **Plows (replay):** only while `live/plows.json` says a storm is active ([Live plow feed](#live-plow-feed)); each truck retraces its logged segments 45 minutes behind the clock, waits at corners, drives the shortest street path (up to 2 km) between segments that don't touch, and disappears for longer gaps.
+- **Drawing:** through the transit layer (`transit.js` `addSource`), so the vehicles share its canvas, zoom threshold, building and tree masks and tooltips. Sprites: `output/philly/city/<version>/sprites.{png,json}` (`scripts/37_vehicle_sprites.py --set city --version v19`).
+- **Build:**
+  1. `uv run python scripts/04t_fetch_city_service.py`: street centerlines, collection-day polygons and SweepPHL routes, citywide, into `data/raw/` (immutable; a new raw-data release is needed before others can rebuild).
+  2. `uv run python scripts/57_build_city_service.py --version v19 --build YYYYMMDD`: writes `output/philly/city/v19/<build>/` (`meta.json`, `seg_chunks.json`, 423 `streets/<cx>_<cy>.json` chunks of 4,096 map px, 3.2 MB in all). Set `CITY_BUILD` in `viewer/city.js` to the new build.
+- **Calendar (yearly task):** `config/city_service/calendar.json` holds City holidays, one-off holiday schedules from Sanitation press releases, the assumed trash hours and SweepPHL seasons, each with its source. Past `covers_through` (Dec. 31, 2026, for now) trash trucks switch off rather than risk a wrong day, so add the next year's holidays when the City publishes them, and each spring's sweeping season, then rebuild (step 2) or copy the calendar into the current build's `meta.json`.
+- **Publish:** upload `output/philly/city/v19/` (data and sprites) before the viewer files, like the transit files (`max-age=3600`).
+- **Try it locally:** `?city_date=2026-12-08T10:00` runs the layer's clock from that Philadelphia time (trash on a Tuesday); `?city_date=2026-04-14T09:45` shows sweepers; `?plows=fixture&city_date=2026-11-18T14:15` replays the City's real Nov. 18, 2026, log (`tests/fixtures/city/plows_replay.json`, with the storm marked active synthetically). `?city=off` turns the layer off.
+- **Tests:** `tests/test_city_service.py` (the build's joins and the viewer logic in Chromium: holiday shifts, deterministic trucks, sweep windows, plow replay).
 
 ## Neighborhood prints
 

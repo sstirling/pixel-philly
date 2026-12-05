@@ -21,7 +21,9 @@
 // transit.js lacks the exports v19 needs (convertPx, mapMpp, setMapScale).
 // Bump them whenever a module's exports change.
 import { convertPx, inBounds, lonLatToPx, mapMpp } from "./projection.js?v=19";
-import { createTransitLayer } from "./transit.js?v=19";
+// transit.js?v=19b: addSource (for city.js) was added Dec. 5, 2026
+import { createTransitLayer } from "./transit.js?v=19b";
+import { createCityLayer } from "./city.js?v=1";
 import { createWeatherLayer } from "./weather.js";
 import { addInertia } from "./inertia.js";
 
@@ -68,7 +70,16 @@ const TRANSIT_CREDIT = " Live transit: vehicle positions and schedules from SEPT
 const weatherParam = params.get("weather");
 const weatherOn = area === "philly" && !offline && weatherParam !== "off";
 const WEATHER_CREDIT = " Weather: National Weather Service.";
-document.getElementById("credits").textContent = meta.credits + (transitOn ? TRANSIT_CREDIT : "") + (weatherOn ? WEATHER_CREDIT : "");
+// City service vehicles (city.js) draw through the transit layer, so they run
+// where it does, on versions with a city build (scripts/57_build_city_service.py).
+// ?city=off turns them off. For testing and demos, ?city_date=2026-12-08T10:00
+// (Philadelphia time) runs the layer's clock from that moment, and
+// ?plows=fixture replays a saved plow log (tests/fixtures/city/plows_replay.json).
+const CITY_VERSIONS = new Set(["v19"]);
+const cityOn = transitOn && CITY_VERSIONS.has(version) && params.get("city") !== "off";
+const CITY_CREDIT = " Service vehicles: City of Philadelphia (collection days, SweepPHL, PlowPHL).";
+document.getElementById("credits").textContent = meta.credits + (transitOn ? TRANSIT_CREDIT : "") +
+  (cityOn ? CITY_CREDIT : "") + (weatherOn ? WEATHER_CREDIT : "");
 document.title = `Pixel Philly: ${meta.label}`;
 
 // City Hall, at 4 map px per screen px: about 2 km of Center City across a
@@ -165,6 +176,29 @@ if (transitOn) {
     status: document.getElementById("transit-status"), reduceMotion,
   });
   viewer.addHandler("open", () => transit.setOn(true));
+  if (cityOn) {
+    const city = createCityLayer(transit, {
+      meta, root: "../",
+      plowsUrl: params.get("plows") === "fixture" ? "../tests/fixtures/city/plows_replay.json"
+        : local ? "../output/live/plows.json" : "../live/plows.json",
+      status: document.getElementById("city-status"), now: cityClock(params.get("city_date")),
+    });
+    city.start();
+  }
+}
+
+// The city layer's clock: now, or a moment in Philadelphia time that then
+// runs forward in real time (?city_date=YYYY-MM-DDTHH:MM)
+function cityClock(text) {
+  const m = /^(\d{4}-\d{2}-\d{2})T(\d{2}):(\d{2})$/.exec(text || "");
+  if (!m) return () => new Date();
+  const asUtc = Date.parse(`${m[1]}T${m[2]}:${m[3]}:00Z`);
+  // Philadelphia's offset from UTC at that moment (EST or EDT)
+  const ny = new Date(new Date(asUtc).toLocaleString("en-US", { timeZone: "America/New_York" }));
+  const utc = new Date(new Date(asUtc).toLocaleString("en-US", { timeZone: "UTC" }));
+  const target = asUtc + (utc - ny);
+  const offset = target - Date.now();
+  return () => new Date(Date.now() + offset);
 }
 
 // --- live weather -------------------------------------------------------------

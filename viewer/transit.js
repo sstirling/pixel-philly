@@ -75,6 +75,11 @@ export function createTransitLayer(viewer, { meta, root, liveUrl, button = null,
   const treeTiles = new Map();    // "x_y" -> Uint8Array (trunk distance per px) or "loading"/"missing"
   const cut = document.createElement("canvas"); // one car at a time, with tree pixels erased
   let lastFetched = 0, lastError = null, elFallback = null, drawn = [];
+  // Other layers that draw vehicles through this one (viewer/city.js), so they
+  // share its canvas and its building and tree masks: each frame a source gets
+  // {toScreen, visible, view, scale} and returns items like the ones built
+  // here, plus `sheet` (its own sprite sheet) and optional `alpha`
+  const sources = [];
 
   const tiled = () => viewer.world.getItemAt(0);
 
@@ -286,7 +291,7 @@ export function createTransitLayer(viewer, { meta, root, liveUrl, button = null,
     const g = cut.getContext("2d", { willReadFrequently: true });
     g.putImageData(new ImageData(hidden, s.w, s.h), 0, 0);
     g.globalCompositeOperation = "source-out"; // the sprite, only where no tree is
-    g.drawImage(sheet, s.x, s.y, s.w, s.h, 0, 0, s.w, s.h);
+    g.drawImage(it.sheet || sheet, s.x, s.y, s.w, s.h, 0, 0, s.w, s.h);
     g.globalCompositeOperation = "source-over";
     return cut;
   }
@@ -335,6 +340,10 @@ export function createTransitLayer(viewer, { meta, root, liveUrl, button = null,
         items.push({ sx, sy, mx: c.x, my: c.y, sprite: c.sprite, color: v.color, v });
       }
     }
+    const view = { x0: -p0.x / scale, y0: -p0.y / scale, x1: (w - p0.x) / scale, y1: (h - p0.y) / scale };
+    for (const src of sources) {
+      for (const it of src({ toScreen, visible, view, scale })) items.push(it);
+    }
     drawn = items;
     canvas.dataset.drawn = String(items.length);
     canvas.transitItems = items; // for browser checks (scripts and tests), not used by the page
@@ -352,9 +361,11 @@ export function createTransitLayer(viewer, { meta, root, liveUrl, button = null,
     for (const it of items) {
       const { sx, sy, sprite: s } = it;
       const c = treesNow ? treeCut(it) : null;
+      g.globalAlpha = it.alpha ?? 1;
       if (c) g.drawImage(c, 0, 0, s.w, s.h, sx - s.ax * scale, sy - s.ay * scale, s.w * scale, s.h * scale);
-      else g.drawImage(sheet, s.x, s.y, s.w, s.h, sx - s.ax * scale, sy - s.ay * scale, s.w * scale, s.h * scale);
+      else g.drawImage(it.sheet || sheet, s.x, s.y, s.w, s.h, sx - s.ax * scale, sy - s.ay * scale, s.w * scale, s.h * scale);
     }
+    g.globalAlpha = 1;
     // Erase behind buildings: the mask level closest to the screen scale
     const top = Math.max(...occlusion.levels);
     const drop = Math.min(occlusion.levels.length - 1, Math.max(0, Math.floor(Math.log2(1 / scale))));
@@ -395,7 +406,7 @@ export function createTransitLayer(viewer, { meta, root, liveUrl, button = null,
       if (d < bd && seen(it)) { bd = d; best = it; }
     }
     if (!best) { tip.hidden = true; return; }
-    tip.textContent = describe(best.v);
+    tip.textContent = best.v.describe ? best.v.describe() : describe(best.v);
     tip.style.left = `${Math.round(best.sx)}px`;
     tip.style.top = `${Math.round(best.sy)}px`;
     tip.hidden = false;
@@ -436,5 +447,5 @@ export function createTransitLayer(viewer, { meta, root, liveUrl, button = null,
     if (document.hidden) { clearInterval(timer); timer = null; }
     else if (!timer) { poll(); timer = setInterval(poll, POLL_MS); }
   });
-  return { setOn };
+  return { setOn, addSource: (fn) => sources.push(fn) };
 }
