@@ -35,13 +35,28 @@ He said the City had already OK'd use of the data. Built locally; not yet upload
   - The Worker's and `38_live_feed.py`'s `live/plows.json` and `live/swept.json`. See README "Live plow feed."
 - **About page and README:** new "City service vehicles" sections and data sources.
 - **Tests:**
-  - `tests/test_city_service.py` (20, new): the build's joins (polygon days, sweep days and the City's "1PM - 3PMl" typo, expressways excluded, segments outside every polygon); holiday shifts (normal, Monday, Friday, Thanksgiving override, two-holiday week, uncovered year); deterministic trucks only on the day; sweepers only in window and season; and the plow replay (order, corner waits, paths, gaps, grouping, tooltips).
+  - `tests/test_city_service.py` (20 at first, new): the build's joins (polygon days, sweep days and the City's "1PM - 3PMl" typo, expressways excluded, segments outside every polygon); holiday shifts (normal, Monday, Friday, Thanksgiving override, two-holiday week, uncovered year); deterministic trucks only on the day; sweepers only in window and season; and the plow replay (order, corner waits, paths, gaps, grouping, tooltips).
   - Fixtures: `tests/fixtures/city/`, the City's real layer 9 records saved Dec. 5, with a replay file whose active storm is labeled synthetic.
 - **Checked in headless Chromium**, serving files from disk. The preview launcher couldn't start the dev server from this session.
   - Trash trucks on a Tuesday and a Wednesday in North Philadelphia.
   - Sweepers on April 14, 2026, at 9:45 a.m.
   - A plow replaying the Nov. 18 log in the Northeast, hidden behind buildings and trees like SEPTA vehicles.
 - **Fix during the check:** a plow's tooltip reached back past an hourlong gap in its log to an older block. It now names the block the truck is on, or says it's between logged blocks.
+- **Trash-truck fixes after review** (reported by a sibling session, at Stephen's request):
+  - **Bunching.** In chunk 19_22, on Tuesday, Dec. 8, at 10 a.m., four trucks sat within about 5 m of each other among dead ends. In 15_4, three trucks finished every block by about 8 a.m., then circled the same streets together. Changes in `city_core.js`:
+    - `planFleet`: a chunk's trucks are planned together. They start spread out (each start as far as possible from the others) and claim the blocks they work, so no two trucks work the same block.
+    - At a corner with no unworked block, a truck drives the shortest way (up to 2.5 km) to the nearest corner that has one.
+    - A truck stuck at the chunk edge, where a one-way street leaves the chunk, drops out of view for 10 minutes and returns at the free block farthest from the other trucks. This was found while checking the fix: two of 19_22's trucks had stopped after one block.
+    - When every block is taken, a truck's day ends.
+    - Trucks work in stop-and-go steps of about 15 m, at the pace the fleet implies: their share of the chunk's street length over the day.
+    - Sweepers stagger their starts across the two-hour window.
+  - **Truck count.** Derived from the fleet instead of tuned by eye (`TRASH.mPerTruck`, derivation in the comment):
+    - Fleet: 315 compactor trucks. The source is WHYY, July 7, 2021; the request cited 2019, but the article is from 2021. The same article says only about 230 or 240 run at a time.
+    - Street length with pickup averages 1,027.4 km a weekday on the v19 build (Monday 1,144.2, Tuesday 998.1, Wednesday 809.1, Thursday 1,030.2, Friday 1,155.6).
+    - 1,027.4 km / 315 is about 3,262 m of street per truck, up to six per chunk. That's slightly *more* trucks than the earlier hand-tuned 4,000 m. Using the 230–240 running trucks would mean about 4,370 m per truck, close to the old figure.
+    - The count is still invented and labeled that way: an upper bound, not a count of the City's trucks.
+  - **Result:** across every chunk at 8 a.m., 10 a.m., noon and 2 p.m. on Dec. 8, 3 of 1,461 truck pairs are within 30 m of each other, none within 10 m. In 19_22, all five trucks now work until about 3 p.m.
+  - **Tests:** `tests/test_city_service.py` is now 22. A parametrized test covers 19_22 and 15_4: trucks more than 30 m apart at 8 a.m., 10 a.m. and noon; collection continues after noon; every truck works more than five blocks. The sweeper test now checks that sweepers are never out of their window and are in it at some point.
 
 ## 2026-12-04: v19 features promo
 

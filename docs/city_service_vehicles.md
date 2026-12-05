@@ -345,7 +345,7 @@ Skip schedule-only trash trucks unless Stephen wants something on screen year-ro
 Option B was built locally as planned; nothing is uploaded or deployed yet. How to build, test and publish it: README, "City service vehicles" and "Live plow feed." What changed: CHANGELOG, Dec. 5, 2026.
 
 **Where things stand:**
-- **Trash trucks** appear in collection-day areas on the right day, 7 a.m. to 3 p.m., with invented routes. They switch off after Dec. 31, 2026, until the City publishes its 2027 holidays and they're added to `config/city_service/calendar.json`.
+- **Trash trucks** appear in collection-day areas on the right day, 7 a.m. to 3 p.m., with invented routes. The number of trucks is an upper bound scaled from the fleet: 315 compactor trucks (WHYY, July 7, 2021) over about 1,027 km of street with pickup on an average weekday, or about 3.3 km per truck; see `TRASH` in `viewer/city_core.js`. They switch off after Dec. 31, 2026, until the City publishes its 2027 holidays and they're added to `config/city_service/calendar.json`.
 - **Sweepers** follow the block schedule. They won't appear until the 2027 season's dates are added to the calendar. The Worker starts saving "Swept Streets" in April, so a later replay can be built from real records.
 - **Plows** replay "Treated Street Status" only while the City's storm-status endpoint reports a Full, Conditional or Highways Only deployment, the same test StreetSmartPHL's map uses.
 
